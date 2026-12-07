@@ -7,3 +7,9 @@ sosmed/pratinjau.jpg
 manasik/
 backup/log/
 backup/kerja/
+
+# Stok Envato: foto besar tidak di-commit (MANIFEST.md boleh)
+stok/envato/**/*.jpg
+stok/envato/**/*.jpeg
+stok/envato/**/*.png
+stok/envato/*.jpg

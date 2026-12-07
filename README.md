@@ -4,7 +4,7 @@ Alat bantu otomasi untuk [news.elharamainwisata.com](https://news.elharamainwisa
 
 ## Isi
 
-- `routine/prompt_ronde_a.md` dan `routine/prompt_ronde_b.md` — prompt dua routine Claude Code (cloud): Ronde A pukul 05:00 WIB dan Ronde B pukul 11:00 WIB, masing-masing 12 artikel (24 per hari, termasuk 2 Kegiatan jemaah dan 2 Media Arab), terbit tiap 40 menit 07:00–22:20 WIB. Routine cadangan pukul 14:00 WIB memakai `routine/prompt_ronde_b_cadangan_header.md` + `routine/prompt_ronde_b.md` dan hanya mengisi slot sore yang kosong.
+- `routine/prompt_ronde_a.md` dan `routine/prompt_ronde_b.md` — prompt dua routine Claude Code (cloud): Ronde A pukul 01:00 WIB (11 artikel, terbit 07:00–13:40) dan Ronde B pukul 02:30 WIB (11 artikel, terbit 15:00–21:40), total 22 per hari (perintah Juragan 2 Des 2026; termasuk 5 Nusuk, 2 Kegiatan jemaah, 2 Media Arab), terbit tiap 40 menit. Kini dijalankan cron OpenClaw di server, bukan routine cloud. Routine cadangan pukul 05:30 WIB memakai `routine/prompt_ronde_b_cadangan_header.md` + `routine/prompt_ronde_b.md` dan hanya mengisi slot sore yang kosong.
 - `sosmed/buat_kartu.py` — pembuat kartu Instagram gaya @elharamainnews (feed 1080x1350 / story 1080x1920).
 - `sosmed/fonts/` — font Poppins (SIL Open Font License).
 

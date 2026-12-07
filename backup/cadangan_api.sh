@@ -58,9 +58,9 @@ sed -e "s/__RONDE__/$RONDE/g" -e "s/__AFTER__/$AFTER/g" -e "s/__BEFORE__/$BEFORE
 cat "$PROMPT_FILE" >> "$TMP_PROMPT"
 printf '\nTanggal dan jam sekarang: %s WIB.\n' "$(date '+%A %F %H:%M')" >> "$TMP_PROMPT"
 
-echo "Menjalankan Claude API (model claude-opus-5-5, batas biaya \$$BUDGET)..."
+echo "Menjalankan Claude API (model claude-sonnet-5-5, batas biaya \$$BUDGET)..."
 claude --bare -p \
-  --model claude-opus-5-5 \
+  --model claude-sonnet-5-5 \
   --max-budget-usd "$BUDGET" \
   --permission-mode dontAsk \
   --allowedTools "Bash" "Read" "Write" "Edit" "Glob" "Grep" "WebSearch" "WebFetch" \
