@@ -50,7 +50,28 @@ UMUM = ["masjidil-haram-malam", "kabah-tawaf", "nabawi-kubah-hijau", "makkah-men
         "jemaah-perempuan-abaya", "masjidil-haram-", "masjid-nabawi-"]
 
 
+_KAT = {"sidik": None, "isi": None}
+
+
+def _sidik_katalog():
+    out = []
+    for j in (os.path.join(STOK, "envato", "MANIFEST.md"), konfig.jalur("foto.json")):
+        try:
+            out.append(os.path.getmtime(j))
+        except OSError:
+            out.append(None)
+    return tuple(out)
+
+
 def katalog():
+    """Katalog dengan cache (dibangun ulang hanya bila foto.json/MANIFEST berubah): halaman Redaksi memanggilnya ribuan kali."""
+    sidik = _sidik_katalog()
+    if _KAT["sidik"] != sidik or _KAT["isi"] is None:
+        _KAT["isi"], _KAT["sidik"] = _bangun_katalog(), sidik
+    return _KAT["isi"]
+
+
+def _bangun_katalog():
     """{kunci: {judul, saran}} dari stok repo dan unggahan."""
     hasil = {}
     try:
@@ -88,7 +109,8 @@ _HASH = {}
 
 def _dhash(kunci):
     """Sidik visual 64-bit (dHash) agar foto yang TAMPAK sama (adegan sama, berkas beda) dikenali; None bila tak terbaca."""
-    j = berkas(kunci)
+    jenis, _, nama = kunci.partition(":")
+    j = os.path.join(STOK, nama) if jenis == "stok" else konfig.jalur("foto", nama) if jenis == "unggah" else None
     if not j:
         return None
     try:
@@ -225,9 +247,10 @@ def _kembar(d):
     batas = konfig.kini() - dt.timedelta(days=7)
     kat = katalog()
     for i, x in konfig.semua_draf().items():
-        if (i != d.get("id") and x.get("foto") and mirip(x["foto"], d.get("foto"), kat=kat)
+        if (i != d.get("id") and x.get("foto")
                 and x.get("status") not in ("ditolak", "ditolak_ai", "gagal", "ditarik")
-                and dt.datetime.fromisoformat(x["dibuat"]) > batas):
+                and dt.datetime.fromisoformat(x["dibuat"]) > batas
+                and mirip(x["foto"], d.get("foto"), kat=kat)):
             return (x.get("judul") or i)[:40]
     return None
 
