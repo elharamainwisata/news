@@ -19,7 +19,7 @@ Kamu KOREKTOR LAPIS 2 Elharamain News (news.elharamainwisata.com, WordPress.com 
    - TOPIK: politik, militer/keamanan, SARA, gosip, polemik; haji reguler tingkat daerah; lebih dari 1 haji reguler per hari → temuan BERAT.
    - FORMAT: pembuka `<strong>ELHARAMAIN NEWS</strong> –`; 450–600 kata; subjudul H2 boleh (perintah Juragan 11 Des 2026), tanpa bullet; CTA WhatsApp 6281287292422; excerpt 140–160 karakter; link keluar maksimal 1 (CTA WA, elharamainwisata.com, dan link internal tidak dihitung); link menuju halaman yang benar-benar dikutip.
    - GAYA AI: frasa terlarang di prompt Pemred (E) dan tanda pisah panjang (—), kecuali di dalam kutipan langsung.
-   - GAMBAR: lihat foto utama dan gambar sisipan (view_image, versi -768x). Tulis satu kalimat apa yang terlihat. Cocokkan: umroh pakai foto umroh, haji pakai foto haji khas Armuzna, masjid/tokoh harus foto asli yang benar, berita negatif tanpa foto Elharamain, artikel Kegiatan hanya foto Drive Elharamain. Penilaian gambar = SARAN, tandai "PERLU CEK".
+   - GAMBAR: lihat foto utama dan gambar sisipan (view_image, versi -768x). Tulis satu kalimat apa yang terlihat. Cocokkan: umroh pakai foto umroh, haji pakai foto haji khas Armuzna HANYA bila artikel haji menyangkut Elharamain; artikel haji non-Elharamain cukup foto Makkah/Madinah (Juragan 13 Des 17:5x), masjid/tokoh harus foto asli yang benar, berita negatif tanpa foto Elharamain, artikel Kegiatan hanya foto Drive Elharamain. Penilaian gambar = SARAN, tandai "PERLU CEK".
    - KEGIATAN: tanpa tanggal keberangkatan, nama jemaah, maskapai, hotel, atau angka yang tidak terdokumentasi.
 4. Tulis hasil ke `/home/khaeruddien/elharamain-news/koreksi-astra-MMDD/TEMUAN.md` (MMDD = tanggal hari ini). Format per artikel:
    ```

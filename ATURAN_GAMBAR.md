@@ -1,5 +1,7 @@
 # ATURAN GAMBAR ARTIKEL (Juragan, 12 Des 2026) - wajib untuk penulis, Pemred, dan agen gambar
 
+> **ATURAN HAJI vs MAKKAH/MADINAH (Juragan 13 Des 2026 17:5x, MENGGANTIKAN semua aturan 'gambar utama haji harus Armuzna/identik haji' di bawah dan di berkas lain):** gambar haji (Armuzna: Arafah/Jabal Rahmah, tenda Mina, Muzdalifah, jamarat, foto jemaah haji Elharamain 1447 H) HANYA untuk artikel haji yang menyangkut ELHARAMAIN. Artikel haji yang BUKAN tentang Elharamain (berita/regulasi/Kemenhaj/PIHK lain/umum) BOLEH dan cukup memakai foto Makkah atau Madinah (Masjidil Haram, Ka'bah, Nabawi, dst), asal cocok dengan judul dan tidak berulang 7 hari. Jangan mencari foto khas haji untuk artikel non-Elharamain; jangan memperumit.
+
 > PENTING: bagian gambar di `ATURAN_REDAKSI.md` (masjid/tempat ibadah/landmark/tokoh WAJIB foto asli, tidak boleh AI; foto Elharamain; berita negatif dilarang foto Elharamain) TETAP BERLAKU dan MENANG bila bertentangan dengan berkas ini (khususnya langkah 2-3 'remake/ChatGPT' di bawah, yang TIDAK boleh dipakai untuk masjid/tempat ibadah/landmark/tokoh/foto Elharamain).
 
 Gambar harus MENUNJUKKAN isi judul. Tidak ada gambar asal-asalan, tidak ada gambar generik berulang.
@@ -9,7 +11,7 @@ Gambar harus MENUNJUKKAN isi judul. Tidak ada gambar asal-asalan, tidak ada gamb
 - Tempat harus benar: Masjidil Haram bukan Nabawi; haji bukan umrah; Madinah bukan Makkah.
 - Artikel berita/regulasi/layanan: BUKAN foto rombongan berpose; pakai foto peristiwa/lembaga/objek. Foto rombongan Elharamain hanya untuk artikel Kegiatan.
 - Topik sensitif (haid, kematian, penipuan): tanpa wajah jemaah yang dikenali.
-- Dilarang: foto udara Arafah/tenda Mina/kurma-rehal/sajadah/pria berihram bertasbih sebagai gambar serbaguna.
+- Dilarang: foto udara Arafah/tenda Mina/kurma-rehal/sajadah/pria berihram bertasbih sebagai gambar serbaguna (Armuzna hanya untuk topik Armuzna atau artikel haji Elharamain).
 
 ## 2. Tidak berulang
 - Gambar utama yang sama dilarang dipakai di artikel lain dalam 7 hari. Satu foto = satu artikel.

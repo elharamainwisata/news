@@ -43,6 +43,7 @@ SARAN = [
     (r"\bumrah\b|\bumroh\b", ["kabah-tawaf", "masjidil-haram-malam", "pasangan-ihram"]),
 ]
 ARMUZNA = ["jabal-rahmah", "tenda-mina"]
+ELHARAMAIN = re.compile(r"elharamain")  # haji menyangkut Elharamain -> gambar haji Elharamain (Juragan 13 Des 17:5x)
 TOPIK_ARMUZNA = re.compile(r"arafah|wukuf|armuzna|\bmina\b|muzdalifah|jumrah|mabit|tenda haji|puncak haji")
 UMUM = ["masjidil-haram-malam", "kabah-tawaf", "nabawi-kubah-hijau", "makkah-menara-jam", "nabawi-dalam",
         "jemaah-ihram-buku-doa", "sujud-karpet", "jemaah-mengaji", "alquran-rehal", "pemuda-indonesia",
@@ -80,6 +81,50 @@ def berkas(kunci):
     return os.path.join(STOK, nama) if jenis == "stok" else konfig.jalur("foto", nama)
 
 
+_HASH = {}
+
+
+def _dhash(kunci):
+    """Sidik visual 64-bit (dHash) agar foto yang TAMPAK sama (adegan sama, berkas beda) dikenali; None bila tak terbaca."""
+    j = berkas(kunci)
+    if not j:
+        return None
+    try:
+        t = os.path.getmtime(j)
+        if _HASH.get(kunci, (None,))[0] == t:
+            return _HASH[kunci][1]
+        g = Image.open(j)
+        g.draft("L", (128, 128))
+        g = ImageOps.exif_transpose(g).convert("L").resize((9, 8))
+        px = list(g.getdata())
+        h = 0
+        for y in range(8):
+            for x in range(8):
+                h = (h << 1) | (px[y * 9 + x] > px[y * 9 + x + 1])
+        _HASH[kunci] = (t, h)
+        return h
+    except Exception:
+        return None
+
+
+def _keluarga(kunci, kat):
+    """Keluarga adegan dari 'subjek' katalog (3 kata pertama), mis. nabawi-kubah-hijau-senja(-ungu/-tiang) = satu adegan."""
+    sub = (kat.get(kunci) or {}).get("subjek") or ""
+    return "-".join(sub.split("-")[:4]) if sub.count("-") >= 3 else ""
+
+
+def mirip(a, b, jarak=14, kat=None):
+    """True bila dua foto tampak sama: kunci sama, satu keluarga adegan (subjek), atau sidik visual dHash dekat."""
+    if a == b:
+        return True
+    kat = kat if kat is not None else katalog()
+    ka, kb = _keluarga(a, kat), _keluarga(b, kat)
+    if ka and ka == kb:
+        return True
+    ha, hb = _dhash(a), _dhash(b)
+    return ha is not None and hb is not None and bin(ha ^ hb).count("1") <= jarak
+
+
 def baru_dipakai(kecuali=None):
     batas = konfig.kini() - dt.timedelta(days=7)
     return {d["foto"] for i, d in konfig.semua_draf().items()
@@ -93,17 +138,19 @@ def sarankan(d):
         return None
     teks = f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()
     kat = katalog()
-    semua = [k for k, v in kat.items() if k.startswith("stok:") or v.get("stok")]
+    # foto asli Elharamain (rombongan/kegiatan sendiri) hanya untuk artikel yang menyangkut Elharamain (Juragan: non-Elharamain pakai foto Makkah/Madinah umum)
+    semua = [k for k, v in kat.items() if (k.startswith("stok:") or v.get("stok")) and (ELHARAMAIN.search(teks) or (not v.get("asli") and "rombongan" not in (v.get("subjek") or "")))]
 
     def cocok(k, c):
         return os.path.basename(k).startswith(c) or (kat[k].get("subjek") or "").startswith(c)
-    if (re.search(r"\bhaji\b", teks) and d["kategori"] != "Tips Umroh"
-            and not re.search(r"\bumrah\b|\bumroh\b|masjidil haram|ka.?bah|\bnabawi\b|\bmadinah\b|\bmakkah\b|\bmekah\b|\braudhah\b", teks)):
-        # gambar Armuzna HANYA untuk topik Armuzna (aturan gambar 12 Des: dilarang sebagai gambar serbaguna);
-        # topik haji lain: hanya foto asli bertanda kata pemicu (Kemenhaj, paspor, dll), tanpa cadangan generik
-        urutan = [ARMUZNA] if TOPIK_ARMUZNA.search(teks) else [[]]
+    if (re.search(r"\bhaji\b", teks) and d["kategori"] != "Tips Umroh" and (ELHARAMAIN.search(teks) or TOPIK_ARMUZNA.search(teks))):
+        # Juragan 13 Des 17:5x: gambar haji (Armuzna) HANYA untuk artikel haji Elharamain atau topik Armuzna;
+        # artikel haji non-Elharamain cukup foto Makkah/Madinah lewat jalur umum di bawah
+        urutan = [ARMUZNA]
     else:
-        urutan = [next((f for pola, f in SARAN if re.search(pola, teks)), []), UMUM]
+        # artikel haji non-Elharamain: langsung foto Makkah/Madinah (UMUM), tanpa mencari foto topikal (Juragan 13 Des 17:5x)
+        haji = bool(re.search(r"\bhaji\b", teks)) and d["kategori"] != "Tips Umroh"
+        urutan = [[] if haji else next((f for pola, f in SARAN if re.search(pola, teks)), []), UMUM]
     kelompok = [list(dict.fromkeys(k for c in calon for k in semua if cocok(k, c))) for calon in urutan]
     if urutan != [ARMUZNA]:
         # stok lepas dicocokkan lewat kata pemicu (kolom 'saran', dipisah koma): foto asli lebih dulu, buatan AI setelah stok Envato;
@@ -124,7 +171,7 @@ def sarankan(d):
                                 if x.get("status") not in ("ditolak", "ditolak_ai", "gagal"))
     for calon in kelompok:  # yang paling jarang dipakai dulu; seri dipecah acak-tetap per draf agar gambar tidak berulang
         for kunci in sorted(calon, key=lambda k: (pakai[k], hashlib.md5(f"{d.get('id')}{k}".encode()).hexdigest())):
-            if kunci not in terpakai:
+            if kunci not in terpakai and not any(mirip(kunci, t, kat=kat) for t in terpakai):
                 return kunci
     return None  # semua calon sudah dipakai dalam 7 hari: JANGAN pakai ulang (aturan gambar 2); draf menunggu foto dari redaksi
 
@@ -150,8 +197,9 @@ def topik_haji(d):
 def _kembar(d):
     """Judul singkat artikel lain (bukan ditolak/gagal/ditarik) dalam 7 hari yang memakai foto utama sama; None bila tak ada."""
     batas = konfig.kini() - dt.timedelta(days=7)
+    kat = katalog()
     for i, x in konfig.semua_draf().items():
-        if (i != d.get("id") and x.get("foto") == d.get("foto")
+        if (i != d.get("id") and x.get("foto") and mirip(x["foto"], d.get("foto"), kat=kat)
                 and x.get("status") not in ("ditolak", "ditolak_ai", "gagal", "ditarik")
                 and dt.datetime.fromisoformat(x["dibuat"]) > batas):
             return (x.get("judul") or i)[:40]
@@ -167,11 +215,11 @@ def alasan_tak_boleh(d):
         return "Kegiatan wajib foto asli jemaah Elharamain (unggah foto)"
     if topik_haji(d) and buatan_ai(kunci):
         return "gambar utama haji wajib foto asli (infografis hanya di badan artikel)"
-    if d.get("foto_saran") and os.path.basename(kunci).startswith(tuple(ARMUZNA)) and not TOPIK_ARMUZNA.search(f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()):
-        return "foto Armuzna (Arafah/Mina) tidak cocok dengan topik artikel; ganti foto yang sesuai judul"
+    if d.get("foto_saran") and os.path.basename(kunci).startswith(tuple(ARMUZNA)) and not (TOPIK_ARMUZNA.search(f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()) or ELHARAMAIN.search(f"{d.get('judul', '')} {d.get('excerpt', '')}".lower())):
+        return "foto Armuzna (Arafah/Mina) hanya untuk artikel haji Elharamain/topik Armuzna; artikel haji lain cukup foto Makkah/Madinah"
     kembar = _kembar(d)
     if kembar:
-        return f"foto utama sama dengan artikel lain dalam 7 hari ({kembar}); satu foto = satu artikel"
+        return f"foto utama sama/mirip dengan artikel lain dalam 7 hari ({kembar}); satu foto = satu artikel"
     if any(not berkas(k) for k in d.get("sisipan") or []):
         return "foto sisipan tidak ditemukan"
     if d["kategori"] == "Kegiatan" and 1 + len(d.get("sisipan") or []) < 3:
