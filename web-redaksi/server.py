@@ -416,14 +416,16 @@ def hal_ranking():
         o.append(f'<div class="k"><b>{"Sedang diproses… (beberapa menit)" if jalan else "Hasil terakhir"}</b>'
                  f'<div class="m" style="white-space:pre-wrap">{E_(hasil)}</div></div>')
     o.append('<form class="k" method="post" action="/ranking/tayang">')
-    for no, kid in enumerate(p.get("daftar", []), 1):
+    # yang sudah disetujui/ditulis/dibuang (ada di Draf) atau topiknya sama dengan draf TIDAK ditampilkan lagi (Juragan 14 Des 2026)
+    ditulis = [riset.token(x[f]) for x in draf.values() for f in ("judul_sumber", "judul") if x.get(f)]
+    for no, kid in enumerate(p.get("daftar", []), 1):  # nomor asli dipertahankan agar "pilih N" tetap benar
         k = kandidat.get(kid) or draf.get(kid)
-        if not k:
+        if not k or kid in draf:
             continue
-        d = draf.get(kid)
-        if d:
-            aksi = f'<span class="t y">{E_(LABEL.get(d["status"], d["status"]))}</span>'
-        elif hari_ini:
+        tk = riset.token(k.get("judul") or k.get("judul_sumber") or "")
+        if any(riset.sama_topik(tk, t) for t in ditulis):
+            continue
+        if hari_ini:
             aksi = ('<div><button class="ya" data-satu="1" formaction="/ranking/satu/tayang" formnovalidate '
                     f'name="satu" value="{no}" data-tanya="Setujui: tulis dan jadwalkan berita ini?">Setujui</button>'
                     f'<button class="no" data-satu="1" formaction="/riset/satu/buang" formnovalidate name="satu" '
