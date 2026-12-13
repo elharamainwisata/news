@@ -327,7 +327,7 @@ cek("Tolak", konfig.draf(ids[4])["status"] == "ditolak")
 # --- gerbang foto kembar (13 Des 2026: foto utama sama dalam 7 hari ditahan)
 kembar_id = ids[5]
 konfig.ubah_draf(kembar_id, foto=STOK_LAIN[1], lint=[], status="draf", foto_saran=False)  # sama dengan draf yang sudah terkirim
-cek("Foto utama kembar dalam 7 hari ditahan", "sama dengan artikel lain" in (foto.alasan_tak_boleh(konfig.draf(kembar_id)) or ""))
+cek("Foto utama kembar dalam 7 hari ditahan", "mirip dengan artikel lain" in (foto.alasan_tak_boleh(konfig.draf(kembar_id)) or ""))
 konfig.ubah_draf(kembar_id, foto=STOK_LAIN[5])
 cek("Foto berbeda lolos gerbang kembar", not foto.alasan_tak_boleh(konfig.draf(kembar_id)))
 konfig.ubah_draf(kembar_id, status="ditolak", foto=None)

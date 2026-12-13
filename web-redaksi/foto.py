@@ -122,7 +122,11 @@ def mirip(a, b, jarak=14, kat=None):
     if ka and ka == kb:
         return True
     ha, hb = _dhash(a), _dhash(b)
-    return ha is not None and hb is not None and bin(ha ^ hb).count("1") <= jarak
+    if ha is None or hb is None:
+        return False
+    if any(bin(h).count("1") < 8 for h in (ha, hb)):  # gambar polos/datar: sidik tak bermakna
+        return False
+    return bin(ha ^ hb).count("1") <= jarak
 
 
 def baru_dipakai(kecuali=None):
