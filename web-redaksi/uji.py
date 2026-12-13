@@ -6,6 +6,7 @@ import base64, datetime as dt, io, json, os, re, stat, sys, tempfile, threading,
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 TMP = tempfile.mkdtemp(prefix="rr-uji-")
+os.environ["RR_JURI"] = "0"  # juri gambar (API) dimatikan di uji
 os.environ["RR_TANPA_PERBAIKI"] = "1"
 os.environ["RR_JAM_BESOK"] = "0"  # uji slot memakai jadwal besok
 os.environ["RR_PENULIS"] = "api"  # uji memakai tiruan API

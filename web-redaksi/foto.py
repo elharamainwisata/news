@@ -173,10 +173,20 @@ def sarankan(d):
     terpakai = baru_dipakai(d.get("id"))
     pakai = collections.Counter(x.get("foto") for x in konfig.semua_draf().values()
                                 if x.get("status") not in ("ditolak", "ditolak_ai", "gagal"))
+    layak = []
     for calon in kelompok:  # yang paling jarang dipakai dulu; seri dipecah acak-tetap per draf agar gambar tidak berulang
         for kunci in sorted(calon, key=lambda k: (pakai[k], hashlib.md5(f"{d.get('id')}{k}".encode()).hexdigest())):
-            if kunci not in terpakai and not any(mirip(kunci, t, kat=kat) for t in terpakai):
-                return kunci
+            if kunci not in terpakai and kunci not in layak and not any(mirip(kunci, t, kat=kat) for t in terpakai):
+                layak.append(kunci)
+        if len(layak) >= 6:
+            break
+    if layak:
+        # Juri Claude (API) MELIHAT gambar dan memilih yang paling cocok dengan judul; gagal/tanpa kunci = pilihan pertama
+        try:
+            import juri
+            return juri.pilih(d, layak)
+        except Exception:
+            return layak[0]
     return None  # semua calon sudah dipakai dalam 7 hari: JANGAN pakai ulang (aturan gambar 2); draf menunggu foto dari redaksi
 
 
