@@ -47,7 +47,7 @@ ELHARAMAIN = re.compile(r"elharamain")  # haji menyangkut Elharamain -> gambar h
 TOPIK_ARMUZNA = re.compile(r"arafah|wukuf|armuzna|\bmina\b|muzdalifah|jumrah|mabit|tenda haji|puncak haji")
 UMUM = ["masjidil-haram-malam", "kabah-tawaf", "nabawi-kubah-hijau", "makkah-menara-jam", "nabawi-dalam",
         "jemaah-ihram-buku-doa", "sujud-karpet", "jemaah-mengaji", "alquran-rehal", "pemuda-indonesia",
-        "jemaah-perempuan-abaya"]
+        "jemaah-perempuan-abaya", "masjidil-haram-", "masjid-nabawi-"]
 
 
 def katalog():
