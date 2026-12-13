@@ -1,5 +1,7 @@
 # ATURAN GAMBAR ARTIKEL (Juragan, 12 Des 2026) - wajib untuk penulis, Pemred, dan agen gambar
 
+> **LARANG AI LAMA (Juragan 13 Des 2026 18:1x): jangan pernah memakai gambar buatan AI lama (gambar dibuat dari prompt teks, tanpa foto acuan asli). Kalau memakai AI, HARUS remake dari foto asli (potong 20% satu sisi untuk bukan-barang, ganti latar untuk barang) dan keterangan gambar memuat kata 'remake'. Berlaku untuk gambar utama, sisipan, dan stok. Infografis resmi bertulisan benar dikecualikan.**
+
 > **ATURAN HAJI vs MAKKAH/MADINAH (Juragan 13 Des 2026 17:5x, MENGGANTIKAN semua aturan 'gambar utama haji harus Armuzna/identik haji' di bawah dan di berkas lain):** gambar haji (Armuzna: Arafah/Jabal Rahmah, tenda Mina, Muzdalifah, jamarat, foto jemaah haji Elharamain 1447 H) HANYA untuk artikel haji yang menyangkut ELHARAMAIN. Artikel haji yang BUKAN tentang Elharamain (berita/regulasi/Kemenhaj/PIHK lain/umum) BOLEH dan cukup memakai foto Makkah atau Madinah (Masjidil Haram, Ka'bah, Nabawi, dst), asal cocok dengan judul dan tidak berulang 7 hari. Jangan mencari foto khas haji untuk artikel non-Elharamain; jangan memperumit.
 
 > PENTING: bagian gambar di `ATURAN_REDAKSI.md` (masjid/tempat ibadah/landmark/tokoh WAJIB foto asli, tidak boleh AI; foto Elharamain; berita negatif dilarang foto Elharamain) TETAP BERLAKU dan MENANG bila bertentangan dengan berkas ini (khususnya langkah 2-3 'remake/ChatGPT' di bawah, yang TIDAK boleh dipakai untuk masjid/tempat ibadah/landmark/tokoh/foto Elharamain).

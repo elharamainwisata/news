@@ -143,7 +143,7 @@ def sarankan(d):
     teks = f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()
     kat = katalog()
     # foto asli Elharamain (rombongan/kegiatan sendiri) hanya untuk artikel yang menyangkut Elharamain (Juragan: non-Elharamain pakai foto Makkah/Madinah umum)
-    semua = [k for k, v in kat.items() if (k.startswith("stok:") or v.get("stok")) and (ELHARAMAIN.search(teks) or (not v.get("asli") and "rombongan" not in (v.get("subjek") or "")))]
+    semua = [k for k, v in kat.items() if (k.startswith("stok:") or v.get("stok")) and not ai_lama(k, kat) and (ELHARAMAIN.search(teks) or (not v.get("asli") and "rombongan" not in (v.get("subjek") or "")))]
 
     def cocok(k, c):
         return os.path.basename(k).startswith(c) or (kat[k].get("subjek") or "").startswith(c)
@@ -164,7 +164,7 @@ def sarankan(d):
             if k.startswith("unggah:") and v.get("stok") and v.get("saran"):
                 cocok_kata = [len(w.strip()) for w in v["saran"].split(",")
                               if w.strip() and re.search(r"\b" + re.escape(w.strip().lower()) + r"\b", teks)]
-                if cocok_kata:  # kata pemicu terpanjang = paling spesifik (nama hotel/maskapai) didahulukan
+                if cocok_kata and not ai_lama(k, kat):  # kata pemicu terpanjang = paling spesifik (nama hotel/maskapai) didahulukan
                     (buatan if v.get("ai") else asli).append((-max(cocok_kata), k))
         asli, buatan = [k for _, k in sorted(asli)], [k for _, k in sorted(buatan)]
         if re.search(r"\bhaji\b", teks):
@@ -194,6 +194,16 @@ def buatan_ai(kunci):
     return bool(katalog().get(kunci, {}).get("ai"))
 
 
+def ai_lama(kunci, kat=None):
+    """True bila gambar buatan AI yang BUKAN remake dari foto asli dan bukan infografis (Juragan 13 Des 2026 18:1x:
+    'jangan pakai AI lama; kalau pakai AI harus remake'). Penanda remake: kata 'remake' di keterangan."""
+    v = (kat if kat is not None else katalog()).get(kunci) or {}
+    if not v.get("ai"):
+        return False
+    t = (v.get("judul") or "").lower()
+    return "remake" not in t and "infografis" not in t
+
+
 def topik_haji(d):
     return bool(re.search(r"\bhaji\b", f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()))
 
@@ -217,6 +227,9 @@ def alasan_tak_boleh(d):
         return "belum ada foto"
     if d["kategori"] == "Kegiatan" and not katalog()[kunci].get("asli"):
         return "Kegiatan wajib foto asli jemaah Elharamain (unggah foto)"
+    kat_ = katalog()
+    if ai_lama(kunci, kat_) or any(ai_lama(k, kat_) for k in d.get("sisipan") or []):
+        return "gambar AI lama (bukan remake dari foto asli); ganti foto nyata atau remake"
     if topik_haji(d) and buatan_ai(kunci):
         return "gambar utama haji wajib foto asli (infografis hanya di badan artikel)"
     if d.get("foto_saran") and os.path.basename(kunci).startswith(tuple(ARMUZNA)) and not (TOPIK_ARMUZNA.search(f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()) or ELHARAMAIN.search(f"{d.get('judul', '')} {d.get('excerpt', '')}".lower())):
