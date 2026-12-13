@@ -284,7 +284,7 @@ cek("Sebelum Setuju tidak ada tulisan ke WordPress", not wp_tulis and not wp_pos
 konfig.ubah_draf(a, foto=None)
 _, ke = post(f"/d/{a}/setuju", form)
 cek("Tanpa foto tidak bisa disetujui", "belum ada foto" in ke and konfig.draf(a)["status"] == "draf")
-stok = next(k for k in foto.katalog() if "kabah-tawaf" in k)
+stok = next(k for k in foto.katalog() if k.startswith("stok:envato/") and "haji-armuzna" not in k and k not in foto.baru_dipakai(a))  # tidak dipakai draf lain (aturan 7 hari)
 post(f"/d/{a}/foto", {"k": stok})
 cek("Foto stok terpasang, pratinjau kecil tampil", konfig.draf(a)["foto"] == stok and get("/foto?k=" + urllib.parse.quote(stok)).headers["Content-Type"] == "image/jpeg")
 _, ke = post(f"/d/{a}/setuju", form)
@@ -302,7 +302,8 @@ cek("Kategori, tag 34, foto, CTA, blok Gutenberg ikut", baru and baru[0]["catego
 
 # --- respons hilang setelah post dibuat
 b1 = ids[1]
-konfig.ubah_draf(b1, foto=stok, lint=[])
+STOK_LAIN = [k for k in foto.katalog() if k.startswith("stok:envato/") and k != stok and "haji-armuzna" not in k and k not in foto.baru_dipakai(None)]  # satu foto = satu artikel (aturan 7 hari)
+konfig.ubah_draf(b1, foto=STOK_LAIN[0], lint=[])
 gagal_setelah_buat["v"] = True
 n = len(wp_post); server.setujui(b1); d = tunggu(b1, "draf", "terkirim")
 cek("Gagal kirim dikembalikan ke draf dengan catatan", d["status"] == "draf" and "Gagal kirim" in d["catatan"])
@@ -311,7 +312,7 @@ cek("Setuju ulang memakai post yang sudah ada (tidak dobel)", d["status"] == "te
 
 # --- setuju semua
 for j, i in enumerate(ids[2:6]):
-    konfig.ubah_draf(i, foto=stok if j < 3 else None, lint=[] if j != 2 else [{"kode": "X", "level": "FAIL", "pesan": "x", "kutipan": ""}])
+    konfig.ubah_draf(i, foto=STOK_LAIN[1 + j] if j < 3 else None, lint=[] if j != 2 else [{"kode": "X", "level": "FAIL", "pesan": "x", "kutipan": ""}])
 _, ke = post("/redaksi/setuju-semua", [("id", i) for i in ids[2:6]])
 for i in ids[2:4]: tunggu(i, "terkirim")
 jam = sorted(p["date"][11:16] for p in wp_post if p["id"] >= 5000)
@@ -322,6 +323,14 @@ cek("25 slot 07:00-23:00 tiap 40 menit; penuh -> tidak ada", len(slot) == 25 and
     and all((y - x).seconds == 2400 for x, y in zip(slot, slot[1:])) and terbit.slot_kosong(besok, slot) is None)
 post(f"/d/{ids[4]}/tolak")
 cek("Tolak", konfig.draf(ids[4])["status"] == "ditolak")
+
+# --- gerbang foto kembar (13 Des 2026: foto utama sama dalam 7 hari ditahan)
+kembar_id = ids[5]
+konfig.ubah_draf(kembar_id, foto=STOK_LAIN[1], lint=[], status="draf", foto_saran=False)  # sama dengan draf yang sudah terkirim
+cek("Foto utama kembar dalam 7 hari ditahan", "sama dengan artikel lain" in (foto.alasan_tak_boleh(konfig.draf(kembar_id)) or ""))
+konfig.ubah_draf(kembar_id, foto=STOK_LAIN[5])
+cek("Foto berbeda lolos gerbang kembar", not foto.alasan_tak_boleh(konfig.draf(kembar_id)))
+konfig.ubah_draf(kembar_id, status="ditolak", foto=None)
 
 # --- kegiatan
 teks = "Jemaah Elharamain Wisata mengikuti manasik di Jakarta.\n\nBagi jemaah, manasik membantu persiapan."

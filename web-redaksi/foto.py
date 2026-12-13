@@ -43,6 +43,7 @@ SARAN = [
     (r"\bumrah\b|\bumroh\b", ["kabah-tawaf", "masjidil-haram-malam", "pasangan-ihram"]),
 ]
 ARMUZNA = ["jabal-rahmah", "tenda-mina"]
+TOPIK_ARMUZNA = re.compile(r"arafah|wukuf|armuzna|\bmina\b|muzdalifah|jumrah|mabit|tenda haji|puncak haji")
 UMUM = ["masjidil-haram-malam", "kabah-tawaf", "nabawi-kubah-hijau", "makkah-menara-jam", "nabawi-dalam",
         "jemaah-ihram-buku-doa", "sujud-karpet", "jemaah-mengaji", "alquran-rehal", "pemuda-indonesia",
         "jemaah-perempuan-abaya"]
@@ -87,7 +88,7 @@ def baru_dipakai(kecuali=None):
 
 
 def sarankan(d):
-    """Saran foto stok: subjek yang cocok, lalu foto umum; bila semua baru dipakai, yang paling jarang."""
+    """Saran foto: subjek yang cocok, lalu foto umum; bila semua sudah dipakai < 7 hari: None (tidak ada pemakaian ulang)."""
     if d["kategori"] == "Kegiatan":
         return None
     teks = f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()
@@ -98,7 +99,9 @@ def sarankan(d):
         return os.path.basename(k).startswith(c) or (kat[k].get("subjek") or "").startswith(c)
     if (re.search(r"\bhaji\b", teks) and d["kategori"] != "Tips Umroh"
             and not re.search(r"\bumrah\b|\bumroh\b|masjidil haram|ka.?bah|\bnabawi\b|\bmadinah\b|\bmakkah\b|\bmekah\b|\braudhah\b", teks)):
-        urutan = [ARMUZNA]  # gambar utama haji harus rombongan momen Armuzna
+        # gambar Armuzna HANYA untuk topik Armuzna (aturan gambar 12 Des: dilarang sebagai gambar serbaguna);
+        # topik haji lain: hanya foto asli bertanda kata pemicu (Kemenhaj, paspor, dll), tanpa cadangan generik
+        urutan = [ARMUZNA] if TOPIK_ARMUZNA.search(teks) else [[]]
     else:
         urutan = [next((f for pola, f in SARAN if re.search(pola, teks)), []), UMUM]
     kelompok = [list(dict.fromkeys(k for c in calon for k in semua if cocok(k, c))) for calon in urutan]
@@ -123,7 +126,7 @@ def sarankan(d):
         for kunci in sorted(calon, key=lambda k: (pakai[k], hashlib.md5(f"{d.get('id')}{k}".encode()).hexdigest())):
             if kunci not in terpakai:
                 return kunci
-    return min((k for calon in kelompok for k in calon), key=lambda k: pakai[k], default=None)
+    return None  # semua calon sudah dipakai dalam 7 hari: JANGAN pakai ulang (aturan gambar 2); draf menunggu foto dari redaksi
 
 
 def dokumentasi(kunci):
@@ -144,6 +147,17 @@ def topik_haji(d):
     return bool(re.search(r"\bhaji\b", f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()))
 
 
+def _kembar(d):
+    """Judul singkat artikel lain (bukan ditolak/gagal/ditarik) dalam 7 hari yang memakai foto utama sama; None bila tak ada."""
+    batas = konfig.kini() - dt.timedelta(days=7)
+    for i, x in konfig.semua_draf().items():
+        if (i != d.get("id") and x.get("foto") == d.get("foto")
+                and x.get("status") not in ("ditolak", "ditolak_ai", "gagal", "ditarik")
+                and dt.datetime.fromisoformat(x["dibuat"]) > batas):
+            return (x.get("judul") or i)[:40]
+    return None
+
+
 def alasan_tak_boleh(d):
     """None bila foto draf sah untuk disetujui."""
     kunci = d.get("foto")
@@ -153,6 +167,11 @@ def alasan_tak_boleh(d):
         return "Kegiatan wajib foto asli jemaah Elharamain (unggah foto)"
     if topik_haji(d) and buatan_ai(kunci):
         return "gambar utama haji wajib foto asli (infografis hanya di badan artikel)"
+    if d.get("foto_saran") and os.path.basename(kunci).startswith(tuple(ARMUZNA)) and not TOPIK_ARMUZNA.search(f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()):
+        return "foto Armuzna (Arafah/Mina) tidak cocok dengan topik artikel; ganti foto yang sesuai judul"
+    kembar = _kembar(d)
+    if kembar:
+        return f"foto utama sama dengan artikel lain dalam 7 hari ({kembar}); satu foto = satu artikel"
     if any(not berkas(k) for k in d.get("sisipan") or []):
         return "foto sisipan tidak ditemukan"
     if d["kategori"] == "Kegiatan" and 1 + len(d.get("sisipan") or []) < 3:
