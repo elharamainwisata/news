@@ -1,0 +1,24 @@
+{
+ "post_id": 17580,
+ "verdict": "PERBAIKI",
+ "alasan": "Sortir lolos (MoU haji 2027, positif). Tanpa nama travel lain. Fakta cocok dengan rilis haji.go.id (API): Selasa (10/11/2026) benar hari Selasa, nama/jabatan Menhaj benar, ketiga kutipan dan kutipan parsial 'Dalam kesempatan ini...' persis. Konteks MoU 1447 H cocok dengan Kompas 11/11/2025 (221.000, istitho'ah kesehatan, dam via Adahi & Nusuk Masar, validitas data kloter/penerbangan/hotel/transportasi). Kuota 203.320 beserta rinciannya dan imbauan bank/istithaah/BPJS cocok dengan rilis pelunasan Bipih 9/11/2026. Tanggal 5 Desember adalah batas TAHAP PERTAMA pelunasan haji khusus (rilis 6/11), jadi kalimatnya dipertegas. Gaya: pembuka benar, tanpa tanda pisah panjang, tanpa subjudul/bullet, 512 kata, penutup praktis + CTA baku; frasa 'tidak hanya...tetapi juga' hanya muncul di dalam kutipan (boleh). Perbaikan kecil: 'disampaikan... sebagaimana disampaikan' berulang. Judul 84 karakter, excerpt 144 karakter. Semua tautan internal HTTP 200.",
+ "gambar": [
+  {
+   "file": "menhaj-mou-haji-2027-jeddah.jpg",
+   "terlihat": "Lima pejabat Indonesia berjas, berpeci hitam (dua bersarung batik) dan empat pejabat Saudi berbisht berdiri di belakang meja krem-emas berbendera Merah Putih dan Saudi; pejabat berjas krem dan pejabat Saudi memegang map hitam, latar logo Konferensi dan Pameran Haji.",
+   "hasil": "lolos: foto resmi rilis haji.go.id tentang MoU ini, subjek dan nada cocok, tajam, caption 'Foto: Kementerian Haji dan Umrah RI' benar; tidak sama dengan foto artikel lain hari ini (cek md5)."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "Selasa (10/11/2026), sebagaimana disampaikan dalam <a href=\"https://haji.go.id/berita/menhaj-sejumlah-usulan",
+   "new": "Selasa (10/11/2026), sebagaimana tercantum dalam <a href=\"https://haji.go.id/berita/menhaj-sejumlah-usulan"
+  },
+  {
+   "old": "mengikuti jadwal pelunasan tersendiri yang dibuka hingga 5 Desember 2026.",
+   "new": "mengikuti jadwal pelunasan tersendiri, dengan tahap pertama berlangsung hingga 5 Desember 2026."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null
+}

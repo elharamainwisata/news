@@ -1,0 +1,4 @@
+NUSUK BARU (setelah 26 Nov 11:00 WIB) — dicek S6 27 Nov 05:10 WIB: KOSONG
+- SPA API en halaman 1-4 (26 Nov 04:00 UTC s.d. 26 Nov 22:00 UTC, 63 berita) diunduh detail; kata "Nusuk" tidak muncul di judul maupun isi.
+- Terkait jemaah tapi bukan Nusuk: N2736841 "Sustainable Mobility, Integrated Services Ensure Smooth Movement at Grand Mosque" (26 Nov 11:08 GMT; kereta listrik/rute pejalan kaki/eskalator Masjidil Haram, menyebut "smart platforms and applications" tanpa nama Nusuk) — DIKLAIM S6 untuk slot 1140 MEDIA ARAB.
+- Arab News (pencarian): tidak ada kabar Nusuk baru bertanggal >=26 Nov; terakhir 21 Nov (asisten AI Nusuk 180 bahasa, 2 juta pengguna) dan 29 Sep (Nusuk Masar) — lama.

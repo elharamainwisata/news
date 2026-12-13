@@ -1,0 +1,35 @@
+{
+ "slot": "2026-11-14T12:20:00",
+ "category": 30,
+ "title": "Orang Tua Tercatat Jemaah Risiko Tinggi, Apakah Otomatis Tidak Memenuhi Istitaah Haji?",
+ "excerpt": "Status risiko tinggi tidak otomatis menggugurkan istitaah. Kemenhaj menekankan kondisi jemaah risti terkendali dan dipantau dari puskesmas hingga embarkasi.",
+ "tags": [
+  34,
+  43,
+  819,
+  307,
+  42
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1220/puskes-haji-pantau-pemeriksaan-istitaah-rsud-ntb.jpg",
+   "alt": "Tim Puskes Haji bersama petugas daerah meninjau ruang Layanan Triage Primer rumah sakit di Mataram",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Rombongan perempuan berjilbab (batik, merah, motif hitam-putih) dan pria berseragam dinas cokelat serta petugas berseragam putih berdiri berbincang di lobi rumah sakit; tulisan 'LAYANAN TRIAGE PRIMER' dan 'ADMISI' terbaca di dinding/meja, papan petunjuk Zona A/Zona B; seorang pengunjung duduk di kursi tunggu di kanan bawah, tidak close-up.",
+   "evidence": "Foto kedua di badan rilis pusat (bukan thumbnail) https://haji.go.id/uploads/general/2b88fffa-d1da-49b5-8561-0098b8a7521b-1794448009962.jpeg, rilis 'Kawal Penerapan KMHU Terbaru...' (kunjungan Puskes Haji ke RSUD Provinsi NTB dan Puskesmas Selaparang, 10/11/2026); asli sudah 1600x900, disimpan ulang q82. Thumbnail rilis (c9fe08f7...) SUDAH dipakai post 17686 (12 Nov), jadi tidak dipakai lagi. Nama orang di foto tidak ditulis karena rilis tidak menyebut siapa yang tampak.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 698,
+ "sources": [
+  "https://haji.go.id/berita/kawal-penerapan-kmhu-terbaru-puskes-haji-pastikan-implementasi-istitaah-kesehatan-berjalan-optimal-1794382319589 (link keluar satu-satunya)",
+  "https://nasional.kompas.com/read/2026/01/27/06040661/wamenhaj-ungkap-mayoritas-jemaah-haji-ri-risiko-tinggi-petugas-diminta-siaga (disebut 'Kompas.com' tanpa link)",
+  "https://kemkes.go.id/id/sesjen-kemenkes-petugas-haji-perlu-cermati-jamaah-haji-risti (rilis Kemenkes 15 Jun 2016; disebut tanpa link)",
+  "https://islam.nu.or.id/tafsir/tafsir-surat-ali-imran-ayat-97-istitha-ah-kesehatan-calon-jamaah-haji-P4JBO (disebut tanpa link)",
+  "https://nu.or.id/syariah/istirahat-saat-tawaf-belum-selesai-7-putaran-bolehkah-WEu2l (disebut tanpa link)"
+ ],
+ "haji_go_id": "pusat | https://haji.go.id/berita/kawal-penerapan-kmhu-terbaru-puskes-haji-pastikan-implementasi-istitaah-kesehatan-berjalan-optimal-1794382319589",
+ "notes": "PERHATIAN REDAKTUR: rilis yang ditugaskan ini SUDAH dipakai sebagian di TJ 17686 (12 Nov; paragraf Mataram + kutipan 'Fokus utama kita... risti terkendali...' + thumbnail). Aturan 'satu rilis untuk satu artikel' berpotensi terlanggar; sudut di sini dibuat berbeda (status risti vs istitaah, Siskohatkes, status dinamis) dan memakai kutipan dr. Enny yang lain (17686 hanya memparafrasekannya) serta foto kedua rilis yang belum dipakai. Bila induk menilai tumpang tindih, pertimbangkan cadangan lain. Beda dari 17532 (tahapan pemeriksaan/embarkasi) dan 17686 (daya ingat/kognitif). Definisi risti diambil dari rilis Kemenkes 2016 (disebut tahunnya di naskah karena KMHU 82/2026 tidak terbaca); angka 170.000 dari 203.000 jemaah risti dari Kompas.com 27/1/2026 (pernyataan Wamenhaj 26/1/2026). Tanpa gambar sisipan: rilis hanya punya dua foto (thumbnail sudah dipakai), dan foto Drive pemeriksaan kesehatan sengaja tidak dipakai agar jemaah Elharamain tidak terkesan sakit/risti. Contoh penanya (ayah 63 tahun, hipertensi & diabetes) adalah ilustrasi pertanyaan redaksi, bukan orang nyata. Calon sudut digugurkan: 'Apa beda KMHU 82 dan KMHU 55?' (isi KMHU tidak terbaca, hanya judulnya), 'Kenapa data Siskohatkes penting' saja (terlalu tipis dan sebagian sudah di 17686)."
+}

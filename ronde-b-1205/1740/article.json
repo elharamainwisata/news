@@ -1,0 +1,39 @@
+{
+ "slot": "2026-12-05T17:40:00",
+ "category": 27,
+ "title": "Tiga Perluasan Era Saudi Ubah Masjidil Haram yang Dulu Hanya Seluas 28.000 Meter Persegi",
+ "excerpt": "Masjidil Haram yang dulu seluas 28.000 meter persegi tumbuh lewat tiga perluasan era Saudi pada 1375 H, 1409 H, dan 1434 H hingga punya lebih dari 210 pintu.",
+ "tags": [
+  34,
+  171,
+  218,
+  936
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1205/1740/utama-masjidil-haram-kabah-mataf.jpg",
+   "alt": "Ka'bah di tengah mataf Masjidil Haram yang dipadati jemaah, dengan bangunan bertingkat, menara, dan crane proyek di latar",
+   "caption": "",
+   "seen": "Ka'bah berkiswah hitam di tengah mataf penuh jemaah berpakaian putih, serambi melengkung bertingkat mengelilingi, dua menara tinggi bersama crane konstruksi dan gedung tinggi di latar, langit berawan senja; kredit kecil 'Foto: Kemenhaj Saudi' di kanan bawah, watermark bawah asli terpotong crop. Judul tertebak karena gambar menunjukkan Masjidil Haram dengan bangunan perluasan dan crane.",
+   "evidence": "https://www.haj.gov.sa/-/media/Project/HAJJ/IMAGES/Makkah-and-Madinah/Makkah-Page/Info-About-Grand-Masque/Haram-Area.webp (laman About the Grand Mosque, item Haram Area); foto resmi lembaga, kredit di gambar",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1205/1740/sisipan-perluasan-masjidil-haram-udara.jpg",
+   "alt": "Foto udara Masjidil Haram dengan gedung perluasan di sisi utara dan crane proyek",
+   "caption": "",
+   "seen": "Foto udara kompleks Masjidil Haram: mataf dengan Ka'bah di tengah, atap putih, gedung perluasan bermenara di sisi atas foto, banyak crane kuning-merah, perbukitan dan kota Makkah di latar; kredit 'Foto: Kemenhaj Saudi'. Judul tertebak karena gambar menunjukkan proyek perluasan Masjidil Haram.",
+   "evidence": "https://www.haj.gov.sa/-/media/Project/HAJJ/IMAGES/Makkah-and-Madinah/Makkah-Page/Info-About-Grand-Masque/Haram-Expansions.webp (item Masjid Al-Haram Expansions)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 386,
+ "sources": [
+  "https://www.haj.gov.sa/en/Makkah-Al-Mukarramah/About-the-Grand-Mosque (Kemenhaj Saudi, Last updated 15/11/2026 15:44 waktu Saudi; dibaca curl 5/12/2026 ±03:00 WIB; raw/agm.html) - SATU-SATUNYA link keluar"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Slot Nusuk #2 diisi CADANGAN (2) Sejarah Islam (27); alasan di 1540/PILIHAN.txt. Belum pernah ditulis (search 'perluasan masjidil haram'). Nama raja ketiga (Abdullah) dari nama berkas gambar King-Abdullah.jpg pada item Third Saudi Expansion; teks item terpotong di awal ('...Allah have mercy on him, in 1434 H'). Angka 189.000 m2 = gedung baru tiga lantai versi laman."
+}

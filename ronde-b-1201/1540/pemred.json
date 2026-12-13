@@ -1,0 +1,28 @@
+{
+ "post_id": 20439,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "<p>Ada dua sasaran pembekalan tersebut. Pertama,",
+   "new": "<p>Menurut Kepala Subdirektorat Bina Kelembagaan dan Kerja Sama Zakat dan Wakaf, pembekalan itu punya dua sasaran. Pertama,"
+  },
+  {
+   "old": "Program ini melibatkan pemerintah daerah, KUA, nazir, lembaga keuangan syariah, dan mitra lain agar wakaf tidak berhenti pada pencatatan dan sertifikasi, tetapi menghasilkan manfaat ekonomi dan sosial yang berkelanjutan.",
+   "new": "Pemerintah daerah, KUA, nazir, lembaga keuangan syariah, dan mitra lain dilibatkan dalam program itu supaya aset wakaf terus memberi manfaat ekonomi dan sosial setelah dicatat dan disertifikasi."
+  },
+  {
+   "old": "Skema ini menautkan wakaf uang dengan sektor keuangan syariah sehingga dananya bisa menjangkau berbagai program sosial dan ekonomi.",
+   "new": "Lewat skema itu, wakaf uang disalurkan melalui sektor keuangan syariah agar dananya dapat dipakai untuk beragam program sosial dan ekonomi."
+  },
+  {
+   "old": "Pekerjaan rumah di sektor ini masih besar. Badan Wakaf Indonesia (BWI) sebelumnya mencatat 70-80 persen tanah wakaf belum dikelola secara produktif, sebagaimana diulas dalam artikel <a href=\"https://news.elharamainwisata.com/bwi-rampungkan-sertifikasi-400-nazir-wakaf-70-80-persen-tanah-wakaf-belum-dikelola-produktif/\">sertifikasi 400 nazir wakaf oleh BWI</a>.",
+   "new": "Pekerjaan rumah di sektor ini masih besar. Badan Wakaf Indonesia (BWI) mencatat <a href=\"https://news.elharamainwisata.com/bwi-rampungkan-sertifikasi-400-nazir-wakaf-70-80-persen-tanah-wakaf-belum-dikelola-produktif/\">70-80 persen tanah wakaf belum dikelola secara produktif</a>."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama (1600x900): Ahmad Zayadi (berdiri, berpeci) berbicara di podium 101 URBAN, dua pria duduk di sofa; spanduk 'Peningkatan Kapasitas Kepala KUA sebagai PPAIW', logo Kemenag/Bimas Islam, 30 Nov s.d. 1 Des 2026; kredit kecil 'Foto: Kemenag' kanan bawah; foto resmi thumbnail rilis Kemenag (caption API menyebut Zayadi berdiri). Cocok subjek, tanpa caption WP. LOLOS. Tanpa sisipan.",
+ "catatan": "Sumber dibuka: kemenag.go.id/api/articles/FDqPP (laman tertaut hidup 200; terbit 1/12/2026): 5.917 KUA, Ahmad Zayadi Direktur Bina KUA dan Keluarga Sakinah, Senin (30/11/2026) di Jakarta, kutipan langsung persis, 30 Nov-1 Des 2026, tiga penyelenggara (Dit. Zakat Wakaf, Dit. Bina KUA, LWMUI), 45 peserta luring/daring, dua fokus, revisi UU 41/2004, Kota Wakaf, CWLD-OJK, semua cocok. Perbaikan: dua fokus diberi atribusi Kasubdit (sesuai sumber); dua kalimat (Kota Wakaf, CWLD) terlalu mirip sumber ditulis ulang; frasa 'sebagaimana diulas dalam artikel' dirapikan (link internal BWI tetap, hidup 200). Link internal wakaf Rp10.000 hidup 200. Satu link keluar (kemenag.go.id). Judul 84, excerpt 149, ~520 kata. Topik wakaf/KUA, relevansi jemaah lewat paragraf penutup; tidak ada travel lain."
+}

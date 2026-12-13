@@ -1,0 +1,82 @@
+{
+ "content_hash": "5135d294b30517ba53e1e8055c4025b71a86137d",
+ "blocks": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "hash": "0346ee7843a126a01f8ce77c5e807a1999feb7a6"
+  },
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "hash": "66686e927b6f9199ae533ab65f299f1786b0030b"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "hash": "978746c7c9779d41ecb27c66a63849f8f8b99981"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "hash": "cbbcfd7594f24985436fa786f168020a0ef01973"
+  },
+  {
+   "index": 4,
+   "type": "core/paragraph",
+   "hash": "d614b28d1711dc6294367be7329a8b743c6c815f"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "hash": "549f48722df99ff5c03e13941d82f4956be5e652"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "hash": "fc59112854bca89fe2cf00b6d87d90c2d9be4941"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "hash": "a48e87846eb980a3499a158722ae5313cd00a1f5"
+  },
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "hash": "403425cf59392807f773b246c9edc95fb32440c6"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "hash": "a0243dbb3f5c95682e8b5506f50dd109a319b903"
+  }
+ ],
+ "edits": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "old_hash": "0346ee7843a126a01f8ce77c5e807a1999feb7a6",
+   "new_markup": "<!-- wp:paragraph -->\n<p><strong>ELHARAMAIN NEWS</strong> – Kantor Kementerian Haji dan Umrah (Kemenhaj) Kabupaten Lahat, Sumatera Selatan, menggelar Manasik Haji Sepanjang Tahun secara daring melalui Zoom Meeting pada Kamis malam (29/10/2026). Sekitar 80 jemaah mengikuti bimbingan itu tanpa harus datang ke kantor.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "old_hash": "978746c7c9779d41ecb27c66a63849f8f8b99981",
+   "new_markup": "<!-- wp:paragraph -->\n<p>Jemaah mendapat penjelasan tentang kebijakan dan ketentuan penyelenggaraan haji, mulai dari proses pelayanan, pembinaan, hingga persiapan keberangkatan. Materi itu ditujukan bagi calon jemaah haji Kabupaten Lahat.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "old_hash": "cbbcfd7594f24985436fa786f168020a0ef01973",
+   "new_markup": "<!-- wp:paragraph -->\n<p>Menurut rilis, manasik daring pada malam hari dimaksudkan untuk memudahkan jemaah dan memperluas akses belajar. Dengan pola ini, pembinaan bisa berjalan lebih lentur sehingga jemaah tetap dapat ikut di tengah kesibukan masing-masing.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "index": 4,
+   "type": "core/paragraph",
+   "old_hash": "d614b28d1711dc6294367be7329a8b743c6c815f",
+   "new_markup": "<!-- wp:paragraph -->\n<p>Sesi daring itu digelar sehari setelah Kemenhaj Lahat mengadakan manasik tatap muka bersama tim kesehatan di aula kantornya, Rabu (28/10/2026). Pertemuan luring tersebut menekankan kebugaran dan kesiapan fisik jemaah, seperti kami laporkan dalam artikel <a href=\"https://news.elharamainwisata.com/kesehatan-calon-jemaah-haji-istithaah-bukan-sekadar-syarat-pelunasan-pesan-kemenhaj-lampung-dan-lahat/\">pesan istithaah dari Kemenhaj Lampung dan Lahat</a>. Jemaah Lahat kini mendapat bimbingan tatap muka dan daring.</p>\n<!-- /wp:paragraph -->"
+  }
+ ],
+ "missing": []
+}

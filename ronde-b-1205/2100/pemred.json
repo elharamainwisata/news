@@ -1,0 +1,36 @@
+{
+ "post_id": 21003,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menurut dia, kerusakan ekosistem ikut mengganggu ekonomi warga, pertanian, hingga mata pencaharian para mustahik.",
+   "new": "Menurut dia, ketika ekosistem rusak, dampaknya turut terasa pada perekonomian masyarakat, lahan pertanian, dan sumber penghidupan para mustahik."
+  },
+  {
+   "old": "Rumah Zakat menjalankan pemberdayaan peternak berbasis pelestarian domba lokal Wonosobo sejak 2021, untuk memulihkan populasi domba sekaligus menambah pendapatan warga.",
+   "new": "Rumah Zakat, misalnya, sejak 2021 memberdayakan peternak lewat pelestarian domba lokal Wonosobo. Program itu diarahkan agar jumlah domba tersebut pulih dan penghasilan warga bertambah."
+  },
+  {
+   "old": "BAZNAS mengembangkan pertanian kakao dan lebah madu di Desa Tuva dan Kahayya, serta menanam sekitar 10.500 pohon di 28 provinsi pada 2026 bersama Kementerian Kehutanan. Dompet Dhuafa menggarap pertanian organik, sedekah pohon, dan pemberdayaan warga di kawasan perhutanan sosial.",
+   "new": "Adapun BAZNAS memberdayakan warga melalui usaha tani kakao dan lebah madu di Desa Tuva dan Kahayya. Bersama Kementerian Kehutanan, lembaga ini juga melakukan penanaman pada 2026 yang mencakup sekitar 10.500 pohon di 28 provinsi. Sementara itu, program Dompet Dhuafa meliputi sedekah pohon, pertanian organik, serta penguatan masyarakat di area perhutanan sosial."
+  },
+  {
+   "old": "Dari sektor wakaf, Mandiri Amal Insani mengembangkan restorasi mangrove seluas sekitar 150 hektare di Banyuwangi. Program itu ditujukan untuk memperkuat ekosistem pesisir dan membuka peluang ekonomi bagi warga sekitar.",
+   "new": "Dari sektor wakaf, Mandiri Amal Insani menjalankan program pemulihan mangrove pada lahan sekitar 150 hektare di Banyuwangi. Sasarannya ialah ekosistem pesisir yang lebih kuat dan terbukanya peluang ekonomi."
+  },
+  {
+   "old": "Perwakilan Direktorat Lingkungan Hidup Bappenas menilai dana sosial keagamaan berpeluang melengkapi pembiayaan keanekaragaman hayati dalam RPJMN 2025–2029 dan IBSAP 2025–2045.",
+   "new": "Wakil Direktorat Lingkungan Hidup Bappenas dalam forum itu memandang agenda keanekaragaman hayati pada RPJMN 2025–2029 dan IBSAP 2025–2045 bisa memperoleh tambahan sokongan biaya dari dana sosial keagamaan."
+  },
+  {
+   "old": "Hingga berita ini disusun, kedua matriks masih berupa rancangan yang divalidasi dalam FGD dan belum diberlakukan.",
+   "new": "Hingga berita ini disusun, kedua matriks masih disebut sebagai rancangan, dan jadwal penerapannya belum dicantumkan dalam rilis Kemenag."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama (Pexels 33651991): seorang perempuan bertopi menanam bibit mangrove di lumpur, wajah tertutup, tanpa teks/logo; ilustrasi sesuai tema ekologi, tanpa kredit; LOLOS. Sisipan: peserta FGD berdiskusi di ruang rapat dengan laptop, kredit 'Foto: Kemenag'; tidak terlihat nama travel; LOLOS.",
+ "catatan": "Dicek ke kemenag.go.id/api/articles/ZaCyW (tanggal 2/12, Menara Thamrin, mitra, kutipan Waryono persis, KMA 244/2025, program Rumah Zakat/BAZNAS/Dompet Dhuafa/Mandiri Amal Insani, angka Rp1.264 T/327,6 T/181 T/44,7 T, kedua matriks 9-19-50 dan 10-25-50, SIMZAT/SIWAK/SIMBA). Diperbaiki: beberapa kalimat hampir menyalin rilis; klaim 'belum diberlakukan' tidak ada di rilis. Dua link internal 200. Astra: bersih, tidak ada temuan."
+}

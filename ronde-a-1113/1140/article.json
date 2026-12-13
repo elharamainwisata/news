@@ -1,0 +1,39 @@
+{
+ "slot": "2026-11-13T11:40:00",
+ "category": 25,
+ "title": "SPA: Jalan Makkah Kini Diterangi 145.000 Tiang dan Menara Lampu, Kota Suci Hidup Sepanjang Malam",
+ "excerpt": "Pemerintah Kota Makkah mencatat 145.000 menara dan tiang lampu menerangi jalan kota, plus 5.000 unit di kawasan masyair, agar jalan siap 24 jam.",
+ "tags": [
+  34,
+  176,
+  71,
+  255
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1140/makkah-malam-jalan-layang-menara-jam-spa.jpg",
+   "alt": "Simpang susun dan jalan layang Makkah yang terang pada malam hari dengan latar menara jam Abraj Al-Bait",
+   "caption": "",
+   "seen": "Foto udara malam: simpang susun berbentuk lingkaran dan jalan layang dengan deretan lampu jalan menyala, kota Makkah dan menara jam Abraj Al-Bait di latar belakang; logo SPA terpotong, kredit kecil 'Foto: SPA' di kanan bawah.",
+   "evidence": "Foto resmi SPA pada rilis N2725570 'Makkah at Night' (https://portalcdn.spa.gov.sa/backend/original/202611/M11225581.png), crop 1342x755 dari x129,y145 lalu 1600x900",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1140/jalan-utama-makkah-malam-hari-spa.jpg",
+   "alt": "Jalan utama Makkah pada malam hari dengan lampu jalan, pohon kurma, dan menara jam di kejauhan",
+   "caption": "",
+   "seen": "Jalan raya lebar di Makkah malam hari, lampu jalan tinggi menyala, median berpohon kurma, bus dan mobil melintas, gedung tinggi dan menara jam di kanan atas; kredit 'Foto: SPA' kecil di kanan bawah.",
+   "evidence": "Foto resmi SPA pada rilis N2725570 (https://portalcdn.spa.gov.sa/backend/original/202611/M11225584.png), crop 16:9 tanpa logo",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 469,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2725570",
+  "https://www.spa.gov.sa/en/N2650900"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "MEDIA ARAB. Sumber utama SPA 'Makkah at Night: Urban Harmony Reflects the Holy City's Vibrancy' (12/11/2026 20:38 waktu Saudi = 13/11 00:38 WIB). Konteks perawatan lampu dari SPA N2650900 (10/8/2026). Kategori 25 karena kabar kota, bukan aturan/layanan jemaah. Link internal 17175 dan 17110. Calon digugurkan: Madinah Authority raih ICXA (dipakai di slot 14:20; rilisnya tanpa foto peristiwa, hanya logo SPA); MWL acara warisan Andalusia/Ibn Rushd (isi rilis hanya dua paragraf, relevansi jemaah rendah); Historic Jeddah dihormati di Konferensi Haji (konferensi haji sudah banyak diberitakan, foto hanya grafis PNG); relawan Masjid Nabawi (untuk warga lokal, tanpa foto); lomba hafalan Quran Afrika Barat (relevansi rendah); berita Houthi/rudal (politik/militer); Makkah Mayor & Hadiyah (berimpitan dengan topik Adahi milik subagen Nusuk)."
+}

@@ -1,0 +1,39 @@
+{
+ "post_id": 18315,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Acara yang digelar Otoritas Jasa Keuangan (OJK) Provinsi Maluku itu menjadi puncak Bulan Inklusi Keuangan 2026.",
+   "new": "Moluccas Financial Days merupakan acara puncak Bulan Inklusi Keuangan 2026 yang diselenggarakan Otoritas Jasa Keuangan (OJK) Provinsi Maluku."
+  },
+  {
+   "old": "Di sela kegiatan yang mengajak masyarakat memahami layanan keuangan, Djumadi menitipkan pesan khusus untuk calon jemaah, sebagaimana disampaikan dalam ",
+   "new": "Dalam kesempatan itu Djumadi menyampaikan pesan kepada calon jemaah, seperti dimuat dalam "
+  },
+  {
+   "old": "Tabungan dan setoran awal biaya haji dilakukan melalui rekening atas nama jemaah di bank penerima setoran biaya penyelenggaraan ibadah haji (BPS-BPIH). Setoran itulah yang menjadi dasar terbitnya nomor porsi.",
+   "new": "Calon jemaah membuka tabungan dan membayar setoran awal lewat rekening atas namanya sendiri di bank penerima setoran biaya penyelenggaraan ibadah haji (BPS-BPIH). Dari setoran awal itu nomor porsi diterbitkan."
+  },
+  {
+   "old": "Acara dibuka Gubernur Maluku Hendrik Lewerissa melalui sambutan yang dibacakan Asisten Perekonomian dan Pembangunan Setda Maluku, Kasrul Selang.",
+   "new": "Sambutan pembukaan dari Gubernur Maluku Hendrik Lewerissa dibacakan oleh Asisten Perekonomian dan Pembangunan Setda Maluku, Kasrul Selang."
+  },
+  {
+   "old": "Pemerintah provinsi, menurut sambutan tersebut, terus memperluas akses keuangan bersama OJK melalui Tim Percepatan Akses Keuangan Daerah (TPAKD).",
+   "new": "Menurut sambutan tersebut, pemprov bersama OJK menggarap perluasan layanan keuangan lewat Tim Percepatan Akses Keuangan Daerah (TPAKD)."
+  },
+  {
+   "old": "Untuk menguji sebuah tawaran keuangan, OJK memakai prinsip 2L, yaitu Legal (berizin dan diawasi) serta Logis (imbal hasilnya masuk akal). Legalitas lembaga keuangan dapat ditanyakan lewat Kontak OJK 157. Adapun izin travel umrah atau Penyelenggara Perjalanan Ibadah Umrah (PPIU) dapat dicek ke kantor Kemenhaj setempat.",
+   "new": "Sebelum menerima tawaran keuangan, OJK menganjurkan prinsip 2L: Legal, artinya lembaganya berizin dan diawasi, serta Logis, artinya imbal hasil yang dijanjikan masuk akal. Status lembaga keuangan bisa ditanyakan melalui Kontak OJK 157, sedangkan izin Penyelenggara Perjalanan Ibadah Umrah (PPIU) bisa dicek ke kantor Kemenhaj setempat."
+  },
+  {
+   "old": "Usai pembukaan, Djumadi mengunjungi stan Bank Syariah Indonesia (BSI), salah satu BPS-BPIH tempat calon jemaah Maluku membuka tabungan haji. Di sana ia bertemu Kepala Cabang BSI Ambon, Fauzi Umar.",
+   "new": "Selepas pembukaan, Djumadi singgah di stan Bank Syariah Indonesia (BSI) dan bertemu Kepala Cabang BSI Ambon, Fauzi Umar. BSI termasuk BPS-BPIH yang dipakai calon jemaah Maluku untuk menabung haji."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (kakanwil-kemenhaj-maluku-moluccas-financial-days.jpg, 1200x675): deretan tamu berkemeja putih duduk menyimak acara di ruang terbuka, pria berpin Garuda di kanan; foto resmi rilis maluku.haji.go.id, kredit 'Foto: Kementerian Haji dan Umrah RI' sesuai -> LOLOS (catatan: resolusi hanya 1200 px, sesuai aslinya). Sisipan (kakanwil-maluku-stan-bsi-ambon.jpg): tujuh orang berpose di depan stan bertuliskan 'PT BANK SYARIAH INDONESIA TBK CABANG AMBON' berlogo Moluccas Financial Days 2026; foto resmi rilis, sesuai paragraf kunjungan stan BSI, kredit benar -> LOLOS.",
+ "catatan": "Sumber rilis maluku.haji.go.id (API) dicek: nama/jabatan Djumadi Wali, Kasrul Selang, Hendrik Lewerissa, Fauzi Umar; Jumat 13/11/2026; Pattimura Park; indeks literasi 63,87/inklusi 87,59 vs nasional 69,57/93,61; TPAKD; 2L; Kontak OJK 157 -> semua cocok. Kutipan Djumadi persis; kutipan Gubernur adalah potongan persis dari kalimat kedua sambutan. Aturan B: tidak ada nama travel/biro lain; 'pilih travel yang berizin' hanya imbauan umum di dalam kutipan, BSI adalah bank -> aman. Link keluar 1 (rilis yang dikutip, halaman benar); 2 link internal. Perbaikan: 7 kalimat yang hampir menyalin rilis (puncak BIK, 'menitipkan pesan khusus', BPS-BPIH/nomor porsi, sambutan dibacakan, TPAKD, 2L/OJK 157/PPIU, kunjungan stan BSI) ditulis ulang. Pelunasan tahap I s.d. 10 Des 2026 dari rilis pusat (tanpa link) tidak dibuka ulang; konsisten dengan artikel 12 Nov yang sudah diverifikasi. Judul 94, excerpt 155 karakter, satu kalimat -> OK."
+}

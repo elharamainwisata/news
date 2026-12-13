@@ -1,0 +1,42 @@
+{
+ "slot": "2026-11-12T14:20:00",
+ "category": 25,
+ "title": "Qisat Almkan Hadirkan Kisah Sirah Nabi lewat Realitas Virtual di 10 Lokasi Makkah dan Madinah",
+ "excerpt": "Pengalaman realitas virtual Qisat Almkan menyajikan sirah Nabi SAW dan kisah para nabi dalam 26 bahasa di delapan lokasi Madinah dan dua di Makkah.",
+ "tags": [
+  34,
+  240,
+  2047,
+  974,
+  2083
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1112/1420/pengalaman-vr-qisat-almkan-pameran-haji.jpg",
+   "alt": "Dua pengunjung memakai kacamata VR di kursi kapsul anjungan Qisat Almkan, Konferensi dan Pameran Haji Jeddah",
+   "caption": "",
+   "seen": "Dua pria berkacamata VR duduk di kursi kapsul hitam berlampu oranye, layar kontrol di kanan; logo SPA terpotong, kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "SPA N2723701 media_images M11215240 (caption rilis: 'Qisat Almkan' Pavilion Offers Interactive Journey Through Prophetic Biography at Hajj Conference) https://portalcdn.spa.gov.sa/backend/original/202611/M11215240.jpeg",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1112/1420/anjungan-ala-khutah-simulasi-rute-hijrah.jpg",
+   "alt": "Petugas menjelaskan kepada pengunjung di anjungan Ala Khutah bertuliskan VR Experience, Konferensi Haji Jeddah",
+   "caption": "",
+   "seen": "Anjungan bernuansa tanah liat bertuliskan 'Ala Khutah' dan 'VR Experience', petugas berghutrah merah menjelaskan di meja layar sentuh kepada pengunjung yang terlihat dari belakang; 4:5, kredit 'Foto: SPA'.",
+   "evidence": "SPA N2722628 media_images (foto ke-4 rilis 'Ala Khutah' Pavilion ... Simulation of Prophet's Migration Route), file raw/ak_4.jpeg; dipotong 4:5 agar papan stan lain (Al-Baraka) tidak terlihat",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 475,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2723701",
+  "https://www.spa.gov.sa/en/N2722628",
+  "https://www.spa.gov.sa/en/N2724504",
+  "https://www.spa.gov.sa/en/N2723324"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sumber SPA (rilis berbeda dari slot 11:40). Angka >520 lembaga dari judul rilis N2724504; tema 'From Makkah to the World' dari N2723324. %%IMG2%% sebelum paragraf penutup tentang wisata sejarah. Link internal post 16564 (Museum Sirah Nabi). SPA tidak menyebut alamat 10 lokasi, tarif, atau apakah bahasa Indonesia tersedia; ditulis demikian. Calon digugurkan: Hadiyah layani 300 juta jemaah N2723764 (bagus, cadangan Ronde B); Aplikasi Minhaj MWL N2723377 (promosi aplikasi, informasi tipis); Wadi Daim N2723159 (mirip Wadi Al-Aqiq yang sudah ditulis); Dewan Kurma Internasional-FAO N2724314 (kurang relevan bagi jemaah); bantuan KSrelief gempa Flores (bencana/sensitif)."
+}

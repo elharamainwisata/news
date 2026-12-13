@@ -1,0 +1,16 @@
+{
+ "post_id": 21140,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Keterangan SPA pada Maret lalu turut meminta jemaah mengikuti informasi terbaru dari bandara dan maskapai serta memastikan status penerbangan sebelum menuju bandara. Jadwal keberangkatan yang sudah disetujui perlu dikoordinasikan dengan maskapai dan perusahaan umrah.",
+   "new": "Dalam keterangan pada Maret lalu, kementerian juga meminta jemaah mengikuti informasi terbaru dari bandara dan maskapai serta memastikan status penerbangan sebelum menuju bandara. Koordinasi dengan maskapai dan perusahaan umrah diperlukan untuk memastikan jadwal keberangkatan yang telah disetujui."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama (jemaah-umrah-koper-bandara-kepulangan.jpg): rombongan besar berseragam biru muda dengan koper dan tas berfoto di aula bandara di depan akuarium silinder dan eskalator; tidak ada spanduk atau nama travel lain pada zoom kiri/kanan; bukan close-up; suasana perjalanan umrah, caption kosong -> LOLOS. Tidak ada sisipan.",
+ "catatan": "Dicek 6/12: PDF resmi EN-Umrah-visit-Guide (identik dengan arsip ronde; hlm. departure dirender: cek jam terbang & check-out, barang penginapan, zamzam tak masuk bagasi tercatat/dikirim terpisah, power bank hanya kabin, daftar barang terlarang di laman maskapai, hadir 4 jam sebelum jadwal, titik kumpul & kursi terjamin; akun medsos resmi & pustaka panduan; 1966 / +966920002814 di hlm. tanya/keluhan). Laman haj.gov.sa Umrah and Visit Guide HTTP 200, 'Last updated 15/11/2026' (Minggu). SPA N2541152 (18/3/2026, Rabu: status penerbangan, koordinasi, zamzam di titik bandara maks 5 liter). SPA N2587540 (17/5/2026: keluar terakhir 7 April 2027). Dua link internal HTTP 200 & relevan; 1 link keluar. Ubah: atribusi 'Keterangan SPA' -> kementerian, kalimat koordinasi diselaraskan dengan SPA. Panjang sekitar 429 kata tanpa CTA (±460 dengan CTA), dibiarkan agar tidak menambah isi. Judul 88, excerpt 146. Tidak ditemukan topik dobel di judul 14 hari. Astra: tidak ada temuan (status BERSIH)."
+}

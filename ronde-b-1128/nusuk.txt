@@ -1,0 +1,7 @@
+nusuk.txt (S4 Ronde B, ditulis 28 Nov 2026 ~11:04 WIB)
+STATUS: KOSONG - tidak ada kabar Nusuk BARU setelah 28 Nov 05:00 WIB (juga tidak ada sejak 27 Nov 11:00).
+Dicek:
+- SPA API portalapi.spa.gov.sa/api/v1/news?page=1..5&locale=en (rentang 27 Nov 01:49 s.d. 28 Nov 11:00 WIB, ~100 item): tidak ada judul/isi memuat Nusuk/Umrah/Hajj/pilgrim. Item Haramain hanya N2737632 layanan Jumat Masjidil Haram (diambil S4) dan khutbah Jumat N2737620/N2737619 (S5).
+- Arab News RSS arabnews.com/rss.xml (50 item, s.d. 28 Nov 03:34 GMT): tidak ada berita Nusuk/umrah/haji.
+- www.nusuk.sa tidak dicek (memblokir bot, sesuai aturan).
+Saran S8: jalur (0) ULASAN/PANDUAN fitur Nusuk dari umrah.nusuk.sa / haj.gov.sa halaman yang belum dipakai, atau jalur (1).

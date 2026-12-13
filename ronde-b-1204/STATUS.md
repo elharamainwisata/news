@@ -1,0 +1,4 @@
+- 02:31 WIB: 0 post 15:00-21:40 saat mulai; BRIEF_B.md dibuat; 6 subagen B1-B6 diluncurkan.
+- 02:42 B1: 1500 -> 20898, 2020 -> 20912 (future)
+- 02:43 B3: 20904 (17:00 MEDIA ARAB TGA) & 20915 (19:40 Sejarah Ain Zubaidah) terjadwal.
+- 02:43 WIB: SELESAI 11 post future 15:00-21:40 (20898 20905 20892 20904 20913 20899 20911 20915 20912 20906 20891), diverifikasi posts-list; lembar kontak foto utama lolos. 17:40 diisi Sejarah (Nusuk habis). Jatah haji reguler dipakai 20912.

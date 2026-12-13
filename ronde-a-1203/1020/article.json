@@ -1,0 +1,33 @@
+{
+ "slot": "2026-12-03T10:20:00",
+ "category": 29,
+ "title": "Halaman Explore di Aplikasi Nusuk Petakan Museum hingga Kuliner Makkah-Madinah, Ini Cara Membukanya",
+ "excerpt": "Halaman Explore di aplikasi Nusuk memuat sembilan kategori, dari museum hingga layanan kesehatan, termasuk pemesanan museum Menara Jam yang belum diluncurkan.",
+ "tags": [
+  34,
+  135,
+  1133,
+  1296,
+  1299
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1203/1020/nusuk-explore-layar-resmi-menara-jam.jpg",
+   "alt": "Tangkapan layar resmi halaman Explore aplikasi Nusuk berisi kategori museum, kuliner, dan situs bersejarah, berlatar Menara Jam Makkah pada malam hari",
+   "caption": "",
+   "seen": "Kiri: kartu tangkapan layar resmi App Store Nusuk bertuliskan 'Explore - Your Guide to Makkah and Madinah - Explore prophetic landmarks, museums, exhibitions, and more after completing your rituals' dengan ubin kategori All Activities, Museums & Exhibitions, Family & Kids, Public Services, Health & Wellness, Food & Beverages, Daily Essentials, Shopping, Historic Landmarks, lalu 'The journey', kolom Search, ikon Flight/Hotels/Train/Dishes/Places, 'Explore by Category'; layar tidak diubah. Kanan: foto asli Menara Jam Makkah (Abraj Al Bait) menyala hijau pada malam hari dengan menara masjid dan papan petunjuk jalan 'Al Masjid Al Haram'. Kredit kecil 'Tangkapan layar: Aplikasi Nusuk'. Judul tertebak karena gambar menunjukkan halaman Explore Nusuk berkategori museum/kuliner dan Menara Jam tempat museum yang dibahas.",
+   "evidence": "Layar: App Store Nusuk id 6469515422 (penjual Ministry of Hajj and Umrah, v11.19.4 22 Nov 2026) screenshot Status=07 https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/ab/88/ffab8803-343f-21da-97da-f1872dafa863/Status_U003d07_U002c_RTL_U003dOn.png/1290x2796bb.png (belum dipakai). Latar: Pexels 12808985 'Makkah Royal Clock Tower near city buildings during night time' (Pexels License, tanpa kredit; belum dipakai 7 hari).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 0,
+ "sources": [
+  "https://www.haj.gov.sa/en/E-Services/Services-Guide (PDF ServiceGuide-AREN-compressed.pdf v1.0: layanan 07 Exploratory Programs hlm 30, layanan 21 Museum Booking hlm 44; laman diperbarui 15/11/2026)",
+  "https://apps.apple.com/sa/app/nusuk/id6469515422 (screenshot Status=07, v11.19.4)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "ULASAN FITUR Nusuk (bukan kabar baru; nusuk.txt S4 = kosong). Museum Booking di panduan berstatus 'لم تطلق' (belum diluncurkan) - ditulis apa adanya. Program Eksplorasi pernah ditulis 17762 (12 Nov, >14 hari) - hanya diringkas + link internal. Digugurkan: HIMPUH 5433 cara daftar Raudhah (dobel 20341 30 Nov); pemesanan kereta listrik/golf cart (dobel 17907 & 19921); layanan Tahalul/cukur di Nusuk (panduan: belum diluncurkan + dekat fiqih tahalul 20529 2 Des); Explore/Haircut tanpa layar resmi khusus."
+}

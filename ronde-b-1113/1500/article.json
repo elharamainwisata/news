@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-13T15:00:00",
+ "category": 29,
+ "title": "Bank Muamalat Buka Layanan di Kantor Kemenhaj Boalemo, Jemaah Haji 2027 Lunasi Bipih Tanpa ke Bank",
+ "excerpt": "Calon jemaah haji 2027 di Boalemo, Gorontalo, kini bisa melunasi Bipih di kantor Kemenhaj lewat layanan mobile Bank Muamalat, tanpa harus datang ke kantor bank.",
+ "tags": [
+  34,
+  324,
+  1963,
+  2074,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1500/layanan-pelunasan-haji-kemenhaj-boalemo.jpg",
+   "alt": "Calon jemaah dilayani di meja Pusat Layanan Haji dan Umrah Terpadu Kantor Kemenhaj Kabupaten Boalemo",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Petugas berjilbab abu-abu di balik meja layanan melayani dua perempuan berjilbab yang duduk, seorang perempuan berjas hitam berdiri di kiri; di dinding papan bertuliskan 'Pusat Layanan Haji dan Umrah Terpadu Kantor Kementerian Haji dan Umrah Kabupaten Boalemo'.",
+   "evidence": "thumbnail rilis gorontalo.haji.go.id https://gorontalo.haji.go.id/uploads/general/dad514e3-3e08-4593-9628-4f193218659e-1794461634931.jpeg; nama kantor terbaca di papan. Foto tidak memperlihatkan logo/petugas bank secara jelas, jadi alt/caption tidak mengklaim petugas Bank Muamalat.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 454,
+ "sources": [
+  "https://gorontalo.haji.go.id/berita/permudah-pelunasan-biaya-haji-bank-muamalat-hadirkan-layanan-mobile-di-kantor-kemenhaj-boalemo-1794461634936",
+  "https://gorontalo.haji.go.id/berita/wujudkan-pelayanan-prima-kemenhaj-dampingi-proses-pelunasan-jemaah-haji-bersama-bank-muamalat-1794468466124",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483"
+ ],
+ "haji_go_id": "gorontalo + https://gorontalo.haji.go.id/berita/permudah-pelunasan-biaya-haji-bank-muamalat-hadirkan-layanan-mobile-di-kantor-kemenhaj-boalemo-1794461634936 (pelengkap: -1794468466124 Pohuwato)",
+ "notes": "Pengganti paket Jambi (dipindah ke 1500/_gugur_jambi, mirip 17533). Rilis -1794468466124 BUKAN peristiwa yang sama (Pohuwato, 12/11, 5 jemaah lunas via Bank Muamalat dengan pendampingan ASN), tetapi programnya sama (pendampingan pelunasan bersama Bank Muamalat di Gorontalo). Dipakai sebagai paragraf pelengkap karena rilis Boalemo tipis (tanpa tanggal kegiatan, angka, atau kutipan), jadi rilis Pohuwato ikut terpakai dan tidak boleh dipakai artikel lain. Bila redaktur menolak, hapus paragraf 4-6 dan tambah konteks nasional. Tanggal 'Kamis (12/11/2026)' untuk Boalemo = tanggal terbit rilis. Foto rilis Pohuwato DITOLAK (poster desain dengan teks judul, nomor telepon, kolase), jadi tanpa gambar sisipan. Nama bank disebut karena bank (bukan travel) dan ada di judul rilis resmi."
+}

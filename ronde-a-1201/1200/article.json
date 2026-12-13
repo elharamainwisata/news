@@ -1,0 +1,22 @@
+{
+ "slot": "2026-12-01T12:00:00",
+ "category": 29,
+ "title": "Pelunasan Haji Khusus 2027 Capai 48,37 Persen, Jemaah Cadangan Mendominasi Pelunas",
+ "excerpt": "Sebanyak 8.552 calon jemaah haji khusus sudah melunasi Bipih 2027 per 29 November, separuh lebih berstatus cadangan, menjelang tenggat tahap pertama 5 Desember.",
+ "tags": [34, 36, 476, 1992, 123],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1201/1200/utama-rombongan-jemaah-haji-depan-tenda-mina-fajar.jpg",
+        "alt": "Rombongan jemaah haji Indonesia berjalan di depan deretan tenda Mina saat fajar",
+        "caption": "",
+        "seen": "Rombongan besar jemaah haji Indonesia (selendang hijau, peci, mukena) berjalan di jalan aspal di depan pagar pembatas dan deretan tenda putih berpuncak runcing khas Mina saat langit fajar; kredit kecil 'Foto: Kementerian Haji dan Umrah RI' di pojok kanan bawah. Tanpa nama travel/KBIHU terbaca. Judul tertebak karena gambar menunjukkan rombongan besar jemaah haji di kawasan tenda Mina (kuota haji yang terisi).",
+        "evidence": "haji.go.id thumbnail rilis 28/5/2026 'Pelayanan Haji 2026 Dinilai Melompat Jauh, Amirul Hajj Apresiasi Kinerja Kemenhaj' https://haji.go.id/uploads/general/4a6d67c1-d913-4037-bfc... (lihat raw/d/list.txt no.7); crop 16:9 1600x900, kredit di gambar seperti 20348, caption WP kosong",
+        "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 0,
+ "sources": ["https://www.antaranews.com/berita/5887731/menhaj-sebut-4644-persen-peserta-haji-telah-lunasi-bipih", "https://www.antaranews.com/berita/5887791/kemenhaj-127771-calon-haji-reguler-lolos-istithaah-kesehatan", "https://haji.go.id/berita/menhaj-pelunasan-bipih-haji-2027-hampir-50-persen-ditargetkan-rampung-akhir-desember-1796045362321"],
+ "haji_go_id": "pusat (pendukung, tanpa link): menhaj-pelunasan-bipih-haji-2027-hampir-50-persen-ditargetkan-rampung-akhir-desember-1796045362321",
+ "notes": "Lanjutan 19070 (16%, 20 Nov) dengan data raker 30/11. Digugurkan: HIMPUH 5403 safari wukuf (sudah 18 Nov di post Maluku), rilis Skema Syarikah & Bipih 50% sebagai topik utama (reguler), Daker Khusus Armuzna (petugas/reguler), rilis 12 Nov PIHK-PPIU Pontianak (lama, daerah)."
+}

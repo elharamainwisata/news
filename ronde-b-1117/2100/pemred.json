@@ -1,0 +1,23 @@
+{
+ "post_id": 18728,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kabupaten Soppeng menjadi daerah pertama yang melewati separuh kuota.",
+   "new": "Kabupaten Soppeng menjadi satu-satunya daerah yang sudah melewati separuh kuota."
+  },
+  {
+   "old": "Kabupaten Jeneponto mencatat 13,06 persen.",
+   "new": "Di daerah berkuota lebih kecil, Kabupaten Jeneponto baru mencatat 13,06 persen (32 dari 245 jemaah)."
+  },
+  {
+   "old": "Hingga berita ini disusun, data pelunasan masih diperbarui setiap hari oleh Kanwil Kemenhaj Sulsel. Angka per daerah dapat berubah seiring laporan bukti lunas dari kantor kabupaten/kota.",
+   "new": "Hingga berita ini disusun, angka tersebut merupakan data Siskohat per 16 November 2026 dan masih dapat bertambah selama pelunasan tahap pertama berlangsung."
+  }
+ ],
+ "title_new": "Pelunasan Bipih Sulsel Tembus 29,98 Persen, Soppeng Satu-satunya Daerah Lewati Separuh Kuota",
+ "excerpt_new": null,
+ "gambar": "Foto utama (progres-pelunasan-bipih-sulsel-16-november-2026.jpg): bagian atas infografis Kemenhaj Sulsel, judul Progres Pelunasan BIPIH Jemaah Haji Reguler Sulsel 1448 H/2027 M, pembaruan Senin 16 November 2026, kotak Total Jemaah 9.670 / Sudah Melunasi 2.870 / Belum Melunasi 6.771 - cocok dengan sumber dan dijelaskan di paragraf 3; LOLOS. Sisipan (infografis-pelunasan-bipih-sulsel-per-kabupaten-16-november-2026.jpg): infografis utuh dengan tabel 24 kabupaten/kota + PHD + pembimbing KBIHU, jumlah 9.670 berhak, 2.899 lunas (29,98%), 6.771 belum (70,02%), sumber Siskohat - resize dari thumbnail rilis, angka sama dengan sumber; caption 'Infografis: Kementerian Haji dan Umrah RI' benar; LOLOS.",
+ "catatan": "Sortir A lolos; B: tidak ada nama travel/biro/PPIU/KBIHU (frasa '35 pembimbing KBIHU' adalah kategori kuota resmi di tabel, bukan nama lembaga, dibiarkan). C: rilis sulsel.haji.go.id (API, publishDate 16/11, isi hanya infografis) dicek dengan zoom tabel: 2.899/9.670 = 29,98%, 6.771 = 70,02%, 2.870 urut porsi + 29 lansia, 2.021 s.d. kemarin + 878 (862+16), Soppeng 192/369 52,03%, Pangkep 147/335 43,88%, Takalar 40,73%, Sidrap 40,65%, Pinrang 40,64%, Makassar 587/2.205 26,62% (186 hari ini), Bone 399/1.466 27,22%, Wajo 17,83% (834 belum), Jeneponto 32/245 13,06%, lansia 484/29, PHD 41, pembimbing 35, lima daerah nol lunas (Enrekang, Luwu Timur, Selayar, Palopo, Toraja Utara) - SEMUA cocok persis. Rilis pusat haji.go.id Senin 9/11/2026: Embarkasi Makassar Rp55.428.465, tahap 1 10/11-10/12, tahap 2 16-31/12, 08.00-15.00 WIB, Siskohat aktif, istitaah, JKN, ATM/mobile banking/kas keliling, lapor bukti lunas ke kantor kab/kota - cocok. 'Dua kali lipat'/14,99% (12/11) dari post internal 17854, tidak dicek ulang ke sumber asal. Perbaikan: 'daerah pertama' (tidak bisa dibuktikan dari satu snapshot) -> 'satu-satunya daerah' di isi dan judul (judul baru 92 karakter); Jeneponto bukan daerah berkuota besar -> diberi konteks; 'diperbarui setiap hari' tidak tertulis di sumber + kalimat pengisi -> diganti paragraf kehati-hatian faktual. Link keluar 1 (rilis sulsel, HTTP 200); 2 link internal. Excerpt 145 karakter OK. final.html = wp_raw.html."
+}

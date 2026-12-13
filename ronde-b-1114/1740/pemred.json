@@ -1,0 +1,15 @@
+{
+ "post_id": 18371,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kantor tersebut ingin pertukaran informasi dengan pihak pelabuhan berjalan terus, bukan hanya saat ada kunjungan.",
+   "new": "Kantor tersebut ingin komunikasi dan pertukaran informasi dengan pihak pelabuhan berlangsung berkelanjutan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (featured, satu-satunya gambar; tak ada blok gambar di isi): empat petugas berkemeja merah muda pucat (tiga pria, satu wanita berjilbab) berpose di depan loket feri, bagian bawah papan operator feri terlihat; crop 16:9 dari thumbnail resmi rilis riau.haji.go.id (dicocokkan dengan raw/thumb.jpg), caption 'Foto: Kementerian Haji dan Umrah RI' sesuai urutan sumber. LOLOS.",
+ "catatan": "Fakta dicocokkan dengan API riau.haji.go.id: Senin (9/11/2026), Pelabuhan Internasional Bandar Sri Setia Raja, Kepala Kantor Rusli, Kasi Bina Haji dan Umrah Syamsul, keterangan Nia petugas boarding pass, nihil jemaah umrah November 2026, imbauan Rusli (tak langsung, rilis tanpa kutipan) - semua cocok. Rute Bengkalis-Muar/Melaka terlihat di papan pada foto rilis asli. Konteks lima titik Kanwil Riau dicek dari artikel internal (rilis Sabtu 7/11/2026 = dua hari sebelumnya, cocok). Klaim Meranti/Selatpanjang bersumber artikel internal sebelumnya, tidak dicek ulang ke rilisnya. Satu-satunya perbaikan: hapus tambahan 'bukan hanya saat ada kunjungan' yang tidak ada di rilis. Link keluar 1 (rilis riau, halaman yang dikutip, valid); 2 link internal HTTP 200. Judul 99 karakter, excerpt 149 karakter satu kalimat. Tidak ada travel lain, frasa terlarang, atau kalimat salinan dekat."
+}

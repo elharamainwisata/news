@@ -1,0 +1,5 @@
+post 20608 future 2026-12-02T19:00 (dibuat 11:13 WIB)
+media 1 (utama): 20605 https://news.elharamainwisata.com/wp-content/uploads/2026/12/utama-pasar-al-ainya-madinah.jpg
+media 2 (sisipan): 20606 https://news.elharamainwisata.com/wp-content/uploads/2026/12/sisipan-pasar-tabakha-madinah.jpg
+audit -768 (i0.wp.com): LOLOS keduanya
+catatan: meta jetpack_publicize_feature_enabled di-drop (_content_warnings)

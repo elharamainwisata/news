@@ -1,0 +1,32 @@
+{
+ "slot": "2026-11-12T13:40:00",
+ "category": 23,
+ "title": "Pelunasan Haji 2027, Kemenhaj Mandailing Natal Cek Kesiapan Tiga Bank Penerima Setoran",
+ "excerpt": "Kemenhaj Mandailing Natal meninjau BSI, Bank Muamalat, dan Bank Sumut Syariah untuk memastikan layanan pelunasan Bipih tahap I hingga 10 Desember 2026.",
+ "tags": [
+  34,
+  324,
+  573,
+  1711,
+  22
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1112/1340/kemenhaj-mandailing-natal-bank-penerima-setoran-pelunasan-haji.jpg",
+   "alt": "Kolase pejabat Kemenhaj Mandailing Natal bersama pegawai bank penerima setoran, salah satunya di kantor Bank Syariah Indonesia",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Kolase tiga panel: jajaran Kemenhaj berseragam krem berpeci berfoto dengan pegawai bank berbatik di depan logo Bank Syariah Indonesia, berbincang di sofa ruang bank, dan berfoto dengan pegawai perempuan bank.",
+   "evidence": "thumbnail rilis sumut.haji.go.id (uploads/general/dbffa606-...-1794387493037.png); dicrop dari 1200x630 (pita oranye akun @kemenhaj.mandailingnatal di bawah dibuang) jadi 16:9, diperbesar ke 1280x720",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 463,
+ "sources": [
+  "https://sumut.haji.go.id/berita/perkuat-koordinasi-pelayanan-haji-kementerian-haji-dan-umrah-kabupaten-mandailing-natal-kunjungi-bank-penerima-setoran-bps-1794387493043",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483"
+ ],
+ "haji_go_id": "sumut (Kemenhaj Kab. Mandailing Natal) https://sumut.haji.go.id/berita/perkuat-koordinasi-pelayanan-haji-kementerian-haji-dan-umrah-kabupaten-mandailing-natal-kunjungi-bank-penerima-setoran-bps-1794387493043",
+ "notes": "BUKAN BPKH. BPKH: bpkh.go.id 403 (curl & WebFetch, tidak diakali). Rilis BPKH 14 hari terakhir yang terdeteksi di WebSearch: 'BPKH Perluas Akses Informasi, 5,7 Juta Jemaah Mudah Pantau Pengelolaan Dana Haji' (10/11/2026) -> isi tidak terbaca & tidak ada liputan media allowlist, DILEWATI; 'Anugerah Jurnalistik 2026 diperpanjang 23 Nov' (6/11) -> tidak relevan bagi jemaah; liputan Antara 29/10 Menko PMK-BPKH (revisi UU, audit forensik, beda pandangan BPKH-Kemenhaj) -> bukan siaran pers BPKH & berisiko polemik antarlembaga; Antara 21/10 BPKH-PP PERSIS -> lewat 14 hari. Cadangan Tabalong sudah dipakai slot 13:00. Calon pengganti lain DIGUGURKAN: Kemenhaj Bengkalis awasi umrah via Pelabuhan Bandar Sri Setia Raja (riau, 9/11) -> mirip post 17299 (Riau awasi 5 titik keberangkatan umrah ke Malaysia) & 16668; DKI rakor 9/11 (Disdukcapil, alur layanan, istithaah) -> seremonial/mirip 17545/16970; Kalsel audiensi Garuda & Satgas Istitaah Banjar -> seremonial. CATATAN REDAKTUR: tema 13:40 (pelunasan di bank) bertetangga dengan 13:00 (syarat JKN pelunasan) walau sudut beda; induk boleh menggeser 13:40 ke slot lain/Ronde B. Angka Bipih Embarkasi Medan & nilai manfaat BPKH dari rilis pusat 9/11 (ditulis bersyarat 'bagi jemaah yang berangkat melalui Embarkasi Medan'). Hanya 1 gambar (rilis hanya punya 1 foto kolase); tidak ada sisipan."
+}

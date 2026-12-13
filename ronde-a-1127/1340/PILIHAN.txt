@@ -1,0 +1,3 @@
+S5 1340: Berita (23) UMROH/layanan: perluasan Jalan Lingkar Ketiga Makkah (Royal Commission for Makkah City and Holy Sites), jarak Simpang Pangeran Mutib-Masjidil Haram 16,5->6,5 km, ke Jamarat 12->4 km, 170.000 kendaraan/hari. Sumber: Arab News 23/11 (link), Republika 26/11. Foto: SPA (via Arab News og:image kredit SPA) jalan layang Lingkar Ketiga, kredit "Foto: SPA".
+Foto: utama SPA (og:image Arab News 3013719, kredit SPA) jalan layang Lingkar Ketiga, crop + "Foto: SPA". Tanpa sisipan.
+-> SELESAI 05:14 WIB: paket 1340/article.json siap

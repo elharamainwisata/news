@@ -1,0 +1,32 @@
+{
+ "post_id": 20801,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "pernah merinci alurnya dalam berita resmi di lamannya.",
+   "new": "pernah merinci alurnya dalam berita resmi di lamannya bertanggal 19 Juni 2024."
+  },
+  {
+   "old": "disimpan secara digital sebagai kenang-kenangan perjalanan ibadah.",
+   "new": "disimpan secara digital sebagai kenang-kenangan perjalanan ibadah. SPA juga menulis, fitur tersebut termasuk dalam paket layanan digital yang disediakan Nusuk bagi pengguna di berbagai negara untuk meningkatkan pengalaman jemaah sepanjang perjalanan haji."
+  },
+  {
+   "old": "<!-- wp:paragraph --><p>Hingga berita ini disusun, letak menu dan pilihan di Nusuk Market dapat berubah mengikuti pembaruan aplikasi.</p><!-- /wp:paragraph -->",
+   "new": ""
+  },
+  {
+   "old": "Karena sertifikat terikat pada izin, jemaah umrah perlu menerbitkan izin umrah dan izin Raudhah dari akun miliknya sendiri.",
+   "new": "Karena panduan mensyaratkan izin yang valid, jemaah umrah sebaiknya memastikan izin umrah dan izin Raudhah tercatat di akun Nusuk yang dipakainya."
+  },
+  {
+   "old": "dan gunakan akun yang sama saat mengurus izin agar riwayat ibadah tercatat di satu tempat.",
+   "new": "dan gunakan akun yang sama saat mengurus izin."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "nusuk-sertifikat-layar-resmi-kabah.jpg: kiri Ka'bah dan pelataran Masjidil Haram malam hari penuh jemaah bersaf dari balik lengkungan; kanan tangkapan layar Nusuk Market dengan ubin Print Nusuk Certificate terbaca; kredit 'Tangkapan layar: Aplikasi Nusuk': LOLOS (layar fitur asli di atas foto asli, suasana umrah).",
+ "catatan": "Dibuka: PDF Services Guide haj.gov.sa (ServiceGuide-AREN, v1.0 September 2026) layanan 14 Certificate Issuance: umrah/haji/Rawdah, 4 langkah, akun aktif + izin valid, biaya 0. Berita haj.gov.sa Hajj Completion Certificates (19 Juni 2024): langkah cocok. SPA w2337526 (9 Juni 2025): sertifikat 1446 H bagi jemaah dan pekerja musim haji, kenang-kenangan digital. Ubin Print Nusuk Certificate terlihat pada gambar; asal App Store Status=08 mengikuti catatan penulis (tidak diunduh ulang). Link internal 200; 1 link keluar. Topik sertifikat pernah 17766 (12 Nov, >14 hari) dengan sudut baru. Perubahan: paragraf pengisi dihapus, tambahan satu kalimat dari SPA + tanggal berita, dua klaim inferensi dilunakkan."
+}

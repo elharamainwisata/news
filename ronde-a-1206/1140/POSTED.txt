@@ -1,0 +1,4 @@
+post_id: 21089
+jadwal: 2026-12-06T11:40:00 (future)
+media: featured 21083, sisipan 21084, 21085
+catatan: WP membuang meta jetpack_publicize_feature_enabled (_content_warnings)

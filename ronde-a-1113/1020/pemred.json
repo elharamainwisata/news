@@ -1,0 +1,15 @@
+{
+ "post_id": null,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kemenhaj berharap sosialisasi di Pontianak memperkuat kepatuhan regulasi, transparansi, dan profesionalisme penyelenggara.",
+   "new": "Lewat kegiatan di Pontianak itu, Kemenhaj ingin penyelenggara makin patuh aturan, terbuka, dan profesional dalam melayani jemaah."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: dua pria berseragam krem duduk di sofa biru di panggung, pria kiri berbicara dengan mikrofon, pria kanan berpeci menyimak; spanduk 'Provinsi Kalimantan Barat Tahun 2026, Hotel Orchardz Gajah Mada Pontianak, 11 November 2026' dan logo Kemenhaj Kalbar. Foto resmi rilis kalbar.haji.go.id, cocok dengan peristiwa, caption 'Foto: Kementerian Haji dan Umrah RI' -> LOLOS. Tak ada gambar sisipan.",
+ "catatan": "Dicek via API kalbar.haji.go.id (3 rilis) dan kaltim.haji.go.id: Riduan (Kasubdit Perizinan dan Akreditasi Haji Khusus), Ma'sum Ahmadi (Kabid Bina Haji dan Umrah), Kakanwil Kamaludin, Kakan Sanggau Muhammad Hasbi, 14 kab/kota, KBIHU, Hotel Orchardz Gajah Mada, Rabu 11/11/2026, PMHU 2/2026 (nama lengkap dari rilis Kaltim), peran Kanwil, isi pernyataan Kamaludin, aplikasi SIGAP di Batu: semua cocok. Satu kalimat hampir menyalin rilis (kepatuhan regulasi, transparansi, profesionalisme) ditulis ulang. Tak ada travel lain, tak ada frasa terlarang. post_id tidak ada di post.json (featured_media 17822)."
+}

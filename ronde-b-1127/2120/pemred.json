@@ -1,0 +1,40 @@
+{
+ "post_id": 20050,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "tetap boleh menjamak dan mengqashar shalat. Syaratnya, tata cara bersuci khusus bagi perempuan <em>mustahadhah</em> dijalankan setiap kali hendak shalat fardhu, termasuk saat menjamak dua shalat.",
+   "new": "tetap boleh menjamak dan mengqashar shalat selama syarat safarnya terpenuhi. Yang berbeda adalah cara bersucinya: tata cara khusus bagi perempuan <em>mustahadhah</em> dijalankan setiap kali hendak shalat fardhu, termasuk saat menjamak dua shalat."
+  },
+  {
+   "old": "Istihadhah adalah darah yang keluar dari kemaluan perempuan di luar masa haid dan nifas.",
+   "new": "NU Online mendefinisikan istihadhah sebagai darah dari kemaluan perempuan yang keluar bukan pada masa haid ataupun nifas."
+  },
+  {
+   "old": "karya Hasan bin Ahmad al-Kaff. Pertama, perempuan mustahadhah membersihkan najis, baik darah maupun najis lain. Kedua, ia menyumbat tempat keluarnya darah dengan kapas atau sejenisnya, kecuali bila hal itu menyakitinya atau ia sedang berpuasa. Bila sumbatan belum cukup, tempat itu dibalut.",
+   "new": "karya Hasan bin Ahmad al-Kaff, yang menempatkan empat tahap berikut sebagai kewajiban. Pertama, perempuan mustahadhah membersihkan najis, baik darah maupun najis lain. Kedua, ia menyumbat tempat keluarnya darah dengan kapas atau sejenisnya. Tahap ini dikecualikan bila menyakitinya atau bila ia sedang berpuasa, sebab sumbatan itu dapat membatalkan puasa. Bila sumbatan belum cukup menahan darah, tempat tersebut wajib dibalut."
+  },
+  {
+   "old": "Ketiga, ia segera berwudhu setelah waktu shalat masuk, dengan gerakan wudhu yang bersambung tanpa jeda.",
+   "new": "Ketiga, sesudah itu ia segera berwudhu. Wudhunya harus dilakukan setelah waktu shalat masuk dan dikerjakan bersambung tanpa jeda."
+  },
+  {
+   "old": "sehingga wudhunya hanya berlaku untuk satu shalat fardhu.",
+   "new": "sehingga wudhunya hanya berlaku untuk satu shalat fardhu. Untuk shalat fardhu berikutnya, tata cara bersuci tadi harus diulang."
+  },
+  {
+   "old": " Mayoritas ulama Syafi’iyah juga membolehkan jamak dengan satu tayamum walau ada jeda mencari air.",
+   "new": ""
+  },
+  {
+   "old": "karena wudhu baru boleh dilakukan setelah waktu shalat masuk.",
+   "new": "karena rangkaian bersuci itu diulang untuk setiap shalat fardhu, dengan wudhu yang dilakukan setelah waktu shalat masuk."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Jemaah umrah perempuan yang istihadhah tetap boleh jamak qashar bila syarat safar terpenuhi, dengan bersuci dan wudhu diulang untuk tiap shalat fardhu.",
+ "topic_type": "UMROH",
+ "gambar": "Utama jemaah-perempuan-bermukena-shalat-nabawi-utama.jpg: jemaah perempuan bermukena motif bunga shalat (ada yang berdiri dan rukuk) di dalam Masjid Nabawi, tas bertuliskan 'Elharama...'; tanpa anak, kursi roda, atau travel lain; foto Drive sebagai ilustrasi tanpa caption; LOLOS. Sisipan sudah dibuang induk saat unggah (final.html tanpa blok gambar).",
+ "catatan": "Sumber dibuka: islam.nu.or.id/bahtsul-masail/istihadhah-saat-safar-...-YZgWA (HTTP 200, Kamis 12/11/2026, penjawab Ustadz Muhamad Hanif Rahman; teks Arab dan terjemahan dicocokkan kalimat demi kalimat). PERBAIKAN FIQIH: (1) lead/excerpt menjadikan cara bersuci sebagai syarat jamak qashar; sumber: rukhsah bergantung pada status safar. (2) Kalimat 'jamak dengan satu tayamum' DIHAPUS: terjemahan NU Online menulis 'satu kali tayamum', tetapi teks Arab Kifayatul Akhyar yang dimuat di halaman yang sama hanya berbunyi 'الجمع بين الصلاتين بالتيمم' (tanpa kata satu) dan menyebut ada jeda mencari air; menurut pengetahuan fiqih Syafi'i satu tayamum hanya untuk satu fardhu, jadi terjemahan itu diduga keliru (disarankan dicek redaktur manusia; kalimatnya tidak diperlukan karena sudah dihapus). (3) Status wajib empat tahap, alasan pengecualian saat puasa, dan pengulangan seluruh tata cara bersuci dikembalikan sesuai sumber. Satu link keluar (NU Online); dua link internal HTTP 200. Judul memakai konteks umrah, sedangkan sumber berbicara tentang safar umum."
+}

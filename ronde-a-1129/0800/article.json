@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-29T08:00:00",
+ "category": 29,
+ "title": "Nusuk Punya Layanan Mushaf, Kuis Manasik, dan Pencatat Kebiasaan Ibadah, Ini Cara Membukanya",
+ "excerpt": "Panduan layanan Kemenhaj Saudi mencatat layanan Mushaf, Nusuk Quiz, Habits, dan Reports di aplikasi Nusuk, semuanya bisa dipakai tanpa biaya.",
+ "tags": [
+  34,
+  135,
+  1133,
+  1087,
+  1060
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1129/0800/mushaf-nusuk-utama.jpg",
+   "alt": "Tangan jemaah memegang ponsel yang menampilkan halaman Al-Qur’an digital Surah Al-Anfal",
+   "caption": "",
+   "seen": "Dua tangan pria (lengan baju biru gelap) memegang ponsel hitam yang layarnya menampilkan mushaf digital berhuruf Arab dengan tulisan 'Surah Al-Anfal' dan 'Juz 10', latar ruangan putih buram; tanpa wajah, tanpa logo/watermark.",
+   "evidence": "Pexels 11244640 'man hands holding smartphone digital quran' (https://www.pexels.com/photo/man-hands-holding-smartphone-digital-quran-11244640/, alt: 'A man reading the Quran on a smartphone inside a mosque'), lisensi Pexels tanpa kredit; crop 1600x900 dari 1600x1067. Bukan tangkapan layar Nusuk; ilustrasi layanan Mushaf (membaca Al-Qur'an di ponsel). Belum dipakai 7 hari (grep id di paket ronde 21-27 & haji-khusus-2027 kosong).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 527,
+ "sources": [
+  "https://www.haj.gov.sa/en/E-Services/Services-Guide",
+  "https://haj.gov.sa/-/media/Project/HAJJ/PDF-and-FILES/E-Services-Guides/All-Services-Guide/ServiceGuide-AREN-compressed.pdf (hal. 48 Mushaf, 50 Nusuk Quiz, 52 Habits, 53 Reports Service)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "ULASAN NUSUK (slot tengah). Sumber dibaca ulang 29 Nov 05:10: laman last updated 15/11/2026 - 3:44 PM, PDF identik dengan unduhan 28 Nov (Services Guide September 2026, versi 1.0, 30 layanan). Cek SPA API 27-29 Nov: tidak ada kabar Nusuk baru. Reports dikaitkan ke 19829 (aduan telepon) & 19657 (tanpa kuota) agar tidak dobel."
+}

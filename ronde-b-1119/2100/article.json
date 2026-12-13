@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-19T21:00:00",
+ "category": 23,
+ "title": "Kemenhaj Papua Barat Bagi Data Travel Umrah ke Imigrasi untuk Verifikasi Paspor Jemaah",
+ "excerpt": "Kemenhaj Papua Barat dan Imigrasi siapkan pertukaran data travel umrah untuk verifikasi paspor; baru sekitar 10 dari 30 travel di wilayah itu berizin resmi.",
+ "tags": [
+  34,
+  688,
+  221,
+  182,
+  1837
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/2100/kemenhaj-papua-barat-imigrasi-pengawasan-umrah.jpg",
+   "alt": "Kepala Kanwil Kemenhaj Papua Barat Aziz Hegemur berfoto bersama tim Kanwil Ditjen Imigrasi Papua Barat di Manokwari",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Enam orang berdiri berjajar di ruang kerja: lima petugas berseragam putih-abu Imigrasi dan seorang pria berpeci hitam berkemeja putih di tengah; di belakang dinding marmer bertuliskan 'Kantor ... Kementerian Haji dan Umroh Provinsi ... Barat', lambang Garuda, bendera Merah Putih dan bendera Kemenhaj.",
+   "evidence": "thumbnail rilis pabar.haji.go.id (https://pabar.haji.go.id/uploads/general/6ed2ff7c-3bec-4c26-9755-aca6a25b75f6-1794967385561.jpeg); rilis: kunjungan tim Imigrasi di ruang kerja Kakanwil Kemenhaj Papua Barat 16/11/2026. Crop 16:9 1280x720 (asli 1280x960, di bawah 1600 tapi >=1200).",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/2100/rapat-kemenhaj-pabar-imigrasi-manokwari.jpg",
+   "alt": "Tim Imigrasi Papua Barat berdiskusi dengan Kepala Kanwil Kemenhaj Papua Barat di ruang kerjanya di Manokwari",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Lima petugas berseragam Imigrasi duduk di sofa cokelat-emas menghadap pria berpeci hitam yang duduk di balik meja kerja; meja tamu berisi air mineral dan kudapan, tirai vertikal putih di belakang.",
+   "evidence": "foto sisipan dalam rilis pabar (https://pabar.haji.go.id/uploads/general/cb22b154-1a8b-416b-ab80-c454937400b5-1794967300205.jpg, EXIF 2026-11-16 11:08). Crop 16:9 dari 9248x4164 (sisi kiri sedikit dipotong: satu peserta yang membelakangi kamera), 1600x900.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 478,
+ "sources": [
+  "https://pabar.haji.go.id/berita/perkuat-pengawasan-travel-umrah-kemenhaj-papua-barat-dan-imigrasi-bahas-tindak-lanjut-mou-1794967385569 (sumber utama, satu-satunya link keluar; HTTP 200)",
+  "https://news.elharamainwisata.com/kemenhaj-tanah-bumbu-pantau-travel-umrah-cek-pendaftaran-hingga-persiapan-berangkat-jemaah/ (internal 17898)",
+  "https://news.elharamainwisata.com/bagaimana-memastikan-travel-umrah-berizin-resmi-sebelum-mendaftar-ini-penjelasan-kemenhaj/ (internal 17851)"
+ ],
+ "haji_go_id": "pabar - https://pabar.haji.go.id/berita/perkuat-pengawasan-travel-umrah-kemenhaj-papua-barat-dan-imigrasi-bahas-tindak-lanjut-mou-1794967385569 (referenceUrl kosong)",
+ "notes": "PENGGANTI paket Dahnil (dipindah ke 2100/_batal_dahnil/ atas perintah induk karena 17:40 sudah memakai rilis Dahnil). BPKH: tidak ada rilis BPKH baru yang belum ditulis (rilis 16 Nov aset Rp195,7 T sudah tercakup 18668; lainnya lama/seremonial; bpkh.go.id 403). Sudut beda dari 18919 (Riau memeriksa satu PPIU diduga fasilitasi travel tanpa izin): ini kerja sama data Kemenhaj-Imigrasi untuk verifikasi paspor + layanan paspor jemput bola Fakfak/Kaimana/Teluk Wondama. Tanpa nama travel. Diperlakukan non-sensitif (pola 17898 Tanah Bumbu, foto resmi); kasus warga tak kembali dari Saudi hanya disebut satu kalimat netral. Angka 30 travel/10 berizin = 'data sementara' menurut Kakanwil. Lampung pelunasan tidak dipakai (tetap tersedia sebagai cadangan 15:00/19:40)."
+}

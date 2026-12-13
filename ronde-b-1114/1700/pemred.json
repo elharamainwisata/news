@@ -1,0 +1,19 @@
+{
+ "post_id": 18381,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Pengelola bus kota Madinah, Madinah Bus, kini membuka",
+   "new": "Layanan bus kota Madinah, Madinah Bus, kini membuka"
+  },
+  {
+   "old": "dekat papan Bus Stop rute 400",
+   "new": "dekat papan Bus Stop bernomor 400"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (SPA N2516703): bus putih bergaris hijau-biru bertuliskan Arab 'Hafilat Al-Madinah' dan logo otoritas Madinah di jalur halte, bus kedua di belakang, latar kanopi lengkung putih khas Stasiun Haramain Madinah; logo SPA tidak tampak, kredit kecil 'Foto: SPA' kanan bawah, caption WP kosong -> LOLOS. Sisipan (SPA N2516703): bagian belakang bus hijau bertuliskan 'Madinah Bus' (U53209) pintu terbuka di halte, papan 'Bus Stop' bernomor 400, beberapa pria di trotoar tanpa close-up wajah; kredit 'Foto: SPA' kanan bawah, tanpa figcaption -> LOLOS (alt 'rute 400' dikoreksi jadi 'bernomor 400' karena papan tidak menyatakan nomor itu rute).",
+ "catatan": "Sortir: layanan transportasi, layak, bukan politik/militer. Fakta dicek ke salinan API SPA di raw/: N2723766 (Madinah, 11/11/2026 = Rabu; Tawakkalna, 16 rute, 476 halte, Nabawi/bandara Pangeran Mohammad bin Abdulaziz/Stasiun Haramain/Quba, diawasi Otoritas Pengembangan Wilayah Madinah, tujuan kurangi kemacetan & emisi) cocok; N2339900 (14/6/2025: Rute 390 King Fahd->Quba tiap 20 menit 06.00-tengah malam; Rute 109 Sayyid Asy-Syuhada, Northern Central dekat Nabawi, Quba, Al-Aliya Mall, 24 jam tiap 20 menit) cocok; N2516703 (17/2/2026 Ramadan: 8 rute shuttle ke Nabawi termasuk dari Stasiun Haramain, Halte Al-Aliyah langsung ke Quba) cocok. Link keluar 1 (SPA N2723766, HTTP 200, rilis yang dikutip), 2 link internal + CTA. Judul 88, excerpt 150 satu kalimat. Tidak ada frasa AI/travel lain/tanda pisah panjang. Koreksi lead: Madinah Bus adalah proyek/layanan angkutan, bukan 'pengelola'. Paragraf Tawakkalna terjemahan cukup dekat dengan SPA tapi sudah disusun ulang; dibiarkan."
+}

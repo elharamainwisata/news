@@ -1,0 +1,24 @@
+{
+ "post_id": 20453,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": " Kegiatan itu tercatat dalam rilis resmi Kementerian Haji dan Umrah Kepulauan Riau.",
+   "new": ""
+  },
+  {
+   "old": "Kunjungan ke Batam berlangsung saat pelunasan Bipih Khusus 1448 H/2027 M tahap pertama masih berjalan hingga 5 Desember 2026. Pelunasan termasuk dalam aspek administrasi dan keuangan yang diperiksa petugas.",
+   "new": "Menurut rilis Kanwil, pemantauan itu dimaksudkan untuk memastikan layanan haji khusus berjalan sesuai aturan, transparan, dan melindungi hak jemaah."
+  },
+  {
+   "old": "Pengawasan lapangan ini menyusul sosialisasi regulasi kepada PIHK se-Kota Batam pada pertengahan November, yang diulas dalam laporan <a href=\"https://news.elharamainwisata.com/kemenhaj-batam-kumpulkan-pihk-sosialisasikan-aturan-haji-khusus-hingga-sanksi-administratif/\">Kemenhaj Batam kumpulkan PIHK</a>.",
+   "new": "Pengawasan lapangan ini menyusul <a href=\"https://news.elharamainwisata.com/kemenhaj-batam-kumpulkan-pihk-sosialisasikan-aturan-haji-khusus-hingga-sanksi-administratif/\">sosialisasi regulasi kepada PIHK se-Kota Batam</a> pada pertengahan November."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "HAJI PLUS",
+ "gambar": "Utama (1600x900): rombongan jemaah haji Indonesia berihram (kain bertuliskan INDONESIA, rompi petugas, bendera kuning) di lantai jembatan Jamarat, Mina; foto khas haji dari haji.go.id, kredit 'Foto: Kementerian Haji dan Umrah RI' sesuai; tanpa logo/nama travel. LOLOS. Tanpa sisipan.",
+ "catatan": "Sumber dibuka: kepri.haji.go.id/api/news/lakukan-pengawasan-pihk-...-1796076653321 (rilis 30/11/2026): tanggal Senin 30/11/2026, Yusuf Hadamean Kabid Bina Haji dan Umrah dan Pelayanan Haji, PMHU 3/2026, tiga aspek, kedua kutipan langsung cocok (kutipan pertama dipotong di 'bersifat khusus', sah; 'Kepualaun' di sumber salah ketik). haji.go.id/api/news/kementerian-haji-dan-umrah-perketat-pengawasan-...-1794457091377 (10/11/2026): sosialisasi PMHU 3/2026, konsolidasi PPNS, SIGAP cocok; link keluar tunggal ini relevan. Inti = pengawasan PIHK haji khusus (bukan haji reguler daerah); nama PIHK (ada di judul/slug rilis) tidak disebut di naskah, link rilis Kepri sengaja tidak dipasang. Dihapus: klaim pelunasan Bipih Khusus tahap I s.d. 5/12/2026 (tidak ada di dua sumber tertaut), diganti tujuan pemantauan dari rilis. Dihapus kalimat meta 'tercatat dalam rilis resmi'. Paragraf 'yang diulas dalam laporan' dirapikan (link internal 14/11 tetap, hidup 200). Link internal standar layanan haji khusus 24/11 hidup 200. Judul 73, excerpt 148 karakter, ~480 kata. Topik PIHK tidak dobel judul 14 hari (19729 Jabar, 20038 Rapimtas beda)."
+}

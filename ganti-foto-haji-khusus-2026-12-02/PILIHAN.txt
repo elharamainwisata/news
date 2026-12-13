@@ -1,0 +1,14 @@
+Pilihan final (Drive: album HAJJ 1446 = "46_", HAJJ 1447 = "47_", nomor = indeks di /tmp/hk1202/a1446.txt / a1447.txt)
+no post  utama   isi1    isi2
+01 20653 46_298 47_239
+02 20654 47_259 47_421
+03 20661 46_302 46_165
+04 20642 46_135 47_1178
+05 20644 47_463 46_211
+06 20646 46_137 46_209
+07 20662 46_140 47_1177
+08 20663 46_238 47_894
+09 20664 46_300 46_128
+10 20643 46_198 47_305
+11 20645 47_465 47_1182 infografik-prosedur-kuota (kiriman Juragan)
+Status unggah: lihat UNGGAH.txt

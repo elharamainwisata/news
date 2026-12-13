@@ -1,0 +1,26 @@
+[
+  {
+    "article": "01-nabawi",
+    "word_count_including_CTA": 453,
+    "title_chars": 79,
+    "excerpt_chars": 159,
+    "internal_links": 1,
+    "external_source_links": 1,
+    "banned_phrases": [],
+    "gutenberg_paragraphs": 11,
+    "images_local": 2,
+    "status": "LOCAL CHECKS PASS; WordPress rendering not tested"
+  },
+  {
+    "article": "02-kurma-madinah",
+    "word_count_including_CTA": 455,
+    "title_chars": 74,
+    "excerpt_chars": 152,
+    "internal_links": 2,
+    "external_source_links": 1,
+    "banned_phrases": [],
+    "gutenberg_paragraphs": 11,
+    "images_local": 2,
+    "status": "LOCAL CHECKS PASS; WordPress rendering not tested"
+  }
+]

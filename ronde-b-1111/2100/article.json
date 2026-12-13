@@ -1,0 +1,44 @@
+{
+ "slot": "2026-11-11T21:00:00",
+ "category": 23,
+ "title": "9.281 Peserta Ikuti CAT MagangHub Kemenhaj, di Mukomuko 14 Orang Berebut Satu Kursi",
+ "excerpt": "Seleksi CAT MagangHub Kemenhaj diikuti 9.281 peserta. Di daerah persaingan ketat, dari Mukomuko satu kursi hingga DKI yang hanya memilih dua orang.",
+ "tags": [
+  34,
+  22,
+  1799,
+  1832,
+  1819
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/2100/seleksi-cat-maganghub-kemenhaj.jpg",
+   "alt": "Pejabat Kemenhaj memberi sambutan di depan layar bertuliskan Selamat Datang Peserta MagangHub Kementerian Haji dan Umrah",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Tiga pria berbatik berdiri di panggung berkarpet merah-kuning; yang di tengah memegang mikrofon dan kertas, berlatar layar besar bertuliskan 'Peserta MagangHub' dan 'Kementerian Haji dan Umrah Republik Indonesia'.",
+   "evidence": "Thumbnail resmi rilis haji.go.id/berita/antusiasme-tinggi-9281-peserta-ikuti-seleksi-cat-maganghub-kemenhaj-1794368773642 (https://haji.go.id/uploads/general/0ec84ed9-4b3a-40bb-b0cc-dab54e35f131-1794368773629.jpeg)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/2100/seleksi-maganghub-palangka-raya.jpg",
+   "alt": "Pembukaan seleksi Program MagangHub Kementerian Haji dan Umrah Provinsi Kalimantan Tengah di Palangka Raya, 10 November 2026",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Tiga pejabat duduk/berdiri di meja panjang berbunga, seorang perempuan berjilbab putih berbicara di mikrofon; spanduk bertuliskan 'Seleksi Program MagangHub Kementerian Haji dan Umrah Provinsi Kalimantan Tengah, Palangka Raya, 10 November 2026'.",
+   "evidence": "Foto dalam rilis kalteng.haji.go.id/berita/25-peserta-dua-kouta-satu-kesempatan-cat-maganghub-kemenhaj-kota-palangka-raya-dimulai-1794317497173 (https://kalteng.haji.go.id/uploads/general/98162415-f5dc-4530-b394-6048d20de481-1794317418192.jpeg); identitas acara tertulis di spanduk",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 520,
+ "sources": [
+  "https://haji.go.id/berita/antusiasme-tinggi-9281-peserta-ikuti-seleksi-cat-maganghub-kemenhaj-1794368773642",
+  "https://bengkulu.haji.go.id/berita/rebutkan-1-kuota-maganghub-kemenhaj-mukomuko-39-orang-mendaftar-14-lolos-ke-tahap-cat-1794317618183",
+  "https://dki.haji.go.id/berita/kepala-kanwil-kemenhaj-dki-jakarta-pantau-pelaksanaan-ujian-seleksi-peserta-magang-hub-1794307631098",
+  "https://jabar.haji.go.id/berita/32-peserta-bersaing-dalam-seleksi-maganghub-kemenhaj-jabar-dorong-pengembangan-talenta-muda-1794318000193",
+  "https://kalteng.haji.go.id/berita/25-peserta-dua-kouta-satu-kesempatan-cat-maganghub-kemenhaj-kota-palangka-raya-dimulai-1794317497173",
+  "https://jambi.haji.go.id/berita/seleksi-maganghub-2026-kemenhaj-jambi-jamin-objektivitas-kelulusan-1794301321650"
+ ],
+ "haji_go_id": "pusat - https://haji.go.id/berita/antusiasme-tinggi-9281-peserta-ikuti-seleksi-cat-maganghub-kemenhaj-1794368773642 (pendukung: bengkulu, dki, jabar, kalteng, jambi)",
+ "notes": "FALLBACK karena tidak ada rilis BPKH baru yang layak: bpkh.go.id 403 untuk curl. WebSearch hanya menemukan cuplikan rilis 10 Nov 2026 'BPKH Perluas Akses Informasi, 5,7 Juta Jemaah Mudah Pantau Pengelolaan Dana Haji' tanpa isi, dan tidak ada liputan media allowlist (Antara/Republika/Kompas/Detik/InfoPublik) - dilewati agar tidak mengarang. Rilis lain yang muncul lama/sudah ditulis: Dana Haji Terus Bertumbuh (forum 2025), JAMDATUN (2022/2024), KPK-PPATK (Des 2025), kemaslahatan Rp270 M (9 Nov, sudah), Anugerah Jurnalistik (tenggat diperpanjang 23 Nov, kurang relevan jemaah), rekrutmen BPKH (tanggal tak jelas). Beda dari 17321: 17321 berisi jadwal empat sesi & tata tertib sebelum tes; artikel ini berisi hasil pelaksanaan (9.281 peserta) dan data persaingan per daerah. Angka Kanwil Jambi '15.000 peserta nasional' dan '600 peserta Jambi' TIDAK dipakai karena berbeda dengan angka resmi pusat 9.281. Foto DKI (close-up wajah dua peserta perempuan) ditolak. Nilai kedekatan dengan jemaah agak rendah (topik rekrutmen magang)."
+}

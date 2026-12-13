@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-16T07:00:00",
+ "category": 29,
+ "title": "Lima Syarat Lunasi Bipih Haji 2027, dari JKN Aktif hingga Jeda 18 Tahun bagi yang Pernah Berhaji",
+ "excerpt": "Kemenhaj Jambi merinci lima syarat wajib pelunasan Bipih reguler 2027 dan siapa saja yang bisa melunasi di tahap I (10 Nov-10 Des) serta tahap II.",
+ "tags": [
+  34,
+  324,
+  573,
+  1711,
+  43,
+  1882
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/0700/jadwal-dua-tahap-pelunasan-bipih-2027-kemenhaj-jambi.jpg",
+   "alt": "Infografis Kanwil Kemenhaj Jambi tentang dua tahap pelunasan Bipih haji reguler 1448 H/2027 M",
+   "caption": "Infografis: Kementerian Haji dan Umrah RI",
+   "seen": "Poster resmi berlogo Kemenhaj Kanwil Provinsi Jambi dan 'Humas Kemenhaj' di tengah bingkai 16:9 dengan latar kiri-kanan versi buram poster yang sama; judul 'Biaya Haji Reguler (Bipih) 1448 H/2027 M', kotak Pelunasan Tahap 1 (10 November-10 Desember 2026: lunas tunda, alokasi kuota tahun berjalan, prioritas lansia; catatan lansia 65 tahun per 10 April 2027, daftar sebelum 10 April 2022) dan Tahap 2 (16-31 Desember 2026: gagal lunas karena sistem, pendamping lansia, disabilitas, terpisah mahram, cadangan 50%); Ka'bah dan Masjidil Haram di latar bawah poster. Teks terbaca jelas.",
+   "evidence": "thumbnail rilis https://jambi.haji.go.id/uploads/general/1a34a3a5-6171-48e4-abbb-f7ae07ca377c-1794755488529.jpeg (rilis 'Kemenhaj Tetapkan Dua Tahap Pelunasan Bipih Haji Reguler 2027, Ini Jadwalnya')",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/0700/lima-syarat-wajib-pelunasan-bipih-2027.jpg",
+   "alt": "Infografis Kemenhaj Jambi berisi lima persyaratan wajib pelunasan Bipih haji reguler 2027",
+   "caption": "Infografis: Kementerian Haji dan Umrah RI",
+   "seen": "Poster tegak 4:5 berlogo Kemenhaj Kanwil Jambi berjudul 'Persyaratan Wajib Pelunasan Bipih' dengan lima kotak: Status aktif di SISKOHAT usia minimal 16 tahun per 10 April 2027; Memenuhi syarat istitaah kesehatan; Kepesertaan JKN (BPJS Kesehatan) aktif; Belum pernah behaji (minimal sudah 18 tahun lalu); Setelah lunas di BPS Bipih segera lapor ke Kantor Kemenhaj kab/kota; Ka'bah dan Masjidil Haram di bawah.",
+   "evidence": "thumbnail rilis https://jambi.haji.go.id/uploads/general/4dd1e2a7-384d-4bb2-af58-2bec541e0e1f-1794756164317.jpeg (rilis 'Ini 5 Syarat Wajib Pelunasan Bipih Haji Reguler 2027')",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 507,
+ "sources": [
+  "https://jambi.haji.go.id/berita/ini-5-syarat-wajib-pelunasan-bipih-haji-reguler-2027-1794756164324",
+  "https://jambi.haji.go.id/berita/kemenhaj-tetapkan-dua-tahap-pelunasan-bipih-haji-reguler-2027-ini-jadwalnya-1794755488537"
+ ],
+ "haji_go_id": "jambi (2 rilis digabung) - referenceUrl kosong di API; link dipasang https://jambi.haji.go.id/berita/ini-5-syarat-wajib-pelunasan-bipih-haji-reguler-2027-1794756164324",
+ "notes": "Gabungan dua rilis Jambi 15 Nov (5 syarat + dua tahap). Sudut: lima syarat wajib (judul), dua tahap sebagai pelengkap karena jadwal tahap sudah pernah dimuat (17378, 18427). 1 link keluar (rilis 5 syarat); rilis dua tahap disebut 'rilis terpisah' tanpa link. Link internal: 17687 (JKN Tabalong), 17378 (besaran Bipih). Foto utama = infografis resmi tegak yang dipasang di tengah bingkai 16:9 berlatar buram (tidak di-crop agar teks utuh); bila redaktur lebih suka foto utama non-infografis, tidak ada foto kegiatan di rilis. Thumbnail juga memuat Ka'bah (bagian desain resmi, bukan AI). Tidak ada calon topik lain yang digugurkan (sumber ditugaskan brief)."
+}

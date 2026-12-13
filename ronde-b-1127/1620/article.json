@@ -1,0 +1,35 @@
+{
+ "slot": "2026-11-27T16:20:00",
+ "category": 29,
+ "title": "Kartu Nusuk Hilang saat Haji, Tips HIMPUH: Lapor Ketua Rombongan dan Pakai Kartu Digital",
+ "excerpt": "Jemaah haji yang kehilangan kartu Nusuk diminta segera melapor ke ketua rombongan atau petugas, lalu memakai kartu digital di aplikasi Nusuk sementara.",
+ "tags": [
+  34,
+  185,
+  135,
+  1478,
+  123
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/1620/rombongan-haji-berihram-berdoa-masyair-kartu-identitas-utama.jpg",
+   "alt": "Rombongan jemaah haji berihram dan bertopi navy berdoa di depan bukit berbatu berpagar kawasan Masyair, sebagian mengenakan tali kartu identitas",
+   "caption": "",
+   "seen": "Rombongan belasan jemaah berihram (pria berkain ihram, perempuan bermukena putih, banyak bertopi navy berlogo Elharamain Wisata) berdiri berdoa menengadahkan tangan di depan pagar kawat dan bukit batu cokelat; tali leher biru bertuliskan Elharamain Wisata dan sebagian kartu menggantung terlihat; ada payung merah di kanan belakang.",
+   "evidence": "Drive perpustakaan tematik 1cg353egFOuGmZVuvhLQ3KhUdHNiv-3x9 > 'Arafah dan sekitarnya' > 'Doa bersama diluar' (1Hh21oAketn2HccVu6lhyavg-9bvcqUZ8) > IMG_1911.MOV (file 1xqKRv5oGCO386iPoaY_wm7f03SGkiXCb, 4K 2160x3840 tegak), frame detik ~3,5 diekstrak ffmpeg, crop (0,1450,2160,2665) -> 1600x900 q82. Subfolder belum ada di article.json paket 7 hari (cek grep id). Beda adegan dari featured 19663 (dalam tenda), 19029 (spanduk 402-405), 19913 (idx 388). Foto Elharamain sebagai ilustrasi -> TANPA caption. Teks tidak menyebut lokasi foto.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 498,
+ "sources": [
+  "https://himpuh.or.id/blog/detail/5369/kartu-nusuk-hilang-saat-haji-ini-langkah-yang-harus-dilakukan (HIMPUH kategori Tips, ditulis 25 November 2026 12:00; LINK KELUAR SATU-SATUNYA) - TIPS HIMPUH",
+  "https://cahaya.kompas.com/aktual/26D20195819990/kartu-nusuk-untuk-haji-2026-fungsi-cara-pakai-dan-aturan-jika-kartu-hilang (Kompas.com April 2026 mengutip Gulf News; disebut nama tanpa link: fungsi kartu, ikon Nusuk Card, penerbitan ulang via ketua rombongan/perusahaan layanan, 1966)",
+  "https://www.cnnindonesia.com/gaya-hidup/20260416204313-284-1348887/kartu-nusuk-hilang-apa-yang-harus-dilakukan-jemaah-haji (rujukan asli HIMPUH; halaman tidak terbaca curl, hanya disebut nama)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "TIPS HIMPUH (cadangan slot grid Nusuk 16:20). Ketentuan musim haji 2026, ditulis 'per November 2026' + paragraf kehati-hatian 1448 H. Tanpa sisipan: frame IMG_1893 memperlihatkan kartu Nusuk jelas tetapi juga foto/nama jemaah di kartu dan close-up wajah -> ditolak. Calon HIMPUH digugurkan: 5390 fasilitas Masjidil Haram (dobel kereta listrik 19921 hari ini), 5391 biaya visa turis (sumber asli Travel and Tour World, belum terkonfirmasi resmi), 5394 Makkah Winter (berita SPA, dekat 19732 Atareek; wilayah S4), 5297 jadwal Raudhah (17905), 5370 tersesat saat haji (19372), 5373/5387 cek porsi (19023/18520), 5383 bagian Ka'bah saat tawaf (tema tawaf dilarang), 5386/5388 gunung (19605), 5375-5377/5389 wisata/sejarah Saudi (bukan tips praktis)."
+}

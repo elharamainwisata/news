@@ -1,0 +1,91 @@
+{
+ "content_hash": "50d0a574c049d579f3e6910d40e4fe70bbbfced7",
+ "blocks": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "hash": "e6b8b2cfde15c934187c5c63e1da74ec46715927"
+  },
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "hash": "5d0f3d9ead61e03d85558bedee46a0fae74ef012"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "hash": "105163d5eac4d2095546a9406ef1f289ed93e731"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "hash": "61dadb5bd17b10179ca8d1f40ca1f96fe4267f97"
+  },
+  {
+   "index": 4,
+   "type": "core/paragraph",
+   "hash": "ffc2b51196c8e44a026bf38f699e090c1678cd69"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "hash": "6f150e07826b83db9573c5dd92cf6ea704548582"
+  },
+  {
+   "index": 6,
+   "type": "core/image",
+   "hash": "92c3a88e34eab70ff47984910299b09114a9ab2f"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "hash": "ad968f59f616827ba695b0b6b6656847bd501873"
+  },
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "hash": "43ed050b4054bdc2919d3a0079fad1b180c833ff"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "hash": "4551a015cf6dd59969aed27697a35373705fc5ca"
+  },
+  {
+   "index": 10,
+   "type": "core/paragraph",
+   "hash": "ef1d23f7249a7011724daa75b9567e32a3e6777f"
+  },
+  {
+   "index": 11,
+   "type": "core/paragraph",
+   "hash": "7ddaa7cc19b1415ce4cbf805127cde4b46d7ce7b"
+  },
+  {
+   "index": 12,
+   "type": "core/paragraph",
+   "hash": "21d2f810f0551ce3481ccafe48355a3d77ae6f21"
+  }
+ ],
+ "edits": [
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "old_hash": "105163d5eac4d2095546a9406ef1f289ed93e731",
+   "new_markup": "<!-- wp:paragraph --><p>Menurut rilis itu, rapat membahas tindak lanjut dan strategi agar pelunasan berjalan tertib dan sesuai ketentuan. Kanwil meminta kendala yang berpotensi menghambat pelunasan diantisipasi sejak awal. Beberapa hari sebelumnya, Kanwil DKI sudah menginventarisasi hambatan di tiap satuan kerja, seperti diberitakan dalam <a href=\"https://news.elharamainwisata.com/kemenhaj-dki-petakan-kendala-pelunasan-haji-2027-kakanwil-suviyanto-pantau-langsung-layanan-jemaah/\">laporan pemetaan kendala pelunasan di DKI</a>.</p><!-- /wp:paragraph -->"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "old_hash": "6f150e07826b83db9573c5dd92cf6ea704548582",
+   "new_markup": "<!-- wp:paragraph --><p>Pada Senin-Selasa (9-10/11/2026), Kanwil DKI juga menggelar Rapat Koordinasi Persiapan Pemberangkatan dan Pemulangan Jemaah Haji 1448 H/2027 M di Hotel Millennium, Kebon Sirih, Tanah Abang, Jakarta Pusat. Sebagian materinya menyangkut urusan yang menunggu jemaah setelah lunas, yakni data dan dokumen perjalanan.</p><!-- /wp:paragraph -->"
+  },
+  {
+   "index": 6,
+   "type": "core/image",
+   "old_hash": "92c3a88e34eab70ff47984910299b09114a9ab2f",
+   "new_markup": "<!-- wp:image {\"id\":17732,\"sizeSlug\":\"large\",\"linkDestination\":\"none\",\"align\":\"center\"} --><figure class=\"wp-block-image aligncenter size-large\"><img src=\"https://news.elharamainwisata.com/wp-content/uploads/2026/11/disdukcapil-dki-rakor-pemberangkatan-haji-1448-819x1024.jpg\" alt=\"Firman dari Disdukcapil memaparkan pemanfaatan data penduduk DKI Jakarta dalam rakor persiapan pemberangkatan haji 1448 H di Hotel Millennium\" class=\"wp-image-17732\"/><figcaption class=\"wp-element-caption\">Firman, Kepala Bidang Data dan Informasi Disdukcapil, menjadi narasumber Rakor Persiapan Pemberangkatan dan Pemulangan Jemaah Haji DKI Jakarta yang digelar 9-10 November 2026. Foto: Kementerian Haji dan Umrah RI</figcaption></figure><!-- /wp:image -->"
+  }
+ ],
+ "missing": []
+}

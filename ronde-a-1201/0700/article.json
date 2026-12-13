@@ -1,0 +1,22 @@
+{
+ "slot": "2026-12-01T07:00:00",
+ "category": 29,
+ "title": "Kemenhaj Rancang Escrow Account PPIU, Jaminan Dana Jemaah Umrah Diusulkan Naik ke Rp1 Miliar",
+ "excerpt": "Kemenhaj merancang kewajiban escrow account bagi PPIU dengan usulan jaminan Rp1 miliar agar dana calon jemaah umrah terlindungi bila gagal berangkat.",
+ "tags": [34, 688, 645, 46, 998],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1201/0700/utama-wamenhaj-dahnil-raker-escrow-ppiu.jpg",
+        "alt": "Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak berbicara dalam rapat kerja bersama Komisi VIII DPR RI",
+        "caption": "Foto: Kementerian Haji dan Umrah RI",
+        "seen": "Wamenhaj Dahnil Anzar (papan nama rompi bertuliskan DAHNIL ANZAR, rompi berlogo Kemenhaj) berbicara di depan mikrofon meja rapat berkursi kayu, staf Kemenhaj di belakang. Judul tertebak karena gambar menunjukkan Wamenhaj yang memaparkan rencana escrow di rapat kerja.",
+        "evidence": "thumbnail rilis haji.go.id https://haji.go.id/uploads/general/9f814972-3776-4eff-89a1-6beeb034e73d-1796048115576.jpg (rilis 30/11 raker Komisi VIII), crop 16:9 1600x900",
+        "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 0,
+ "sources": ["https://haji.go.id/berita/benahi-ekosistem-umrah-kemenhaj-wajibkan-ppiu-miliki-escrow-account-1796048115584", "https://www.detik.com/hikmah/haji-dan-umrah/d-8748514/kemenhaj-buka-suara-soal-skema-pencairan-dana-umrah-75-25"],
+ "haji_go_id": "pusat https://haji.go.id/berita/benahi-ekosistem-umrah-kemenhaj-wajibkan-ppiu-miliki-escrow-account-1796048115584",
+ "notes": "Sudut escrow, beda dari 20319 (angka 1.499 hanya satu kalimat konteks + link internal). Tanggapan asosiasi (detik) tidak dimuat agar tidak polemik. Kutipan Dahnil 'PPIU menolak, kami akan tetap bikin escrow' diparafrasekan."
+}

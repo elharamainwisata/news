@@ -1,0 +1,15 @@
+{
+ "post_id": 18920,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menurut dia, produk unggulan UMKM daerah berpeluang menjadi bagian dari rantai pasok kebutuhan konsumsi dan perlengkapan jemaah, baik di dalam negeri maupun di Arab Saudi.",
+   "new": "Ia menilai barang unggulan buatan pelaku usaha daerah bisa ikut memasok makanan dan perlengkapan jemaah, di Tanah Air maupun di Arab Saudi."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: dua pria di meja berpapan 'NARASUMBER', pria berkemeja putih berkacamata bicara memegang mikrofon, latar spanduk '...ONOMI HAJI DAN UMRAH, Senin 16-17 November 2026, #KanwilKemenhajGorontalo' - cocok dengan FGD yang diberitakan, thumbnail rilis resmi, caption 'Foto: Kementerian Haji dan Umrah RI' benar; alt tanpa nama. LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Rilis gorontalo.haji.go.id dicek ulang via API (terbit 17/11/2026): nama/jabatan Tri Hidayatno, Selasa (17/11/2026) hari kedua FGD, delapan sektor, kutipan persis, BPOM/halal/SFDA, BPJPH, UMKM 82 ribu (2024) -> 118 ribu (2025), 5.000 IKM ber-NIB / 2.000 aktif, Hajj & Umrah Store, hadirin Chandra Sulistio Reksoprojo, Mansur Basir, Muhaiminul Azis Yunus - semua cocok. Link keluar 1 (rilis, HTTP 200, halaman yang dikutip); 2 link internal. Satu kalimat paragraf 2 nyaris menyalin lead rilis -> ditulis ulang. Tidak ada frasa AI terlarang/tanda pisah panjang/travel lain. Judul 95 kar., excerpt 150 kar. Catatan: sudut sama-FGD dengan 18664 (2 hari sebelumnya) - pertimbangan redaktur."
+}

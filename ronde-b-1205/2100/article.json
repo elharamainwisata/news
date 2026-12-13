@@ -1,0 +1,28 @@
+{
+ "slot": "2026-12-05T21:00:00",
+ "category": 23,
+ "title": "Dampak Ekologis Zakat dan Wakaf Bakal Diukur, Kemenag Siapkan Dua Matriks Berisi 50 Indikator",
+ "excerpt": "Kemenag bersama Bappenas dan UNDP BIOFIN menyusun matriks pengukur dampak ekologis zakat dan wakaf, masing-masing memuat 50 indikator keanekaragaman hayati.",
+ "tags": [34, 329, 736, 21, 1532],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-b-1205/2100/utama-menanam-bibit-mangrove.jpg",
+        "alt": "Seorang relawan menanam bibit mangrove di tanah berlumpur tepi hutan bakau",
+        "caption": "",
+        "seen": "Perempuan bertopi dan bermasker kain, kaus hijau dan legging loreng, membungkuk menancapkan bibit mangrove di lumpur; deretan bibit mangrove muda di kiri, latar semak hijau buram; wajah tertutup. Judul tertebak karena gambar menunjukkan kegiatan pelestarian lingkungan (penanaman mangrove), sesuai program restorasi mangrove wakaf dan penanaman pohon yang diulas.",
+        "evidence": "Pexels 33651991 'woman-planting-mangrove-saplings-outdoors' (lisensi Pexels, tanpa kredit). Crop 1600x900 dari 1600x1067.",
+        "ai_prompt": ""},
+  "2": {"file": "/home/khaeruddien/elharamain-news/ronde-b-1205/2100/fgd-ziswaf-keanekaragaman-hayati-kemenag.jpg",
+        "alt": "Peserta FGD Validasi Kerangka Pemantauan ZISWAF untuk Keanekaragaman Hayati berdiskusi dengan laptop di ruang rapat Jakarta",
+        "caption": "",
+        "seen": "Ruang rapat terang dengan meja tersusun huruf U; puluhan peserta pria dan perempuan berjilbab duduk menghadap laptop, seorang pria di tengah belakang berbicara dengan mikrofon; kredit kecil 'Foto: Kemenag' kanan bawah. Cocok untuk paragraf FGD di dekatnya (identitas dari caption resmi rilis).",
+        "evidence": "Thumbnail resmi rilis Kemenag ZaCyW https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8X6J6RYTEFB09TB686RETZD.jpeg, caption API: 'Focus Group Discussion (FGD) Validasi Kerangka Pemantauan ZISWAF untuk Keanekaragaman Hayati'. 1280x720 -> 1600x900, kredit tools/spa_credit_lib.",
+        "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 0,
+ "sources": ["https://kemenag.go.id/nasional/perkuat-kontribusi-bagi-kemanusiaan-dan-alam-kemenag-ukur-dampak-ekologis-ziswaf-ZaCyW (link keluar satu-satunya; API /api/articles/ZaCyW, terbit 3/12/2026)"],
+ "haji_go_id": "tidak",
+ "notes": "Beda dari zakat DTSEN Ronde A (20981): sudut lingkungan/keanekaragaman hayati. Nama LAZ (Rumah Zakat, BAZNAS, Dompet Dhuafa, Mandiri Amal Insani) disebut sesuai rilis; bukan travel. Gambar utama stok Pexels mangrove (thumbnail rilis hanya ruang rapat generik, dipakai sebagai sisipan). Digugurkan: integrasi MDT/TPQ-sekolah formal 6tbzl (cadangan; slot 1620 sudah pesantren/diniyah), wakaf IPB wisYr (feature praktik baik, kurang berita), pejabat zakat wakaf Jateng GDXU1 (seremonial daerah), BPJPH perdagangan global (pernyataan umum), BPKH (tidak ada rilis baru)."
+}

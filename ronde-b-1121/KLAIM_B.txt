@@ -1,0 +1,14 @@
+CADANGAN RONDE B 21 Nov 2026 (mulai 14:00). Ronde A pagi gagal unggah (0 post); paket siap Ronde A dipakai ulang di slot sore:
+- Berita#1 <- ronde-a-1121/1120 Mukomuko titik rawan eksploitasi umrah
+- Berita#2 <- ronde-a-1121/1240 BPKH-Rumah Zakat guru ngaji
+- Kegiatan <- ronde-a-1121/1300 Group Juni 2026 Silver (14 JUNI 2026 SILVER)
+- MEDIA ARAB <- ronde-a-1121/1320 Bundaran Dawariq (SPA N2732638)
+- Pengganti Nusuk#1 (Dunia islam) <- ronde-a-1121/1440 murajaah Nabawi (SPA N2732239)
+Subagen baru (paket di ronde-b-1121/<KODE>/):
+- UH1 U&H bagasi umrah Terminal 2F Soetta (pusat haji.go.id, bahan ronde-a-1121/1100/raw)
+- UH2 U&H TIPS HIMPUH Tasheel Card Nabawi Jumat (himpuh 5294, bahan ronde-a-1121/1200)
+- TJ  Tanya Jawab sakit saat umrah dam/fidyah (himpuh 5292, bahan ronde-a-1121/1340) -> pengganti Nusuk#2
+- HK  Hikmah ; LS Lifestyle Muslim ; WH Wisata Halal ; B3 Berita#3 (topik dicatat di <KODE>/PILIHAN.txt)
+- HK diklaim: Riyadhus Shalihin Bab 13 banyak jalan kebaikan (sedekah ruas tulang) | LS diklaim (revisi): persiapan busana & kesehatan umrah musim dingin Des-Feb (HIMPUH 3612, tanpa NCM/SPA)
+B3 (21:00 Berita): Menag 9 langkah dana umat Rp1.200 T (BSI digugurkan) | WH (21:40 Wisata Halal): Masjid Biru/Sultan Ahmed Istanbul
+- UH3 (19:40 U&H): imbauan cuaca hujan petir wilayah Makkah bagi jemaah umrah (SPA 21/11, Pertahanan Sipil s.d. Selasa 24/11)

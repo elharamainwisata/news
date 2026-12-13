@@ -1,0 +1,32 @@
+{
+ "slot": "2026-11-12T10:20:00",
+ "category": 23,
+ "title": "Embarkasi Lombok Raih Kepuasan Tertinggi Nasional, Petugas Antar Makanan hingga Suapi Jemaah Lansia",
+ "excerpt": "Embarkasi Lombok raih nilai SKLHI 87,80, tertinggi nasional. Kuncinya pelayanan lansia: antar makanan ke kamar, suapi jemaah, hingga sediakan payung.",
+ "tags": [
+  34,
+  632,
+  566,
+  582,
+  157
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1112/1020/asrama-haji-lombok-kunjungan-tim-pusat-kesehatan-haji.jpg",
+   "alt": "Seorang pejabat berbatik berbicara dari kursi berukir dalam pertemuan kunjungan Tim Pusat Kesehatan Haji di Asrama Haji Lombok",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berkemeja batik kuning-biru duduk di kursi kayu berukir bertatahkan motif putih, berbicara sambil mengacungkan telunjuk; di kanan depan tampak sebagian peserta perempuan berjilbab merah dari samping, latar tirai abu-abu.",
+   "evidence": "thumbnail rilis haji.go.id https://haji.go.id/uploads/general/757b4392-5999-4fe1-866a-b9df67fe64cd-1794383173004.jpg (rilis hanya memuat satu peristiwa: kunjungan Tim Puskes Haji ke Asrama Haji Lombok 10/11/2026); sudah 16:9 1280x720, tidak di-crop. Berbeda dari foto utama post 17388 (gedung asrama + replika Ka'bah).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 477,
+ "sources": [
+  "https://haji.go.id/berita/layani-lansia-hingga-suapi-jemaah-ini-kunci-embarkasi-lombok-raih-kepuasan-tertinggi-nasional-1794383173013",
+  "https://news.elharamainwisata.com/bps-ungkap-armuzna-masih-jadi-titik-terlemah-layanan-haji-2026/"
+ ],
+ "haji_go_id": "pusat https://haji.go.id/berita/layani-lansia-hingga-suapi-jemaah-ini-kunci-embarkasi-lombok-raih-kepuasan-tertinggi-nasional-1794383173013 (referenceUrl API null; URL disusun dari slug)",
+ "notes": "Sortir: LOLOS (positif, layanan jemaah lansia, resmi). Beda sudut dari 17388 (IKL 82,24 persen): fokus SKLHI 87,80 dan pelayanan lansia; 17388 ditautkan sebagai link internal. Angka nasional IKLHI 83,28 dan bandara tertinggi/Armuzna terendah diambil dari artikel kita sendiri 14909 (rilis BPS 6/8/2026), tidak terbaca ulang di situs BPS: redaktur boleh cek. Pria di foto TIDAK diberi nama (rilis tidak memberi caption foto; kemungkinan Lalu Madhan tetapi tidak terbukti), jadi alt netral. Wajah perempuan berjilbab merah hanya tampak samping sebagian di tepi kanan. Tanpa gambar sisipan (tidak ada foto resmi kedua; Drive tidak relevan untuk asrama haji Lombok). Tag: 34, 632 Asrama Haji, 566 Pelayanan Haji, 582 jemaah lansia, 157 embarkasi haji. Tidak ada calon yang digugurkan."
+}

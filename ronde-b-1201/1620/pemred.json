@@ -1,0 +1,16 @@
+{
+ "post_id": 20458,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kisah ini kembali relevan saat hujan mengguyur Madinah beberapa hari terakhir, sebagaimana dilaporkan SPA.",
+   "new": "Pada Selasa (1/12/2026), SPA juga melaporkan hujan turun di Madinah."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama (1600x900): bangunan utuh Masjid Al-Ghamamah malam hari (dinding basal hitam berlengkung, kubah putih, menara putih), peziarah di pelataran, hotel di latar (papan 'Taiba Madinah Hotel', bukan travel); foto resmi SPA N2065581, logo SPA terpotong, kredit kecil 'Foto: SPA' kanan bawah, caption WP kosong. LOLOS. Sisipan masjid-al-ghamamah-pintu-depan.jpg (1600x900): serambi berlengkung batu hitam dengan papan kaligrafi 'مسجد الغمامة' di atas pintu, peziarah masuk, petugas kebersihan; foto SPA N2423349, kredit 'Foto: SPA', identitas masjid tertulis. LOLOS (catatan kecil: sisipan berformat 16:9, bukan 4:5). Bukan CC BY, bukan AI. Foto tidak dipakai post lain hari ini.",
+ "catatan": "Sumber dibuka: SPA N2065581 (15/3/2024; raw/g_N2065581.json): salat Id & salat gaib Negus 'is believed', 500 m barat daya Bab Al-Salam, 480 m2, masjid pertama Umar bin Abdul Aziz di Madinah, basal hitam/pintu kayu berukir/kubah putih, menara sudut barat laut, mihrab dinding selatan & mimbar marmer berkubah kerucut di kanan, renovasi masa Raja Salman, pelataran berpaving & pepohonan, cocok. SPA N2423349 (18/10/2025): landmark paling menonjol, salat Id & istisqa, 200 m barat Masjid Nabawi, arti 'awan' & riwayat awan menaungi, cocok. detik d-8408193 (raw/detik.html, mengutip Arab News): tanah lapang untuk salat Id karena Masjid Nabawi tak mampu menampung, Idul Fitri & Idul Adha, Najashi/Abesinia, pembangunan 86-93 H, cocok. Perbaikan: kalimat kait 'hujan mengguyur Madinah beberapa hari terakhir' tidak didukung (SPA N2740162 'Rain Falls in Madinah' hanya satu laporan, terbit 1/12/2026 02:38 waktu Saudi) -> diganti kalimat faktual. Satu link keluar (SPA N2065581); link SPA hidup 200; dua link internal (Al-Ijabah, As-Suqya) hidup 200 dan relevan. Topik Al-Ghamamah tidak ada di judul 14 hari. Judul 96, excerpt 150, ~372 kata (Sejarah 250-450)."
+}

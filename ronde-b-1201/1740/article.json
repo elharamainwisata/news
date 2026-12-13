@@ -1,0 +1,41 @@
+{
+ "slot": "2026-12-01T17:40:00",
+ "category": 23,
+ "title": "Kemenag Salurkan Rp43,81 Miliar Pulihkan Masjid dan KUA Pascabanjir, 50.000 Mushaf Disiapkan",
+ "excerpt": "Kemenag menyalurkan Rp43,81 miliar dalam dua tahap untuk merehabilitasi masjid, musala, dan KUA yang rusak akibat banjir di Aceh, Sumut, dan Sumbar.",
+ "tags": [
+  21,
+  323,
+  452,
+  1090,
+  34
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1201/1740/kemenag-bantuan-pascabanjir-aceh-utama.jpg",
+   "alt": "Pejabat Kemenag menyerahkan dokumen bantuan kepada perwakilan lembaga keagamaan dalam dialog penerima bantuan pascabanjir di Bireuen, Aceh",
+   "caption": "",
+   "seen": "Tujuh orang berdiri di depan spanduk Kemenag 'Dialog Penguatan Lembaga Keagamaan di Aceh, Kabupaten Bireuen, Kamis 22 Oktober 2026'; pria berbaju putih berlogo Kemenag menyerahkan map dokumen kepada pria berpeci putih; kredit 'Foto: Kemenag' kanan bawah. Judul tertebak karena gambar menunjukkan penyerahan bantuan Kemenag kepada lembaga keagamaan di Aceh (wilayah terdampak banjir).",
+   "evidence": "Foto resmi kemenag.go.id, thumbnail rilis 'Ormas Islam di Aceh Pulihkan Aktivitas Sosial-Keagamaan Pascabanjir' (tATPR, 23/10/2026), caption API: 'Penyauran bantuan pascabanjir di Aceh'; isi: dialog lembaga penerima bantuan pascabencana di Kemenag Bireuen 22/10/2026. https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M5MG482B304WASSKBCW4D5HG.jpeg (crop buang penonton/ponsel kanan bawah)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1201/1740/dirjen-bimas-islam-abu-rokhmad.jpg",
+   "alt": "Direktur Jenderal Bimbingan Masyarakat Islam Kemenag Abu Rokhmad",
+   "caption": "",
+   "seen": "Pria berpeci hitam berkacamata, kemeja putih bersulam nama 'ABU ROKHMAD', duduk di meja rapat dengan kertas dan botol air; latar tirai jendela oranye; kredit 'Foto: Kemenag'. Judul tertebak karena gambar menunjukkan Dirjen Bimas Islam yang mengumumkan bantuan.",
+   "evidence": "Foto resmi kemenag.go.id thumbnail rilis W1FYx (caption API: 'Direktur Jenderal Bimbingan Masyarakat Islam, Abu Rokhmad') https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8QSMYZ5Z99YVBKW3NASGG48.jpeg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 0,
+ "sources": [
+  "https://kemenag.go.id/nasional/kemenag-salurkan-rp4381-miliar-pulihkan-masjid-dan-kua-terdampak-banjir-aceh-sumatra-W1FYx (API /api/articles/W1FYx, terbit 01/12/2026 10:45 WIB)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "Digugurkan: Menag hadiri Konferensi Ketujuh Lembaga Hadis Raja Salman Madinah (30/11; isi hanya protokol kedatangan, tak ada liputan SPA/Antara -> terlalu tipis). Sertifikasi musyrif pesantren (29/11; beririsan 19526 pelatihan cegah kekerasan, nada kekerasan). Gen Z dai muda (30/11; beririsan Men of Fajr 20393). Zakat produktif berbasis KUA (30/11; KUA sudah di 1540). Koperasi pesantren-masjid Kopdes (dobel 20210/19918)."
+}

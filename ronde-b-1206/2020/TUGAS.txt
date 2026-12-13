@@ -1,0 +1,5 @@
+SLOT 2020, 2026-12-06T20:20:00, Umroh & Haji (29) #2: UMRAH (tips/aturan/layanan), tahan lama; beda dari slot 1500 (haji khusus) & slot Nusuk (kereta listrik, izin umrah, adahi).
+Cari: berita 48-72 jam regulasi/layanan umrah (SPA, haj.gov.sa, haji.go.id, Antara, detik, Republika, Kompas), imbauan resmi kesehatan/vaksin/cuaca umrah musim dingin, TIPS HIMPUH id belum dipakai (../ronde-b-1206/himpuh_tips.txt hanya sisa 3 id bekas; boleh cari id lama <4900 bila tanggal jelas & masih berlaku), atau fiqih praktis NU Online.
+Sekalian RISET TOPIK VIRAL singkat (maks 5 pencarian) ; catat hasil di ../ronde-b-1206/viral.txt (pagi: ../ronde-a-1206/LAPORAN.md).
+SUDAH hari ini: 6 modus penipuan, eSIM, paket Nusuk Umrah, ihram jam tangan, dam haji.
+Foto: suasana umrah (bukan haji).

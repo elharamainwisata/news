@@ -1,0 +1,80 @@
+{
+ "content_hash": "1b1482f02bf80816848475edb8deb754a63f639e",
+ "blocks": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "hash": "98b696efbc19e7f5d8294a114a4628ef73a9d1f2"
+  },
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "hash": "e926d32fe06b1162962427f5d6c0db29d0c1617b"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "hash": "7c8cb8d200dbe06dfc7f0f4fe49f90a717a56fc6"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "hash": "377f20968a4afca1f44d79ee8691d2c500381706"
+  },
+  {
+   "index": 4,
+   "type": "core/image",
+   "hash": "067b182fe3aeae475db9bf14c88f784e6ea2c680"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "hash": "39305d8b6a163e577c855255f7432d7ccc78e759"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "hash": "94e7d2ffb5abba378e94a5c895b2f5a3dfeaf561"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "hash": "df224d64e008bdd0d092f2d876229f158ff54b67"
+  },
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "hash": "20fd2a5450afd9bf870006b92a8d672fccbe0bc9"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "hash": "9a81a7d79d7a6e7c2f3e61e2bbac1068756e4ef1"
+  },
+  {
+   "index": 10,
+   "type": "core/paragraph",
+   "hash": "e756a6ca698e00f43f024d2115b78cfb2bee0840"
+  },
+  {
+   "index": 11,
+   "type": "core/paragraph",
+   "hash": "21d2f810f0551ce3481ccafe48355a3d77ae6f21"
+  }
+ ],
+ "edits": [
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "old_hash": "e926d32fe06b1162962427f5d6c0db29d0c1617b",
+   "new_markup": "<!-- wp:paragraph --><p>Kegiatan itu berlangsung di Ruang Antasari Lantai 3, Blok B-C, Kantor Wali Kota Jakarta Selatan. Sebagaimana disampaikan dalam <a href=\"https://dki.haji.go.id/berita/kepala-kanwil-kemenhaj-dki-jakarta-jadi-narasumber-kegiatan-konsolidasi-bimbingan-manasik-dan-perjalanan-haji-1794398903755\">rilis resmi Kementerian Haji dan Umrah DKI Jakarta</a>, konsolidasi ini mempertemukan pihak-pihak yang menangani bimbingan manasik dan perjalanan haji di wilayah itu untuk berkoordinasi dan menyamakan pemahaman.</p><!-- /wp:paragraph -->"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "old_hash": "7c8cb8d200dbe06dfc7f0f4fe49f90a717a56fc6",
+   "new_markup": "<!-- wp:paragraph --><p>Di hadapan peserta, Suviyanto menyampaikan materi seputar perhajian. Ia membahas cara kerja penyelenggaraan haji, aturan yang berlaku, dan pentingnya pembinaan agar jemaah siap sebelum berangkat. Dalam foto kegiatan yang dirilis Kanwil, layar presentasi menampilkan materi berjudul “Dinamika/Problematika Penyelenggaraan Ibadah Umrah dan Haji”.</p><!-- /wp:paragraph -->"
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,32 @@
+{
+ "slot": "2026-11-13T17:40:00",
+ "category": 23,
+ "title": "Kemenhaj Tanah Bumbu Pantau Travel Umrah, Cek Pendaftaran hingga Persiapan Berangkat Jemaah",
+ "excerpt": "Kemenhaj Tanah Bumbu, Kalsel, memantau langsung pendaftaran, administrasi, dan persiapan keberangkatan jemaah di sebuah travel umrah serta mengecek izinnya.",
+ "tags": [
+  34,
+  689,
+  688,
+  662,
+  1837,
+  22
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1740/kemenhaj-tanah-bumbu-monitoring-travel-umrah.jpg",
+   "alt": "Suasana koordinasi dan monitoring penyelenggaraan umrah oleh Kemenhaj Kabupaten Tanah Bumbu, Kalimantan Selatan",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Empat orang (pria berbatik dan berpeci di kiri, dua perempuan berhijab dan pria berpeci hitam berbaju krem di kanan) duduk berbincang di sofa kulit merah marun di ruang tamu berdinding putih; tidak ada logo/spanduk travel yang terlihat.",
+   "evidence": "Field thumbnail rilis kalsel.haji.go.id (kegiatan koordinasi & monitoring Kemenhaj Tanah Bumbu, 11/11/2026): https://kalsel.haji.go.id/uploads/general/4deb7f4c-e3dd-4dc9-aa02-1bfe9135401d-1794451530493.jpg; crop 16:9 dari 2528x1696",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 469,
+ "sources": [
+  "https://kalsel.haji.go.id/"
+ ],
+ "haji_go_id": "kalsel https://kalsel.haji.go.id/",
+ "notes": "Nama travel di rilis (dan di slug URL sumber) TIDAK disebut di judul/isi/alt/nama file sesuai larangan nama travel lain; ditulis 'sebuah biro perjalanan umrah'. Perhatian: URL referenceUrl yang ditautkan mengandung nama travel di slug; redaktur boleh memutuskan tetap menautkan (aturan wajib tautkan referenceUrl) atau mengganti dengan tautan beranda kalsel.haji.go.id. Rilis tidak menyebut temuan pelanggaran; berita netral. Hanya 1 gambar (rilis hanya punya thumbnail). Topik berdekatan dengan Ronde A 17851 (TJ cara cek izin travel) dan 17847 (Kalbar perizinan berbasis risiko), tetapi rilis berbeda dan sudut berbeda (pemantauan lapangan di kabupaten); tidak menautkan 17851 karena masih status future saat paket disusun."
+}

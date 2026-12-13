@@ -1,0 +1,19 @@
+{
+ "post_id": 17905,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menurut rilis tersebut, Raudhah terbuka bagi laki-laki dan perempuan pada periode kunjungan yang telah ditetapkan, dan pengunjung dapat memilih waktu yang diinginkan melalui aplikasi Nusuk.",
+   "new": "Rilis itu menyebut jam buka Raudhah ditetapkan terpisah untuk laki-laki dan perempuan, sedangkan pilihan waktu kunjungan dilakukan sendiri oleh jemaah di aplikasi Nusuk."
+  },
+  {
+   "old": "Hingga berita ini disusun, jadwal tersebut merupakan ketentuan terbaru yang dirilis SPA. Jam kunjungan bisa berubah mengikuti kebijakan pengelola Masjid Nabawi, sehingga jemaah",
+   "new": "Hingga berita ini disusun, jadwal tersebut mengacu pada rilis SPA 20 Oktober 2026. Jam kunjungan bisa berubah mengikuti kebijakan pengelola Masjid Nabawi, sehingga jemaah"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Raudhah dibuka dalam dua periode harian untuk laki-laki dan perempuan dengan jadwal Jumat berbeda, dan setiap kunjungan wajib dipesan lewat aplikasi Nusuk.",
+ "gambar": "Foto utama (jemaah-perempuan-elharamain-di-raudhah-masjid-nabawi.jpg): enam jemaah perempuan Elharamain bermukena putih berfoto grup di antara tiang putih berkepala emas dan pagar emas Masjid Nabawi (area Raudhah), tas bertulisan Elharamain; cocok, tanpa caption sebagai ilustrasi - LOLOS. Sisipan (jemaah-perempuan-antre-masuk-raudhah-malam.jpg): malam hari, barisan jemaah perempuan bermukena putih berbaris memegang bahu di pelataran depan pagar besi berornamen Masjid Nabawi; cocok dengan paragraf pemesanan, tanpa caption - LOLOS.",
+ "catatan": "Fakta dicek ke API SPA N2705557 (Madinah, 20/10/2026 = Selasa): jam laki-laki 02.00-Subuh & 11.20-Isya, perempuan setelah Subuh-11.00 & setelah Isya-02.00; Jumat laki-laki 02.00-Subuh & 09.00-Isya, perempuan setelah Subuh-09.00 & setelah Isya-02.00; wajib pesan & cek rincian lewat Nusuk - semua cocok. Langkah izin/gratis/pendamping cocok dengan catatan panduan Nusuk 151 & sertifikat 161 (FAKTA.md 11 Nov). Perbaikan: kalimat yang hampir menerjemahkan lead SPA ditulis ulang; 'ketentuan terbaru' (tak terverifikasi) diganti rujukan tanggal rilis; excerpt dua kalimat dijadikan satu kalimat. Kalimat 'pasangan suami istri praktis tidak bisa masuk pada jam yang sama' simpulan logis dari jadwal tak tumpang-tindih, dibiarkan. Kedekatan dengan 17591 (11 Nov): sudut berbeda (jam kunjungan vs cara mengurus izin), tidak ditahan."
+}

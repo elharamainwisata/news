@@ -1,0 +1,24 @@
+{
+ "post_id": 20524,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": " Perjalanan menggunakan kereta ini pernah dibahas dalam <a href=\"https://news.elharamainwisata.com/panduan-nusuk-untuk-jemaah-umrah-simpan-nomor-darurat-911-tukar-riyal-hingga-naik-kereta-haramain/\">panduan Nusuk untuk jemaah umrah</a>.",
+   "new": " Kereta ini juga masuk dalam <a href=\"https://news.elharamainwisata.com/panduan-nusuk-untuk-jemaah-umrah-simpan-nomor-darurat-911-tukar-riyal-hingga-naik-kereta-haramain/\">panduan Nusuk untuk jemaah umrah</a>."
+  },
+  {
+   "old": "Penumpang berkebutuhan khusus juga mendapat kartu khusus untuk mempermudah prosedur perjalanan.",
+   "new": "Bagi penumpang berkebutuhan khusus, tersedia kartu khusus untuk mempermudah prosedur perjalanan."
+  },
+  {
+   "old": "Hingga berita ini disusun, laman tersebut tidak mencantumkan tarif bus maupun kereta. Jadwal dan harga tiket bisa berubah sehingga perlu dicek ulang di aplikasi resmi masing-masing layanan.",
+   "new": "Hingga berita ini disusun, laman tersebut tidak mencantumkan tarif bus maupun kereta. Jadwal dan harga tiket dapat dicek di aplikasi resmi masing-masing layanan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama: tampak depan terminal berpilar putih bercabang dengan papan 'Prince Mohammed Bin Abdulaziz Int. Airport' + tulisan Arab, kredit 'Foto: Kemenhaj Saudi' - objek spesifik beridentitas tertulis, foto resmi haj.gov.sa (tab Madinah Airport) - LOLOS. Sisipan 1: deretan bus kota putih MAN bernomor MS di bawah atap depo, foto resmi tab City Buses laman yang sama - LOLOS. Sisipan 2: kereta Haramain putih-hijau di peron, jemaah (satu berihram) membawa koper, foto resmi tab Haramain Train - LOLOS (agak lembut karena perbesaran, masih layak). Tanpa caption WP, bukan CC BY, tanpa unsur haji.",
+ "catatan": "Dibuka ulang (curl 2/12 06:32 WIB): haj.gov.sa The-Access-to-Madinah (Last updated 15/11/2026 3:44 PM; isi tab dari data JSON halaman): bandara utama Madinah & pintu kedatangan/kepulangan jemaah; layanan medis darurat, ATM, bank & penukaran uang, telekomunikasi, parkir ~2000 mobil, bus ke berbagai bagian kota, pembungkusan bagasi, barang hilang, rental mobil, outlet Zamzam, kafe/restoran/suvenir, hotel bandara - semua cocok. Bus kota: pusat kota, halte & rute, jadwal & peta, ramah disabilitas, pembayaran elektronik, layar halte, pemantauan keamanan, pesan via aplikasi/halte - cocok. Kereta: 300 km/jam, Makkah-Madinah-Bandara Jeddah, kafetaria gerbong kelima, ekonomi & bisnis, kartu khusus, layar rute, kursi roda, tiket di kantor/aplikasi-situs/mesin - cocok. Transportation-Options-to-Mecca: Wi-Fi, troli makanan, bagasi 1 tas utama + 1 tas jinjing - cocok. Perbaikan kecil: 'mendapat kartu khusus' -> 'tersedia kartu khusus' (sumber hanya menyebut tersedia); kalimat rujukan internal 'pernah dibahas' dirapikan (link 200, relevan); kalimat 'bisa berubah sehingga perlu dicek ulang' dipadatkan. 1 link keluar resmi (halaman yang dikutip), bertanggal 15 November 2026. Tidak dobel: 19603 (panduan Nusuk umum), 19921, 20456 (Kegiatan) berbeda sudut. Tanpa travel lain."
+}

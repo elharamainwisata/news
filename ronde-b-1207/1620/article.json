@@ -1,0 +1,30 @@
+{
+ "slot": "1620",
+ "category": 23,
+ "title": "Jogja Halal Fest #3 Dibuka di Bantul, 178 Stan UMKM dan 40 Agenda Bisnis Perluas Pasar Produk Halal",
+ "excerpt": "Jogja Halal Fest #3 dibuka di Bantul pada 4 Desember 2026 dengan 178 stan, 40 agenda penjajakan bisnis, dan jaringan pelaku usaha dari empat negara.",
+ "tags": [
+  34,
+  197,
+  777,
+  259,
+  1842
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "raw/gen.jpg",
+   "alt": "Ilustrasi bazar produk halal UMKM dengan deretan stan makanan dan pedagang berhijab melayani pengunjung",
+   "caption": "Ilustrasi",
+   "seen": "Hall bazar dengan stan camilan kemasan, toples rempah, hidangan tradisional; pedagang berhijab dan batik melayani pengunjung",
+   "evidence": "AI media-generate id 21236 (WP); judul tertebak (festival halal UMKM) karena gambar menunjukkan bazar produk halal dengan stan makanan; bukan masjid/tokoh/landmark"
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 466,
+ "sources": [
+  "https://www.antaranews.com/berita/5899535/jogja-halal-fest-3-bantu-perluas-akses-umkm-ke-pasar-internasional"
+ ],
+ "notes": "Pexels/Unsplash diblokir Cloudflare/Anubis, Wikimedia tak ada foto halal CC0 yang cocok -> ilustrasi AI. Calon digugurkan: koperasi masjid Kemenkop 5899811 (mirip 20210/19918), BPJPH 5898015/5895275."
+}

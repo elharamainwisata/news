@@ -1,0 +1,36 @@
+{
+ "slot": "2026-11-13T08:00:00",
+ "category": 29,
+ "title": "Nusuk Wallet, Dompet Digital Resmi Saudi untuk Kelola Uang Jemaah Haji dan Umrah tanpa Bawa Tunai",
+ "excerpt": "Nusuk Wallet di aplikasi Nusuk dibangun Kementerian Haji Saudi bersama Saudi National Bank untuk mengelola uang jemaah haji dan umrah selama di Tanah Suci.",
+ "tags": [
+  34,
+  135,
+  1133,
+  185,
+  71
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/0800/ponsel-dan-kartu-bank-dompet-digital.jpg",
+   "alt": "Tangan memegang kartu bank dan ponsel pintar, ilustrasi dompet digital",
+   "caption": "",
+   "seen": "Dari atas bahu, seorang pria berjanggut memegang kartu bank hitam berchip di tangan kiri dan ponsel layar gelap di tangan kanan, latar lantai kayu terang; tanpa merek/teks terbaca.",
+   "evidence": "Pexels 7534379 (hasil pencarian 'mobile payment phone': 'man holding a smartphone and credit card for an indoor online payment'), lisensi Pexels tanpa kredit; crop 16:9 1600x900 q82",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 515,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2115875",
+  "https://www.arabnews.com/node/2523541/saudi-arabia",
+  "https://jatim.antaranews.com/berita/792222/arab-saudi-rilis-dompet-digital-untuk-haji-dan-umrah",
+  "https://www.spa.gov.sa/en/N2162257",
+  "https://money.kompas.com/read/2025/07/04/091000226/permudah-jemaah-haji-dan-umrah-berbelanja-bi-upayakan-qris-dan-uang-elektronik",
+  "nusuk.sa/service-details/144 (catatan baca 11-12 Nov: nusuk-1111/FAKTA-RESMI.md, ronde-b-1112/nusuk/FAKTA_NUSUK.md)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "nusuk.sa diblokir 'bot' (01070019) di browser OpenClaw 13 Nov, 3x dicoba; fakta panduan Nusuk (kerja sama SNB) dari catatan baca 11-12 Nov. Peluncuran Wallet Juni 2024 (bukan berita baru), artikel bersifat penjelas layanan. Cara isi saldo/biaya/mata uang TIDAK terbaca, ditulis sebagai belum dirinci. Kandidat foto ditolak: Pexels 4226270 (tangan berkuteks merah + mesin EDC; kurang pas untuk media Islami), 5239819 (logo mBank), 6406691 (layar aplikasi 'Wallet' generik bisa dikira tampilan Nusuk). Tanpa gambar sisipan."
+}

@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-13T13:40:00",
+ "category": 23,
+ "title": "Pelunasan Bipih Sulsel Baru 14,99 Persen, Jemaah Berstatus Istitaah Tercatat 4.568 Orang",
+ "excerpt": "Hingga 12 November 2026, baru 1.450 dari 9.670 calon jemaah haji reguler Sulawesi Selatan yang melunasi Bipih, sedangkan 4.568 orang sudah berstatus istitaah.",
+ "tags": [
+  34,
+  324,
+  573,
+  1711,
+  43
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1340/progres-pelunasan-bipih-sulsel-12-november-2026.jpg",
+   "alt": "Infografis progres pelunasan Bipih jemaah haji reguler Sulawesi Selatan 1448 H per 12 November 2026: total 9.670, sudah melunasi 1.450, belum 8.220",
+   "caption": "Infografis: Kementerian Haji dan Umrah RI",
+   "seen": "Bagian atas infografis Kemenhaj Provinsi Sulawesi Selatan bertuliskan PROGRES PELUNASAN BIPIH JEMAAH HAJI REGULER PROVINSI SULAWESI SELATAN TAHUN 1448 H/2027 M, pembaruan data Kamis 12 November 2026, dengan tiga kotak angka Total Jemaah 9.670, Sudah Melunasi 1.450, Belum Melunasi 8.220.",
+   "evidence": "Gambar resmi dalam rilis sulsel.haji.go.id (https://sulsel.haji.go.id/uploads/general/4955d7db-9fda-4593-92c3-0ccf617c035d-1794493358790.jpeg); judul dan angka tertulis di gambar. Crop 16:9 bagian atas (2048x1152) lalu 1600x900.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1340/rincian-pelunasan-bipih-kabupaten-kota-sulsel.jpg",
+   "alt": "Tabel rincian pelunasan Bipih 24 kabupaten/kota di Sulawesi Selatan beserta jumlah jemaah berstatus istitaah per 12 November 2026",
+   "caption": "Infografis: Kementerian Haji dan Umrah RI",
+   "seen": "Infografis utuh berisi tabel 26 baris (24 kabupaten/kota, PHD, pembimbing KBIHU): berhak lunas, lunas s.d. kemarin, lunas hari ini, total lunas, belum melunasi, jemaah istitaah; baris jumlah 9.670 / 1.450 (14,99%) / 8.220 (85%) / 4.568 (47,2%); latar bawah foto jemaah berihram.",
+   "evidence": "Sama dengan gambar 1 (file asli 2048x2560, 4:5), diperkecil ke 1200x1500.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 475,
+ "sources": [
+  "https://sulsel.haji.go.id/berita/progres-pelunasan-bipih-jemaah-haji-reguler-provinsi-sulawesi-selatan-tahun-1448-h-2027-m-hingga-kamis-12-november-2026-1794493386798",
+  "https://news.elharamainwisata.com/pelunasan-bipih-haji-reguler-1448-h-dibuka-hingga-10-desember-ini-besaran-tiap-embarkasi/"
+ ],
+ "haji_go_id": "sulsel https://sulsel.haji.go.id/berita/progres-pelunasan-bipih-jemaah-haji-reguler-provinsi-sulawesi-selatan-tahun-1448-h-2027-m-hingga-kamis-12-november-2026-1794493386798",
+ "notes": "STATUS BPKH: WebSearch bpkh.go.id menemukan rilis 10 Nov 2026 'BPKH Perluas Akses Informasi, 5,7 Juta Jemaah Mudah Pantau Pengelolaan Dana Haji' (hanya judul + kalimat pembuka di cuplikan); bpkh.go.id 403 (sekali coba, tidak diakali); tidak ada liputan Antara/Republika/InfoPublik/Kontan/Kompas/Detik yang memuat isinya -> dilewati. Rilis lain: 6 Nov Anugerah Jurnalistik BPKH diperpanjang s.d. 23 Nov (tidak relevan bagi jemaah); Republika 'BPKH Optimalkan Dana Kemaslahatan Rp4 T' (9 Nov) dobel dengan post 17306; Antara 'BPKH raih Prominent Awards 2026' (penghargaan, nilai berita rendah). Maka dipakai cadangan sulsel. Cadangan DKI 'Rapat Verifikasi Berkas PHD 1448 H' digugurkan: isi rilis hanya 2 paragraf seremonial tanpa angka/info bagi jemaah. Isi rilis sulsel hanya infografis; semua angka dibaca dari 2 gambar (file kedua thumbnail aad843bd/2246e537 = dasbor rekap). CATATAN redaktur: (1) infografis dasbor menulis 'sisa pelunasan s.d. 12 Desember 2026, 20 hari kerja', padahal tahap I resmi s.d. 10 Desember (rilis pusat/post 17378); naskah memakai 10 Desember dan hanya menyebut '20 hari kerja' (13 Nov-10 Des memang 20 hari kerja). (2) Dasbor menulis PHD 41/KBIHU 35, tabel menulis PHD 35/Pembimbing KBIHU 41; naskah hanya menyebut gabungan 76 kursi. (3) Caption memakai 'Infografis: Kementerian Haji dan Umrah RI' karena gambar berupa infografis, bukan foto; ganti ke 'Foto: ...' bila redaksi ingin seragam. Link internal: 17378. Beda dari judul 14 hari (pelunasan Bali, DKI, Mandailing Natal, Riau, Tabalong, Jambi): provinsi berbeda dan berbasis data progres + istitaah."
+}

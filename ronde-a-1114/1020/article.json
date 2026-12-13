@@ -1,0 +1,31 @@
+{
+ "slot": "2026-11-14T10:20:00",
+ "category": 23,
+ "title": "Peserta ToT Haji 2027 Lapor ke Menhaj di Jeddah, Skema Murur dan 11 PIC Layanan Disiapkan",
+ "excerpt": "Peserta ToT Haji 2027 melaporkan hasil pelatihan di Saudi kepada Menhaj; Kemenhaj siapkan 11 PIC layanan dan menyempurnakan skema murur di Armuzna.",
+ "tags": [
+  34,
+  292,
+  1711,
+  22,
+  212
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1020/menhaj-peserta-tot-haji-2027-kantor-urusan-haji-jeddah.jpg",
+   "alt": "Peserta Training of Trainers Haji 2027 dan pejabat Kemenhaj berfoto bersama di Kantor Urusan Haji Indonesia, Jeddah",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Sekitar 20 orang berpeci/berjas dan berhijab berfoto berjajar di ruang putih berkarpet hijau, di dinding tampak Garuda, dua foto presiden/wapres, dan tulisan Arab 'Kantor Urusan Haji Republik Indonesia'.",
+   "evidence": "thumbnail resmi rilis haji.go.id (https://haji.go.id/uploads/general/8a00ee38-4511-4dc5-a37b-018c1aa9ab2e-1794576873477.jpg); asli hanya 792x414, crop 16:9 lalu diperbesar ke 1280x720 (sedikit lembut, masih layak)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 518,
+ "sources": [
+  "https://haji.go.id/berita/kemenhaj-perkuat-kesiapan-petugas-haji-2027-pelatihan-di-saudi-jadi-penyempurna-pembekalan-1794576873491"
+ ],
+ "haji_go_id": "pusat https://haji.go.id/berita/kemenhaj-perkuat-kesiapan-petugas-haji-2027-pelatihan-di-saudi-jadi-penyempurna-pembekalan-1794576873491",
+ "notes": "Rilis tertanggal 10/11 (kutipan Menhaj 09/11). Nama 'Ian' dan 'Ilham' di rilis tidak disebut karena jabatannya tidak jelas. Sapaan 'Gus Irfan' dari artikel internal 17580. Kaitan 11 PIC = 11 jalur pelatihan Saudi dari artikel internal 17280 (rilis Kemenhaj 6/11). Foto utama resolusi rendah (sumber 792 px) -> 1280x720, di bawah 1600 tapi di atas minimum 1200. Tanpa sisipan: foto rilis 6/11 kemungkinan sudah dipakai post 17280 (7 hari). Rilis pusat 6/11 'Integrasikan Sistem Pelayanan... Pembekalan Petugas Haji 2027' tampaknya belum ditulis (calon cadangan ronde lain)."
+}

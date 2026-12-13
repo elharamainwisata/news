@@ -1,0 +1,33 @@
+{
+ "slot": "2026-12-05T09:40:00",
+ "category": 29,
+ "title": "Kemenhaj Sulsel Blokir Permanen Biro Umrah Tak Berizin, 33 Jemaah Diduga Pakai Dokumen Vaksin Palsu",
+ "excerpt": "Kanwil Kemenhaj Sulsel memasukkan biro umrah tanpa izin PPIU ke daftar hitam dan melapor ke Polda karena dugaan pemalsuan Siskopatuh, tiket, dan vaksin.",
+ "tags": [
+  34,
+  645,
+  688,
+  1549,
+  1098
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "",
+   "media_id": 20959,
+   "alt": "Petugas berseragam memeriksa paspor, buku vaksinasi, dan tiket calon jemaah umrah di meja pemeriksaan",
+   "caption": "Ilustrasi",
+   "seen": "Petugas berkemeja biru muda di kantor pemerintahan memeriksa buku kuning (vaksinasi) dengan kaca pembesar; di meja tumpukan paspor dan tiket; pasangan berhijab menunggu. Judul tertebak karena gambar menunjukkan pemeriksaan dokumen perjalanan & vaksin calon jemaah.",
+   "evidence": "wpcom-media-generate (ilustrasi, berita penipuan -> tanpa foto Elharamain)",
+   "ai_prompt": "lihat media 20959"
+  }
+ },
+ "sensitive": true,
+ "topic_type": "UMROH",
+ "word_count": 468,
+ "sources": [
+  "https://sulsel.haji.go.id/api/news/tegas-kanwil-kemenhaj-sulsel-blacklist-pt-smsb-dan-laporkan-ke-polda-sulsel-1796383694293 (TIDAK ditautkan: slug memuat nama travel)"
+ ],
+ "haji_go_id": "sulsel (referenceUrl kosong; tidak ditautkan karena slug memuat nama travel)",
+ "notes": "Nama biro (inisial PT) dan inisial direktur tidak ditulis; lokasi kantor pusat disamarkan 'di Makassar'. Kutipan Ikbal: nama biro diganti '(biro)'. Tanpa link keluar (slug rilis memuat nama travel). Sisipan tidak dipasang (berita penipuan, tidak ada foto resmi non-nama yang relevan)."
+}

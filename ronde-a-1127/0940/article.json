@@ -1,0 +1,45 @@
+{
+ "slot": "2026-11-27T09:40:00",
+ "category": 27,
+ "title": "Qarnul Manazil di As-Sail Al-Kabir, Miqat Penduduk Najd yang Ditetapkan Rasulullah SAW",
+ "excerpt": "Qarnul Manazil atau As-Sail Al-Kabir, miqat penduduk Najd sejak masa Rasulullah SAW, kini dilayani masjid miqat 2.600 meter persegi di jalur Thaif-Makkah.",
+ "tags": [
+  34,
+  38,
+  1088,
+  2071,
+  171
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/0940/masjid-miqat-qarnul-manazil-as-sail-al-kabir.jpg",
+   "alt": "Masjid Miqat Qarnul Manazil di As-Sail Al-Kabir dengan menara krem dan jemaah berihram di pelataran",
+   "caption": "",
+   "seen": "Masjid berdinding krem dengan satu menara berkubah kecil dan pintu lengkung besar, pelataran luas dengan beberapa jemaah berkain ihram putih dan selasar beratap di kanan, langit berawan; foto utuh 4:3 di tengah dengan sisi kiri-kanan latar buram; kredit kecil 'Foto: King Eliot/CC BY-SA' di pojok kanan bawah.",
+   "evidence": "https://commons.wikimedia.org/wiki/File:Meeqat_Qarn_al_Manazil.jpg (judul/deskripsi 'Meeqat Qarn al Manazil', CC BY-SA 4.0, King Eliot, 20/2/2015); dijadikan 16:9 dengan latar buram (tidak di-crop agar menara & badan masjid utuh); kredit 13 px sesuai aturan MASJID/LANDMARK; caption WP kosong. Belum dipakai 7 hari (grep paket 1120-1126: tidak ada).",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/0940/jemaah-ihram-miqat-as-sail-al-kabir.jpg",
+   "alt": "Jemaah berkain ihram berjalan di depan deretan bangunan tempat mandi dan wudu di Miqat As-Sail Al-Kabir",
+   "caption": "",
+   "seen": "Beberapa pria berkain ihram putih dan pria berpakaian biasa membawa kantong plastik berjalan di trotoar depan deretan bangunan bata krem (kamar mandi/tempat bersuci) dengan pipa di dinding, bukit batu di latar kanan; kredit kecil 'Foto: King Eliot/CC BY-SA'.",
+   "evidence": "https://commons.wikimedia.org/wiki/File:Pilgrims_at_Megat_al_Sail.jpg (judul 'Pilgrims at Megat al Sail', CC BY-SA 4.0, King Eliot, 20/2/2015); crop 16:9 1600x900; kredit 13 px; caption WP kosong.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 415,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2324642 (SPA 25/5/2025, rute Al-Sayl Al-Kabeer: 94 km timur laut Makkah, Al-Harbi/Al-Hamdani/Ibn Khordadbeh, Aqabat Kara, masjid renovasi 1402 H, 2.600 m2, 3.000 jemaah) - LINK KELUAR",
+  "https://www.spa.gov.sa/en/N2330016 (SPA 29/5/2025, lima miqat; Qarn al-Manazil ±80 km dari Makkah untuk Najd & Thaif; tanpa link)",
+  "https://www.arabnews.com/node/1710086/saudi-arabia (Arab News 2020: arti nama, Adnan Al-Sharif, Hamad Al-Salimi, Qadhi Iyadh Qarn Al-Thaalib; tanpa link)",
+  "https://muhammadiyah.or.id/2026/04/miqat-makani-menentukan-titik-awal-ihram-dalam-perjalanan-haji-dan-umrah/ (hadis Ibnu Abbas HR Bukhari-Muslim; ijtihad Umar Dzatu Irq HR Bukhari; tanpa link)",
+  "https://ihram.republika.co.id/berita/pwy21n430/sejarah-miqat-di-qarnul-manazil (Republika 28/8/2019: riwayat Bukhari Malaikat Penjaga Gunung sepulang dari Thaif tahun ke-10 kenabian; tanpa link)",
+  "https://ihram.republika.co.id/berita/qe64n1327/qarnul-manazil-miqat-yang-paling-dekat-dengan-makkah (Republika 28/7/2020: Ustaz Rafiq Jauhary, pesawat melintasi ±20 menit sebelum Jeddah, jemaah dari Thaif dengan bus; tanpa link; nama maskapai di sumber TIDAK dikutip)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sejarah Islam: Qarnul Manazil belum punya artikel sendiri (hanya disebut sepintas di TIPS HIMPUH 19066 'Empat Lokasi Miqat' 20 Nov dan 16797/15507 fiqih miqat); sudut sejarah (hadis, ijtihad Umar, asal nama, kisah Thaif, jalur haji klasik). Jarak: SPA menyebut kota As-Sail 94 km timur laut Makkah dan masjid ±80 km dari Masjidil Haram, keduanya ditulis sesuai konteks. Kisah Malaikat Penjaga Gunung diatribusikan ke Republika (hadis menyebut Qarn ats-Tsa'alib; identifikasi dengan Qarnul Manazil diperselisihkan - redaktur boleh hapus paragraf itu bila ragu). Calon digugurkan: Masjid Al-Mustarah, Bir Ghars, Masjid Ar-Rayah, Masjid Fadhikh, Masjid Al-Kuu Thaif (foto asli beridentitas tidak ada di Wikimedia), Wadi Muhrim (sumber tipis). Foto: Wikimedia CC BY-SA dengan kredit kecil (aturan masjid/landmark), tanpa foto Drive."
+}

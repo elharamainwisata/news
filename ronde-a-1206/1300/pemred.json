@@ -1,0 +1,28 @@
+{
+ "post_id": 21106,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Pilihan pertama, eSIM perjalanan yang khusus untuk data, bisa dibeli secara daring dan diaktifkan dengan memindai kode QR sebelum berangkat. Internet langsung aktif begitu pesawat mendarat di Jeddah atau Madinah. Kartu SIM utama dari Indonesia tidak perlu dilepas sehingga SMS berisi kode OTP perbankan tetap bisa masuk, dengan catatan fitur <em>data roaming</em> pada kartu utama dimatikan.",
+   "new": "Pilihan pertama adalah eSIM perjalanan, paket yang hanya berisi data. Jemaah dapat membelinya lewat internet dan memindai kode QR untuk aktivasi sejak masih di Tanah Air, sehingga ponsel sudah tersambung setibanya di Jeddah atau Madinah. Nomor Indonesia tetap terpasang untuk menerima SMS kode OTP dari bank, asalkan <em>data roaming</em> pada nomor tersebut dinonaktifkan."
+  },
+  {
+   "old": "Kekurangannya, eSIM jenis ini umumnya tidak memberi nomor telepon Arab Saudi. Produk tersebut juga hanya bisa dipakai di ponsel yang sudah mendukung teknologi eSIM.",
+   "new": "Namun, paket semacam ini biasanya tidak disertai nomor Saudi dan mensyaratkan ponsel yang sudah memiliki fitur eSIM."
+  },
+  {
+   "old": "Pendaftarannya memerlukan paspor dan pemindaian sidik jari, sementara antrean di kios bandara berpotensi panjang pada jam kedatangan yang padat.",
+   "new": "Saat mendaftar, pembeli perlu membawa paspor dan merekam sidik jari. Ketika kedatangan sedang ramai, kios di bandara bisa dipadati antrean."
+  },
+  {
+   "old": "Hingga berita ini disusun per Desember 2026, rincian tersebut masih perlu dicek pada penawaran penyedia layanan sebelum membayar.",
+   "new": "Per Desember 2026, jemaah perlu mengecek kedua rincian itu pada penawaran penyedia layanan sebelum membayar."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "eSIM perjalanan diaktifkan lewat kode QR, sedangkan kartu SIM lokal Saudi memberi nomor setempat, dua pilihan internet yang bisa ditimbang jemaah umrah.",
+ "topic_type": "UMROH",
+ "gambar": "Utama (kolase): kiri rombongan jemaah umrah berihram/berbusana hitam di Masjidil Haram malam dengan menara jam, tas dan lanyard Elharamain; kanan kartu SIM dan baki di samping ponsel. LOLOS (bukan close-up wajah, tanpa atribut haji, caption kosong). Lanyard hijau satu jemaah dizoom: tidak ada nama travel terbaca.",
+ "catatan": "HIMPUH 5135 (HTTP 200, 3/11/2026) dibaca dari raw: WiFi hotel, overload, travel eSIM QR/OTP/roaming/tanpa nomor lokal, SIM STC/Mobily/Zain paspor+sidik jari/antrean/unlocked, saran durasi singkat vs lama/ketua rombongan, tangkapan layar, peta luring, power bank, kontak. Saudi Gazette 652015 (21/5/2025) cocok. Dua link internal HTTP 200 dan isinya sesuai; link keluar 1 (HIMPUH). Dobel: 20204 (pesan SIM via Nusuk) dan 19657 (tanpa kuota) beda sudut. Astra: benar & ditindak (kalimat aktivasi membalik klausa sumber; paragraf ditulis ulang, juga dua kalimat dekat lainnya). Temuan tambahan: excerpt semula dua kalimat, diganti satu kalimat."
+}

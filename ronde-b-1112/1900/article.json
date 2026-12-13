@@ -1,0 +1,42 @@
+{
+ "slot": "2026-11-12T19:00:00",
+ "category": 29,
+ "title": "Sertifikat Selesai Umrah, Haji, dan Kunjungan Raudhah Bisa Diterbitkan Gratis lewat Aplikasi Nusuk",
+ "excerpt": "Aplikasi Nusuk menyediakan layanan penerbitan sertifikat gratis bagi jemaah yang telah menuntaskan umrah, haji, atau kunjungan ke Raudhah. Ini caranya.",
+ "tags": [
+  34,
+  1133,
+  135,
+  1714,
+  191
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1900/jemaah-haji-1447-pelataran-masjidil-haram-malam.jpg",
+   "alt": "Sepasang jemaah haji Elharamain Wisata berfoto di pelataran Masjidil Haram pada malam hari dengan gerbang bermenara kembar di belakang",
+   "caption": "Foto: Dokumentasi Elharamain Wisata",
+   "seen": "Sepasang jemaah (pria bergamis kotak-kotak berpeci putih, perempuan bercadar masker dan bergamis hitam) berdiri di pelataran marmer Masjidil Haram malam hari, latar gerbang dengan dua menara tinggi berlampu dan keramaian jemaah; foto tegak utuh di tengah, sisi kiri-kanan latar buram dari foto yang sama. Wajah kecil, bukan close-up.",
+   "evidence": "Drive Elharamain album HAJI 2026 > FOTO ALBUM HAJJ 1447 H (1vD09YXp1ae-7-rfp3OSL0gcomkDpCSiR), indeks 712 daftar embeddedfolderview, 'WhatsApp Image 2026-06-03 at 14.20.59.jpeg' (file 1aJoof01-rHXNlqCDkBPzE981ZeTlD4vy), diambil 3 Juni 2026 setelah puncak haji 1447 H; komposit 1600x900 (foto 1200x1600 setinggi 900 di tengah + latar GaussianBlur 30, gelap 30%), q82. Tidak sama dengan foto Nusuk sebelumnya (707 / 1OIzac5... dipakai Mutawif Digital).",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1900/ponsel-memotret-menara-jam-makkah.jpg",
+   "alt": "Tangan memegang ponsel yang merekam Menara Jam Makkah saat senja",
+   "caption": "",
+   "seen": "Siluet tangan memegang ponsel dengan layar kamera menampilkan Menara Jam Makkah; menara jam aslinya tampak buram di latar, langit senja ungu-jingga. Tanpa wajah, tanpa teks merek.",
+   "evidence": "Pexels 13316292 'A Person Taking a Photo Using a Smartphone', lokasi tertulis Mecca, Saudi Arabia; lisensi Pexels tanpa kredit; crop 4:5 1000x1250 q82",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 458,
+ "sources": [
+  "https://www.nusuk.sa/service-details/162 (via FAKTA_NUSUK.md)",
+  "https://www.spa.gov.sa/en/N2337526 (SPA, 9 Jun 2025, sertifikat haji elektronik 1446 H; dibaca curl)",
+  "https://saudigazette.com.sa/article/652598 (konfirmasi SPA, dibaca curl, tidak ditautkan)",
+  "https://www.detik.com/jatim/berita/d-7409629/cara-mudah-unduh-sertifikasi-haji-2024-melalui-aplikasi-nusuk (detikJatim 26 Jun 2024, dibaca WebFetch)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Artikel lama terkait: 13740 (2 Jun 2026, sertifikat haji digital lewat kartu Nusuk) — sudut baru: panduan 26 Mei 2026 mencakup umrah & Raudhah, gratis; ditautkan. Link internal juga 17591 (izin Raudhah). Kutipan menu bahasa Inggris dari detik 2024 ditandai sebagai musim 2024 (menu bisa sudah berubah). Saudi Gazette 643721 (19 Jun 2024) 402, tidak dipakai. Foto utama memakai teknik latar buram karena album hanya punya foto tegak Masjidil Haram; bila redaktur ingin, ganti foto mendatar lain dari album yang sama."
+}

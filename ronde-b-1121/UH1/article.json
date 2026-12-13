@@ -1,0 +1,23 @@
+{
+ "slot": "2026-11-21T15:00:00",
+ "category": 29,
+ "title": "Bagasi Umrah di Terminal 2F Soetta Ditarget Paling Lama 45 Menit, Ini Arti Label Kuning dan Merah",
+ "excerpt": "Wamenhaj Dahnil meninjau Terminal 2F Soetta. Satgas 58 personel dibentuk, bagasi jemaah umrah ditarget keluar paling lama 45 menit dengan label warna.",
+ "tags": [34, 687, 1108, 1587, 473],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1121/UH1/wamenhaj-tinjau-layanan-bagasi-umrah-terminal-2f-soetta.jpg",
+   "alt": "Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak berbincang dengan pengelola bandara saat meninjau Terminal 2F Bandara Soekarno-Hatta",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Rombongan pejabat berbatik berdiri di lobi terminal berlantai bata merah dengan pintu kaca bertanda EXIT; pria berpeci hitam dan berkacamata bulat (Wamenhaj Dahnil) mendengarkan penjelasan seorang pria berbatik kuning bertanda pengenal; 16:9 1280x720, tajam, tanpa watermark, kepala tidak terpotong (orang di tepi kiri terpotong sebagian).",
+   "evidence": "Thumbnail resmi rilis haji.go.id https://haji.go.id/uploads/general/82fcb21b-d63c-44d8-a7d9-defa1a8457fd-1795182757629.jpeg (rilis 20/11/2026 Wamenhaj tinjau Terminal 2F); crop 16:9 dari ronde-a-1121/1100, belum pernah dipakai di situs",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 488,
+ "sources": ["https://haji.go.id/berita/wamenhaj-kawal-perbaikan-bagasi-umrah-di-soetta-waktu-tunggu-ditargetkan-maksimal-45-menit-1795182757638"],
+ "haji_go_id": "pusat https://haji.go.id/berita/wamenhaj-kawal-perbaikan-bagasi-umrah-di-soetta-waktu-tunggu-ditargetkan-maksimal-45-menit-1795182757638",
+ "notes": "UMROH. Sumber tunggal rilis pusat haji.go.id (kategori Nasional, publishDate 2026-11-20T09:52Z); API tidak mengisi referenceUrl, link dibentuk https://haji.go.id/berita/<slug>. Sudut beda dari 17381 (sidak keberangkatan 9/11, PPIU): ini sisi kepulangan, satgas 58 personel, label kuning/merah, posko pengaduan, target 25/45 menit. Topik berangkat dari keluhan bagasi, tapi ditulis dengan sudut perbaikan layanan (tidak negatif); foto resmi Kemenhaj, bukan foto Elharamain. 'Senin lalu' di rilis diterjemahkan Senin (16/11/2026). Kutipan Heru 'percepat sekitar 30 menit' ambigu (dipercepat 30 menit atau menjadi 30 menit), dikutip apa adanya. Tanpa gambar sisipan (tak ada foto kedua yang lolos gerbang). Link internal: 17381, 17684. Tag: 34, 687 Jemaah Umrah, 1108 Bandara Soekarno-Hatta, 1587 bagasi jemaah, 473 kepulangan jemaah umrah."
+}

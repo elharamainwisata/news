@@ -1,0 +1,44 @@
+{
+ "slot": "2026-12-05T07:00:00",
+ "category": 29,
+ "title": "Menhaj Minta Calon Jemaah Haji 2027 Bawa Rokok Secukupnya, Hotel Makkah-Madinah Larang Merokok",
+ "excerpt": "Menhaj Irfan Yusuf meminta calon jemaah haji 2027 membawa rokok secukupnya karena barang bawaan diperiksa dan hotel di Makkah-Madinah melarang merokok.",
+ "tags": [
+  34,
+  1711,
+  1546,
+  480,
+  583
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1205/0700/utama-ai.jpg",
+   "media_id": 20967,
+   "alt": "Petugas bandara memeriksa koper jemaah haji yang berisi beberapa bungkus rokok di meja pemeriksaan",
+   "caption": "Ilustrasi",
+   "seen": "Seorang jemaah lansia berwajah Asia Tenggara berkain ihram dengan tas pinggang berdiri di depan meja pemeriksaan bandara, sementara petugas berseragam gelap berwajah Arab mengangkat kardus dari koper abu-abu berisi pakaian putih dan beberapa slop rokok polos; judul tertebak karena gambar menunjukkan pemeriksaan barang bawaan jemaah haji (slop rokok) di bandara. Tanpa logo/tulisan terbaca, tangan wajar.",
+   "evidence": "wpcom-media-generate (gemini-3.1-flash-lite-image), media 20967; ilustrasi karena artikel memuat pelanggaran aturan (merokok di kamar hotel, urusan bea cukai)",
+   "ai_prompt": "(lihat media 20967) documentary airport baggage inspection, Indonesian elderly pilgrim in ihram, Saudi officer lifting cigarette carton"
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1205/0700/sisipan-rambu-dilarang-merokok.jpg",
+   "media_id": 20971,
+   "alt": "Rambu dilarang merokok terpasang di pintu kayu sebuah bangunan",
+   "caption": "",
+   "seen": "Papan putih bergambar rokok dicoret lingkaran merah bertuliskan No Smoking, Violators subject to fine, di pilar kayu gelap dekat pintu; judul tertebak karena gambar menunjukkan rambu larangan merokok di dalam bangunan, sesuai paragraf larangan merokok di hotel.",
+   "evidence": "Pexels 29517828 'Closeup of a no smoking sign on a wooden post indoors' (airamdphoto), lisensi Pexels tanpa kredit",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 0,
+ "sources": [
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8782274/menhaj-ingatkan-jemaah-haji-soal-aturan-rokok-akan-diperiksa-di-saudi",
+  "https://go.kompas.com/read/2026/12/03/193437674/menhaj-warns-hajj-pilgrims-cigarettes-to-be-inspected-in-saudi-arabia",
+  "https://www.detik.com/sumut/berita/d-8450705/calon-jemaah-haji-harus-tahu-ini-aturan-membawa-rokok-ke-tanah-suci"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Calon digugurkan: (1) rilis sumsel 4 Des PMHU 3/2026 & SIGAP -> dobel 17169 (SIGAP disiapkan), 19114 (SIGAP Kaltim + PMHU 3/2026 + PPNS), 17025 (Permen 3/2026); rilis tidak memuat cara pakai SIGAP. (2) Furoda tak ada lagi (detik 4/12) -> dobel 20912/19420. (3) Bank garansi Rp1 M PPIU -> dobel 20381. (4) Dam haji 2027 bayar rupiah -> dekat 17526/20875 & haji reguler. Catatan redaktur: imbauan Menhaj berlaku untuk calon jemaah haji 2027 secara umum (bukan khusus reguler), ditandai HAJI PLUS karena penutup diarahkan ke jemaah haji plus & umrah; bila Pemred menghitungnya haji reguler, perhatikan jatah S5. Gambar utama ilustrasi (bukan rombongan Armuzna) karena artikel memuat pelanggaran aturan/keluhan hotel -> aturan berita negatif tanpa foto Elharamain. Angka 200 batang dari DJBC April 2026 (berlaku saat pulang ke Indonesia), bukan aturan Saudi."
+}

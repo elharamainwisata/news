@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-12T15:40:00",
+ "category": 23,
+ "title": "Kemenhaj Lahat Gelar Manasik Haji Sepanjang Tahun secara Daring, 80 Calon Jemaah Ikut lewat Zoom",
+ "excerpt": "Kemenhaj Lahat menggelar Manasik Haji Sepanjang Tahun secara daring pada malam hari, diikuti sekitar 80 calon jemaah haji 2027 melalui Zoom Meeting.",
+ "tags": [
+  34,
+  1284,
+  1711,
+  1817,
+  484
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/2100/manasik-haji-sepanjang-tahun-online-kemenhaj-lahat.jpg",
+   "alt": "Petugas Kemenhaj Lahat berpeci hitam mengikuti Manasik Haji Sepanjang Tahun online melalui layar komputer",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berpeci hitam dan baju putih duduk menghadap monitor yang menampilkan rapat Zoom dengan latar bertuliskan 'Manasik Haji Sepanjang Tahun Online' dan daftar peserta; webcam, printer, dan keyboard di meja.",
+   "evidence": "Thumbnail rilis sumsel.haji.go.id: https://sumsel.haji.go.id/uploads/general/b6b76c13-ba16-4c3e-999f-d655b8510dee-1793333961382.jpeg (asli tegak 960x1280; crop 16:9 bagian monitor+orang, 1280x720)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 474,
+ "sources": [
+  "https://sumsel.haji.go.id/berita/kemenhaj-lahat-hadirkan-inovasi-baru-manasik-haji-sepanjang-tahun-dilaksanakan-secara-online-1793333961388",
+  "https://haji.go.id/berita/apresiasi-program-sahabat-kemenhaj-ri-dukung-kemandirian-jemaah-aceh-1791249372512",
+  "https://haji.go.id/berita/manasik-haji-diperkuat-jemaah-tak-boleh-bergantung-pada-kbihu-1790353275454"
+ ],
+ "haji_go_id": "sumsel + https://sumsel.haji.go.id/berita/kemenhaj-lahat-hadirkan-inovasi-baru-manasik-haji-sepanjang-tahun-dilaksanakan-secara-online-1793333961388 (konteks: pusat SAHABAT Aceh & Kick Off Madiun)",
+ "notes": "CADANGAN dipakai (bukan BPKH). BPKH digugurkan: tidak ada rilis BPKH baru setelah 9 Nov yang isinya terbaca. bpkh.go.id 403 (tidak diakali). Hasil WebSearch: 'Mitigasi Risiko ... BPKH Gandeng KPK dan PPATK' bertanggal 10 Nov di indeks tetapi isinya Seminar Hakordia 17 Des 2025 (lama, tanggal tidak konsisten); 'BPKH Perluas Akses Informasi, 5,7 Juta Jemaah ...' hanya judul, isi tidak terbaca & tidak ada liputan media; perpanjangan Anugerah Jurnalistik BPKH (6 Nov) seremonial; Menko PMK-BPKH revisi UU sudah ditulis 31 Okt (16562); dana kemaslahatan Rp270 M sudah 9 Nov. Kontan 'Siapkan Rp20 Triliun' = Januari 2026 (lama). Cadangan sumsel scan paspor DIGUGURKAN: sudah ditulis 3 Nov (post 16798 '... Sumsel Mulai Pindai Paspor'). Lahat manasik online (29/10) belum pernah ditulis; manasik luring Lahat 28/10 sudah dimuat 1 Nov (16672) dan dirujuk sebagai link internal. Rilis sumber tipis (~250 kata), sehingga konteks dari rilis pusat SAHABAT Banda Aceh dan Kick Off Manasik Madiun. Rilis sudah berumur 2 pekan (29 Okt). Tanpa sisipan: tidak ada foto kedua di rilis."
+}

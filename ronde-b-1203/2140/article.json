@@ -1,0 +1,53 @@
+{
+ "slot": "2026-12-03T21:40:00",
+ "category": 31,
+ "title": "Masjid Sultan Singapura, Wisata Religi Kampong Glam Berkubah Emas untuk 5.000 Jemaah",
+ "excerpt": "Masjid Sultan di Kampong Glam, Singapura, berdiri sejak 1824, menampung sekitar 5.000 jemaah, dan dikelilingi kuliner halal yang mudah dijangkau dari MRT Bugis.",
+ "tags": [
+  34,
+  196,
+  724,
+  1028,
+  53
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/2140/utama-masjid-sultan-singapura-kubah-emas.jpg",
+   "alt": "Masjid Sultan Singapura dengan kubah emas, menara, dan papan nama Masjid Sultan di fasad depan",
+   "caption": "",
+   "seen": "Fasad depan masjid putih-krem berkubah emas besar dengan menara di kanan, plakat bertuliskan 'Masjid Sultan Singapura' di dinding depan, pagar berujung emas, deretan toko berjendela biru di kanan. Judul tertebak karena gambar menunjukkan Masjid Sultan berkubah emas itu sendiri (nama tertulis di plakat).",
+   "evidence": "Pexels 34802636 'Sultan Mosque in Singapore under blue sky' https://www.pexels.com/photo/sultan-mosque-in-singapore-under-blue-sky-34802636/ + plakat nama di foto; stok gratis tanpa kredit",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/2140/sisipan-gerbang-masjid-sultan-singapura.jpg",
+   "alt": "Masjid Sultan Singapura berkubah emas terlihat dari balik gerbang lengkung berukir",
+   "caption": "",
+   "seen": "Gerbang lengkung batu berukir membingkai Masjid Sultan berkubah emas dengan menara dan sayap bangunan berjendela kayu; jalan berpaving di depan, beberapa motor dan mobil parkir, tanpa wajah orang jelas. Judul tertebak karena gambar menunjukkan masjid berkubah emas Kampong Glam.",
+   "evidence": "Pexels 21581577 'Entrance gate to the Sultan Mosque in Singapore' https://www.pexels.com/photo/entrance-gate-to-the-sultan-mosque-in-singapore-21581577/",
+   "ai_prompt": ""
+  },
+  "3": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/2140/sisipan-masjid-sultan-jalan-muscat-pohon-palem.jpg",
+   "alt": "Jalan pedestrian berpohon palem dengan kios suvenir menuju Masjid Sultan di Kampong Glam",
+   "caption": "",
+   "seen": "Jalan pedestrian berpaving merah berderet pohon palem dan kios suvenir/kain menuju fasad Masjid Sultan berkubah emas (plakat Masjid Sultan terbaca kecil); pengunjung berjalan di kejauhan, tanpa close-up wajah. Cocok paragraf kawasan Kampong Glam & kuliner/toko.",
+   "evidence": "Pexels 31999070 'Bustling street in front of Singapore's Sultan Mosque' https://www.pexels.com/photo/bustling-street-in-front-of-singapore-s-sultan-mosque-31999070/",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 474,
+ "sources": [
+  "https://travel.detik.com/international-destination/d-5290728/mengintip-masjid-sultan-masjid-termegah-di-singapura",
+  "https://www.detik.com/hikmah/foto/d-6520812/menjelajah-masjid-sultan-singapura-yang-megah-dan-bersejarah",
+  "https://khazanah.republika.co.id/berita/dunia-islam/islam-digest/18/02/19/p4e9xy313-masjidmasjid-bersejarah-di-singapura",
+  "https://khazanah.republika.co.id/berita/oyqfcu313/masjid-sultan-singapura-jadi-daya-tarik-wisatawan",
+  "https://www.cnnindonesia.com/gaya-hidup/20190510174046-269-393818/5-rekomendasi-wisata-di-kampong-glam-singapura",
+  "https://www.antaranews.com/berita/3157237/menyambangi-kompleks-masjid-sultan-singapura"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Wisata Halal evergreen. Sumber media 2017-2023 (tahun pendirian 1824/1826 & penetapan monumen 1975 konsisten di detik/Republika; tahun renovasi 1924 vs 1925 ditulis '1920-an'; Antara menulis 'sekitar 1842' diabaikan). Digugurkan: Masjid Suleymaniye (sudah 17273, 8 Nov), Sheikh Zayed Abu Dhabi (angka karpet beda-beda antarsumber)."
+}

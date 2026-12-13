@@ -1,0 +1,3 @@
+Sesi 6 Desember 2026 16.30 WIB. list_posts limit 50 per akun: masing-masing 1 posting hari ini (21081); jatah tersedia 2 artikel, sesi ini maksimal 1.
+Pilih 21118: aturan penggabungan PIHK kurang dari 45 jemaah berdampak langsung pada hak persetujuan dan daftar tunggu; belum ada link di dua akun. Status publish dikonfirmasi posts_get.
+Lewat 21081: sudah diunggah siang ini. Lewat 21205, 21097: dokumentasi kegiatan biasa; 21082, 21108: pertemuan/seremonial; 21090: arsitektur, hook praktis lemah. Kandidat 21137, 21106, 21102, 21101 ditunda karena batas satu artikel sesi dan prioritas penggabungan PIHK. Lainnya tidak lebih kuat dari pilihan sesi ini.

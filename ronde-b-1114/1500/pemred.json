@@ -1,0 +1,10 @@
+{
+ "post_id": 18369,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [],
+ "title_new": null,
+ "excerpt_new": "Calon jemaah haji 2027 di Bandung menilai pemeriksaan kesehatan cepat dan petugasnya ramah, sementara Dinkes meminta jemaah segera periksa demi pelunasan.",
+ "gambar": "Foto utama (thumbnail rilis jabar.haji.go.id): petugas berjilbab krem memegang lembar dokumen, berbincang dengan perempuan lansia berjilbab hitam dan pria lansia berkemeja kotak-kotak di ruang layanan; cocok dengan subjek (layanan pemeriksaan jemaah lansia), nada positif, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai aturan -> LOLOS. Tanpa gambar sisipan.",
+ "catatan": "Fakta dicek ke API rilis jabar.haji.go.id (terbit 14/11/2026 01:49 UTC = Sabtu): Agus Gunawan (52) Bandung Barat, Puskesmas Caringin -> Dinkes Kota Bandung; Tintin (73) & Adang (79); Marni Banowati Perawat Ahli Muda Puskesmas Jajaway, jalur khusus karena puasa; Asep Sofyan Hariri Ketua Tim Surveilans dan Imunisasi Dinkes; Boy Hari Novian Kakanwil Jabar; kedua kutipan persis cocok. Satu link keluar (rilis tepat), dua link internal + CTA. Judul 88 karakter OK. Excerpt asli dua kalimat -> diganti satu kalimat 151 karakter. Tidak ada frasa AI terlarang/travel lain. Tidak diverifikasi: paragraf ulasan Kompas April 2026 (anamnesis, fisik, lab/radiologi, Siskohatkes) - sumber hanya disebut nama, isinya konsisten dengan prosedur umum istithaah."
+}

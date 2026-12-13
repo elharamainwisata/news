@@ -1,0 +1,42 @@
+{
+ "slot": "2026-11-13T14:20:00",
+ "category": 25,
+ "title": "Miqat Bir Ali Raih Penghargaan Internasional, Sediakan Kereta Golf dan Kursi Roda Gratis bagi Jemaah",
+ "excerpt": "Proyek layanan pengunjung Miqat Dzulhulaifah atau Bir Ali meraih Silver Winner ICXA 2026, dengan kereta golf dan kursi roda gratis serta kamera 360.",
+ "tags": [
+  34,
+  1681,
+  38,
+  240,
+  71
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1420/miqat-dzulhulaifah-bir-ali-udara-spa.jpg",
+   "alt": "Foto udara Masjid Miqat Dzulhulaifah atau Bir Ali di Madinah beserta area parkir bus jemaah",
+   "caption": "",
+   "seen": "Foto udara siang: kompleks Masjid Miqat Dzulhulaifah berdinding krem dengan menara persegi, kubah putih, halaman dalam berpohon kurma; di atasnya area parkir penuh bus dan mobil, jemaah berihram putih berjalan di pelataran kanan; kredit 'Foto: SPA' kecil di kanan bawah, logo SPA terpotong.",
+   "evidence": "Foto resmi SPA pada rilis N2483995 'Dhu Al-Hulaifah Miqat Mosque Welcomes over 15 Million Visitors in 2025' (https://portalcdn.spa.gov.sa/backend/original/202601/ ... foto ke-5 di rilis), crop 1600x900 dari y140",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1420/masjid-miqat-bir-ali-malam-spa.jpg",
+   "alt": "Gerbang utama Masjid Miqat Dzulhulaifah di Madinah dengan dua menara menyala pada malam hari",
+   "caption": "",
+   "seen": "Fasad depan masjid putih dengan dua menara berkubah yang diterangi lampu pada malam hari, gerbang lengkung besar, beberapa jemaah berpakaian ihram berjalan di depan pagar pembatas; potret 4:5, kredit 'Foto: SPA' kecil di kanan bawah.",
+   "evidence": "Foto resmi SPA pada rilis N2534725 'Miqat Dhu Al-Hulayfah in Madinah: Comprehensive Services for Umrah Performers and Visitors' (foto ke-4 rilis), crop 4:5 1080x1350 tanpa logo",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 462,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2725587",
+  "https://www.spa.gov.sa/en/N2534725",
+  "https://www.spa.gov.sa/en/N2483995",
+  "https://www.spa.gov.sa/en/N2570120"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Dunia islam bersumber SPA. Rilis ICXA (N2725587) hanya memuat gambar logo SPA, jadi foto memakai foto resmi SPA Masjid Miqat Dzulhulaifah dari rilis Jan & Mar 2026 (identitas tertulis di judul rilis), berbeda dari dua foto siang yang dipakai post 16975 (5 Nov). Tanggal seremoni di London tidak disebut SPA, jadi tidak ditulis. Tip ihram dari hotel Madinah = praktik umum, bukan dari SPA. Link internal 16975 dan 16797. Calon digugurkan: lihat notes slot 1140."
+}

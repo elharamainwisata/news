@@ -1,0 +1,42 @@
+{
+ "slot": "2026-11-13T08:20:00",
+ "category": 26,
+ "title": "Shalat Arbain di Masjid Nabawi, Sunnah atau Tidak? Ini Penjelasan NU, MUI, dan Muhammadiyah",
+ "excerpt": "Shalat arbain bukan rukun atau wajib haji. NU dan MUI menyebutnya sunnah, sementara Muhammadiyah menilai hadisnya daif dan tak bisa jadi dasar ibadah.",
+ "tags": [
+  34,
+  510,
+  231,
+  240,
+  2100
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/0820/rombongan-jemaah-masjid-nabawi-kubah-hijau.jpg",
+   "alt": "Rombongan jemaah pria berseragam hitam berfoto di pelataran Masjid Nabawi dengan Kubah Hijau dan menara di belakang",
+   "caption": "",
+   "seen": "Sekitar 20 jemaah pria berjubah hitam dengan kartu identitas berdiri berjajar (badan utuh dari kepala hingga kaki) di pelataran marmer, di belakangnya tembok dan serambi Masjid Nabawi, Kubah Hijau, kubah perak, menara, dan payung raksasa, langit biru siang.",
+   "evidence": "Drive Elharamain HAJI 2026 > FOTO ALBUM HAJJ 1447 H (1vD09YXp1ae-7-rfp3OSL0gcomkDpCSiR), indeks JPG 1526, 'WhatsApp Image 2026-06-11 at 21.49.15.jpeg', file ID 1B_UyplBEf007bJd19YM5jPudm7Z0jIty (rentang Nabawi idx ~1520-1600); Kubah Hijau khas Nabawi jelas; asli 1280x982, crop y 255-975 lalu 1600x900 q82. Tidak ada di paket 7 hari terakhir (cek ID di semua article.json). Ilustrasi Elharamain -> tanpa caption.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/0820/jemaah-duduk-menunggu-shalat-di-dalam-masjid-nabawi.jpg",
+   "alt": "Jemaah duduk bersila di karpet ruang dalam Masjid Nabawi di antara pilar marmer dan lampu gantung menunggu waktu shalat",
+   "caption": "",
+   "seen": "Interior Masjid Nabawi: deretan pilar marmer putih berukir emas, lengkung hitam-putih, lampu gantung bulat, karpet hijau; enam-tujuh jemaah pria berseragam hitam duduk bersila di depan, jemaah lain dari berbagai negara di belakang.",
+   "evidence": "Drive album sama, indeks JPG 1524, 'WhatsApp Image 2026-06-11 at 20.11.40.jpeg', file ID 1EcA-EC-YNdzoybWjYyid_T1mRLJbg5mU (sesi yang sama dengan foto utama di Nabawi, 11 Jun 2026); crop x0-1230 y120-812 (anak di kanan bawah dipotong), 1200x675 q82. Sisipan 16:9 setelah paragraf hadis.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 573,
+ "sources": [
+  "https://www.nu.or.id/syariah/dalil-shalat-arbain-di-masjid-nabawi-ySukS",
+  "https://islam.nu.or.id/syariah/fiqih-haji-lansia-tak-lakukan-shalat-arbain-batalkah-ibadah-haji-ud2Qi",
+  "https://muhammadiyah.or.id/2025/12/jelang-ramadan-perlukah-salat-arbain-dilakukan-di-luar-masjid-nabawi/",
+  "https://mui.or.id/public/index.php/baca/berita/musyrif-diny-arbain-di-masjid-nabawi-sunnah-tidak-menentukan-sah-atau-tidaknya-haji"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Topik arbain belum pernah ditulis (judul 14 hari & pencarian situs 'arbain': hanya 13474 Mei 2026 soal stamina Armuzna). Semua rujukan dibaca utuh via curl. Konteks terkini: pernyataan KH Cholil Nafis selaku Ketua Musyrif Diny musim haji 1447 H (6/6/2026). Cek redaktur: tanggal ceramah Rohmansyah di UMY ditulis 'Selasa (23/12)' di sumber (Des 2025), tidak dicantumkan di naskah. Calon digugurkan: deodoran/sabun saat ihram (sudah 16492), badal umrah (16495), mencium Hajar Aswad (16356), tawaf wada digabung (16254), larangan ihram/dam (16322) - semua sudah ditulis <3 minggu. Foto Drive mungkin juga dilirik slot Sejarah/lainnya: ID 1B_Uypl... dan 1EcA-EC... dipakai di sini."
+}

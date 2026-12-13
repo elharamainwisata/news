@@ -1,0 +1,44 @@
+{
+ "post_id": 21137,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Pemesanan kereta listrik untuk tawaf dan sa’i tercantum dalam catatan rilis",
+   "new": "Pemesanan kereta listrik tercantum dalam catatan rilis"
+  },
+  {
+   "old": "dapat memesan kereta itu untuk beribadah di Masjidil Haram, Makkah,",
+   "new": "dapat memesan kereta itu untuk tawaf dan sa’i di Masjidil Haram, Makkah,"
+  },
+  {
+   "old": "Selasa (11/3/2025)",
+   "new": "Selasa (11/03/2025)"
+  },
+  {
+   "old": "Senin (21/7/2025)",
+   "new": "Senin (21/07/2025)"
+  },
+  {
+   "old": "Fitur-fitur ini diterangkan untuk platform pengelola masjid, bukan untuk menu pemesanan di Nusuk.",
+   "new": "Seluruh fitur itu merupakan bagian dari platform pengelola masjid."
+  },
+  {
+   "old": "Kamis (20/3/2025)",
+   "new": "Kamis (20/03/2025)"
+  },
+  {
+   "old": "Rabu (4/3/2026)",
+   "new": "Rabu (04/03/2026)"
+  },
+  {
+   "old": "Kamis (13/3/2025)",
+   "new": "Kamis (13/03/2025)"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Catatan rilis Nusuk 11.19.4 memuat pemesanan kereta listrik, sementara pengelola Masjidil Haram juga punya platform transportasi terpadu sendiri.",
+ "topic_type": "UMROH",
+ "gambar": "utama kereta-listrik-masjidil-haram-deretan.jpg (media 21141 menurut final/audit/fix; identik dengan fix/): deretan kereta listrik putih-hitam bernomor di lantai Masjidil Haram, pojok kiri atas dizoom bersih dari logo SPA, kredit Foto: SPA, LOLOS (judul tertebak karena gambar menunjukkan kereta listrik berjemaah di dalam masjid). sisipan kereta-listrik-koridor-masjidil-haram.jpg (21142): kereta berpenumpang tampak belakang di koridor marmer, wajah penumpang tidak jadi fokus, pojok kiri atas bersih, LOLOS.",
+ "catatan": "INDUK: POSTED.txt masih menyebut media 21132/21133 (berlogo SPA); pastikan di WP featured_media=21141 dan sisipan 21142 (final.html sudah 21142). Aturan foto utama fitur Nusuk (layar fitur) tidak dapat dipenuhi: lembar 9 tangkapan App Store (raw/sheet-shots.jpg) tidak memuat layar Electric Cart; foto objek asli SPA dipertahankan, bila perlu minta rekaman layar Juragan lewat Bos. Sumber dicek: iTunes lookup id6469515422 sa (11.19.4, 22/11/2026, penjual Ministry of Hajj and Umrah, butir 'Electric Cart Booking Now Available' tanpa menyebut tawaf/sa'i, maka lead & excerpt disesuaikan); SPA N2710068 (25/10/2026, tawaf & sa'i), N2279497 (11/03/2025), N2364445 (21/07/2025), N2284951 Arab (20/03/2025), N2280984 Arab (13/03/2025, tiga titik), N2527804 (04/03/2026, 400 & >6.000), dari raw/. Ketentuan/titik layanan berasal dari rilis 2025 dan sudah bertanggal. Dua link internal 200; artikel 17907 terbit 13/11 (di luar 14 hari), 19921 (27/11) sudut berbeda. Link keluar 1 (App Store). Astra: tidak ada temuan (BERSIH)."
+}

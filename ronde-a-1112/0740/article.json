@@ -1,0 +1,32 @@
+{
+ "slot": "2026-11-12T07:40:00",
+ "category": 23,
+ "title": "Cegah Penipuan Haji-Umrah, Kemenhaj Gandeng Kemendes PDT Libatkan 25.380 Pendamping Desa",
+ "excerpt": "Kemenhaj dan Kemendes PDT siapkan MoU literasi haji-umrah lewat 25.380 pendamping desa, sebab sebagian besar korban penipuan berasal dari warga desa.",
+ "tags": [
+  34,
+  22,
+  525,
+  645,
+  46
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1112/0740/kemenhaj-kemendes-pdt-literasi-haji-umrah.jpg",
+   "alt": "Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak berfoto bersama jajaran di Kantor Kemendes PDT, Jakarta",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Lima pria berdiri berjajar berfoto di depan logo besar bertuliskan Kementerian Desa dan Pembangunan Daerah Tertinggal; pria di tengah berseragam krem dengan papan nama 'DAHNIL ANZAR', di sebelahnya pria berkemeja biru gelap berpeci.",
+   "evidence": "thumbnail rilis haji.go.id https://haji.go.id/uploads/general/43b40916-508f-4f76-a64f-fad734a9298e-1794391967668.jpeg (rilis sama di sulsel.haji.go.id memakai foto identik); identitas: papan nama Dahnil Anzar + logo Kemendes PDT terlihat; crop 16:9 dari 1536x1039, diperbesar ke 1600x900",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 486,
+ "sources": [
+  "https://haji.go.id/berita/cegah-penipuan-hingga-pelosok-desa-kemenhaj-gandeng-kemendes-pdt-perluas-literasi-haji-dan-umrah-1794391967693",
+  "https://sulsel.haji.go.id/berita/perluas-literasi-haji-dan-umrah-kemenhaj-gandeng-kemendes-pdt-1794410243127"
+ ],
+ "haji_go_id": "pusat https://haji.go.id/berita/cegah-penipuan-hingga-pelosok-desa-kemenhaj-gandeng-kemendes-pdt-perluas-literasi-haji-dan-umrah-1794391967693 (referenceUrl API null; URL disusun dari slug). Versi sulsel isinya identik, hanya dirujuk di sources, tidak ditautkan.",
+ "notes": "Sortir: LOLOS (kerja sama/literasi, imbauan jelas, sumber resmi, belum ditulis). Beda sudut dari 17548 (PPNS/aduan setiap hari, 10/11): fokus MoU Kemendes PDT dan 25.380 pendamping desa; 17548 dan 16800 ditautkan sebagai link internal. Nada: berita kerja sama, bukan kasus, maka foto resmi rilis dipakai (bukan AI); angka kerugian Rp116,7 miliar/64 perkara/3.550 korban tetap dikutip dari rilis tanpa sensasi. Nama orang selain Dahnil di foto tidak disebut di alt karena caption rilis tidak menyebutkan (Yandri Susanto kemungkinan pria berkemeja biru, tidak dipastikan). Tidak ada gambar sisipan: foto sulsel identik dengan pusat. Tag: 34 elharamain wisata, 22 kemenhaj, 525 penipuan haji, 645 Penipuan Umrah, 46 dahnil anzar simanjuntak. Tidak ada calon yang digugurkan untuk slot ini."
+}

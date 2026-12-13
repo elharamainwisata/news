@@ -1,0 +1,42 @@
+{
+ "slot": "2026-11-30T19:00:00",
+ "category": 25,
+ "title": "Bustan AlMustadal di Samping Masjid Quba Ditata Jadi Destinasi Jejak Hijrah Rasulullah SAW",
+ "excerpt": "Kebun kurma bersejarah Bustan AlMustadal di samping Masjid Quba, Madinah, ditata dalam proyek Alsirah Gardens seluas 70.000 meter persegi untuk kisah hijrah.",
+ "tags": [
+  34,
+  873,
+  240,
+  1289,
+  872
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/1900/bustan-almustadal-gerbang-quba.jpg",
+   "alt": "Gerbang Bustan AlMustadal berpapan nama Arab dan Latin dengan deretan pohon kurma dan pengunjung di Madinah",
+   "caption": "",
+   "seen": "Gerbang kayu dengan papan bertuliskan 'بستان المستظل' dan 'BUSTAN ALMUSTADAL', di baliknya pohon kurma; beberapa pengunjung berpakaian Saudi (dilihat dari belakang/samping) dan petugas berompi; kredit kecil 'Foto: SPA' kanan bawah, logo SPA terpotong.",
+   "evidence": "Foto resmi rilis SPA N2738678 'Historic Bustan AlMustadal Highlights Prophetic Hijrah Legacy in Madinah' (29/11/2026): https://portalcdn.spa.gov.sa/backend/original/202611/M11341252.jpg ; crop x200-1600 y50-838 (buang logo SPA) -> 1600x900 q82 + kredit via tools/spa_credit.py. Identitas tertulis di papan gerbang & rilis.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/1900/bustan-almustadal-kebun-kurma-kanal.jpg",
+   "alt": "Jalan setapak dan saluran air kecil di antara pohon kurma Bustan AlMustadal, Madinah",
+   "caption": "",
+   "seen": "Taman berumput dengan saluran air berbatu, jembatan kayu kecil, pagar kayu, deretan pohon kurma dan tenda; pengunjung perempuan bercadar di kejauhan (tanpa wajah jelas); kredit 'Foto: SPA'.",
+   "evidence": "Foto resmi rilis SPA N2738678: https://portalcdn.spa.gov.sa/backend/original/202611/M11341254.jpg ; crop x200-1600 y279-1066 (logo SPA terbuang) -> 1600x899 q82 + kredit 'Foto: SPA'.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 457,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2738678",
+  "https://www.arabnews.com/node/2626465/saudi-arabia (16/12/2025, disebut tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "Slot grid Nusuk cadangan 19:00 -> fallback terakhir DUNIA ISLAM (25) sesuai brief. Gugur: (0) Nusuk: tak ada kabar baru (nusuk.txt S4); S8 pakai Nusuk AI & Raudhah; Explore sudah 17762 (12 Nov) tanpa fakta resmi baru; hotel/penerbangan Nusuk (17848/17904, 13 Nov) tanpa sumber resmi baru; kereta listrik tawaf sudah 17907/19921. (1) HIMPUH id>5404: 5405/5407 petugas haji reguler, 5406 PPIU dipakai S1, 5408 Iran gagal haji (negatif/politik), 5409 Arbain dobel 19522, 5410 muallaf selebritas. (2) TIPS SPA: Civil Defense/NCM hujan (dobel 19172 'jauhi lembah'), Nabawi crowd N2738292 sudah dipakai; haji.go.id tak ada imbauan umrah baru. Ala Khotah N2739014 digugurkan (foto SPA hanya logo). SPA N2738678 dilepas S4 (cadangan, tidak dipakai). Tidak dobel: tak ada judul Bustan/Alsirah/Mustazill di situs. Link keluar 1 = SPA; link internal 19920 (Kegiatan Quba, tanpa tanggal keberangkatan di teks link). Kategori 25, topik LAIN (ziarah Madinah). Nama di Arab News 'Orchard of Al-Mustazill' = Bustan AlMustadal (Arab News menyebut kebun di dekat Masjid Quba sebagai area pertama Alsirah Gardens; SPA menyebut Bustan AlMustadal bagian Alsirah Gardens)."
+}

@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-16T13:40:00",
+ "category": 23,
+ "title": "311 Calon Petugas Haji Daerah Jateng Ikut Tes CAT, Kakanwil: Layani Jemaah seperti Orang Tua Sendiri",
+ "excerpt": "Sebanyak 311 calon Petugas Haji Daerah Jawa Tengah ikut tes CAT di Semarang, terdiri atas 168 formasi layanan umum dan 143 formasi layanan kesehatan.",
+ "tags": [
+  34,
+  2075,
+  1797,
+  1806,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/1340/seleksi-cat-phd-jateng-utama.jpg",
+   "alt": "Ratusan peserta berkemeja putih duduk menghadap layar bertuliskan Seleksi Petugas Haji Daerah Tahun 1448 H/2027 M di Gedung Gradhika Bhakti Praja Semarang",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Aula besar penuh peserta berkemeja putih (sebagian berpeci/berkerudung) duduk di kursi bersarung krem bernomor, menghadap layar tengah bertuliskan 'Seleksi Petugas Haji Daerah Tahun 1448 H/2027 M' diapit dua layar info WiFi 'Petugas Haji 2027', bendera Merah Putih di kiri.",
+   "evidence": "Foto inline IMG_6332 rilis jateng.haji.go.id slug seleksi-cat-petugas-haji-daerah-311-calon-...-1794686340895 (https://jateng.haji.go.id/uploads/general/9ce0c990-f93f-4745-8ba2-558451a80f37-1794686017122.JPG); crop 16:9 1600x900",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/1340/peserta-cat-phd-jateng-gradhika.jpg",
+   "alt": "Peserta seleksi Petugas Haji Daerah Jawa Tengah berkemeja putih duduk berderet di aula Gradhika Bhakti Praja sebelum tes CAT",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Ratusan peserta pria dan perempuan berkemeja putih, celana/rok hitam, sebagian berpeci hitam dan berkerudung hitam, duduk berderet di aula berlantai marmer dengan foto-foto pejabat di dinding; kotak snack di lantai.",
+   "evidence": "Foto inline IMG_3620 rilis jateng yang sama (https://jateng.haji.go.id/uploads/general/2b6a940d-4957-49bc-b162-dd67fcce21e3-1794686127373.JPG); crop 16:9 1200x675",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 464,
+ "sources": [
+  "https://jateng.haji.go.id/berita/seleksi-cat-petugas-haji-daerah-311-calon-petugas-berebut-amanah-melayani-tamu-allah-1794686340895",
+  "https://jateng.haji.go.id/berita/pengumuman-peserta-cat-phd-1448h2027m-jawa-tengah-lolos-verifikasi-1794569435237",
+  "https://haji.go.id/berita/seleksi-petugas-haji-daerah-2027-dimulai-kemenhaj-tekankan-transparansi-1793866849497 (konteks nasional, tanpa link)"
+ ],
+ "haji_go_id": "jateng + https://jateng.haji.go.id/berita/seleksi-cat-petugas-haji-daerah-311-calon-petugas-berebut-amanah-melayani-tamu-allah-1794686340895 (referenceUrl kosong di API; URL disusun dari slug)",
+ "notes": "Slot BPKH memakai CADANGAN jateng. Calon BPKH yang digugurkan: (1) 'BPKH Perluas Akses Informasi, 5,7 Juta Jemaah Mudah Pantau Pengelolaan Dana Haji' (10 Nov) - bpkh.go.id 403, isi hanya cuplikan pembuka di WebSearch, tidak ada media allowlist yang memuat; (2) 'BPKH Fasilitasi 675 Perantau Asal Lampung Balik Kerja Gratis' - 403, tidak terverifikasi di media, relevansi jemaah rendah; (3) 'BPKH Perkuat Strategi Investasi Dana Haji Rp185,73 Triliun' - liputan Antara 16 Okt/Kontan 18 Okt, di luar 14 hari; (4) 'Bolehkah Berhutang untuk Biayai Umrah dan Haji' - artikel edukasi, topik sudah ditulis Fiqih 7 Nov; (5) rekrutmen BPKH & Anugerah Jurnalistik - tidak relevan jemaah. Nama dua pejabat di foto podium tidak dapat dipastikan, jadi foto podium tidak dipakai. Pengumuman hasil PHD dijadwalkan 16 Nov; per pengecekan API jateng pagi ini belum ada pengumuman, kalimat 'hingga berita ini disusun' perlu dicek redaktur sebelum terbit 13:40."
+}

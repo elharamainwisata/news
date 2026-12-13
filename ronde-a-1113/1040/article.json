@@ -1,0 +1,45 @@
+{
+ "slot": "2026-11-13T10:40:00",
+ "category": 29,
+ "title": "Pesan Hotel di Makkah dan Madinah lewat Nusuk, Ini yang Perlu Diketahui Jemaah Umrah Indonesia",
+ "excerpt": "Platform Nusuk mencatat lebih dari 1,15 juta kamar hotel di Makkah dan Madinah. Pemesanan penginapan juga kini terkait langsung dengan penerbitan visa umrah.",
+ "tags": [
+  34,
+  135,
+  1133,
+  169,
+  69,
+  131
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1040/gedung-hotel-di-makkah.jpg",
+   "alt": "Deretan gedung hotel bertingkat bergaya Hijazi di Makkah di bawah langit biru",
+   "caption": "",
+   "seen": "Dua menara hotel krem dengan jendela kayu bergaya Hijazi mengapit gedung ber-jam di tengah, dilihat dari bawah, langit biru; deretan lengkung pertokoan di dasar; tanpa nama hotel terbaca.",
+   "evidence": "Pexels 5659779 'Low-angle view of a modern hotel in Makkah' (pencarian 'hotel room mecca'), lisensi Pexels tanpa kredit; crop 16:9 dari 1600x1200, 1600x900 q82. Nama hotel tidak disebut di teks/alt.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1040/kamar-hotel-makkah-tempat-tidur.jpg",
+   "alt": "Kamar hotel di Makkah dengan tiga tempat tidur, meja, televisi, dan rak koper",
+   "caption": "",
+   "seen": "Kamar hotel memanjang: tiga ranjang putih di kiri, bangku, kursi dan meja dekat gorden abu-abu, lampu dinding, TV, meja berisi galon air dan botol jus, rak koper kayu; karpet motif biru; tanpa orang dan tanpa logo/kartu Elharamain.",
+   "evidence": "Drive Elharamain perpustakaan 1cg353egFOuGmZVuvhLQ3KhUdHNiv-3x9 > FAIRMONT HOTEL MAKKAH > 'Kamar dan fasilitasnya' (1d8PdGLRpZEpXiEBnEOtWGexSvn8wG494), video IMG_3386.MOV (file 1U7EAh1U7tjAxtN84P_meRB7Wc3jnctFk), frame thumbnail Drive 1080x1920, crop 4:5 1000x1250 q82. Ilustrasi, tanpa caption; nama hotel tidak disebut di teks.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 470,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2595546",
+  "https://www.spa.gov.sa/en/N2189245",
+  "https://haj.gov.sa/en/FAQ",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-7971643/saudi-wajibkan-pemesanan-hotel-umrah-diunggah-ke-nusuk-masar-agar-tak-kena-sanksi",
+  "https://travel.kompas.com/read/2026/08/18/080800427/cara-daftar-umrah-mandiri-resmi-tanpa-melalui-biro-travel-ini-syaratnya",
+  "nusuk.sa all-services (catatan baca 11 Nov: 1.156.750 kamar, nusuk-1111/FAKTA-RESMI.md)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "nusuk.sa/service-details/150 & 149 tidak terbaca (blokir 'bot'); langkah teknis pemesanan tidak ditulis, disebut terang di naskah. Angka 1.156.750 kamar dari pembacaan panduan Nusuk 11 Nov (cek redaktur bila ingin). Aturan Nusuk Masar sumbernya detik Juni 2025 (musim 1447 H) mengutip Saudi Gazette/X Kemenhaj Saudi. Foto kamar Fairmont dipakai tanpa caption & tanpa nama hotel sesuai brief; frame video bukan foto, resolusi 1080 lebar (cukup untuk sisipan 4:5)."
+}

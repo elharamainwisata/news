@@ -1,0 +1,39 @@
+{
+ "slot": "2026-11-17T15:00:00",
+ "category": 29,
+ "title": "Jemaah Haji Cadangan Mukomuko Sejatinya Jadwal 2028, Bisa Maju ke 2027 bila Kuota Tak Terserap",
+ "excerpt": "Kemenhaj Mukomuko kumpulkan 29 jemaah haji cadangan: mereka sejatinya jadwal 2028, bisa maju ke 2027 bila kuota tak terserap hingga pelunasan tahap I usai.",
+ "tags": [
+  34,
+  2098,
+  324,
+  295,
+  22
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/1500/cadangan-mukomuko-tanya-jawab.jpg",
+   "alt": "Jemaah haji cadangan Kabupaten Mukomuko duduk di aula, seorang jemaah lansia berpeci bertanya dengan mikrofon",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Aula terang berjendela besar; belasan jemaah (banyak lansia, satu ibu memegang tongkat) duduk di kursi lipat, seorang bapak berpeci dan batik ungu berbicara dengan mikrofon, petugas perempuan berdiri di kanan.",
+   "evidence": "thumbnail rilis bengkulu.haji.go.id (uploads/general/79ec0f20-...-1794818732932.jpeg), crop 16:9 dari 1600x1200",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/1500/cadangan-mukomuko-paparan-tahap-kedua.jpg",
+   "alt": "Narasumber Kemenhaj Mukomuko memaparkan ketentuan pelunasan tahap kedua bagi jemaah haji cadangan di layar",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berpeci dan kemeja putih berbicara dengan mikrofon di depan spanduk 'Kantor Kementerian Haji ... Kabupaten Mukomuko'; layar proyektor menampilkan slide 'Tahap Kedua diperuntukkan bagi ... Jemaah Haji Reguler urutan berikutnya (cadangan)'.",
+   "evidence": "foto dalam isi rilis bengkulu.haji.go.id (uploads/general/23748e67-...-1794818715351.jpeg), crop 16:9",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 460,
+ "sources": [
+  "https://bengkulu.haji.go.id/berita/kemenhaj-kabupaten-mukomuko-kupas-tuntas-regulasi-dan-mitigasi-jemaah-haji-cadangan-1794818732938"
+ ],
+ "haji_go_id": "bengkulu https://bengkulu.haji.go.id/berita/kemenhaj-kabupaten-mukomuko-kupas-tuntas-regulasi-dan-mitigasi-jemaah-haji-cadangan-1794818732938",
+ "notes": "Sudut beda dari 18427/17178/17278: status cadangan = jemaah jadwal 2028 yang bisa maju ke 2027 bila kuota tak terserap hingga akhir pelunasan tahap I; daftar kelompok tahap II dibaca dari slide di foto. Rilis tidak menyebut tanggal acara; dipakai tanggal rilis Senin 16/11 (nama file foto di rilis juga 2026-11-16). Nama pembicara di foto 2 tidak disebut di alt (tidak tertulis di rilis). Cadangan kepri (Sri Mulelni, apel pagi Batam, pelunasan 3,33%) tidak dipakai: bahan apel internal, lebih tipis. Link keluar 1 (referenceUrl)."
+}

@@ -1,0 +1,15 @@
+{
+ "post_id": 18917,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menurut SPA, asisten pintar itu menerima pertanyaan dari pengguna, lalu menjawab pertanyaan yang sering diajukan berdasarkan jawaban yang sudah disetujui dan sumber tepercaya. Sistem juga menyediakan alat bantu bagi petugas syariah, misalnya untuk meringkas pertanyaan dan menampilkan rujukan yang relevan.",
+   "new": "Cara kerjanya, menurut SPA, pengguna mengajukan pertanyaan kepada asisten pintar. Untuk pertanyaan yang kerap muncul, asisten menjawab dengan merujuk jawaban yang telah disahkan dan sumber yang dapat dipercaya. Petugas syariah pun dibantu, antara lain lewat ringkasan pertanyaan dan rujukan yang langsung tersedia."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: pria berserban merah-putih tersenyum menyentuh tablet, di sebelahnya As-Sudais (sorban putih, berkacamata) menatap layar; latar bingkai foto Haramain dan logo Presidensi; kredit kecil 'Foto: SPA' kanan bawah, logo SPA terpotong -> lolos (foto resmi SPA N2730541, peluncuran Pusat Keagamaan Digital hari yang sama oleh tokoh yang sama; alt menyebut 'layanan keagamaan digital', tidak mengklaim peluncuran AI). Sisipan: lima pria bersorban menyentuh tablet bersama, As-Sudais kedua dari kanan, kredit 'Foto: SPA' -> lolos, cocok dengan paragraf Pusat Keagamaan Digital. Caption WP kosong sesuai aturan.",
+ "catatan": "Diambil ulang dari portalapi SPA: N2731031 (Arab, rinci), N2731056 (Inggris, link), N2730363/N2730541 (pusat digital & Muhimmat ad-Din). Cocok: Rabu 18/11/2026 di Madinah, nama sistem, isi fitur, alasan (24 jam, banyak bahasa, waktu tunggu, konsistensi, kebutuhan & musim puncak), pembatasan jawaban otomatis & rujukan ke ahli (ijtihad/tarjih), pemberitahuan sifat jawaban, komponen (asisten teks, suara dalam evaluasi teknis, alat bantu, basis pengetahuan, pusat pemantau), tahapan, hadirin Al-Hudzaifi, Al-Bu'aijan, Al-Maghamsi. Tidak ada kutipan langsung. Perbaikan: paragraf cara kerja terlalu mirip terjemahan kalimat SPA Inggris -> ditulis ulang. Link keluar 1 (SPA N2731056, artikel yang benar), 2 link internal (post Juli 'pusat layanan keagamaan keliling' terbit 23/7 -> 'pertengahan tahun ini' benar; Nusuk AI HTTP 200). Topik non-militer, tanpa travel lain. Judul 89, excerpt 151 karakter."
+}

@@ -1,0 +1,4 @@
+SLOT 1340, 2026-12-06T13:40:00, kategori Dunia islam (25). Beda dari MEDIA ARAB slot 1140 (baca /home/khaeruddien/elharamain-news/ronde-a-1206/1140/PILIHAN.txt).
+Calon: SPA N2743143 (4 Des) "Rawasheen Remain a Defining Feature of Makkah's Traditional Architecture" (https://www.spa.gov.sa/en/N2743143; API https://portalapi.spa.gov.sa/api/v1/news pakai curl).
+Cadangan: SPA/Arab News 72 jam relevan jemaah/dunia Muslim (/home/khaeruddien/elharamain-news/ronde-a-1206/spa_kw.txt). Sudah ditulis: kopi almond, Rumah sakit Makkah, Hijaz/Jejak Hijrah, hackathon sirah, pariwisata OKI, Al-Ghamama 20458, kubah geser. Tanpa politik/militer/konflik/vandalisme.
+Foto: foto SPA berita itu (crop logo, kredit "Foto: SPA", caption kosong).

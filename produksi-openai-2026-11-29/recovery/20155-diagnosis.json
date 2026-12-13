@@ -1,0 +1,16 @@
+{
+  "id": 20155,
+  "checked_WIB": "2026-11-29T13:42:43.472972",
+  "status": "future",
+  "date": "2026-11-29T11:40:00",
+  "date_gmt": "2026-11-29T04:40:00",
+  "modified": "2026-11-29T11:40:00",
+  "author": 7,
+  "content_identical_to_1319_snapshot": true,
+  "modified_unchanged_from_baseline": true,
+  "frontend_http": 404,
+  "diagnosis": "Overdue future terisolasi; date_gmt konsisten WIB-7, tidak ada bukti edit serentak dari content/modified. Post13:00/13:20/13:40 terbit otomatis sehingga bukan bukti seluruh scheduler mati. Akar masalah callback/cron post ini tidak dapat dipastikan tanpa event queue/log server WordPress.",
+  "concurrency_limit": "Tidak mengklaim audit lock/revisions penuh: MCP tidak menyediakan riwayat revisi/event queue pada kemampuan yang digunakan. REST cadangan tidak memiliki WP_NEWS_USER/PASS; tidak ada perubahan kredensial.",
+  "mutation_applied": false,
+  "reason": "Tidak ada slot grid40menit aman hingga23:00. Otorisasi perbaikan diterima, tetapi tidak mengizinkan pelanggaran interval."
+}

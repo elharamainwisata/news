@@ -1,0 +1,28 @@
+{
+ "post_id": 20042,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "kini ramai didatangi warga dan pengunjung setelah sebagian kawasannya ditata dengan jalur pejalan kaki, titik pandang, dan ruang hijau.",
+   "new": "kini menarik warga dan pengunjung. Sebagian kawasannya telah ditata dengan jalur pejalan kaki, titik pandang, dan ruang hijau."
+  },
+  {
+   "old": "Peristiwa yang paling sering dikaitkan dengannya adalah Perang Uhud",
+   "new": "Peristiwa paling menonjol yang terkait dengannya adalah Perang Uhud"
+  },
+  {
+   "old": "menyebut Tubba’, raja dari Yaman, pernah singgah di lembah ini",
+   "new": "menyebut Tubba’ dari Yaman pernah singgah di lembah ini"
+  },
+  {
+   "old": "Upaya ini bagian dari program yang lebih luas untuk",
+   "new": "Pekerjaan ini bagian dari upaya yang lebih luas untuk"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "1) utama: jalur pejalan kaki lebar berlantai batu terang diapit pohon, papan penunjuk hijau, beberapa pengunjung; logo SPA tidak ada, kredit kecil Foto: SPA kanan bawah: LOLOS. 2) lembah dengan aliran air, jalur setapak melengkung, kebun kurma dan pegunungan; Foto: SPA: LOLOS. 3) deretan kurma di tebing tanah, gunung batu kemerahan, aliran air dan beberapa burung; Foto: SPA: LOLOS.",
+ "catatan": "Dibuka: portalapi.spa.gov.sa/api/v1/news/N2737405?locale=en (teks penuh: letak selatan Uhud dan Jabal Al-Rumat, Majma' Al-Asyal, Bathan/Al-Aqiq/Mahzur, Perang Uhud tahun ke-3 H, Tubba' sekitar 130 tahun sebelum diutus, habitat burung menetap dan migran, 26 jenis umum di Wilayah Madinah, daftar pekerjaan pemkot; 3 foto M11328852-54 ada di media_images) dan www.spa.gov.sa/en/N2737405 (200). Internal 17385 dan 19605 dibaca, isi kutipan cocok. Diperbaiki: 'ramai didatangi ... setelah ditata' (sumber hanya 'menarik pengunjung', tanpa sebab-akibat), 'paling sering dikaitkan', sebutan 'raja' untuk Tubba' (tidak ada di sumber). Gloss 'pos pasukan pemanah' untuk Jabal Ar-Rumat bukan dari N2737405 (didukung 19605). Penutup 'tidak jauh dari kawasan yang disinggahi rombongan' adalah saran redaksi berdasar letak di selatan Uhud."
+}

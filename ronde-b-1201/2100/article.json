@@ -1,0 +1,41 @@
+{
+ "slot": "2026-12-01T21:00:00",
+ "category": 23,
+ "title": "Visa Belum Terbit, Empat Jemaah Umrah Kalsel Tertunda di Soekarno-Hatta: Ini Imbauan Kemenhaj",
+ "excerpt": "Empat jemaah umrah asal Kalimantan Selatan tertunda di Bandara Soekarno-Hatta karena visa belum terbit, Kemenhaj Kalsel minta jemaah cek izin PPIU dan visa.",
+ "tags": [
+  34,
+  687,
+  69,
+  688,
+  1272
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "https://news.elharamainwisata.com/wp-content/uploads/2026/12/jemaah-umrah-menunggu-di-terminal-bandara.jpg",
+   "alt": "Ilustrasi jemaah umrah menunggu dengan koper di terminal bandara",
+   "caption": "Ilustrasi",
+   "seen": "Empat jemaah Indonesia berbaju koko/peci dan berhijab duduk di bangku terminal bandara dengan koper, menunggu; judul tertebak karena gambar menunjukkan jemaah umrah tertahan menunggu di bandara",
+   "evidence": "wpcom-media-generate",
+   "ai_prompt": "documentary photo four Indonesian umrah pilgrims waiting with suitcases in airport terminal"
+  },
+  "2": {
+   "file": "https://news.elharamainwisata.com/wp-content/uploads/2026/12/calon-jemaah-memeriksa-paspor-dan-visa-umrah.jpg",
+   "alt": "Ilustrasi calon jemaah memeriksa paspor dan dokumen visa umrah sebelum berangkat",
+   "caption": "Ilustrasi",
+   "seen": "Tangan perempuan berhijab memegang paspor hijau di atas lembar dokumen perjalanan dan ponsel; judul tertebak karena gambar menunjukkan pemeriksaan paspor/visa sebelum berangkat",
+   "evidence": "wpcom-media-generate",
+   "ai_prompt": "hands of Indonesian woman checking passport and travel document"
+  }
+ },
+ "sensitive": true,
+ "topic_type": "UMROH",
+ "word_count": 485,
+ "sources": [
+  "https://kalsel.haji.go.id/berita/empat-jemaah-umrah-tertunda-keberangkatan-di-bandara-soekarno-hatta-kemenhaj-terus-pantau-kepastian-jadwal-ulang-1796024440752"
+ ],
+ "haji_go_id": "kalsel https://kalsel.haji.go.id/berita/empat-jemaah-umrah-tertunda-keberangkatan-di-bandara-soekarno-hatta-kemenhaj-terus-pantau-kepastian-jadwal-ulang-1796024440752",
+ "bpkh": "tidak",
+ "notes": "Berita negatif (penundaan keberangkatan) -> ilustrasi, tanpa foto Elharamain. Nama PPIU tidak disebut di sumber maupun artikel. Hari 27/11 ditulis tanpa nama hari karena rilis menulis 'Kamis (27/11/2026)' padahal 27/11/2026 = Jumat. Digugurkan: topik viral (lihat ../viral.txt); rilis Kepri PIHK (dipakai S1); Dirjen PHU petugas haji (haji reguler)."
+}

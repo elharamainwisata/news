@@ -1,0 +1,7 @@
+NUSUK Ronde A Sabtu 21 Nov 2026: tidak ada kabar Nusuk BARU (setelah 20 Nov 11:00 WIB) dari sumber resmi/kredibel yang terbaca. Tidak mengarang.
+Dicek 21 Nov 09:28 WIB oleh subagen S6.
+
+1. SPA portalapi https://portalapi.spa.gov.sa/api/v1/news?page=1..8&locale=en: 79 rilis Inggris sejak 20 Nov 11:00 WIB s.d. 21 Nov ~08:00 WIB (N2732239 s.d. N2732747) diunduh detail lengkapnya, dicari kata "nusuk": NOL. Satu-satunya rilis yang menyebut umrah/pilgrim: Al-Dawariq Square Makkah (N2732638, dipakai slot 13:20 MEDIA ARAB).
+2. Arab News /saudi-arabia: tidak ada judul Nusuk/umrah baru.
+3. WebSearch "Nusuk new service launched November 2026" (spa, arabnews, saudigazette, haj.gov.sa, antara, republika, detik, kompas, haji.go.id): hanya kabar lama. Ringkasan mesin pencari menyebut "Nusuk Umrah" SPA 19 Nov 2026, tetapi setelah dicek lewat API rilis itu (N2381933) bertanggal 20 Agu 2025 -> bukan kabar baru. Kereta listrik tawaf (N2710068, 25 Okt) sudah ditulis (17907).
+4. nusuk.sa tidak dibuka (memblokir bot; tidak diakali).

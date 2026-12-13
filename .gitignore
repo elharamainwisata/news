@@ -13,3 +13,7 @@ stok/envato/**/*.jpg
 stok/envato/**/*.jpeg
 stok/envato/**/*.png
 stok/envato/*.jpg
+
+# Web Ruang Redaksi: data kerja & venv lokal
+web-redaksi/data/
+web-redaksi/venv/

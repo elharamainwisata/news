@@ -1,0 +1,20 @@
+{
+ "post_id": 17589,
+ "verdict": "LOLOS",
+ "alasan": "Sortir lolos (teknologi SFDA pemeriksaan obat jemaah; bukan militer/keamanan). Tanpa nama travel lain. Fakta cocok dengan SPA N2722355 (API SPA, 'Jeddah, November 09, 2026'): Senin (9/11/2026) benar hari Senin; Prof. Hisham Saad Aljadhey CEO SFDA; RASID >50 bahasa, >1.500 jam kerja musim haji lalu; ProVerifier hingga 98 persen; judul sesi cocok dengan layar di foto. Arab News 10/11/2026: kutipan (terjemahan) cocok maknanya, Jeddah Superdome 8-11 Nov, >520 lembaga dari 150 negara, rincian persiapan SFDA cocok. Panduan CDS cocok dengan SPA N2378719 (14/8/2025, status Submitted/Completed/Rejected/Incomplete). Tanpa kalimat salinan berarti. Gaya: pembuka benar, tanpa tanda pisah panjang (8–11 memakai en-dash), tanpa subjudul/bullet, 494 kata, paragraf 'Hingga berita ini disusun', penutup praktis + CTA baku. Judul 96, excerpt 152 karakter. Tautan internal HTTP 200. Catatan: final.html membuang %%IMG2%% sehingga tersisa satu baris kosong ganda (tidak merusak markup); sisipan foto Aljadhey tidak terpasang, tidak wajib.",
+ "gambar": [
+  {
+   "file": "sfda-sesi-kesehatan-jemaah-konferensi-haji-jeddah.jpg",
+   "terlihat": "Panggung sesi 'Fireside Chat' bertajuk 'Health Services for the Guests of Allah: From Readiness to Care' dengan layar nama H.E. Prof. Hisham Saad Aljadhey (President of Saudi Food and Drug Authority), tiga panelis kecil di meja panggung, penonton bersorban di latar depan; kredit kecil 'Foto: SPA' kanan bawah, logo SPA kiri atas sudah terpotong.",
+   "hasil": "lolos: foto resmi SPA dari rilis peristiwa ini, identitas tertulis di layar, 16:9 tajam, kredit sesuai aturan Media Arab, caption WP kosong (benar)."
+  },
+  {
+   "file": "hisham-aljadhey-sfda-konferensi-haji.jpg",
+   "terlihat": "Pria bersorban putih berkacamata dan berbisht cokelat duduk di meja panel berlatar logo Vision 2030, tulisan Arab 'Muktamar wa Ma'rad al-Hajj' di meja; kredit 'Foto: SPA'.",
+   "hasil": "tidak dipakai di final.html (sisipan dibuang). Foto layak (foto utama SPA rilis yang sama, wajah cocok dengan foto bernama di layar), tetapi tidak perlu dipasang ulang."
+  }
+ ],
+ "replacements": [],
+ "title_new": null,
+ "excerpt_new": null
+}

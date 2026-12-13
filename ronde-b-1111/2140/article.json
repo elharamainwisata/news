@@ -1,0 +1,44 @@
+{
+ "slot": "2026-11-11T21:40:00",
+ "category": 31,
+ "title": "Masjid Raya Al Jabbar Bandung, Wisata Religi di Tepi Danau dengan Galeri Rasulullah dan Buka 24 Jam",
+ "excerpt": "Masjid Raya Al Jabbar di Gedebage, Bandung, berdesain serba 99 meter, punya Galeri Rasulullah gratis lewat Sapawarga, dan dibuka 24 jam sejak awal 2026.",
+ "tags": [
+  34,
+  724,
+  196,
+  1811,
+  1812
+ ],
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/2140/masjid-raya-al-jabbar-bandung.jpg",
+   "alt": "Masjid Raya Al Jabbar Bandung dengan kubah kaca bersisik, empat menara berwarna, dan tulisan Al Jabbar di taman depan",
+   "caption": "",
+   "seen": "Siang berawan, bangunan utuh Masjid Raya Al Jabbar: kubah putih berpanel kaca hijau-biru bersusun sisik, dua menara tinggi bermotif ungu-kuning-biru di kiri-kanan dan dua menara putih di belakang, papan huruf besar 'Al Jabbar' di depan, rumput dan taman di latar depan.",
+   "evidence": "Pexels foto 35305377 'Beautiful Al Jabbar Mosque in Bandung' (https://www.pexels.com/photo/beautiful-al-jabbar-mosque-in-bandung-35305377/), lisensi Pexels bebas tanpa kredit; tulisan Al Jabbar terbaca di foto; crop 16:9 1600x900",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/2140/masjid-al-jabbar-senja-danau.jpg",
+   "alt": "Masjid Raya Al Jabbar Bandung saat senja dengan lampu menyala, danau di kedua sisi, dan plaza melingkar di depan",
+   "caption": "",
+   "seen": "Senja, foto dari ketinggian: Masjid Al Jabbar utuh dengan lampu menyala, kubah kaca bersisik, empat menara, danau di kiri-kanan, plaza melingkar dengan taman dan pengunjung kecil-kecil; kredit kecil 'Foto: Arifmuttaqin/CC BY-SA' di pojok kanan bawah.",
+   "evidence": "Wikimedia Commons File:Al Jabbar Grand Mosque.jpg oleh Arifmuttaqin, CC BY-SA 4.0, diambil 26/2/2026 (https://commons.wikimedia.org/wiki/File:Al_Jabbar_Grand_Mosque.jpg); deskripsi file menyebut Al-Jabbar Grand Mosque Bandung; crop 16:9 + kredit kecil 13px di gambar",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "sources": [
+  "https://www.detik.com/jabar/berita/d-7288224/wisata-religi-di-masjid-al-jabbar-bandung-sejarah-hingga-fasilitas",
+  "https://www.kompas.com/stori/read/2023/04/28/190000579/sejarah-masjid-al-jabbar",
+  "https://20.detik.com/detikupdate/20260103-260103028/video-mendekat-ke-galeri-rasulullah-di-masjid-al-jabbar",
+  "https://www.kompas.com/jawa-barat/read/2025/12/18/065000088/masjid-raya-al-jabbar-rebranding-jadi-al-jabbar-istimewa-siap-buka-24?page=all",
+  "https://travel.kompas.com/read/2026/01/10/180600327/datang-dini-hari-di-masjid-al-jabbar-tenang-karena-sekarang-buka-24-jam",
+  "https://www.detik.com/jabar/wisata/d-8418908/masjid-al-jabbar-paling-diburu-wisatawan-selama-libur-lebaran-2026"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Al Jabbar belum pernah ditulis (cek search situs). Fakta dari detik/Kompas (2023-2026); kapasitas memakai rincian Kompas 2023 (33.000 termasuk plaza; detik 2024 menyebut 60 ribu - tidak dipakai). Jam galeri dan 24 jam berdasar sumber Jan 2026, ada paragraf kehati-hatian. Angka 723.110 kunjungan Lebaran (detik) tidak dipakai karena tidak jelas apakah total Bandung atau Al Jabbar saja. Foto ditolak: 'Masjid Raya Al Jabbar 17/18/42' Wikimedia (masa konstruksi, watermark pemotret), 'Masjid Raya Al-Jabbar.jpg' (still video AntaraTV, logo Antara), foto Manglayang (masjid terlalu kecil), Pexels 19397093 (hanya detail fasad). Calon digugurkan: Masjid Agung Demak/Ampel (foto bebas kredit belum dicari, Al Jabbar lebih relevan untuk audiens Jabodetabek-Jabar).",
+ "content_file": "content.html",
+ "word_count": 503
+}

@@ -1,0 +1,30 @@
+{
+ "slot": "2026-12-06T17:40:00",
+ "category": 29,
+ "title": "Terbitkan Izin Umrah di Aplikasi Nusuk Cukup Lima Langkah, Ini Syarat dan Cara Mengeceknya",
+ "excerpt": "Panduan resmi Saudi memuat lima langkah menerbitkan izin umrah di aplikasi Nusuk tanpa biaya, berikut syarat layanan dan cara memeriksa hasilnya.",
+ "tags": [
+  34,
+  1133,
+  135,
+  612
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "izin-umrah-aplikasi-nusuk-masjidil-haram.jpg",
+   "alt": "Layar aplikasi Nusuk berisi tombol penerbitan izin umrah dan contoh kartu izin dengan kode QR, di samping Ka’bah yang dikelilingi jemaah",
+   "caption": "",
+   "seen": "Dua layar ponsel Nusuk berbahasa Arab (beranda dengan tombol Umrah - terbitkan izin; kartu izin umrah ber-QR) di samping foto asli Ka'bah, Menara Jam, dan jemaah berihram bertawaf. Judul tertebak karena gambar menunjukkan layar izin umrah Nusuk dan Masjidil Haram.",
+   "evidence": "Screenshot App Store id 6469515422 storefront Saudi (Arab) iOS_AR no.2 dan no.4 (contoh kartu bertanggal 2023); foto Pexels 11667463"
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 517,
+ "sources": [
+  "https://haj.gov.sa/-/media/Project/HAJJ/PDF-and-FILES/E-Services-Guides/All-Services-Guide/ServiceGuide-AREN-compressed.pdf (edisi September 2026, hlm. entri Umrah Permit Application & View Permits; dibaca curl 6/12)",
+  "https://haj.gov.sa/en/FAQ (last updated 15/11/2026; tanpa link)"
+ ],
+ "notes": "Digugurkan: ganti topik ke fitur lain (tidak perlu, panduan Sept 2026 memberi jalur aplikasi & syarat yang belum ada di 17761); pendamping (dobel 20797); telat/ganti jam (dobel 19720); anak (20506). Screenshot App Store Arab memakai contoh lama bertanggal 2023."
+}

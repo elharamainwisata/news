@@ -1,0 +1,33 @@
+{
+ "slot": "2026-12-01T10:40:00",
+ "category": 29,
+ "title": "Cek Arah Kiblat dan Waktu Salat lewat Nusuk, Pengingat Diatur dari Ikon Pengeras Suara",
+ "excerpt": "Aplikasi Nusuk menyediakan layanan arah kiblat dan waktu salat berdasarkan lokasi pengguna secara gratis, pengingatnya diatur lewat ikon pengeras suara.",
+ "tags": [
+  34,
+  135,
+  1133,
+  89,
+  218
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1201/1040/nusuk-kiblat-waktu-salat-layar-resmi-kabah.jpg",
+   "alt": "Tangkapan layar resmi aplikasi Nusuk berisi penunjuk arah kiblat Makkah Al-Mukarramah dan jadwal waktu salat, berlatar Ka'bah dikelilingi jemaah pada malam hari",
+   "caption": "",
+   "seen": "Ponsel besar (90% tinggi bingkai, kiri) menampilkan layar resmi Nusuk: lingkaran penunjuk arah 'Makkah Al-Mukarramah / Umm Al-Qura Calendar', '2206 km to Kabaa', 'Slightly right >>', lalu daftar Fajr-Sunrise-Dhuhr-Asr-Maghrib-Isha dengan ikon suara; latar foto asli Ka'bah di mataf penuh jemaah berpakaian putih malam hari; kredit kecil 'Tangkapan layar: Aplikasi Nusuk' kanan bawah. Judul tertebak karena gambar menunjukkan kompas kiblat dan jadwal salat di aplikasi Nusuk dengan Ka'bah (arah kiblat) di latar.",
+   "evidence": "Layar: App Store Nusuk id 6469515422 (penjual Ministry of Hajj and Umrah, v11.19.4, 22/11/2026) gambar ke-4 https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/83/21/c18321eb-f07e-30d3-e4c1-3d9534e2d9a1/Status_U003d04_U002c_RTL_U003dOff.png/1290x2796bb.png (hanya ponsel dipotong + mask sudut, isi layar tidak diubah). Identitas fitur: Services Guide Sep 2026 hal. 35 Qibla Direction & 36 Prayer Times (ikon pengeras suara untuk notifikasi). Latar: Pexels 34999018 'Night view of Kaaba at Masjid al-Haram' (Pexels License, tanpa kredit), belum dipakai 7 hari.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 0,
+ "sources": [
+  "https://haj.gov.sa/en/E-Services/Services-Guide",
+  "https://apps.apple.com/sa/app/nusuk-%D9%86%D8%B3%D9%83/id6469515422"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "ULASAN NUSUK (cadangan 0: tidak ada kabar Nusuk baru 28 Nov-1 Des di SPA portalapi hal. 1-5; satu-satunya rilis Kemenhaj Saudi = Nabteker platform ide layanan, bukan Nusuk). Topik kiblat/waktu salat terakhir ditulis ±12 Nov (di luar 14 hari). Digugurkan: Electric Cart Booking (baru di catatan rilis 22 Nov, tapi tanpa layar resmi & tanpa rincian resmi); Nusuk Competition (tanpa layar/rincian); Masjid Al-Haram Live (layar di App Store terpotong); Sibha/tasbih digital (tanpa penjelasan di panduan resmi); pemesanan hotel/penerbangan (sudah 13 Nov, bernuansa komersial). Tanggal peluncuran '6/10/2025' di panduan ambigu (d/m atau m/d) -> tidak ditulis."
+}

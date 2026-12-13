@@ -1,0 +1,32 @@
+{
+ "post_id": 20989,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "HIMPUH mencatat tarif bisa berubah, sehingga jemaah disarankan menanyakan harga kepada pengemudi sebelum naik.",
+   "new": "Karena ongkos itu tidak tetap, panduan tersebut meminta penumpang mengonfirmasi harga ke pengemudi lebih dulu."
+  },
+  {
+   "old": "Sebagian besar <em>buggy</em> menerima pembayaran tunai maupun kartu debit dan kredit. Waktu tempuh 10 sampai 15 menit bisa lebih lama bila jalur sedang ramai.",
+   "new": "Untuk membayar, penumpang pada umumnya dapat memakai uang tunai, kartu debit, atau kartu kredit. Kepadatan di jalur bisa membuat perjalanan molor dari perkiraan 10 sampai 15 menit."
+  },
+  {
+   "old": "dilengkapi kereta listrik, jalur sepeda, serta area layanan dan tempat duduk.",
+   "new": "dilengkapi mobil listrik kecil, jalur sepeda, serta area layanan dan tempat duduk."
+  },
+  {
+   "old": "sedang diperluas lewat proyek Raja Salman bin Abdulaziz untuk perluasan Masjid Quba dan sekitarnya.",
+   "new": "menurut laporan tersebut sedang dikembangkan lewat proyek Raja Salman bin Abdulaziz untuk perluasan Masjid Quba dan sekitarnya."
+  },
+  {
+   "old": "Hingga berita ini disusun, otoritas Madinah belum merilis daftar tarif resmi <em>buggy</em> Quba Walkway. Angka di atas mengikuti panduan HIMPUH per September 2026.",
+   "new": "Kedua laporan SPA tentang jalur tersebut tidak mencantumkan ongkos <em>buggy</em>, sehingga kisaran tarif di atas hanya mengacu pada panduan HIMPUH per September 2026."
+  }
+ ],
+ "title_new": "Naik Buggy dari Masjid Nabawi ke Masjid Quba: Tiga Titik Naik, Tarif 10–20 Riyal, 10–15 Menit",
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "utama: malam hari, kendaraan listrik putih melaju di jalur pejalan kaki dengan menara dan payung Masjid Nabawi di latar, kredit 'Foto: SPA' -> lolos (berupa shuttle listrik kecil, bukan mobil golf terbuka). sisipan: jemaah berjalan di jalur berlantai batu dekat Nabawi, papan hotel Elaf Al Taqwa (bukan travel); ransel/selendang biru diperbesar, tulisan tidak terbaca; kredit SPA -> lolos.",
+ "catatan": "HIMPUH 4813: situs asli gagal diakses saat QC (curl timeout, dicoba sekali, tidak diakali); dicocokkan ke salinan raw/h4813.html (disimpan 01:09, 'Ditulis pada 03 September 2026'): Gate 333, Gate 310, dekat Al-Ghamamah, tarif 10 SAR (310/Ghamamah) & 20 SAR (333), 10-15 menit, tunai/debit/kredit, titik turun & pulang, wudu & hadits pahala seperti umrah -> semua cocok. SPA N2528472 (4/3/2026) & N2285096 (20/3/2025) dibuka via portalapi: electric carts, jalur sepeda, ribuan pelintas, 15.000->66.000 cocok. Klaim 'otoritas Madinah belum merilis tarif' tak bersumber -> diganti. Kalimat mirip sumber ditulis ulang; 'kereta listrik' diluruskan; judul '15 Menit' jadi '10–15 Menit'. Link keluar 1 (HIMPUH); internal 20342 & 18466 hidup. Tak ada topik buggy di judul 14 hari. Astra (sumber belum tercocokkan): benar bahwa sumber sulit diakses; dicek lewat salinan kerja, angka cocok."
+}

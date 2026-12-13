@@ -1,0 +1,34 @@
+{
+ "slot": "2026-11-16T17:40:00",
+ "category": 23,
+ "title": "Usia Bukan Alasan Menunda Daftar Haji, Pesan Kemenhaj Dairi di Majelis Taklim Sinehu dan Parbuluan",
+ "excerpt": "Dua tim Kemenhaj Dairi menyambangi majelis taklim di Sinehu dan Parbuluan, mengajak kaum ibu tak menunda daftar haji dan menjelaskan pelimpahan porsi.",
+ "tags": [34, 1952, 1834, 1948, 573],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/1740/kemenhaj-dairi-majelis-taklim-kaum-ibu.jpg",
+   "alt": "Kaum ibu majelis taklim di Dairi berfoto bersama tim sosialisasi haji Kemenhaj Dairi di dalam ruangan berlantai karpet",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Sepuluh orang berfoto di ruangan berdinding papan dengan tirai bunga merah muda dan karpet merah: tujuh ibu berjilbab (beberapa lansia) berdiri di belakang, di depan seorang perempuan berjilbab merah muda memegang kertas, seorang pria berompi biru berlogo, dan seorang ibu berjilbab kuning kunyit duduk bersimpuh. Foto grup, bukan close-up. 1200x675 (sumber 900x650 di-crop 16:9 lalu diperbesar ke 1200; tetap tajam saat dilihat).",
+   "evidence": "Thumbnail resmi rilis sumut.haji.go.id: https://sumut.haji.go.id/uploads/general/42150a35-efdb-417a-bd45-438e4be8c2f2-1794797023231.jpg (rilis 'Perluas Edukasi Haji, Dua Tim Kemenhaj Dairi Sambangi Majelis Taklim di Sinehu dan Parbuluan')",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/1740/kemenhaj-dairi-sosialisasi-haji-majelis-taklim.jpg",
+   "alt": "Petugas Kemenhaj Dairi berpeci dan jemaah majelis taklim memegang brosur haji duduk lesehan di rumah papan",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Tiga pria berpeci hitam duduk di kiri dan belasan ibu berjilbab warna-warni duduk lesehan di atas tikar di rumah berdinding papan hijau, semua mengacungkan tangan mendatar ke dada (gerakan seremonial); beberapa ibu memegang lembaran brosur, dua ibu memangku balita di kanan (bukan fokus). 800x450.",
+   "evidence": "Foto di badan rilis sumut.haji.go.id: http://sumut.haji.go.id/uploads/general/4b078014-8143-4846-8823-cb39b5bdce61-1794796937003.jpg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 477,
+ "sources": [
+  "https://sumut.haji.go.id/berita/perluas-edukasi-haji-dua-tim-kemenhaj-dairi-sambangi-majelis-taklim-di-sinehu-dan-parbuluan-1794797023237",
+  "post internal 17316 (sosialisasi Dairi 6/11) untuk konteks"
+ ],
+ "haji_go_id": "sumut - https://sumut.haji.go.id/berita/perluas-edukasi-haji-dua-tim-kemenhaj-dairi-sambangi-majelis-taklim-di-sinehu-dan-parbuluan-1794797023237 (rilis terbit ganda dengan slug ...1794797008491, isi identik; referenceUrl API kosong, URL disusun dari slug)",
+ "notes": "Sudut beda dari 17316 (alur daftar hingga nomor porsi, 6/11, tiga kecamatan lain): naskah ini menonjolkan pesan 'usia bukan alasan' (kisah jemaah 70-100 tahun), Bipih/subsidi/nilai manfaat, serta pelimpahan porsi, pengembalian Bipih, dan mutasi; 17316 ditautkan sebagai kelanjutan. Foto utama hanya 900 px di sumber, diperbesar ke 1200 (batas minimum) - bila redaktur ingin lebih tajam, tidak ada versi resolusi lebih besar di rilis. Gelar akademik narasumber dihilangkan sesuai gaya. Link keluar 1 (sumut.haji.go.id); internal 17316 dan 18313. Calon digugurkan: cadangan bengkulu 'Briefing Evaluasi Bengkulu Utara' dan kalsel 'Tabalong pelunasan' tidak dipakai karena rilis Dairi cukup beda sudut; rilis Dairi lain 16 Nov (apel Senin, filosofi sapu) seremonial internal."
+}

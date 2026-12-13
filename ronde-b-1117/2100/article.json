@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-17T21:00:00",
+ "category": 23,
+ "title": "Pelunasan Bipih Sulsel Tembus 29,98 Persen, Soppeng Jadi Daerah Pertama Lewati Separuh Kuota",
+ "excerpt": "Hingga 16 November 2026, 2.899 dari 9.670 calon jemaah haji reguler Sulsel melunasi Bipih. Soppeng tertinggi 52,03 persen, Makassar 26,62 persen.",
+ "tags": [
+  34,
+  324,
+  573,
+  1711,
+  43
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/2100/progres-pelunasan-bipih-sulsel-16-november-2026.jpg",
+   "alt": "Infografis progres pelunasan Bipih jemaah haji reguler Sulawesi Selatan 1448 H/2027 M per 16 November 2026",
+   "caption": "Infografis: Kementerian Haji dan Umrah RI",
+   "seen": "Bagian atas infografis Kanwil Kemenhaj Sulsel: judul Progres Pelunasan BIPIH Jemaah Haji Reguler Provinsi Sulawesi Selatan Tahun 1448 H/2027 M, pembaruan data Senin 16 November 2026, kotak Total Jemaah 9.670, Sudah Melunasi 2.870, Belum Melunasi 6.771 (sisi kiri-kanan diberi latar krem polos agar 16:9).",
+   "evidence": "thumbnail rilis sulsel.haji.go.id https://sulsel.haji.go.id/uploads/general/f06a4df2-662d-4710-a15d-0cc246e5a90d-1794875662534.jpg (raw/thumb.jpg)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/2100/infografis-pelunasan-bipih-sulsel-per-kabupaten-16-november-2026.jpg",
+   "alt": "Tabel rincian pelunasan Bipih per kabupaten/kota di Sulawesi Selatan per 16 November 2026",
+   "caption": "Infografis: Kementerian Haji dan Umrah RI",
+   "seen": "Infografis utuh 4:5 dengan tabel 24 kabupaten/kota plus PHD dan pembimbing KBIHU; baris jumlah 9.670 berhak lunas, total lunas 2.899 (29,98%), belum 6.771 (70,02%); sumber Siskohat.",
+   "evidence": "thumbnail rilis yang sama, di-resize 1200x1500 tanpa crop",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 488,
+ "sources": [
+  "https://sulsel.haji.go.id/berita/progres-pelunasan-bipih-jemaah-haji-reguler-provinsi-sulawesi-selatan-tahun-1448-h-2027-m-1794875662543",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483 (konteks, tanpa link)"
+ ],
+ "haji_go_id": "sulsel + https://sulsel.haji.go.id/berita/progres-pelunasan-bipih-jemaah-haji-reguler-provinsi-sulawesi-selatan-tahun-1448-h-2027-m-1794875662543 (referenceUrl di API kosong; URL dibentuk dari slug)",
+ "notes": "Slot BPKH memakai CADANGAN sulsel karena tidak ada rilis BPKH baru yang belum ditulis: (1) 'BPKH Upayakan Diversifikasi Investasi Dana Haji' (tarik Rp35,9 T dari reksa dana terproteksi) ternyata rilis lama (~197 hari, rujuk PMK 18/2021), digugurkan; (2) Antara 'BPKH targetkan jadi pengelola dana haji berkelas dunia 2027', detik 'Dana Kelolaan BPKH Naik 7%', Kompas 'Ketua Komisi VIII minta investasi tak gerus hak jemaah', Republika/Antara 'Revisi UU optimalkan investasi langsung' = rapat kerja Komisi VIII 16/11 yang sama dengan 18668, digugurkan; (3) Republika 'BPKH optimalkan dana kemaslahatan Rp4 T' (9/11) isi tak terbaca & dekat 17306, digugurkan. bpkh.go.id 403 (tidak diakali). Isi rilis sulsel hanya infografis; semua angka dibaca dari gambar (sudah dicek ulang dengan zoom). Catatan angka: kotak ringkasan 'Sudah Melunasi 2.870' = urut porsi saja; tabel total lunas 2.899 (2.870 + 29 lansia) = 29,98%, dipakai di judul/lead dan dijelaskan di paragraf 3. Pembanding 12/11 (1.450; 14,99%) dari post 17854. Bipih Embarkasi Makassar Rp55.428.465 & jadwal dari rilis pusat 9/11 (disebut tanpa link). Gambar 2 placeholder %%IMG2%% setelah paragraf Soppeng/Pangkep. Tag: 34, 324 pelunasan haji, 573 BIPIH, 1711 Haji 2027, 43 istithaah kesehatan."
+}

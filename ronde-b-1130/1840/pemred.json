@@ -1,0 +1,28 @@
+{
+ "post_id": null,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Rilis yang sama menyebut izin di Nusuk diterbitkan sesuai batas kapasitas yang ditetapkan otoritas terkait, sehingga jumlah slot setiap periode kunjungan terbatas.",
+   "new": "Rilis yang sama menyebut izin di Nusuk diterbitkan sesuai batas kapasitas yang ditetapkan otoritas terkait."
+  },
+  {
+   "old": "Tangkapan layar resmi aplikasi di App Store, yang terdaftar atas nama Ministry of Hajj and Umrah, memperlihatkan halaman bertajuk “A Step Toward Rawdah”.",
+   "new": "Pada aplikasi Nusuk terbitan Ministry of Hajj and Umrah di App Store, halaman itu bertajuk “A Step Toward Rawdah”."
+  },
+  {
+   "old": "Pengumuman terbaru soal Raudhah disampaikan SPA pada Selasa (20/10/2026). Rilis itu meminta",
+   "new": "Rilis SPA tentang jam kunjungan Raudhah pada Selasa (20/10/2026) meminta"
+  },
+  {
+   "old": "Hingga berita ini disusun, ketentuan di atas mengikuti pengumuman resmi yang terakhir terbit. Bila kelak ada perbedaan, pilihan yang tampil di aplikasi Nusuk saat memesan menjadi acuan utama.",
+   "new": "Hingga berita ini disusun per November 2026, ketentuan 365 hari, jalur instan, dan daftar tunggu masih bersandar pada rilis SPA tahun 2025 tersebut. Karena itu, pilihan yang tampil di aplikasi Nusuk saat memesan tetap perlu dicek."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Izin Raudhah lewat Nusuk berlaku sekali dalam 365 hari, sementara jalur instan bagi jemaah di dekat Masjid Nabawi dan daftar tunggu menjadi pilihan lain.",
+ "topic_type": "UMROH",
+ "gambar": "UTAMA nusuk-izin-raudhah-layar-resmi-masjid-nabawi.jpg (1600x900): ponsel utuh menampilkan layar resmi Nusuk 'Al-Rawdah Al-Sharifah / A Step Toward Rawdah / Who would you like to book for? Males-Females' (sama persis dengan screenshot ke-5 App Store di raw/appstore-nusuk-ss5.png, isi layar tidak diubah) di atas foto asli Masjid Nabawi (Pexels 33840568: kubah hijau, menara, atap masjid; identitas tertulis di Pexels); kredit kecil 'Tangkapan layar: Aplikasi Nusuk' pojok kanan bawah, caption kosong -> LOLOS (sesuai aturan gambar fitur Nusuk = layar resmi di atas foto asli; bukan potongan dokumen; foto Pexels tidak dipakai paket lain; featured 20196/20173/19374 berbeda). Tanpa sisipan.",
+ "catatan": "Sumber dibuka (raw API SPA + cek ulang): N2459265 (Madinah, Jumat 5/12/2025): izin Nusuk berlaku sekali per 365 hari atau jalur instan dekat masjid, masuk lewat halaman selatan depan Gerbang Makkah 37, lansia boleh kursi roda -> cocok; dikonfirmasi Saudi Gazette 657160 (5 Des 2025). N2250889 (Senin 27/1/2025): instant booking berkali-kali sepanjang tahun bila dekat Nabawi & dalam kapasitas, waitlist dengan notifikasi lalu konfirmasi, izin sesuai kapasitas -> cocok; frasa tambahan 'sehingga jumlah slot setiap periode kunjungan terbatas' tidak ada di sumber -> dihapus. N2705557 (Selasa 20/10/2026): janji temu lewat Nusuk & cek rincian pemesanan -> cocok, tapi BUKAN 'pengumuman terbaru soal Raudhah': SPA 22/11/2026 (N2733493 Arab/N2733578) juga menyebut masuk Raudhah sesuai jadwal Nusuk -> kata 'terbaru' dibuang. Ketentuan 365 hari belum ditemukan dikonfirmasi ulang oleh rilis 2026 (tidak juga dicabut) -> paragraf kehati-hatian ditulis ulang dengan 'per November 2026' dan acuan rilis 2025, kalimat pengisi dihapus. Layar App Store: identitas 'Ministry of Hajj and Umrah' dari catatan penulis (lookup id 6469515422), tidak saya buka ulang (apps.apple.com di luar allowlist); isi layar cocok dengan raw/appstore-nusuk-ss5.png. Kalimat meta 'Tangkapan layar ... memperlihatkan' -> narasi biasa. Excerpt diperbaiki: daftar tunggu tidak mensyaratkan berada di dekat Nabawi (156 kar). Dobel topik: judul 14 hari memuat Raudhah di 19374 (23 Nov, angka 55.000 peziarah/60 juta pengguna), 20196 (29 Nov, Mosque Status) dan kegiatan 19725; 20173 hari ini (syarat penggunaan) tidak membahas Raudhah; 17905 (13 Nov, jam kunjungan) di luar 14 hari dan ditautkan -> sudut 365 hari/jalur instan/daftar tunggu/Gerbang 37 belum pernah ditulis, tidak dobel. Link keluar tepat 1 (SPA N2459265, 200, judul cocok); 2 link internal hidup (17905, 20196). Judul 94 kar, 460 kata, tanpa nama travel."
+}

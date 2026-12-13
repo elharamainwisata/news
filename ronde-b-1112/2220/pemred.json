@@ -1,0 +1,19 @@
+{
+ "post_id": 17730,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Banyak jemaah belum terbiasa dengan aktivitas berat sehingga ototnya tidak siap.",
+   "new": "Otot jemaah yang jarang dilatih kaget ketika harus menanggung beban fisik selama haji."
+  },
+  {
+   "old": "Kemenkes menekankan latihan jalan kaki secara rutin agar tubuh terbiasa dengan aktivitas berat.",
+   "new": "Kemenkes meminta calon jemaah rutin berlatih jalan kaki sebelum berangkat."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Satgas Istitaah Kesehatan Banjar memperkuat koordinasi lintas sektor, sementara Kemenkes mencatat nyeri otot sebagai keluhan ketiga terbanyak jemaah haji.",
+ "gambar": "Foto utama (rakor-satgas-istitaah-kesehatan-banjar.jpg, 16:9 1280x720): rapat di meja panjang, perempuan berjilbab berseragam ASN cokelat/kuning, laki-laki berpeci dan berkemeja putih, seorang polisi berseragam, kotak snack dan botol air, layar TV dan rak piala di belakang; sesuai thumbnail resmi kalsel.haji.go.id dan rilis (Polres hadir), caption 'Foto: Kementerian Haji dan Umrah RI' benar, bukan foto Elharamain, nada netral - LOLOS (diperbesar ringan dari 1084 px, masih tajam). Tidak ada gambar sisipan di final.html. PERHATIAN: file cek-tensi-jemaah.jpg di folder adalah foto Drive Elharamain (lengan petugas bertulisan ELHARAMAIN, close-up wajah jemaah sedang dicek tensi dengan ekspresi serius) - JANGAN dipakai/diunggah untuk artikel ini (unsur Elharamain di berita kesehatan + close-up wajah); saat ini memang tidak dipakai.",
+ "catatan": "Fakta dicek ke API kalsel.haji.go.id: Satgas Istitaah Kesehatan Banjar, Aula Dinkes Kab. Banjar (dateline Martapura), Senin 9/11/2026 (hari benar), peserta Erfan Maulana/Dinkes/Polres/Kodim 1006/RSUD Ratu Zalecha, kutipan Erfan persis - cocok. Rilis Kemenkes (Madinah, 6/7/2025): 11.921 jemaah s.d. 5/7/2025, ketiga setelah ISPA & hipertensi, dr. Mohammad Imran Kabid Kesehatan PPIH Arab Saudi, kutipan persis, faktor pemicu & saran (istirahat, kompres, peregangan, air putih, isotonik/oralit, pisang & sayuran hijau, latihan jalan kaki) - cocok. Perbaikan: dua kalimat hampir menyalin rilis Kemenkes ditulis ulang; excerpt dibuang ekor umpan klik 'ini cara mencegahnya' (excerpt baru 154 karakter). Nada tenang, berisi pencegahan; tanpa nama travel lain. Catatan kecil: judul memuat data Kemenkes 2025 tanpa tahun - masih akurat (isi menyebut 2025), dibiarkan. Link internal Nias tidak dicek ulang."
+}

@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-27T10:40:00",
+ "category": 29,
+ "title": "Daftar di Nusuk Umrah Belum Tentu Berangkat, Ini Arti Status Visa Fingerprint Required",
+ "excerpt": "Pendaftar Nusuk Umrah baru mendapat paket setelah data diverifikasi, peserta minimal lima tahun, dan status visa tertentu mewajibkan rekam sidik jari.",
+ "tags": [
+  34,
+  135,
+  69,
+  131
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/1040/jemaah-berihram-di-depan-kabah.jpg",
+   "alt": "Jemaah berpakaian ihram berada di depan Ka'bah di Masjidil Haram pada siang hari",
+   "caption": "",
+   "seen": "Ka'bah dengan kiswah hitam bersabuk emas di siang hari, dua menara dan derek konstruksi di latar, puluhan jemaah laki-laki berihram putih membelakangi kamera di bagian bawah; tanpa wajah close-up, tanpa teks/watermark",
+   "evidence": "Pexels 18996760 'Worshippers surrounding the Kaaba at the Grand Mosque' https://www.pexels.com/photo/worshippers-around-kaaba-18996760/ (stok bebas tanpa kredit; tidak dipakai 7 hari terakhir)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/1040/paspor-ri-untuk-visa-umrah.jpg",
+   "alt": "Paspor Republik Indonesia terbuka di tangan untuk pengurusan visa umrah",
+   "caption": "",
+   "seen": "Tangan memegang paspor RI desain baru terbuka pada halaman dalam (tulisan Republik Indonesia dan halaman permohonan pemerintah), bukan halaman biodata; latar meja kayu dan amplop",
+   "evidence": "stok/paspor/asli/paspor-ri-halaman-dalam-terbuka-digenggam.jpg (milik Juragan, tanpa kredit, pelengkap artikel visa/dokumen; crop 4:5); sisipan dekat paragraf status visa",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 498,
+ "sources": [
+  "https://umrah.nusuk.sa/FAQ (faqData bagian registration/family/visa; dibaca curl 27/11/2026 05:05 WIB) - SATU-SATUNYA link keluar",
+  "visa.mofa.gov.sa disebut tanpa link",
+  "internal 19853 (visa umrah 90 hari, haj.gov.sa FAQ 15/11/2026 - konsisten)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "ULASAN NUSUK. Beda dari 19724 (akun aplikasi Nusuk sebagai pengunjung, haj.gov.sa) dan 17744 (Nusuk ID Family and Friends di aplikasi): ini platform paket umrah.nusuk.sa + arti status visa. Sengaja TIDAK memuat butir FAQ 'mahram tidak wajib' (rawan polemik fikih). Usia minimal 5 tahun & tiket bayi tak tersedia berlaku untuk paket di platform Nusuk Umrah (ditulis demikian). Cek redaktur: 'Visa Bio' sesuai teks FAQ ('Visa Bio App')."
+}

@@ -1,0 +1,44 @@
+{
+ "slot": "2026-12-04T11:40:00",
+ "category": 29,
+ "title": "Kejaksaan Umum dan Kementerian Haji Saudi Teken MoU Perlindungan Hak Jemaah Haji dan Umrah",
+ "excerpt": "Kejaksaan Umum dan Kementerian Haji dan Umrah Arab Saudi meneken MoU perlindungan hak jemaah, termasuk program penyadaran hak dalam berbagai bahasa.",
+ "tags": [
+  34,
+  71,
+  1060,
+  662,
+  1858
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1204/1140/kejaksaan-kemenhaj-saudi-teken-mou-hak-jemaah.jpg",
+   "alt": "Menteri Haji dan Umrah Arab Saudi Tawfiq Al-Rabiah dan Jaksa Agung Saudi Khalid Al-Yousef menandatangani nota kesepahaman perlindungan hak jemaah di Riyadh",
+   "caption": "",
+   "seen": "Dua pejabat Saudi berjubah bisht duduk menandatangani dokumen di meja dengan bendera kecil Kementerian Haji dan Umrah serta Kejaksaan Umum; latar bertuliskan Arab 'Nota kesepahaman antara Kejaksaan Umum dan Kementerian Haji dan Umrah 2026-12-3'. Judul tertebak karena gambar menunjukkan penandatanganan MoU kedua lembaga bertanggal 3 Des 2026. Logo SPA dipotong, kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "SPA N2742554 image M11374350 https://portalcdn.spa.gov.sa/backend/original/202612/M11374350.jpg",
+   "ai_prompt": "",
+   "media_id": 20864
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1204/1140/jaksa-agung-dan-menteri-haji-saudi-bertemu.jpg",
+   "alt": "Menteri Haji dan Umrah Arab Saudi Tawfiq Al-Rabiah berbincang dengan Jaksa Agung Saudi Khalid Al-Yousef di kantor Kejaksaan Umum Riyadh",
+   "caption": "",
+   "seen": "Dua pejabat Saudi duduk berbincang di ruang tamu resmi, bendera Saudi di kiri dan bendera bertuliskan 'Kingdom of Saudi Arabia Public Prosecution' di kanan, tiga potret raja di dinding. Judul tertebak karena gambar menunjukkan pertemuan Menteri Haji dengan Kejaksaan Umum. Kredit 'Foto: SPA'.",
+   "evidence": "SPA N2742554 image M11374353",
+   "ai_prompt": "",
+   "media_id": 20865
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 453,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2742554",
+  "https://saudigazette.com.sa/article/631231 (konteks, tanpa link)",
+  "https://haj.gov.sa/en/Media-Center/Ministry-News/2026/Ministry-of-Hajj-and-Umrah-Suspends-3-Umrah-Companies-for-Violating-Accommodation-Commitments (konteks, tanpa link)"
+ ],
+ "haji_go_id": "tidak (MEDIA ARAB)",
+ "notes": "MEDIA ARAB S4. Digugurkan: SPA N2741717 130,5 juta jamaah Haramain Q2 2026 (sudah dimuat di 20400); SPA N2741928 perjanjian program Al-Qur'an Haramain (tipis, seremonial); SPA N2741968 diskon 50% Bus Madinah (untuk pelajar/lansia/disabilitas lewat tautan media sosial, kelayakan jemaah luar negeri tidak jelas); Arab News Direct Hajj 2027 (sudah 20511, tidak berlaku bagi jemaah Indonesia); berita Houthi/militer (dilarang)."
+}

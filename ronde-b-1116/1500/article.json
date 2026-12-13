@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-16T15:00:00",
+ "category": 29,
+ "title": "Petugas Kemenhaj Pohuwato Dampingi Jemaah Lansia Prioritas Rekam Biometrik Haji 2027",
+ "excerpt": "Kemenhaj Pohuwato, Gorontalo, mendampingi jemaah haji lansia prioritas sejak pendaftaran hingga rekam biometrik agar tahapan visa haji 2027 tidak terkendala.",
+ "tags": [
+  34,
+  2081,
+  582,
+  1711,
+  2074
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/1500/utama-biometrik-lansia-pohuwato.jpg",
+   "alt": "Petugas Kemenhaj Pohuwato memegang ponsel untuk merekam biometrik seorang calon jemaah haji lansia",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Seorang kakek berkemeja batik kuning duduk di kursi kayu mengulurkan telapak tangan, sementara petugas perempuan berjilbab putih memegang ponsel di atas tangannya (perekaman biometrik); foto dari templat resmi Kemenhaj Pohuwato, panel teks biru di kiri dibuang, diletakkan di tengah latar buram 16:9; sisa pita kuning dekoratif templat tampak menyilang di sisi kanan.",
+   "evidence": "thumbnail rilis gorontalo.haji.go.id: https://gorontalo.haji.go.id/uploads/general/7640a832-e15b-4a9d-b6f5-427dff959180-1794797891891.jpg (templat bertuliskan Kantor Kementerian Haji dan Umrah Kabupaten Pohuwato)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 478,
+ "sources": [
+  "https://gorontalo.haji.go.id/berita/biometrik-tanpa-kendala-kemenhaj-pohuwato-siap-layani-jemaah-lansia-prioritas-1794797891894",
+  "https://www.cnnindonesia.com/nasional/20261109204553-20-1425143/kemenhaj-resmi-buka-pelunasan-biaya-haji-reguler-mulai-hari-ini (tanpa link: kuota/kriteria lansia prioritas, jadwal pelunasan)",
+  "post 16984 (konteks Bio Visa Haji dari rilis Kemenhaj Sumut)"
+ ],
+ "haji_go_id": "gorontalo https://gorontalo.haji.go.id/berita/biometrik-tanpa-kendala-kemenhaj-pohuwato-siap-layani-jemaah-lansia-prioritas-1794797891894",
+ "notes": "Rilis tipis (tanpa tanggal kegiatan/jumlah jemaah), dilengkapi konteks Bio Visa Haji (post 16984) dan kuota lansia prioritas 10.166 + kriteria 65 th per 10/4/2027 & daftar sebelum 10/4/2022 dari CNN Indonesia (pernyataan Nurchalis 9/11). Tanggal di lead = tanggal muat rilis (Senin 16/11 WIB; publishDate 15/11 20:58 UTC). Foto utama hasil templat grafis resmi: ada pita kuning dekoratif di sisi kanan dan upscale ~1,6x (sedikit lembut). Tanpa sisipan: tidak ada foto lain yang cocok. Beda dari 16984 (Nias kolektif) dan 18521 (Gorontalo paspor, Ronde A). Cadangan pabar pelunasan TIDAK dipakai (milik 21:00 bila perlu). Kompas 2023 (lansia 80+ bebas biometrik) DIGUGURKAN: aturan lama, belum terkonfirmasi untuk 2027."
+}

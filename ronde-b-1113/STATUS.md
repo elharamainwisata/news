@@ -1,0 +1,5 @@
+# Ronde B 13 Nov 2026 (cron news-ronde-b) — SELESAI ±11:40 WIB
+13 post future: 17896 15:00 Boalemo Bank Muamalat pelunasan (gorontalo) | 17897 15:40 DKI verifikasi berkas PHD (dki) | 17904 16:00 Nusuk tiket pesawat | 17905 16:20 Nusuk jam Raudhah (SPA) | 17906 17:00 MEDIA ARAB Hadiyah 300 juta (SPA) | 17898 17:40 Tanah Bumbu monitoring travel (kalsel) | 17903 18:20 Kegiatan Group Juli 2026 Silver | 17907 19:00 Nusuk kereta listrik tawaf (SPA) | 17902 19:40 Puskes Haji Palembang (sumsel) | 17908 20:20 Hikmah malu kepada Allah (NU Online) | 17909 21:00 Jambi dam Baznas (jambi) | 17910 21:40 Masjid Agung Demak | 17911 22:20 Jembrana istithaah (bali, ilustrasi AI).
+Kosong: Nusuk 18:40 & 21:20 (bahan baru faktual tidak cukup; nusuk.sa diblokir).
+Gugur: Jambi syarat pelunasan (mirip 17533), pusat KMHU (sama dgn 17663), Dairi (sudah 2x), Jambi percaloan (tipis/mirip 17851), BPKH 10 & 6 Nov (403, tak terbaca).
+Audit: 23 gambar diunduh ulang dari WP (HTTP 200), dilihat via audit/audit1-2.jpg, lolos.

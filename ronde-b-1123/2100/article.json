@@ -1,0 +1,34 @@
+{
+ "slot": "2026-11-23T21:00:00",
+ "category": 23,
+ "title": "Imigrasi Upayakan Makkah Route untuk Jemaah Umrah 2027, Pemeriksaan Saudi Bisa Tuntas di Tanah Air",
+ "excerpt": "Menteri Imipas Agus Andrianto menyebut Imigrasi berkoordinasi dengan Saudi agar layanan Makkah Route bisa hadir bagi jemaah umrah Indonesia pada 2027.",
+ "tags": [
+  34,
+  1547,
+  1119,
+  687,
+  221
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1123/2100/makkah-route-perekaman-biometrik-jemaah.jpg",
+   "alt": "Petugas Saudi memotret biometrik jemaah haji Indonesia di konter Makkah Route bandara keberangkatan",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Jemaah pria berpeci dan berjaket krem berdiri di depan konter; petugas perempuan bercadar dan bersarung tangan mengangkat perangkat biometrik, bendera Saudi di meja, dinding bertuliskan 'Makkah Route' dan logo, gambar Menara Jam Makkah dalam peta Saudi.",
+   "evidence": "Thumbnail rilis haji.go.id 23/4/2026 'Jemaah Haji Indonesia Mulai Berangkat Melalui Makkah Route...' https://haji.go.id/uploads/general/7f150e01-0934-4134-bcf7-e864ee2c9607-1776949627084.JPG (tulisan Makkah Route terbaca di foto); crop 16:9 tanpa mengubah isi",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 453,
+ "sources": [
+  "https://news.detik.com/berita/d-8760345/menteri-agus-bangga-layanan-imigrasi-di-soetta-masuk-10-terbaik-skytrax (detikcom, Kamis 19/11/2026 16:39 WIB; LINK KELUAR SATU-SATUNYA)",
+  "https://haji.go.id/berita/jemaah-haji-indonesia-mulai-berangkat-melalui-makkah-route-layanan-kian-mudah-dan-terintegrasi-1776949627155 (rilis Kemenhaj 23/4/2026, latar layanan Makkah Route + foto; disebut tanpa link)"
+ ],
+ "haji_go_id": "pusat (latar & foto saja, rilis 23/4/2026; berita utama dari detikcom)",
+ "bpkh": "tidak",
+ "notes": "Berita 19/11 sore (±4 hari sebelum terbit, sedikit lewat 72 jam) tetapi belum pernah ditulis; satu-satunya kabar imigrasi/bandara umrah yang layak. Target Makkah Route umrah 2027 masih rencana, ditulis dengan paragraf kehati-hatian. Digugurkan: Pabar 'mafia haji & travel ilegal' 22/11 (isi dominan haji reguler daerah, porsi umrah 1 kalimat, Pabar-Imigrasi sudah 18969); 'Belasan maskapai batalkan penerbangan ke Saudi' detik d-8764856 (terkait konflik/serangan); Republika 'UU Perampasan Aset lindungi korban penipuan umrah' 20/11 (opini pengamat, politik legislasi); Bagasi Soetta & Mukomuko eksploitasi (sudah 19159/19152); Imigrasi Pabar 5.434 dokumen (bukan umrah)."
+}

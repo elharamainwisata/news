@@ -1,0 +1,27 @@
+{
+ "post_id": 18969,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Dengan data itu, petugas Imigrasi dapat mengecek legalitas travel yang dipakai pemohon paspor, termasuk status perizinan dan rekomendasi perpanjangan izin dari Kemenhaj. Langkah ini ditujukan agar masyarakat tidak mudah terjebak memakai jasa travel yang belum memiliki izin resmi.",
+   "new": "Berbekal data tersebut, Imigrasi bisa memastikan apakah travel yang tercantum dalam permohonan paspor sudah berizin, sekaligus melihat ada tidaknya rekomendasi perpanjangan izin dari Kemenhaj. Tujuannya, warga terlindungi dari jasa travel yang belum mengantongi izin resmi."
+  },
+  {
+   "old": "Kedua pihak juga membahas pemeriksaan dan wawancara yang lebih cermat saat pengajuan paspor. Pembahasan ini menyusul adanya kasus warga yang mengajukan paspor dengan alasan beribadah umrah, tetapi tidak kembali ke Indonesia setelah tiba di Arab Saudi.",
+   "new": "Pertemuan itu juga menyoroti perlunya Imigrasi lebih teliti saat memeriksa dan mewawancarai pemohon paspor. Menurut rilis, hal ini dipicu kasus warga yang mengurus paspor untuk umrah, tetapi tidak pulang ke Indonesia setelah sampai di Arab Saudi."
+  },
+  {
+   "old": "Layanan jemput bola itu direncanakan berjalan bila jumlah pemohon lebih dari 20 orang, dengan mempertimbangkan kesiapan teknis dan ketersediaan anggaran.",
+   "new": "Layanan jemput bola itu direncanakan bila pemohon lebih dari 20 orang, dan pelaksanaannya masih bergantung pada kesiapan teknis serta anggaran."
+  },
+  {
+   "old": "Ia berharap kerja sama Kemenhaj dan Imigrasi tidak berhenti pada pertukaran data, tetapi juga berupa langkah nyata yang manfaatnya langsung dirasakan masyarakat.",
+   "new": "Ia berharap kerja sama Kemenhaj dan Imigrasi terus diperkuat lewat pertukaran data dan langkah nyata yang manfaatnya langsung dirasakan masyarakat."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (kemenhaj-papua-barat-imigrasi-pengawasan-umrah.jpg, 1280x720): enam orang berdiri berjajar, lima petugas berseragam Imigrasi dan pria berpeci berkemeja putih di tengah, latar dinding marmer bertuliskan Kantor Wilayah Kementerian Haji dan Umroh Provinsi Papua Barat, Garuda, Merah Putih, bendera Kemenhaj; thumbnail rilis pabar -> LOLOS. Sisipan (rapat-kemenhaj-pabar-imigrasi-manokwari.jpg, 1600x900): lima petugas Imigrasi duduk di sofa menghadap pria berpeci di balik meja kerja, air mineral di meja tamu; foto dalam rilis pabar, caption 'Foto: Kementerian Haji dan Umrah RI' -> LOLOS.",
+ "catatan": "Rilis pabar.haji.go.id dibuka via API (terbit 16/11/2026): Senin 16/11/2026 di ruang kerja Kakanwil, tim dipimpin Analis Keimigrasian Ahli Muda Harun, Kakanwil H. Aziz Hegemur, data sementara ~30 travel di Papua Barat & Papua Barat Daya dan ~10 berizin, Fakfak/Kaimana/Teluk Wondama, Easy Passport/jemput bola >20 pemohon, sosialisasi bersama, warga tak kembali dari Saudi -> semua cocok. Diperbaiki: 3 kalimat yang hampir menyalin rilis (legalitas travel, pemeriksaan/wawancara, syarat jemput bola) ditulis ulang; pola 'tidak berhenti pada ... tetapi juga' dihilangkan. Tidak ada nama travel/PPIU (aturan 2100 terpenuhi). Link keluar 1 (rilis pabar, HTTP 200, halaman yang benar); 2 link internal HTTP 200. Judul 86, excerpt 156 karakter, 478 kata. Folder _batal_dahnil tidak diperiksa (paket batal)."
+}

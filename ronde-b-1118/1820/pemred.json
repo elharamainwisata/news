@@ -1,0 +1,47 @@
+{
+ "post_id": 18859,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Dokumentasi grup memperlihatkan jemaah perempuan bermukena di dalam Masjid Nabawi, membentangkan spanduk di Masjid Quba, berihram di Stasiun Kereta Cepat Haramain, hingga berkumpul di depan Ka’bah.",
+   "new": "Rangkaiannya mencakup kebersamaan jemaah perempuan di Masjid Nabawi, ziarah ke Masjid Quba, perjalanan berihram lewat Stasiun Kereta Cepat Haramain, hingga berkumpul di depan Ka’bah."
+  },
+  {
+   "old": "Foto bertanggal Senin (10/8/2026) menunjukkan belasan jemaah perempuan duduk dan berdiri bersama di dalam Masjid Nabawi.",
+   "new": "Pada Senin (10/8/2026), belasan jemaah perempuan berkumpul di dalam Masjid Nabawi."
+  },
+  {
+   "old": "Dokumentasi bertanggal Selasa (11/8/2026) pagi juga memperlihatkan jemaah laki-laki berbaju koko dan berpeci berdiri dalam saf di Masjid Nabawi, sementara jemaah perempuan bermukena berada di barisan belakang.",
+   "new": "Selasa (11/8/2026) pagi, jemaah laki-laki berbaju koko dan berpeci berkumpul di dalam Masjid Nabawi."
+  },
+  {
+   "old": "Dokumentasi bertanggal Rabu (12/8/2026) memperlihatkan jemaah laki-laki sudah mengenakan kain ihram.",
+   "new": "Pada Rabu (12/8/2026), jemaah laki-laki sudah mengenakan kain ihram."
+  },
+  {
+   "old": "Foto bertanggal Kamis (13/8/2026) dini hari menunjukkan jemaah sudah berada di pelataran Ka’bah dengan pakaian ihram.",
+   "new": "Kamis (13/8/2026) dini hari, jemaah sudah berada di pelataran Ka’bah dengan pakaian ihram."
+  },
+  {
+   "old": "Dokumentasi bertanggal Jumat (14/8/2026) memperlihatkan sebagian jemaah berfoto di pelataran berlatar bukit batu bertugu putih yang dikenal sebagai Jabal Rahmah.",
+   "new": "Pada Jumat (14/8/2026), sebagian jemaah mengunjungi Jabal Rahmah, bukit batu bertugu putih di Arafah."
+  },
+  {
+   "old": "Foto bertanggal Minggu (16/8/2026) dini hari kembali memperlihatkan rombongan berihram di depan Ka’bah.",
+   "new": "Minggu (16/8/2026) dini hari, rombongan kembali berihram di depan Ka’bah."
+  },
+  {
+   "old": "Papan petunjuk bertuliskan “Mas’a” terlihat di sisi kiri, bersama menara Masjidil Haram dan gedung-gedung tinggi berlampu.",
+   "new": "Di belakang mereka tampak menara Masjidil Haram dan gedung-gedung tinggi berlampu."
+  },
+  {
+   "old": "seperti terekam dalam <a href=\"https://news.elharamainwisata.com/group-8-november-platinum-silver-singgah-di-uhud-eye-berihram-di-stasiun-haramain-hingga-depan-kabah/\">dokumentasi Group November 2026 Platinum-Silver berihram di Stasiun Haramain</a>",
+   "new": "antara lain <a href=\"https://news.elharamainwisata.com/group-8-november-platinum-silver-singgah-di-uhud-eye-berihram-di-stasiun-haramain-hingga-depan-kabah/\">Group November 2026 Platinum-Silver yang berihram di Stasiun Haramain</a>"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Utama: sekitar 50 jemaah berseragam biru tua membentangkan spanduk Elharamain Wisata Silver di halaman berkerikil merah, empat menara dan kubah putih Masjid Quba di belakang (spanduk memuat tanggal grup hanya di foto) - Drive, LOLOS. Sisipan 1: 13 jemaah perempuan bermukena putih motif ungu, tas Elharamain, di antara tiang putih-emas dan karpet hijau Masjid Nabawi - Drive, LOLOS. Sisipan 2: rombongan berihram/gamis hitam membentangkan spanduk di depan kanopi geometris Stasiun Haramain, bus putih di kiri - Drive, LOLOS. Sisipan 3: tujuh jemaah laki-laki berihram berdiri dan enam perempuan berabaya hitam duduk di lantai marmer, Ka'bah dan menara Masjidil Haram malam hari - Drive, LOLOS. Semua caption 'Foto: Dokumentasi Elharamain Wisata' (foto peristiwa yang diberitakan), alt/caption tanpa tanggal keberangkatan.",
+ "catatan": "Semua gambar dari album Drive grup (sumber tercatat di article.json). Kalimat meta tentang foto ('Dokumentasi grup memperlihatkan', 'Foto/Dokumentasi bertanggal ... menunjukkan/memperlihatkan', 'seperti terekam dalam dokumentasi') ditulis ulang sebagai kalimat berita; tanggal kegiatan dipertahankan (berasal dari timestamp kirim WhatsApp, bukan tanggal keberangkatan). Klaim papan 'Mas'a' dihapus karena tidak terlihat di foto yang dipasang; kalimat saf laki-laki/perempuan di Nabawi dipersempit karena lembar kontak hanya menunjukkan jemaah laki-laki berkoko-berpeci. Klaim lain dicek ke lembar kontak album (Kubah Hijau, lesehan malam, lapangan berlatar perbukitan, gerbong kereta, Jabal Rahmah, Ka'bah 13 dan 16 Agustus): cocok; motif kursi kereta dan tiket tidak bisa dipastikan dari thumbnail, dibiarkan sesuai catatan penulis. 'Program 9 hari' terdokumentasi di spanduk. Tanpa nama jemaah, kutipan, maskapai, hotel, atau tanggal keberangkatan di teks/alt/caption/teks link. Link keluar 1 (detikNews 25/11/2019, HTTP 200, memuat hadis Tirmidzi dan Quba masjid pertama dibangun Rasulullah). Link internal 2, HTTP 200. Judul 95, excerpt 153 karakter."
+}

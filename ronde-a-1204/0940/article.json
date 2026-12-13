@@ -1,0 +1,18 @@
+{
+ "slot": "2026-12-04T09:40:00",
+ "category": 29,
+ "title": "Batal Daftar Haji Khusus, Setoran Bipih Dikembalikan lewat PIHK dan Tanpa Biaya Pengurusan",
+ "excerpt": "Sosialisasi Kemenhaj Binjai mengulas aturan pendaftaran dan pembatalan haji khusus, termasuk syarat pengembalian setoran Bipih Khusus lewat PIHK.",
+ "tags": [34, 36, 281, 573, 484],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1204/0940/utama-rombongan-haji-berdoa-arafah.jpg", "alt": "Rombongan jemaah haji berpakaian ihram berdoa bersama di Arafah dengan latar bukit batu", "caption": "", "seen": "Rombongan jemaah pria berihram dan jemaah perempuan bermukena putih bertopi biru tua menengadahkan tangan berdoa di luar tenda, berlatar pagar kawat dan bukit batu cokelat; judul tertebak karena gambar menunjukkan rombongan jemaah haji di Arafah (momen khas haji).", "evidence": "Drive perpustakaan tematik 1cg353egFOuGmZVuvhLQ3KhUdHNiv-3x9 > 'Arafah dan sekitarnya' > 'Doa bersama diluar' (1Hh21oAketn2HccVu6lhyavg-9bvcqUZ8) > IMG_1912.MOV (1SW7M8ipnchf3FrCGFeWNj1gxWRDYbZke) frame 0.5 s 2160x3840, crop y1450-2665 -> 1600x900. Sesi sama dengan IMG_1911 (dipakai ronde-b-1127/1620, 27 Nov 16:20, >7 hari). Ilustrasi Elharamain tanpa caption.", "ai_prompt": ""},
+  "2": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1204/0940/sisipan-sosialisasi-haji-khusus-binjai.jpg", "alt": "Peserta dan narasumber Sosialisasi Kebijakan Pendaftaran dan Pembatalan Haji Khusus Kemenhaj Kota Binjai berfoto bersama", "caption": "Foto: Kementerian Haji dan Umrah RI", "seen": "Sekitar 25 orang berbaju jas/batik dan gamis berfoto bersama di ruangan beratap putih berdinding kaca; judul tertebak karena gambar menunjukkan peserta sosialisasi haji khusus yang diberitakan.", "evidence": "thumbnail rilis sumut.haji.go.id https://sumut.haji.go.id/uploads/general/3384a08b-b596-4193-ad64-a92ecd507cd6-1796287313259.jpeg, crop 1280x720", "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 0,
+ "sources": ["https://sumut.haji.go.id/berita/kemenhaj-kota-binjai-gelar-sosialisasi-kebijakan-pendaftaran-dan-pembatalan-haji-khusus-1796287313264", "https://haji.go.id/uploads/general/42e9e925-bf6c-4dfd-8a02-01929b929045-1769065614485.pdf (PMHU 4/2025)"],
+ "haji_go_id": "sumut https://sumut.haji.go.id/berita/kemenhaj-kota-binjai-gelar-sosialisasi-kebijakan-pendaftaran-dan-pembatalan-haji-khusus-1796287313264",
+ "notes": "Fakta pendaftaran/pembatalan dicek ke teks PMHU 4/2025 (Pasal 3,5,6-8,25-30). Cadangan Menhaj perkuat layanan 2027 (haji reguler) tidak dipakai."
+}

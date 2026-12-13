@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-29T13:40:00",
+ "category": 23,
+ "title": "Kemenhaj Gorontalo Wajibkan Jemaah Umrah Ikut Manasik Minimal Dua Kali, yang Pernah Umrah Juga",
+ "excerpt": "Kanwil Kemenhaj Gorontalo mewajibkan calon jemaah umrah ikut manasik minimal dua kali, termasuk yang sudah pernah umrah, agar tak tertinggal informasi terbaru.",
+ "tags": [
+  34,
+  879,
+  998,
+  2074,
+  608
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1129/1340/utama-pembimbing-beri-bimbingan-jemaah-umrah.jpg",
+   "alt": "Pembimbing berdiri memberi bimbingan kepada rombongan jemaah umrah yang duduk di karpet musala",
+   "caption": "",
+   "seen": "Pembimbing berpeci putih dan bergamis berdiri di depan rombongan jemaah pria dan jemaah perempuan bermukena yang duduk di karpet biru bermotif bintang sebuah musala; jemaah tampak dari belakang, tanpa close-up wajah, tanpa spanduk/logo",
+   "evidence": "Drive album Elharamain 1447 H/5.NOVEMBER/9 NOVEMBER 2025 SILVER, WhatsApp Image 2025-11-14 at 07.30.22_439905de.jpg (1GK435odNRswnEkWninLkc0DjuHrNUF0w); foto ilustrasi bimbingan jemaah umrah, tanpa caption. Foto rilis haji.go.id DITOLAK: memuat spanduk nama biro perjalanan lain.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 459,
+ "sources": [
+  "https://gorontalo.haji.go.id/berita/mansur-basir-tegaskan-jemaah-umrah-wajib-ikut-manasik-1795848915126",
+  "https://gorontalo.haji.go.id/api/news/mansur-basir-jemaah-umrah-harus-siap-menjaga-amanah-panggilan-allah-1795849289069 (tanpa link)"
+ ],
+ "haji_go_id": "gorontalo (2 rilis, referenceUrl kosong -> /berita/<slug> HTTP 200)",
+ "notes": "Riset viral: ronde-a-1129/viral.txt (tak ada topik viral lolos). Nama biro penyelenggara di rilis sengaja tidak disebut. Rilis menulis kegiatan 'Sabtu (28/11/2026)' padahal diunggah 27/11 -> tanggal kegiatan tidak ditulis. Digugurkan: undian umrah Nusuk (dobel 19655), Khofifah umrahkan ibu korban perundungan (sensitif), outfit umrah selebritas (gosip), maskapai tangguhkan penerbangan ke Saudi (>72 jam, konflik), isu peleburan BPKH (polemik, BPKH dilarang), Salat Arba'in/dam MUI 2027 (haji reguler), Kemenhaj Batam 20 jemaah travel tak berizin (24/11, >72 jam, negatif)."
+}

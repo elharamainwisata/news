@@ -1,0 +1,35 @@
+{
+ "slot": "2026-11-14T12:20:00",
+ "category": 30,
+ "title": "Baru Daftar Haji, Kapan Masa Tunggu Dihitung dan Bagaimana Cek Perkiraan Berangkat?",
+ "excerpt": "Masa tunggu haji reguler dihitung sejak nomor porsi terbit. Ini penjelasan Kemenhaj soal setoran awal, cek jadwal lewat Satu Haji, dan fatwa MUI soal menunda.",
+ "tags": [
+  34,
+  675,
+  590,
+  1948,
+  463
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1220/kemenhaj-dairi-sosialisasi-majelis-taklim-payung-raja.jpg",
+   "alt": "Petugas Kemenhaj Dairi berfoto bersama jemaah perempuan Majelis Taklim Payung Raja seusai sosialisasi pendaftaran haji",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Foto bersama di ruangan berdinding krem berkarpet biru: sekitar 15 ibu berjilbab dan bergamis warna-warni berdiri berjajar, di depan seorang pria berjas hitam berlutut dan seorang perempuan berjilbab hitam berseragam duduk; bingkai foto di dinding terpotong di atas. Tidak ada close-up satu wajah.",
+   "evidence": "Thumbnail resmi rilis sumut.haji.go.id https://sumut.haji.go.id/uploads/general/0dc3817a-65dd-4e9f-9a61-b581bae722a4-1794538360399.jpg (rilis 'Bahas Masa Tunggu hingga Biaya Haji, Kemenhaj Dairi Bekali Jemaah Payung Raja...', 12/11/2026). Asli 900x659, crop 16:9 y130-636, diperbesar ke 1200x675 (resolusi sumber terbatas), q82. Belum pernah dipakai (grep ID di semua article.json). Nama orang di foto tidak ditulis karena rilis tidak menyebut siapa yang tampak.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 679,
+ "sources": [
+  "https://sumut.haji.go.id/berita/bahas-masa-tunggu-hingga-biaya-haji-kemenhaj-dairi-bekali-jemaah-payung-raja-dengan-informasi-pendaftaran-1794538360405 (link keluar satu-satunya)",
+  "https://maluku.haji.go.id/berita/edukasi-haji-sejak-dini-kemenhaj-maluku-sapa-siswa-man-ambon-1794491534055 (setoran awal Rp25 juta, aplikasi Satu Haji, antrean administratif 26 tahun; disebut tanpa link)",
+  "rilis Kemenhaj Maluku 'Moluccas Financial Days, Kakanwil Ingatkan Jemaah' 13 Nov (setoran awal di BPS-BPIH atas nama sendiri; hanya sebagai latar, tidak dikutip langsung)",
+  "https://ntb.haji.go.id/berita/tindak-lanjut-arahan-presiden-prabowo-antrean-faktual-haji-turun-jadi-14-tahun-1790601094020 (Wamenhaj 28/9/2026: 49 -> 26 -> 14 tahun, 5,7 juta data, 400 ribu tidak valid; disebut tanpa link)",
+  "https://mui.or.id/storage/fatwa/c1c4ccdafdc00319271ff71a111beab2-lampiran.pdf (Fatwa MUI 005/MUNAS X/MUI/XI/2020; disebut tanpa link)"
+ ],
+ "haji_go_id": "sumut (Kemenhaj Dairi) | https://sumut.haji.go.id/berita/bahas-masa-tunggu-hingga-biaya-haji-kemenhaj-dairi-bekali-jemaah-payung-raja-dengan-informasi-pendaftaran-1794538360405",
+ "notes": "PENGGANTI paket lama (rilis KMHU/Mataram, digugurkan karena sudah dipakai 17686; paket lama di 1220/old/). Rilis Dairi tipis (tanpa angka biaya/masa tunggu), jadi angka dilengkapi dari rilis haji.go.id lain yang disebut tanpa link: Kanwil Maluku (MAN Ambon 12/11: setoran awal Rp25 juta, Satu Haji, 26 tahun administratif) dan siaran Setpres yang dimuat ntb.haji.go.id (28/9: antrean faktual 14 tahun). Catatan: rilis Maluku MAN Ambon belum pernah dijadikan artikel sendiri; bila induk ingin memakainya untuk slot lain, bagian di sini hanya kutipan pendukung. Beda dari 17316 & 16800 (tahapan/syarat daftar di majelis taklim Dairi) dan TJ 16983 (penggabungan/pelimpahan porsi, hanya ditautkan). Angka pelunasan Riau Rp23,13 juta via link internal 17590. Contoh penanya (45 tahun) adalah ilustrasi redaksi. Calon digugurkan: pelimpahan nomor porsi ke ahli waris (sudah 16218 & 16983), 'apa beda BPIH dan Bipih' (rilis Dairi tidak merinci angka subsidi)."
+}

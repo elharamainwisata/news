@@ -1,0 +1,32 @@
+{
+ "post_id": 20869,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Ketentuan itu menjadi bagian materi sosialisasi Kantor Kementerian Haji dan Umrah Kota Binjai, Sumatera Utara, Kamis (3/12/2026).",
+   "new": "Pembatalan dan pengembalian Bipih Khusus menjadi salah satu materi sosialisasi Kantor Kementerian Haji dan Umrah Kota Binjai, Sumatera Utara, Kamis (3/12/2026)."
+  },
+  {
+   "old": "memiliki kartu keluarga, KTP atau identitas anak, serta kepesertaan aktif Jaminan Kesehatan Nasional.",
+   "new": "memiliki kartu keluarga; KTP, kartu identitas anak, dan/atau akta kelahiran; serta kepesertaan aktif Jaminan Kesehatan Nasional."
+  },
+  {
+   "old": "Ahli waris menambahkan akta atau surat keterangan kematian serta surat keterangan ahli waris dan kuasa waris.",
+   "new": "Bila diajukan ahli waris, berkasnya mencakup SPH Khusus, bukti setoran, fotokopi rekening ahli waris, akta atau surat keterangan kematian, serta surat keterangan ahli waris dan kuasa waris."
+  },
+  {
+   "old": "Sebelumnya, Kanwil Kemenhaj Jawa Barat menggelar <a href=\"https://news.elharamainwisata.com/layanan-kemenhaj-jabar-nol-rupiah-calon-jemaah-haji-khusus-diminta-daftar-lewat-pihk-berizin/\">sosialisasi pedoman serupa</a> dan meminta calon jemaah mendaftar hanya lewat PIHK berizin.",
+   "new": "Di Jawa Barat, <a href=\"https://news.elharamainwisata.com/layanan-kemenhaj-jabar-nol-rupiah-calon-jemaah-haji-khusus-diminta-daftar-lewat-pihk-berizin/\">sosialisasi pedoman haji khusus</a> pada 24 November 2026 juga memuat imbauan agar calon jemaah mendaftar hanya lewat PIHK berizin."
+  },
+  {
+   "old": "sebab besaran pengembalian mengikuti perjanjian tersebut. Bila ada pihak yang meminta biaya pengurusan pembatalan, ingat bahwa Pasal 30 PMHU 4/2025 melarang PIHK memungutnya.",
+   "new": "sebab pengembalian dilakukan sesuai perjanjian tersebut. Bila PIHK meminta biaya pengurusan pembatalan, ingat bahwa Pasal 30 PMHU 4/2025 melarang pungutan itu."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "HAJI PLUS",
+ "gambar": "utama-rombongan-haji-berdoa-arafah.jpg (media 20867): rombongan berihram dan bermukena, topi biru tua serta lanyard Elharamain Wisata, berdoa di samping tenda berlatar pagar dan bukit batu (suasana Masyair/Arafah); hasil zoom: payung merah bertulisan Arab, tidak ada nama travel lain; tanpa caption. LOLOS (haji, artikel aturan, bukan kasus). sisipan-sosialisasi-haji-khusus-binjai.jpg (20868): sekitar 25 peserta berfoto di ruang beratap putih; zoom tidak menemukan spanduk/nama travel; kredit Kemenhaj. LOLOS.",
+ "catatan": "Dicek 4 Des: API sumut.haji.go.id rilis Binjai (Kamis 3/12, peserta PIHK/PPIU/KBIHU, narasumber Torang Rambe, materi, rujukan UU & PMHU 4/2025, harapan kantor); PDF PMHU 4/2025 diunduh dari haji.go.id (Pasal 3-8, 25-30, ditetapkan 20/11/2025). Diperbaiki: lead mengesankan larangan biaya dibahas di sosialisasi (rilis tidak menyebutnya), syarat KTP/KIA/akta kelahiran (Ps 5), daftar berkas ahli waris (Ps 28 ayat 1), atribusi artikel internal Jabar, 'besaran pengembalian' (Ps 25 hanya 'sesuai perjanjian'). Link keluar 1; dua link internal hidup dan relevan. Haji khusus, bukan haji reguler."
+}

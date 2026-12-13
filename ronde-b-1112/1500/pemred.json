@@ -1,0 +1,23 @@
+{
+ "post_id": 17740,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Sepekan sebelumnya, Kanwil DKI sudah menginventarisasi hambatan",
+   "new": "Beberapa hari sebelumnya, Kanwil DKI sudah menginventarisasi hambatan"
+  },
+  {
+   "old": "Sehari sebelum rapat pelunasan, Senin (9/11/2026), Kanwil DKI menggelar Rapat Koordinasi Persiapan Pemberangkatan dan Pemulangan Jemaah Haji 1448 H/2027 M di Hotel Millennium, Kebon Sirih, Tanah Abang, Jakarta Pusat.",
+   "new": "Pada Senin-Selasa (9-10/11/2026), Kanwil DKI juga menggelar Rapat Koordinasi Persiapan Pemberangkatan dan Pemulangan Jemaah Haji 1448 H/2027 M di Hotel Millennium, Kebon Sirih, Tanah Abang, Jakarta Pusat."
+  },
+  {
+   "old": "Pemberangkatan dan Pemulangan Jemaah Haji DKI Jakarta, Senin (9/11/2026). Foto:",
+   "new": "Pemberangkatan dan Pemulangan Jemaah Haji DKI Jakarta yang digelar 9-10 November 2026. Foto:"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (rakor-pelunasan-bipih-kanwil-kemenhaj-dki-jakarta.jpg): pria berkemeja batik merah-hitam bertanda pengenal berbicara di meja rapat kantor sambil memegang kertas, cangkir kopi dan kudapan di depannya, dua kepala peserta di latar depan; foto sisipan resmi rilis dki.haji.go.id rakor pelunasan, tanpa nama di alt/caption - LOLOS. Sisipan (disdukcapil-dki-rakor-pemberangkatan-haji-1448.jpg): pria berseragam cokelat dengan papan nama FIRMAN berbicara memegang mikrofon di panggung, di sebelahnya pria berkemeja putih memegang tablet, spanduk 'SENIN-SELASA, 09 - 10 NOVEMBER 2026 ... Tanah Abang, Jakarta Pusat' - cocok dengan rilis Firman, kredit Kemenhaj benar - LOLOS (caption diperbaiki tanggalnya).",
+ "catatan": "Dicek via API dki.haji.go.id (3 rilis) + haji.go.id (pelunasan): nama/jabatan Suviyanto, Mulizar, Firman, Mohammad Ali Sadikin, Ronni Fajar Purba, lokasi SG2 Lt 2 dan Hotel Millennium, Bipih Jakarta Rp53.543.779, Solo/Yogyakarta Rp52.710.779, Kertajati Rp55.101.279, nilai manfaat Rp43.817.526,35, dukungan Rp3,2 juta, jadwal tahap I/II dan jam layanan - semua cocok. Rilis rakor pelunasan terbit Selasa 10/11 (cocok). Diperbaiki: rakor pemberangkatan berlangsung 9-10 November (spanduk di foto), bukan hanya Senin, dan hari sesi Firman tidak disebut rilis sehingga caption tidak lagi menyebut 'Senin'; 'sepekan sebelumnya' diganti 'beberapa hari sebelumnya' karena artikel pemetaan kendala terbit 7/11 (3 hari). Tidak ada salinan kalimat sumber yang dominan, tidak ada frasa AI terlarang/travel lain. Tidak bisa diverifikasi: tanggal persis inventarisasi kendala (merujuk artikel internal)."
+}

@@ -1,0 +1,40 @@
+{
+ "post_id": 19926,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "muazin, dan penuntut ilmu dari komunitas Muslim setempat.",
+   "new": "muazin, dan penuntut ilmu."
+  },
+  {
+   "old": "Menurut SPA, kursus di Lima ini merupakan kursus keilmuan kedua yang digelar kementerian tersebut tahun ini. Kegiatan semacam ini menjadi bagian dari program pendidikan keagamaan Saudi bagi komunitas Muslim di luar negeri.",
+   "new": "SPA menyebut kegiatan itu sebagai kursus keilmuan kedua pada tahun ini yang berlangsung di Lima."
+  },
+  {
+   "old": "Ia juga berterima kasih kepada kementerian Saudi yang menggelar kursus pendidikan Islam di negaranya. Menurut dia, dukungan itu memperkuat inisiatif kelembagaan Islam, menyebarkan pemahaman Islam yang benar, dan mempererat persaudaraan sesama Muslim, khususnya di negara-negara Amerika Latin.",
+   "new": "Ia juga menghargai kementerian Saudi yang menggelar kursus pendidikan Islam di negaranya. Menurut dia, dukungan itu mencerminkan komitmen Saudi melayani komunitas Muslim. Komitmen tersebut mencakup penguatan prakarsa lembaga Islam, penyebaran pengetahuan yang tepat tentang Islam, dan persaudaraan sesama Muslim, khususnya di negara-negara Amerika Latin."
+  },
+  {
+   "old": "Salah satunya kursus tiga hari di Male, Maladewa, yang juga dihadiri sekitar 120 imam, khatib, muazin, dan penuntut ilmu. Kursus di Maladewa itu membahas akidah yang lurus serta nilai kasih sayang dan kebajikan dalam Islam.",
+   "new": "Menurut laporan tersebut, rangkaian kursus pada triwulan itu mengangkat beragam tema keilmuan serta mendorong sikap moderat dan seimbang. Programnya juga diarahkan untuk memperdalam pengetahuan syariat para imam, dai, dan penuntut ilmu, sekaligus meningkatkan kemampuan mereka dalam berdakwah."
+  },
+  {
+   "old": "Pada November ini, paviliunnya di Pameran Buku Internasional Kuwait membagikan mushaf dan menghadirkan tur virtual Dua Masjid Suci, sebagaimana diberitakan",
+   "new": "Pada November ini, stannya di Pameran Buku Internasional Kuwait ke-49 membagikan 2.000 mushaf Al-Qur’an dan menghadirkan tur virtual Dua Masjid Suci. Pameran yang dibuka Rabu (18/11/2026) itu diikuti 592 peserta dari 34 negara dan dijadwalkan berlangsung hingga 28 November. Mushaf berbagai edisi dan ukuran tersebut merupakan hadiah dari Raja Salman. Kementerian juga menyiapkan 350 terbitan tentang wawasan keislaman dan nilai moderasi, sebagaimana diberitakan"
+  },
+  {
+   "old": " Hingga berita ini disusun, SPA belum merinci jadwal kursus berikutnya di kawasan Amerika Latin.",
+   "new": ""
+  },
+  {
+   "old": "membekali diri dengan ilmu sebelum berangkat sama pentingnya dengan menyiapkan dokumen.",
+   "new": "siapkan bekal ilmu bersamaan dengan pengurusan dokumen keberangkatan."
+  }
+ ],
+ "title_new": "Saudi Tutup Kursus Akidah di Lima Peru, Diikuti Sekitar 120 Imam hingga Penuntut Ilmu",
+ "excerpt_new": "Kementerian Urusan Islam Saudi menutup kursus keilmuan lima hari di Lima, Peru, yang diikuti sekitar 120 imam, khatib, muazin, dan para penuntut ilmu.",
+ "topic_type": "LAIN",
+ "gambar": "Utama (kursus-keilmuan-lima-peru.jpg, media 19909): pria bersorban dan berbisht menyerahkan sertifikat kepada perempuan berjilbab di depan spanduk Arab 'daurah ilmiah di Republik Peru 2026' dan spanduk Asociacion Islamica del Peru; kredit 'Foto: SPA', logo SPA tidak tampak; LOLOS. Sisipan (sertifikat-kursus-peru.jpg, 19910): pria bersorban yang sama menyerahkan sertifikat kepada pria berpeci putih berkacamata, spanduk sama, kredit 'Foto: SPA'; LOLOS (adegan sejenis tetapi bukan foto kembar). Alt foto utama menyebut penyerah sertifikat sebagai 'Perwakilan Kementerian Urusan Islam Saudi' (jabatan orang di foto tidak tertulis di sumber yang saya buka); disarankan Pemred ganti alt media menjadi 'Penyerahan sertifikat kepada seorang peserta di Asosiasi Islam Peru, Lima'.",
+ "catatan": "Dibuka: spa.gov.sa/en/N2736878 (26/11: kursus kedua tahun ini di Lima, 5 hari, sekitar 120 imam/dai/muazin/penuntut ilmu, tauhid, manhaj moderat, tujuan), N2736771 Arab (Pusat Kebudayaan Raja Fahd Argentina, Asosiasi Islam Lima, Kitab As-Sunnah Al-Muzani, tema), N2734763 24/11 (Murad Hamida), Arab News 30/9 (58 kursus, 29 negara, 11.055 peserta, tujuan), artikel internal Kuwait HTTP 200 (stan, dibuka 18/11 s.d. 28/11, 350 terbitan). Diperbaiki: judul lama keliru ('120 imam dan khatib', padahal 120 mencakup muazin dan penuntut ilmu; 'Muslim Peru' tak disebut sumber), 'komunitas Muslim setempat' di lead/excerpt, atribusi Hamida diluruskan (dukungan mencerminkan komitmen Saudi), 'Salah satunya' kursus Maladewa tidak terbukti masuk 58 kursus (Arab News tak menyatakannya) -> diganti tujuan program dari Arab News, 'paviliunnya' -> stan, kalimat pengisi dan pengulangan dihapus. Panjang dijaga dengan fakta dari sumber yang sudah dipakai. 1 link keluar (SPA)."
+}

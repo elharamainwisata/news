@@ -1,0 +1,34 @@
+{
+ "slot": "2026-12-01T13:00:00",
+ "category": 29,
+ "title": "Tips HIMPUH soal Tawaf Qudum: Sunah bagi Jemaah Haji Ifrad dan Qiran saat Tiba di Makkah",
+ "excerpt": "HIMPUH menjelaskan tawaf qudum disunahkan bagi jemaah haji ifrad dan qiran saat tiba di Makkah sebelum wukuf, sedangkan jemaah tamattu tidak perlu terpisah.",
+ "tags": [
+  34,
+  111,
+  1478,
+  1284,
+  123
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1201/1300/tawaf-qudum-mataf-kabah.jpg",
+   "alt": "Ribuan jemaah haji bertawaf mengelilingi Ka'bah di pelataran Masjidil Haram, Makkah",
+   "caption": "",
+   "seen": "Panorama pelataran Masjidil Haram dari lantai atas: Ka'bah di tengah dikelilingi ribuan jemaah berpakaian putih yang bertawaf, menara dan crane di latar, kubah-kubah atap di depan; tanpa wajah jelas, tanpa spanduk/atribut travel, tanpa watermark. Judul tertebak karena gambar menunjukkan jemaah bertawaf mengelilingi Ka'bah di Masjidil Haram (tempat tawaf qudum), dan sumber foto menyebutnya tawaf saat musim haji.",
+   "evidence": "Pexels 4744570 'Crowded pilgrims performing Tawaf around the Kaaba in Mecca, Saudi Arabia during Hajj' (hasil https://www.pexels.com/search/tawaf/), unduh images.pexels.com w=1600 (1600x1062) -> crop 16:9 tengah -> 1600x900 q82. Lisensi Pexels tanpa kredit. Tidak ada di paket ronde/produksi mana pun (grep). Foto tawaf netral sesuai brief S7. | QC R2 1 Des: judul Pexels memuat 'during Hajj' (bukti tertulis haji); dibandingkan contact sheet 100 featured post sejak 24 Nov, tidak ada foto sama/sudut sama. Bukan foto Armuzna karena tawaf qudum dikerjakan di Masjidil Haram sebelum wukuf; foto Masyair tidak menggambarkan isi; sesi Armuzna album HAJJ 1447 habis 7 hari. Drive 'Thawaf ifadhah' dicek: 3 JPG buram/close-up wajah/atribut travel lain, ditolak.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 469,
+ "sources": [
+  "https://himpuh.or.id/blog/detail/5304/mengenal-tawaf-qudum-ibadah-sunah-sebagai-penghormatan-kepada-ka-bah",
+  "NU Online 'Sunnah Tawaf Qudum, Bentuk Penghormatan Kepada Masjidil Haram Saat Baru Tiba' (2/5/2025, disebut tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "TIPS HIMPUH (slot grid Nusuk cadangan 16:20, urutan (1) karena Nusuk diambil S8; nusuk.txt S4: tak ada kabar Nusuk baru). HIMPUH 5304 terbit 18/11/2026 -> 'per November 2026'. Tidak dobel 14 hari: tak ada judul qudum/ifrad/qiran; 20170 (6 beda haji-umrah) dicek tak menyebut qudum. Fakta HIMPUH merujuk Buku Tuntunan Manasik Kemenag; NU Online hanya untuk hukum sunah tanpa dam. Gambar utama tawaf netral Ka'bah (topik tawaf, sesuai arahan brief), bukan Armuzna: topik bukan kebijakan haji melainkan tata cara tawaf di Masjidil Haram. Link keluar 1 (HIMPUH); link internal 20170; link situs utama paket-haji-plus. Tag: 34, 111 tawaf, 1478 himpuh, 1284 manasik haji, 123 Haji Plus. | INDUK: sisipan 2 (tawaf-tujuh-putaran-kabah.jpg) dibuang: mirip foto aerial 38546892 yang dipakai 25 Nov. | R2 Ronde A 1 Des: dipakai ulang slot 13:00; fakta dicek ulang ke HIMPUH 5304 (terbit 18/11/2026) & NU Online; excerpt dirapikan; tanpa sisipan."
+}

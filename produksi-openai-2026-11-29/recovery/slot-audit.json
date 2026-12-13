@@ -1,0 +1,26 @@
+{
+  "checked_WIB": "2026-11-29T13:42:43.472972",
+  "six_middle_role_ids": [
+    20167,
+    20168,
+    20194,
+    20196,
+    20198,
+    20202
+  ],
+  "all_six_middle_roles_filled": true,
+  "empty_clock_times_20min_grid_before_23": [
+    "14:40",
+    "15:20",
+    "16:40",
+    "17:20",
+    "18:00",
+    "19:20",
+    "20:00",
+    "20:40",
+    "22:00",
+    "22:40"
+  ],
+  "safe_additional_ordinary_grid_slots": [],
+  "note": "Nusuk grid16:20/19:00 tetap grid. Tengah08:00 sudah dipindah14:00;10:40 dan13:20 baseline;16:00/18:40/21:20 terisi. Memindah satu slot tengah hanya memindah lubang, bukan menambah kapasitas. Waktu kosong tidak sama dengan slot tambahan yang diotorisasi."
+}

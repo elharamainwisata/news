@@ -1,0 +1,6 @@
+nusuk.txt — S4 Ronde B 30 Nov 2026 (ditulis 11:06 WIB)
+HASIL SPA: TIDAK ADA kabar Nusuk baru setelah 29 Nov 2026.
+- Diperiksa: https://portalapi.spa.gov.sa/api/v1/news?page=1..25&locale=en (500 berita, 24 Nov 05:25 s.d. 30 Nov 10:57 WIB). Tak ada judul memuat "Nusuk".
+- Terkait jemaah tapi BUKAN Nusuk: N2738818 "GASTAT Issues Umrah Statistics for Q2 2026" (29 Nov) -> dipakai S4 slot 1700.
+- Arab News/Saudi Gazette (WebSearch 11:12 WIB, domain arabnews.com/spa.gov.sa/saudigazette.com.sa, "Nusuk app new service November 2026"): TIDAK ADA kabar Nusuk baru Nov 2026. Terakhir: SPA N2710068 (25 Okt 2026) pemesanan kereta listrik (electric cart) tawaf & sa'i lewat Nusuk - sudah lama, cek judul 14 hari bila mau dipakai sebagai ulasan.
+KESIMPULAN: KOSONG - S8 pakai ULASAN FITUR / TIPS sesuai brief.

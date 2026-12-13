@@ -1,0 +1,24 @@
+{
+ "post_id": 20390,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Direktur Pemberdayaan Pesantren Yusi Damayanti menjelaskan, santri akan belajar pemrograman atau <em>coding</em> serta cara memecahkan masalah secara runtut yang dikenal sebagai <em>computational thinking</em>. Keduanya dipelajari lewat praktik langsung.",
+   "new": "Menurut Direktur Pemberdayaan Pesantren Ditjen Pesantren Kemenag Yusi Damayanti, santri akan langsung praktik menyusun kode program atau <em>coding</em>. Mereka juga dilatih <em>computational thinking</em>, yakni kemampuan menguraikan masalah dan menyelesaikannya tahap demi tahap."
+  },
+  {
+   "old": "Informasi pendaftaran tersedia melalui kode QR pada poster resmi program, laman pesantren.kemenag.go.id, dan akun media sosial @pesantrenkemenag.",
+   "new": "Pengurus pesantren dapat mencari keterangan pendaftaran di laman pesantren.kemenag.go.id, akun media sosial @pesantrenkemenag, atau memindai kode QR yang tercetak di poster resmi program."
+  },
+  {
+   "old": "setelah Kemenag membuka <a href=\"https://news.elharamainwisata.com/kemenag-buka-empat-pelatihan-pesantren-di-mooc-pintar-dari-e-ijazah-hingga-cegah-kekerasan/\">empat pelatihan pesantren di MOOC Pintar</a> dan Menag meminta <a href=\"https://news.elharamainwisata.com/menag-minta-majelis-masyayikh-tertibkan-tata-kelola-pesantren-dan-sanad-keilmuan-kiai/\">Majelis Masyayikh menertibkan tata kelola pesantren</a>.",
+   "new": "setelah Kemenag membuka <a href=\"https://news.elharamainwisata.com/kemenag-buka-empat-pelatihan-pesantren-di-mooc-pintar-dari-e-ijazah-hingga-cegah-kekerasan/\">empat pelatihan pesantren di MOOC Pintar</a>, mulai dari pengelolaan e-ijazah hingga pencegahan kekerasan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama 20388 (satu-satunya, tanpa sisipan): foto dari atas, dua tangan berlengan jaket denim merakit robot mobil beroda dengan papan mikrokontroler biru, dua baterai hijau, kabel warna-warni dan kabel USB biru, kit robot merah di sekitarnya; tanpa wajah, tanpa logo/teks. Pexels 7868836 (bebas kredit, bukan CC BY), tanpa caption - LOLOS (cocok pelatihan robotika, bukan foto ibadah sehingga aturan umrah/haji tidak berlaku).",
+ "catatan": "Sumber dibuka: Kompas.com Cahaya 29/11/2026 (curl ulang 200, judul cocok, satu-satunya link keluar): program Bantuan Sarana dan Pelatihan Robotika untuk Negeri, 350 pesantren percontohan, Direktur Pemberdayaan Pesantren Ditjen Pesantren Yusi Damayanti, kutipan 'Harapan utama ... global' persis, empat syarat (izin operasional/EMIS/NSPP; jenjang Ula-Wustha-Ulya; ruang + min. 7 laptop + proyektor; pendamping + persetujuan pimpinan), kewajiban pembinaan/pemantauan/evaluasi, kanal pendaftaran - semua cocok; Minggu 29/11 benar. Antara 5803017 (21/10/2026): kutipan Menag 'Bahkan, dari pondok pesantren lahir ... beasiswa' persis (laporan Oktober 2026 benar). Antara 5795641: Wapres Gibran di Dalwa Pasuruan Jumat 16/10/2026; Tremas Pacitan 30 April 2026, 30 santri MA, dua hari, kurikulum berpikir komputasional - cocok. Perbaikan: paragraf coding/computational thinking dan kalimat kanal pendaftaran hampir menyalin Kompas -> ditulis ulang (D); paragraf konteks keliru membingkai permintaan Menag kepada Majelis Masyayikh sebagai 'pelatihan' -> link Majelis Masyayikh dilepas, tinggal link internal MOOC (200, relevan). Narahubung pribadi di sumber sengaja tidak dimuat. Batas waktu pendaftaran tidak ada di sumber (kalimat 'Hingga berita ini disusun' tepat). Judul 94 kar, excerpt 159 kar satu kalimat, kata setelah perbaikan ~475. Tidak dobel 14 hari (pesantren lain: MOOC 19526, Masyayikh 19842, dana abadi 19596). Tanpa travel lain."
+}

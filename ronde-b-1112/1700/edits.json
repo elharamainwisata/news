@@ -1,0 +1,80 @@
+{
+ "content_hash": "ca9b722b4e98f729b704a045a643487a188bc4d3",
+ "blocks": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "hash": "5fb20963348515f69129ce032d396a163e34a6b4"
+  },
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "hash": "16248efa0ee0234c7213273b43063d0b5a71f874"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "hash": "9eda5dcd9dda9b052e27f0f0c7dea7b3277cf0e7"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "hash": "40fff0c2b0eac129182a1fafb6dd904429738f2e"
+  },
+  {
+   "index": 4,
+   "type": "core/paragraph",
+   "hash": "c532ef625ac3069e2e7fcd13d794f57895430210"
+  },
+  {
+   "index": 5,
+   "type": "core/image",
+   "hash": "172517a94c3e4222bbb794d49b7e1c35665ac06f"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "hash": "8cbbf079aa66c82dec3ccc9c2782c9c692f65c3f"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "hash": "9793978e900f4a689f03ad2bdf426e77d998d3a0"
+  },
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "hash": "3f798041535ba84a8131c8d20ecd6908e3a6df08"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "hash": "59dbdf28631309db512452ad8cd36359a71851b2"
+  },
+  {
+   "index": 10,
+   "type": "core/paragraph",
+   "hash": "eab847e56860092eb64a74aa562dcf0dd44953b9"
+  },
+  {
+   "index": 11,
+   "type": "core/paragraph",
+   "hash": "a0243dbb3f5c95682e8b5506f50dd109a319b903"
+  }
+ ],
+ "edits": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "old_hash": "5fb20963348515f69129ce032d396a163e34a6b4",
+   "new_markup": "<!-- wp:paragraph -->\n<p><strong>ELHARAMAIN NEWS</strong> – Konferensi dan Pameran Haji keenam di Jeddah, Arab Saudi, resmi ditutup pada Rabu (11/11/2026) setelah berlangsung empat hari. Ajang yang disebut sebagai tonggak penting persiapan awal musim haji 1448 H itu mencatat lebih dari 200.000 pengunjung dan 2.553 kesepakatan, sekaligus merampungkan pengaturan haji dengan kantor urusan haji dari 74 negara.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "old_hash": "3f798041535ba84a8131c8d20ecd6908e3a6df08",
+   "new_markup": "<!-- wp:paragraph -->\n<p>Dalam sesi penghargaan, Wakil Menteri Haji dan Umrah Arab Saudi Abdulfattah Mashat menyerahkan sejumlah anugerah, antara lain Labbitom Award untuk penyedia layanan jemaah terbaik, Tawasul Award edisi ketiga untuk media dan penyadaran jemaah, serta Mobdeoon Award. Penghargaan itu diberikan kepada lembaga, inisiatif, produk, dan layanan yang dinilai membantu meningkatkan mutu layanan bagi jemaah.</p>\n<!-- /wp:paragraph -->"
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,4 @@
+nusuk.txt Ronde A 29 Nov 2026 (S5, 05:05 WIB)
+Cek SPA API page 1-3 (locale en, s.d. ±29 Nov dini hari): TIDAK ada kabar Nusuk baru (isi: KSrelief, Houthi/koalisi = politik/militer, olahraga, falconry, kerumunan Nabawi N2738292 -> bukan Nusuk). www.nusuk.sa tidak diakses (blokir bot).
+0800 ULASAN NUSUK: Panduan Layanan & Platform Kemenhaj Saudi (haj.gov.sa/en/E-Services/Services-Guide, last updated 15/11/2026, PDF Services Guide Sep 2026): layanan aplikasi Nusuk Mushaf, Habits, Nusuk Quiz, Reports.
+1040 ULASAN NUSUK: Syarat Penggunaan Nusuk Umrah (https://umrah.nusuk.sa/TermsOfUse).

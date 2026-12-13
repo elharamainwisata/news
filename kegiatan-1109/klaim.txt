@@ -1,0 +1,14 @@
+KLAIM ALBUM KEGIATAN - tugas TAMBAHAN 4 artikel Kegiatan (agen News, 9 Nov 2026, ditulis 08:55 WIB)
+Ronde A/B: JANGAN pakai album di bawah ini untuk artikel Kegiatan hari ini.
+
+1. 1448 H / 5.OKTOBER / 24 OKTOBER 2026 PLATINUM 2  - folder 1rNMYovvibm6BC4XHbiK7FFGq9MQaCM5T - tema: kegiatan ibadah/ziarah rombongan (Platinum 1 sudah ditulis di post 16631)
+2. 1448 H / 5.OKTOBER / 7 OKT 2026 12H BUS 2        - folder 1gXtI-AYNBfShMJSpeVvBfQ-ez3L_eYcx - tema: ziarah/ibadah rombongan bus 2 (Bus 1 sudah di post 15934/15996)
+3. 1448 H / 5.OKTOBER / 21 OKTOBER 2026 12H BUS 2   - folder 165SIPVKTkiGgLzsvw4Ghmu6MjsOZAIUS - tema berbeda dari post 16591 (Uhud Eye/kereta/ihram)
+4. 1448 H / 3.AGUSTUS / 29 AGUSTUS 2026 SILVER      - folder 1OZ7gONrXVO14MkANXqJiMl98Ht7D2qo6 - tema kegiatan di Tanah Suci (post 15882 hanya apresiasi kepulangan)
+Cadangan (dipakai bila salah satu di atas kurang data; akan diperbarui di file ini):
+- 1448 H / 3.AGUSTUS / 9 AGUSTUS 2026 SILVER - folder 1Kkvrpj8dEUeg3fy81-qDoGvJUs9HBipL
+- 1448 H / 3.AGUSTUS / 12 AGUSTUS 2026 12HARI - folder 1Lo45p0KJ_4U8a2Q6a9nijNjN9EcoJXXA
+Jadwal tayang rencana: ~11:20, 13:20, 16:20, 19:20 WIB (status future).
+- RONDE A (cron news-ronde-a, ditulis 08:52 WIB): 1448 H / 3.AGUSTUS / 20 AGUSTUS 2026 SILVER - folder 1-Edipi6A-lbgqnDnViEVUw0yb5rzasPz - tema kegiatan di Tanah Suci (post 15636 hanya apresiasi kepulangan)
+- CADANGAN RONDE B (cron news-cadangan-b, ditulis 14:14 WIB): 1448 H / 3.AGUSTUS / 26 AGUSTUS 2026 12H - folder 1ILIcUqcIdQ-kNKF-OZtb8UHQ6IG85R_5 - tema kegiatan di Tanah Suci (post 15797 hanya apresiasi kepulangan), tayang 18:20
+- STATUS TAMBAHAN (agen News, ~15:05 WIB): Platinum 2 -> post 17340 (16:40), 7 Okt Bus 2 -> post 17341 (18:00). 21 Okt Bus 2 & 29 Agu Silver: naskah+media siap di kegiatan-1109/tambahan/, post BELUM dibuat (MCP WordPress putus otorisasi).

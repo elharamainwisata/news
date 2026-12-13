@@ -1,0 +1,42 @@
+{
+ "slot": "2026-12-02T13:40:00",
+ "category": 23,
+ "title": "Kemenhaj Maluku Perkuat Satgas PASTI Cegah Penipuan Umrah, Legalitas Bisa Dicek lewat Kontak OJK 157",
+ "excerpt": "Kanwil Kemenhaj Maluku ikut rapat Satgas PASTI di Ambon dan meminta calon jemaah mengecek izin penyelenggara serta tawaran keuangan lewat Kontak OJK 157.",
+ "tags": [
+  34,
+  645,
+  662,
+  1837
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1202/1340/utama-rapat-koordinasi-satgas-pasti-ojk-maluku.jpg",
+   "alt": "Peserta rapat koordinasi Satgas PASTI berfoto di depan layar bertuliskan Rapat Koordinasi Satgas PASTI di Kantor OJK Maluku, Ambon",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Belasan peserta berseragam ASN, polisi, dan batik berpose di panggung di depan layar besar bertuliskan 'Rapat Koordinasi SATGAS PASTI' dengan logo OJK, PASTI, IASC. Judul tertebak karena gambar menunjukkan rapat koordinasi Satgas PASTI itu sendiri.",
+   "evidence": "thumbnail rilis maluku.haji.go.id (c429f899-...-1796116587615.jpg); pita atas/bawah 30px versi buram agar 16:9 tanpa memotong peserta tepi",
+   "ai_prompt": "",
+   "wp_id": 20496
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1202/1340/kabid-kemenhaj-maluku-rakor-satgas-pasti.jpg",
+   "alt": "Kepala Bidang Bina Haji dan Umrah dan Pelayanan Kanwil Kemenhaj Maluku H. M. Akram Somual berbicara dalam rakor Satgas PASTI",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berpeci hitam dan batik ungu berbicara di depan mikrofon meja, papan nama 'M. AKRAM SOMUAL'. Judul tertebak karena gambar menunjukkan pejabat Kemenhaj Maluku yang dikutip saat rapat.",
+   "evidence": "foto badan rilis maluku.haji.go.id a12001b9-...-1796115729370.jpg, caption rilis menyebut Kabid Akram Somual di Rakor Satgas PASTI Kantor OJK Maluku Selasa (1/12/2026); teks caption tertanam di bawah dipotong",
+   "ai_prompt": "",
+   "wp_id": 20497
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 522,
+ "sources": [
+  "https://maluku.haji.go.id/berita/lindungi-jemaah-kemenhaj-maluku-perkuat-koordinasi-lintas-sektor-1796115822898",
+  "https://www.antaranews.com/berita/5730336/satgas-pasti-hentikan-1222-entitas-ilegal-hingga-akhir-agustus-2026"
+ ],
+ "haji_go_id": "maluku (referenceUrl kosong; link /berita/<slug> HTTP 200)",
+ "notes": "Berita pencegahan/koordinasi (bukan kasus/korban) -> foto resmi acara dari rilis haji.go.id, bukan AI, tanpa foto Elharamain; Pemred silakan nilai bila dianggap sensitif. Kutipan langsung Kabid dari rilis. Konteks angka Satgas PASTI dari Antara 7/9/2026 (tanpa link). Digugurkan: (1) Kemenag sertifikasi musyrif/musyrifah pesantren (detik 1/12) - topik kekerasan pesantren, relevansi jemaah lemah, disisakan untuk S2/Ronde B; (2) rilis pusat 1.499 travel/escrow/3.634 PPIU (sulsel) - milik S1/dobel 20319/20381; (3) Antara 127.771 calon haji reguler lolos istithaah - haji reguler; (4) Komisi VIII minta Baznas bantu korban pinjol - nuansa politik/polemik; (5) RI terima alkes Saudi bedah jantung anak - mirip topik KSrelief yang ditahan; (6) rilis daerah reguler (Sulbar pelunasan, Sumut pemvisaan, Bengkulu, Kalteng humas) - kebijakan reguler daerah."
+}

@@ -1,0 +1,35 @@
+{
+ "post_id": 18730,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kepala Kantor Kemenhaj Pulang Pisau, M. Riduan Sardani, diwakili M. Hadianor Rakhman bersama Rahmat Setiadi dalam pendampingan itu.",
+   "new": "Pendampingan dilakukan M. Hadianor Rakhman bersama Rahmat Setiadi, mewakili Kepala Kantor Kemenhaj Pulang Pisau, M. Riduan Sardani."
+  },
+  {
+   "old": "Menurut rilis tersebut, pemeriksaan dilakukan agar kondisi kesehatan calon jemaah diketahui secara menyeluruh. Hasilnya dipakai sebagai dasar menentukan kesiapan mereka menunaikan ibadah di Tanah Suci.",
+   "new": "Menurut rilis tersebut, pemeriksaan ini bertujuan memetakan kondisi kesehatan calon jemaah secara lengkap. Hasilnya menjadi pijakan untuk menilai apakah mereka siap berhaji."
+  },
+  {
+   "old": "Kementerian Kesehatan juga menyebut calon jemaah mendapat pembinaan kesehatan sekurang-kurangnya tiga bulan sebelum keberangkatan. Artinya, hasil pemeriksaan bukan titik akhir. Catatan dokter menjadi pegangan untuk mengatur pengobatan, pola makan, dan latihan fisik selama masa tunggu.",
+   "new": "Kementerian Kesehatan juga menyebut calon jemaah mendapat pelayanan kesehatan sekurang-kurangnya tiga bulan sebelum berangkat ke Tanah Suci."
+  },
+  {
+   "old": "Latihan fisik sebaiknya disesuaikan dengan hasil pemeriksaan, bukan meniru kemampuan jemaah lain. Sejumlah daerah memakai ",
+   "new": "Selain pemeriksaan kesehatan, sejumlah daerah juga memakai "
+  },
+  {
+   "old": " Penetapan status istitaah tetap menjadi kewenangan petugas kesehatan yang berwenang.",
+   "new": ""
+  },
+  {
+   "old": "Bagi calon jemaah cadangan yang akan menjalani pemeriksaan lanjutan, bawa daftar obat",
+   "new": "Rilis Kemenhaj Pulang Pisau tidak memuat imbauan khusus bagi jemaah. Sebagai persiapan umum, calon jemaah cadangan yang akan menjalani pemeriksaan lanjutan dapat membawa daftar obat"
+  }
+ ],
+ "title_new": "Kemenhaj Pulang Pisau Dampingi Pemeriksaan Kesehatan Lanjutan Jemaah Haji Cadangan 2027",
+ "excerpt_new": "Kemenhaj Pulang Pisau mendampingi pemeriksaan kesehatan lanjutan calon jemaah haji cadangan 1448 H/2027 M di RSUD Pulang Pisau, Kalimantan Tengah.",
+ "gambar": "Foto utama pendampingan-pemeriksaan-kesehatan-jemaah-haji-cadangan-pulang-pisau.jpg: ruang tunggu berdinding putih, dua petugas berkemeja putih (satu berpeci dan berkacamata) berdiri di samping pria lansia berpeci dan berbatik hijau yang mengisi formulir di bangku, di sebelahnya perempuan berjilbab dan berabaya hitam; tanpa close-up wajah. Ini foto resmi rilis kalteng.haji.go.id (thumbnail rilis yang sama), BUKAN foto rombongan Elharamain; caption 'Foto: Kementerian Haji dan Umrah RI' sesuai aturan -> LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Fakta dicek ke API kalteng.haji.go.id (rilis Pulang Pisau: RSUD Pulang Pisau, cadangan 1448 H/2027 M, M. Riduan Sardani diwakili M. Hadianor Rakhman dan Rahmat Setiadi, administrasi dan kesehatan, sinergi faskes; publishDate 15/11 23:48 UTC = Senin 16/11 WIB cocok; rilis menulis kegiatan Kamis 26/11/2026 yang belum terjadi, artikel benar tidak menyebut tanggal kegiatan), API haji.go.id pelunasan Bipih (tahap II 16-31 Des 2026, cadangan 50 persen bila kuota tahap I tersisa, syarat istitaah kesehatan: cocok), dan Kemenkes 'Pelaksanaan Istithaah Kesehatan' (3 tahap, rujukan kronis/akut ke RS, KKP laik terbang, pelayanan kesehatan min. 3 bulan: cocok; kata 'pembinaan' diganti 'pelayanan' sesuai sumber). Link keluar 1 (rilis kalteng, halaman benar, HTTP 200). Perbaikan: kalimat tafsiran/tips tak beratribusi yang terbaca seolah lanjutan Kemenkes ('Artinya... catatan dokter menjadi pegangan...', 'Latihan fisik sebaiknya...') dihapus; paragraf tips penutup kini diberi penanda jelas bahwa rilis tidak memuat imbauan dan tips adalah persiapan umum, bukan dari narasumber; kalimat pengisi 'Penetapan status istitaah tetap menjadi kewenangan...' dihapus; kalimat yang menyalin rilis ditulis ulang; kalimat pejabat diperbaiki strukturnya; judul berekor 'Ini Bekal...' dirapikan; excerpt dua kalimat diganti satu kalimat. Tidak ada nama KBIHU/travel/biro/PPIU di teks (kata KBIHU hanya ada di sumber pelunasan, tidak dikutip)."
+}

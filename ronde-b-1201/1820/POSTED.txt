@@ -1,0 +1,4 @@
+post 20456 future 2026-12-01T18:20 (dibuat 11:11 WIB)
+kategori 24, tags 34,478,1757,728,240
+media: utama 20446, sisipan2 20447 (Jabal Uhud), sisipan3 20448 (kereta seragam biru), sisipan4 20449 (ihram stasiun)
+catatan: meta jetpack_publicize_feature_enabled di-drop server (_content_warnings)

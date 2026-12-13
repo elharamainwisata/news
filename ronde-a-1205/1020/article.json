@@ -1,0 +1,24 @@
+{
+ "slot": "2026-12-05T10:20:00",
+ "category": 29,
+ "title": "Panduan Aduan di Laman Nusuk Umrah: Dapat Nomor Rujukan, Surel Ditarget Dijawab dalam 12 Jam",
+ "excerpt": "Panduan pengaduan Kemenhaj Saudi di laman Nusuk Umrah merinci kanal 24 jam, jenis keluhan yang diterima, nomor rujukan, batas waktu respons, dan eskalasi.",
+ "tags": [34, 135, 1272],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1205/1020/nusuk-umrah-kanal-bantuan-layar-resmi.jpg",
+   "alt": "Tangkapan layar halaman Help and Support Nusuk Umrah berisi kanal Live Chat dan Support Email, berlatar Ka'bah dan jemaah umrah berihram di Masjidil Haram",
+   "caption": "",
+   "seen": "Kiri: tangkapan layar ponsel halaman umrah.nusuk.sa/FAQ dengan logo 'Nusuk Umrah', kalimat 'Do you still have additional questions? You can reach out to our support team via any of these channels', kartu 'Live Chat' (available around the clock, tombol Start Chat) dan 'Support Email' Support@umrah.nusuk.sa. Kanan: foto asli Ka'bah dengan jemaah pria berihram membelakangi kamera, menara Masjidil Haram dan crane di langit senja. Kredit kecil 'Tangkapan layar: Nusuk Umrah'. Judul tertebak karena gambar menunjukkan kanal bantuan/aduan resmi Nusuk Umrah dengan latar jemaah umrah di Ka'bah.",
+   "evidence": "Layar: tangkapan sendiri halaman resmi https://umrah.nusuk.sa/FAQ (browser emulasi iPhone, 5 Des 2026 ~01:30 WIB), isi tidak diubah. Latar: Pexels 20472958 (ronde-a-1124/0820/raw, tidak masuk article.json 7 hari; Pexels License tanpa kredit), crop tengah tanpa wajah pria di tepi kiri foto asli.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 0,
+ "sources": ["https://umrah.nusuk.sa/FAQ (kanal bantuan + tautan footer 'Terms and conditions and communication mechanism for receiving complaints and reports')", "https://cdn.tasheer.com/cdn/manuals/termsandconditions.pdf (PDF Arab 13 hlm, Dalil al-Syurut wa al-Ahkam wa Aliyat al-Tawasul li Istiqbal al-Syakawa wa al-Balaghat, Idarah 'Ammah li Khidmat al-Mustafidin MoHU, v2.0 Des 2025, update Juli 2026)"],
+ "haji_go_id": "tidak",
+ "notes": "TIPS NUSUK (umrah.nusuk.sa). nusuk.txt S4 kosong; ulasan fitur aplikasi Nusuk lain sudah habis/dobel (lihat 0820). Sudut beda dari 19829 (FAQ: paspor hilang, nomor 920002814/930) dan 20167 (Reports Service): di sini isi panduan aduan v2.0 (jenis aduan, syarat, 6 tahap, waktu respons, eskalasi, WhatsApp +966 12 263 7900, 1966). Cek redaktur: panduan menulis 920002814 sebagai 'dari luar Kerajaan' (ditulis 'ditandai untuk penelepon dari luar Arab Saudi'). Nama unit diterjemahkan Administrasi Umum Layanan Penerima Manfaat (al-Idarah al-'Ammah li Khidmat al-Mustafidin). PDF di CDN Tasheer (pihak penyedia layanan visa) tidak ditautkan; link keluar ke halaman Nusuk Umrah. Overlap kecil dengan S1 (SIGAP/PMHU Indonesia) - beda lembaga. Digugurkan: Sibha/tasbih digital (fakta hanya 1 layar), Nusuk Business/Maak (bukan untuk jemaah), HIMPUH (tidak perlu)."
+}

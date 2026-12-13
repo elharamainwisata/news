@@ -1,0 +1,31 @@
+{
+ "slot": "2026-11-18T09:00:00",
+ "category": 29,
+ "title": "Pelunasan Haji 2027 Kepri Capai 22,26 Persen, 620 dari 1.078 Jemaah Sudah Istithaah",
+ "excerpt": "Per 16 November 2026, 240 jemaah haji Kepri sudah melunasi Bipih 2027. Batam baru 16,19 persen, Bintan 4,17 persen, sementara tahap I berakhir 10 Desember.",
+ "tags": [
+  34,
+  324,
+  43,
+  1711,
+  573
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/0900/infografis-pelunasan-istithaah-haji-kepri-16-november-2026.jpg",
+   "alt": "Infografis progres istithaah dan pelunasan jemaah haji Kepulauan Riau 1448 H/2027 M per kabupaten/kota, update 16 November 2026",
+   "caption": "Infografis: Kementerian Haji dan Umrah RI",
+   "seen": "Infografis resmi berlatar putih: tiga kotak Total Kuota 1.078 jemaah, Telah Istithaah 620 (57,51%), Telah Melunasi 240 (22,26%), tabel tujuh kabupaten/kota (Batam 661/370/107 s.d. Kep. Anambas 3/2/2) dengan baris jumlah, dan label 'Update per 16 November 2026 15.30 WIB'. Judul asli bergambar Ka'bah (tampak buatan, huruf 'PROGRFS' cacat) sengaja dipotong; kanvas dilapisi putih agar 16:9.",
+   "evidence": "thumbnail rilis kepri.haji.go.id https://kepri.haji.go.id/uploads/general/48d45c8f-04eb-4aa4-9f16-b6ae8bd2fc52-1794897624414.png (0900/raw/kepri_thumb.png); angka cocok dengan teks rilis. Preseden caption: paket ronde-b-1117/2100 (Sulsel).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 465,
+ "sources": [
+  "https://kepri.haji.go.id/berita/progres-pelunasan-haji-1448-h2027-m-provinsi-kepri-capai-2226-persen-1794897624422"
+ ],
+ "haji_go_id": "kepri | https://kepri.haji.go.id/berita/progres-pelunasan-haji-1448-h2027-m-provinsi-kepri-capai-2226-persen-1794897624422 (API referenceUrl null; URL dibentuk dari slug)",
+ "notes": "Cadangan kepri dipakai. Kaltim SIGAP (17 Nov) DIGUGURKAN: isinya (4 tujuan, tahap penerimaan-verifikasi-klarifikasi-analisis-mediasi, paperless di bandara, dipakai Kanwil) sudah seluruhnya dimuat 17169 (7 Nov); satu-satunya hal baru hanya 'Kanwil Kaltim ikut pendalaman/praktik', tanpa tanggal peluncuran atau kanal aduan publik. Beda dari 18728 (Sulsel), 18666 (Batam penerbangan), 17527 (istithaah Kepri). Besaran Bipih Embarkasi Batam Rp51.531.279 dikutip dari artikel kita 17378 (bersumber rilis Kemenhaj). Satu link keluar (rilis Kepri). Tanpa gambar sisipan: tidak ada foto kegiatan di rilis; infografis utuh tak dipakai karena bagian judulnya berisi gambar Ka'bah tampak buatan & huruf cacat."
+}

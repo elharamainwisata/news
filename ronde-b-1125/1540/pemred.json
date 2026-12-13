@@ -1,0 +1,19 @@
+{
+ "post_id": 19656,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Rakernas tahun ini mengusung tema “Transformasi Ekosistem Perwakafan Nasional untuk Kemandirian Bangsa”. Ketua Badan Pelaksana BWI Kamaruddin Amin menyebut potensi wakaf uang sebesar itu perlu dikelola lebih produktif dan profesional.",
+   "new": "Tema yang diangkat tahun ini adalah “Transformasi Ekosistem Perwakafan Nasional untuk Kemandirian Bangsa”. Menurut Ketua Badan Pelaksana BWI Kamaruddin Amin, potensi Rp180 triliun itu menuntut pengelolaan yang lebih produktif dan profesional."
+  },
+  {
+   "old": "Kolaborasi dengan Badan Amil Zakat Nasional (Baznas) sudah dimulai di Lampung, Pasuruan, dan Bekasi, dan kerja sama itu direncanakan diperluas tahun depan.",
+   "new": "Bersama Badan Amil Zakat Nasional (Baznas), BWI telah memulai kerja sama di Lampung, Pasuruan, dan Bekasi, yang rencananya diperluas tahun depan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Utama (wakaf-uang-rupiah-utama.jpg): close-up lembaran uang rupiah Rp20.000 (Sam Ratulangi), Rp2.000, Rp5.000 di atas meja kayu, tanpa orang/logo; cocok dengan topik wakaf uang, artikel LAIN (bukan umrah/haji) sehingga aturan foto ibadah tidak berlaku, tanpa caption -> LOLOS. Tidak ada gambar sisipan di final.html.",
+ "catatan": "Fakta dicek ke raw/rep1.html (Republika halalhub tozsx8483, 24/11/2026): Rakernas 27-29 Nov Jakarta, tema, Kamaruddin Amin Ketua Badan Pelaksana BWI, kutipan persis, Selasa 24/11/2026, pihak Gerakan Indonesia Berwakaf, LKS-PWU & Kemenkeu, Baznas Lampung/Pasuruan/Bekasi, Rp4,7 T hingga 2025, >Rp1 T, Rp135,20 M 2020-2025 - semua cocok. raw/detik1.html (detikHikmah 15 Okt 2026): GLOW Kamis 15/10/2026, Executive Director BI Ibrahim, Rp890 M 2020 -> hampir Rp3 T akhir 2024, <2 persen dari Rp180 T, 522.000 bidang/277.000 ha, 58,7 persen hingga pertengahan 2026 - cocok. Perbaikan: dua kalimat yang hampir menyalin Republika ditulis ulang. Link keluar 1 (Republika), 2 internal, tanpa travel lain, CTA baku. Fakta Sumur Raumah (Utsman bin Affan) pengetahuan umum, tidak dicek ke sumber."
+}

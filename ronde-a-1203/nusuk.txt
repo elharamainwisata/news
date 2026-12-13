@@ -1,0 +1,11 @@
+# Kabar Nusuk BARU (setelah 2 Des 2026 05:00 WIB) — dicek S4, 3 Des 01:05 WIB
+STATUS: KOSONG (tidak ada kabar Nusuk baru setelah 2 Des 05:00 WIB)
+
+Sumber yang dicek:
+- SPA portalapi https://portalapi.spa.gov.sa/api/v1/news?page=1..12&locale=en (rentang 30 Nov 20:00 – 3 Des 00:58 WIB). Judul memuat "Nusuk" hanya 1:
+  * N2740945 "Ministry of Hajj and Umrah Opens Registration for 1448 AH Direct Hajj Program via Nusuk Hajj Platform" (SPA 2 Des 02:21 WIB; dateline Makkah 1 Des) -> SEBELUM batas 05:00 & SUDAH DITULIS post 20511 (2 Des 08:00). Jangan.
+  * Terkait non-Nusuk: N2740025 Nabteker (platform ide inovasi Kemenhaj Saudi, 1 Des 02:14 WIB), N2741708 akreditasi inovasi 5 bintang Kemenhaj Saudi (3 Des 00:36 WIB) - bukan Nusuk.
+- Arab News RSS https://www.arabnews.com/rss.xml + halaman /saudi-arabia (3 Des 01:03 WIB): tidak ada item Nusuk/umrah/hajj.
+- WebSearch "Nusuk Challenge 2026" (arabnews.com, spa.gov.sa, saudigazette.com.sa, haj.gov.sa): TIDAK ADA hasil tentang "Nusuk Challenge"; hasil hanya berita Nusuk lama (registrasi haji 1447, kartu Nusuk, kereta listrik tawaf N2710068).
+
+NUSUK CHALLENGE: TIDAK DITEMUKAN di SPA (12 halaman terbaru), Arab News RSS/rubrik Saudi, maupun WebSearch domain resmi. Belum ada sumber resmi terbaca -> S7 jangan mengarang; pertimbangkan gugur/ulasan fitur lain sesuai BRIEF.

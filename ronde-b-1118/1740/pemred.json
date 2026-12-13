@@ -1,0 +1,15 @@
+{
+ "post_id": 18858,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Untuk pendaftaran haji reguler, usia minimal pendaftar ditetapkan 12 tahun. Pendaftar wajib memiliki identitas kependudukan sesuai domisili dan rekening di Bank Penerima Setoran (BPS) Bipih.",
+   "new": "Dalam aturan pendaftaran haji reguler, calon jemaah paling muda berusia 12 tahun saat mendaftar. Mereka juga harus memegang identitas kependudukan sesuai domisili serta memiliki rekening di Bank Penerima Setoran (BPS) Bipih."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Utama: tiga pria (batik, dua berpeci berbaju hitam-emas) duduk di panggung berkarpet merah, spanduk 'Provinsi Sulawesi Selatan, Selasa, 17 November 2026, Hotel Ultima Horizon Makassar' - cocok, foto resmi rilis, LOLOS. Sisipan: pria berbatik bicara di podium di depan spanduk 'Sosialisasi Regulasi Pendaftaran dan Pembatalan Haji Reguler Kanwil Kemenhaj Sulsel' - cocok, alt tidak menamai orang, caption 'Foto: Kementerian Haji dan Umrah RI' benar, LOLOS.",
+ "catatan": "Fakta dicek ke API sulsel.haji.go.id (raw/src.json): Selasa 17/11/2026 Makassar, Ian Heriyawan Dirjen Pelayanan Haji, Nurchalis Direktur Pelayanan Haji Dalam Negeri, Ikbal Ismail Kakanwil Sulsel, UU 14/2025, PMHU 6/2026, KMHU 97 & 103/2026, usia min 12, larangan daftar ulang 18 tahun + pengecualian PPIH Arsaudi/KBIHU/PIHK, jadwal pelunasan tahap I 10 Nov-10 Des & tahap II 16-31 Des 2026, target 100 persen, Embarkasi Pondok Gede, dua kutipan persis - semua cocok. Satu-satunya perubahan: paragraf syarat pendaftaran terlalu mirip kalimat rilis, ditulis ulang. Link keluar 1 (rilis yang dikutip, HTTP 200); link internal artikel syarat pelunasan HTTP 200. Judul 100 karakter, excerpt 154 karakter. Catatan kecil: rilis menulis 'Hotel Ultima Horison', spanduk di foto 'Horizon'; nama hotel tidak dipakai di isi, alt utama memakai 'Horizon' sesuai spanduk (dibiarkan). Tanpa travel lain, tanpa em-dash, pembuka & CTA sesuai."
+}

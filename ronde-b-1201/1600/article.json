@@ -1,0 +1,34 @@
+{
+ "slot": "2026-12-01T16:00:00",
+ "category": 29,
+ "title": "Pesan Hotel Makkah dan Madinah lewat Aplikasi Nusuk, Pesanan Bisa Diubah atau Dibatalkan",
+ "excerpt": "Aplikasi Nusuk punya layanan Hotel Booking untuk memesan kamar di Makkah dan Madinah dalam sepuluh langkah, dengan opsi mengubah atau membatalkan pesanan.",
+ "tags": [
+  34,
+  1133,
+  135,
+  169,
+  1060
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1201/1600/nusuk-pemesanan-hotel-layar-resmi.jpg",
+   "alt": "Tangkapan layar resmi aplikasi Nusuk pada menu Book an Umrah Visit berisi daftar hotel berjarak 400 meter dari Masjidil Haram, berlatar Menara Jam Makkah",
+   "caption": "",
+   "seen": "Ponsel besar di kanan menampilkan layar Nusuk 'Book an Umrah Visit' dengan kartu 'Hotel Name, 400m from the Holy Mosque', bintang 5, 'Nusuk Choice', 3 Nights' Stay 2,415 riyal; latar foto asli Menara Jam Abraj Al Bait dan menara Masjidil Haram; kredit kecil 'Tangkapan layar: Aplikasi Nusuk'. Judul tertebak karena gambar menunjukkan layar pemesanan hotel di aplikasi Nusuk dengan latar hotel Menara Jam di samping Masjidil Haram.",
+   "evidence": "Layar: App Store Nusuk id 6469515422 (penjual Ministry of Hajj and Umrah, v11.19.4, 22 Nov 2026), ponsel 'Book an Umrah Visit' yang melintasi batas screenshot Status=05 (https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/22/6a/fb226a21-245e-2920-836b-2f065bda8f31/Status_U003d05_U002c_RTL_U003dOff.png/1290x2796bb.png) dan Status=06 (.../2f/34/65/2f346546-3511-0096-2fa3-4483ec3a9845/Status_U003d06...png); dua gambar disambung berdampingan tanpa mengubah isi layar. Latar: Pexels 27291499 'Abraj Al Bait and Mecca Clock Tower' (Pexels License, tanpa kredit). Identitas fitur: Services Guide Kemenhaj Saudi layanan 09 Hotel Booking (hal. 32 PDF, versi 1.0).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 469,
+ "sources": [
+  "https://www.haj.gov.sa/en/E-Services/Services-Guide",
+  "https://apps.apple.com/sa/app/id6469515422"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "ULASAN NUSUK. Fitur Hotel Booking belum pernah ditulis (cek search 'hotel Nusuk' & judul 14 hari). Digugurkan: kabar Nusuk baru (nusuk.txt kosong); Electric/Golf Cart (rilis app 22 Nov tanpa layar resmi fitur); Flight Booking (layar hanya potongan, sasaran guide 'warga' saja); Companion Management (17744, 12 Nov, layar terpotong)."
+}

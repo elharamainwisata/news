@@ -1,0 +1,3 @@
+post 20535 future 2026-12-02T13:00 (U&H 29)
+media 1 (featured): 20533 https://news.elharamainwisata.com/wp-content/uploads/2026/12/jemaah-menuju-jalur-pendakian-jabal-nur-makkah.jpg
+media 2 (sisipan): 20534 https://news.elharamainwisata.com/wp-content/uploads/2026/12/antrean-jemaah-tangga-jabal-nur.jpg

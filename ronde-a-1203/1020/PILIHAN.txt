@@ -1,0 +1,3 @@
+[S7] 1020 Nusuk #2 (kat 29) - ULASAN FITUR: halaman Explore/Journey di aplikasi Nusuk (kategori museum & pameran, keluarga, layanan publik, kesehatan, kuliner, kebutuhan harian, belanja, situs bersejarah) + layanan Museum Booking Menara Jam (tercatat belum diluncurkan di panduan) + Exploratory Programs (singgung, link internal 17762).
+Sumber: App Store Nusuk id 6469515422 screenshot Status=07 "Explore - Your Guide to Makkah and Madinah"; Services Guide Kemenhaj Saudi https://www.haj.gov.sa/en/E-Services/Services-Guide (PDF v1.0, halaman diperbarui 15/11/2026) layanan 07 & 21.
+Foto: layar App Store Status=07 di atas foto asli Makkah (Pexels, dipilih kemudian).

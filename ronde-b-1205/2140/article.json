@@ -1,0 +1,51 @@
+{
+ "slot": "2026-12-05T21:40:00",
+ "category": 31,
+ "title": "Masjid Agung Sheikh Zayed Abu Dhabi, Wisata Religi 82 Kubah dengan Karpet Rajutan Tangan Terbesar",
+ "excerpt": "Masjid Agung Sheikh Zayed di Abu Dhabi memiliki 82 kubah, menampung 40.000 jemaah, dan menyimpan karpet rajutan tangan terbesar di dunia karya Ali Khaliqi.",
+ "tags": [
+  34,
+  196,
+  724,
+  1028,
+  1497
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1205/2140/masjid-agung-sheikh-zayed-abu-dhabi.jpg",
+   "alt": "Bangunan Masjid Agung Sheikh Zayed di Abu Dhabi dengan menara dan deretan kubah putih di bawah langit biru",
+   "caption": "",
+   "seen": "Tampak luar utuh masjid putih berkubah banyak dengan tiga menara tinggi, deretan arkade bertiang emas, kubah kaca hijau dan taman di depan, langit biru. Judul tertebak karena gambar menunjukkan Masjid Agung Sheikh Zayed (bangunan utuh, kubah putih dan menara khasnya).",
+   "evidence": "Pexels 20584925 'Stunning view of the Sheikh Zayed Grand Mosque showcasing its iconic white domes and minarets' https://www.pexels.com/photo/sheikh-zayed-grand-mosque-in-abu-dhabi-in-uae-20584925/ (lisensi Pexels, tanpa kredit)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1205/2140/pelataran-marmer-masjid-sheikh-zayed.jpg",
+   "alt": "Pelataran marmer bermotif bunga di Masjid Agung Sheikh Zayed Abu Dhabi dengan menara, kubah, dan pengunjung di serambi",
+   "caption": "",
+   "seen": "Pelataran (sahn) marmer putih berhias motif bunga warna-warni, menara tinggi di kiri, gerbang dan kubah putih bersepuh emas, pengunjung kecil di depan serambi; tanpa wajah close-up. Judul tertebak karena gambar menunjukkan bangunan dan pelataran marmer Masjid Sheikh Zayed.",
+   "evidence": "Pexels 10590305 'Iconic Sheikh Zayed Grand Mosque in Abu Dhabi under clear blue sky' https://www.pexels.com/photo/facade-of-a-white-mosque-10590305/",
+   "ai_prompt": ""
+  },
+  "3": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1205/2140/serambi-kolam-masjid-sheikh-zayed.jpg",
+   "alt": "Serambi berarkade dan kolam pantul Masjid Agung Sheikh Zayed Abu Dhabi dengan kubah putih dan menara",
+   "caption": "",
+   "seen": "Sisi masjid putih dengan arkade bertiang berhias emas, tiga kubah besar, satu menara, dan kolam biru di depan yang memantulkan tiang; beberapa orang kecil di serambi. Judul tertebak karena gambar menunjukkan serambi berkolam Masjid Sheikh Zayed yang disebut di paragraf sebelumnya.",
+   "evidence": "Pexels 12565201 'Majestic view of Sheikh Zayed Grand Mosque showcasing its intricate architecture and reflected pool' https://www.pexels.com/photo/sheikh-zayed-grand-mosque-abu-dhabi-united-arab-emirates-12565201/",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 524,
+ "sources": [
+  "https://www.detik.com/hikmah/khazanah/d-8052725/5-fakta-masjid-agung-sheikh-zayed-yang-dikunjungi-aktor-korea-so-ji-sub",
+  "https://www.detik.com/hikmah/khazanah/d-6405210/fakta-seputar-sheikh-zayed-grand-mosque-yang-replikanya-dibangun-di-solo",
+  "https://travel.kompas.com/read/2023/02/05/211700427/dikunjungi-jennie-blackpink-ini-8-fakta-masjid-agung-sheikh-zayed",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-6971219/berkunjung-ke-masjid-agung-sheikh-zayed-di-abu-dhabi"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Wisata Halal: Masjid Agung Sheikh Zayed Abu Dhabi, belum pernah ditulis (cek search 'Sheikh Zayed' dan c[31] 100 post). Luas karpet beda antar-laporan detik (5.700 vs 5.625 m2) disebut keduanya. Calon digugurkan: Masjid Suleymaniye (sudah 17273), Masjid Selimiye Edirne (foto bebas kredit belum dicek, dipilih yang lebih dikenal jemaah transit Teluk)."
+}

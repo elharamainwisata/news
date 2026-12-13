@@ -1,0 +1,22 @@
+{
+ "slot": "2026-12-04T16:20:00",
+ "category": 23,
+ "title": "Kemenag Siapkan Silabus Majelis Taklim 2027, Materi Pengajian Sentuh Perundungan dan Media Sosial",
+ "excerpt": "Kemenag menyiapkan tiga agenda majelis taklim 2027, termasuk silabus yang memuat ketahanan keluarga, perundungan, serta tantangan internet dan media sosial.",
+ "tags": [34, 21, 2111, 1019],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-b-1204/1620/utama-mukernas-pokja-majelis-taklim-kemenag.jpg",
+        "alt": "Direktur Penerangan Agama Islam Kemenag Muchlis M. Hanafi berbicara memakai mikrofon di meja panel Mukernas Pokja Majelis Taklim di Tangerang",
+        "caption": "",
+        "seen": "Pria berkacamata berbatik hijau berbicara memegang mikrofon di meja panel bertaplak hitam, diapit dua perempuan berjilbab kuning dan ungu, rangkaian bunga dan teko air di meja, layar di latar; kredit kecil 'Foto: Kemenag' kanan bawah. Judul tertebak karena gambar menunjukkan pejabat Kemenag (Muchlis M. Hanafi menurut caption resmi) memaparkan program di forum Mukernas majelis taklim.",
+        "evidence": "Thumbnail resmi rilis Kemenag 2KqGu https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8WD5H1Q1FD7WVE3FDH1QW9X.jpeg, caption API: 'Direktur Penerangan Agama Islam Muchlis M. Hanafi'. Asli 1286x727, crop kiri (buang kamera buram) lalu 1600x900.",
+        "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 0,
+ "sources": ["https://kemenag.go.id/nasional/respons-persoalan-umat-ini-tiga-agenda-penguatan-ribuan-majelis-taklim-pada-2027-2KqGu (link keluar satu-satunya; API /api/articles/2KqGu, 2/12)", "https://kemenag.go.id/api/articles/g36Fo (lima prioritas 2026-2030, Kamis 3/12; tanpa link)"],
+ "haji_go_id": "tidak",
+ "notes": "Kemenag Mukernas Pokja Majelis Taklim Tangerang 2-3 Des. Digugurkan: BPKH (tidak ada rilis baru <14 hari selain ISEO 20863; KBIHU/VA 19 Nov sudah 19464), RUU Sisdiknas (politik DPR), EWS SI-Rukun & kurikulum LGBTQ (sensitif), STG Buddha (bukan Islam), RKMA ekonomi pesantren SkMJ4 (pesantren sudah sering 20597/20767). Viral: tidak ada yang lolos (lihat viral.txt)."
+}

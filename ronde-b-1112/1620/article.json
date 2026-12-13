@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-12T16:20:00",
+ "category": 29,
+ "title": "Program Eksplorasi di Aplikasi Nusuk, Lebih dari 100 Tur Makkah-Madinah dari 13 Perusahaan Tur",
+ "excerpt": "Layanan Exploratory Programs di Nusuk memuat lebih dari 100 tur sejarah dan budaya Makkah-Madinah dari 13 perusahaan tur, dengan rencana ke Thaif dan Jeddah.",
+ "tags": [
+  34,
+  135,
+  1133,
+  1289,
+  1296
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1620/program-eksplorasi-nusuk-jemaah-elharamain-kawasan-uhud.jpg",
+   "alt": "Rombongan jemaah Elharamain Wisata berseragam biru membentangkan spanduk di pelataran kawasan Uhud, Madinah, dengan masjid bermenara di latar belakang",
+   "caption": "Foto ilustrasi: Dokumentasi Elharamain Wisata",
+   "seen": "Sekitar 40 jemaah berseragam biru membentangkan spanduk 'Keluarga Besar Jamaah Haji Elharamain Wisata Tahun 1447 H/2026 M' di pelataran berbatu pada pagi cerah; masjid putih krem bermenara dua dan berkubah di latar, pohon di kiri, bendera biru Elharamain.",
+   "evidence": "Drive perpustakaan > Ziarah Madinah > Ziarah Madinah 2 > 'Jabal uhud' (1wOZOMOZQF7I2dp5ymbnqw4hZJzUeJeS1), IMG_5002.JPG, file ID 1RBgzrTXEvlNxpzh0QYHhtPgFSQCIYiaj; asli 5712x4284, crop 16:9 bagian bawah (y1071-4284), 1600x900 q82. Nama masjid tidak disebut di caption/alt (cukup 'kawasan Uhud' sesuai nama folder).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 460,
+ "sources": [
+  "https://www.nusuk.sa/service-details/146 (via FAKTA_NUSUK.md)",
+  "https://www.spa.gov.sa/en/N2264592 (SPA 17/2/2025, dibaca via portalapi.spa.gov.sa)",
+  "https://www.arabnews.com/saudi-arabia/nusuk-celebrates-big-win-at-2024-world-summit-awards-2587711 (Arab News 24/1/2025)"
+ ],
+ "haji_go_id": "tidak (Nusuk)",
+ "notes": "Artikel Nusuk slot 16:20. Angka 100+ program, 13 perusahaan tur, rencana Thaif & Jeddah hanya dari panduan Nusuk (tidak ditemukan di media; pencarian Arab News/SPA/Saudi Gazette tidak memuat angka itu). Angka 400 pemandu & 150 museum dll. dari Arab News Jan 2025 (atribusi bertanggal). Harga program tidak ditulis. Link internal: 16884 (Jabal Uhud), 16588 (Thaif), 17081 (Jeddah Historis). PERHATIAN foto: slot 21:20 (Nusuk pendamping) juga memakai foto rombongan di Quba (dari album HAJJ 1447, file berbeda); bila dinilai terlalu mirip, hapus sisipan Quba (%%IMG2%%) di artikel ini."
+}

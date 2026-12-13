@@ -1,0 +1,3 @@
+SLOT 1700, 2026-12-06T17:00:00, MEDIA ARAB: kategori 29 (aturan/layanan jemaah) atau 25. Ikuti bagian MEDIA ARAB (foto SPA berita itu, crop logo, kredit "Foto: SPA": python3 ../tools/spa_credit.py).
+Cari 72 jam (maks 7 hari): SPA https://portalapi.spa.gov.sa/api/v1/news?page=N&locale=ar (juga en; daftar en di ../ronde-b-1206/spa.txt, spa_kw.txt), Arab News rubrik saudi-arabia.
+SUDAH dipakai: N2743705 pendingin Nabawi, N2743143 rawasyin, N2264592, N2743767 Ghamamah (dobel 20458), N2743225 kubah (dobel 20983), N2742554 MoU Jaksa Agung, N2743300 hackathon Sirah, N2742824 konferensi pariwisata OKI, khutbah Haramain 4 Des (cek 20973), N2741928, 130,5 juta jemaah, Direct Hajj 1448. Tanpa politik/militer; bukan fitur Nusuk kereta listrik/izin umrah/adahi (slot lain).

@@ -1,0 +1,33 @@
+# Fakta Nusuk untuk Ronde A 13 Nov 2026 (Wallet 144/143, Hotel 150/149, Adahi 183/182)
+Dikumpulkan subagen Nusuk ±05:40 WIB 13 Nov 2026.
+
+## Status akses nusuk.sa
+- Browser OpenClaw (profil openclaw): halaman /all-services, beranda, dan fetch('/service-details/144|143|150|149|183|182') dari dalam tab SEMUA mengembalikan JSON `responseCode 01070019, traceError "bot"` (diblokir). Dicoba 3x (awal, beranda, ulang di akhir riset). Tidak diakali (tidak ganti profil/UA).
+- Jadi fakta "panduan layanan resmi Nusuk" yang dipakai = catatan pembacaan sebelumnya:
+  - nusuk-1111/FAKTA-RESMI.md (dibaca 11 Nov via Chrome): hotel "1.156.750 kamar tersedia lewat Nusuk"; "dompet Nusuk (bekerja sama dengan Saudi National Bank)".
+  - ronde-b-1112/nusuk/FAKTA_NUSUK.md (dibaca 12 Nov): 144 Nusuk Wallet "dompet digital, infrastruktur Saudi National Bank"; 150 Hotel Booking; 183 Al-Adahi "biaya 720" (satuan tidak tercatat, TIDAK dipakai).
+  - Langkah, bahasa, biaya per halaman 144/150/183 TIDAK terbaca hari ini -> tidak ditulis.
+
+## Nusuk Wallet
+- SPA N2115875 (Jeddah, 4 Jun 2024) https://www.spa.gov.sa/en/N2115875 : Kemenhaj Saudi bersama Saudi National Bank (SNB AlAhli) meluncurkan "kemarin" (3 Jun 2024) Nusuk Wallet, dompet digital internasional pertama untuk jemaah umrah & haji; mengelola uang & pengeluaran tamu Allah; infrastruktur perbankan SNB AlAhli lewat merek NEO; enkripsi. Diresmikan Menteri Haji & Umrah Dr. Tawfiq Al-Rabiah. Direktur Pengalaman Digital Kemenhaj Ahmed bin Sulaiman Al-Maiman: "the first digital wallet and international bank card in the world, allowing Hajj pilgrims and Umrah performers to manage their money during the period of their stay"; mengintegrasikan AI, enkripsi, verifikasi identitas biometrik, API, SDK; "first open loop digital wallet embedded within an application in the world"; enam capaian; menuju super-app. CEO Digital Ventures and Payments SNB Dr. Saleh bin Ibrahim Al-Furaih: sesuai instruksi Bank Sentral Saudi (SAMA).
+- Arab News 4 Jun 2024 https://www.arabnews.com/node/2523541/saudi-arabia (sama). Antara Jatim 4 Jun 2024 https://jatim.antaranews.com/berita/792222/arab-saudi-rilis-dompet-digital-untuk-haji-dan-umrah (menyebut "Dompet Nusuk").
+- SPA N2162257 (Kuala Lumpur, 29 Agu 2024) https://www.spa.gov.sa/en/N2162257 : Menteri Al-Rabiah menyoroti "Nusuk Wallet" sebagai solusi digital mengelola uang selama ibadah tanpa perlu membawa uang tunai; pusat Nusuk Care 178 titik layanan; Nusuk Card mempermudah akses masyair.
+- Kompas 4 Jul 2025 https://money.kompas.com/read/2025/07/04/091000226/permudah-jemaah-haji-dan-umrah-berbelanja-bi-upayakan-qris-dan-uang-elektronik : Gubernur BI Perry Warjiyo, raker Komisi XI DPR, Kamis 3/7/2025: BI berdiskusi dengan otoritas Saudi agar QRIS & uang elektronik Indonesia bisa masuk kartu Nusuk; awal Juni 2025 BI menyebut diskusi dengan bank sentral Saudi selesai, tinggal implementasi. Status terbaru tidak diketahui.
+- TIDAK ditemukan di sumber terbaca: cara isi saldo, mata uang, biaya, syarat akun bagi WNI.
+
+## Hotel lewat Nusuk
+- SPA N2595546 (Makkah, 22 Mei 2026) https://www.spa.gov.sa/en/N2595546 : Nusuk >51 juta pengguna di >190 negara, >130 layanan digital; layanan perjalanan "including hotel reservations, transportation arrangements, and integration with air and land travel bookings"; izin umrah, Raudhah.
+- SPA N2189245 (Makkah, 14 Okt 2024) https://www.spa.gov.sa/en/N2189245 : Nusuk platform resmi Saudi pertama untuk merencanakan, memesan, menjalani umrah/haji "from applying for an electronic visa to booking hotels and flights".
+- haj.gov.sa FAQ https://haj.gov.sa/en/FAQ : setelah memilih "Book a Service" muncul daftar platform yang disetujui dan terhubung ke mesin pemesanan pusat "Maqam"; lewat platform itu bisa pesan akomodasi, transportasi, layanan darat ke Makkah/Madinah.
+- detikHikmah 19 Jun 2025 (mengutip Saudi Gazette & X Kemenhaj Saudi) https://www.detik.com/hikmah/haji-dan-umrah/d-7971643/... : mulai musim umrah 1447 H, dokumentasi penginapan lewat Nusuk Masar wajib untuk semua penerbitan visa umrah, tanpa pengecualian; hotel harus berizin Kementerian Pariwisata Saudi; kontrak akomodasi diunggah ke Nusuk Masar; sanksi: penundaan proses visa, penolakan, hukuman finansial.
+- Kompas Travel 18 Agu 2026 https://travel.kompas.com/read/2026/08/18/080800427/... : UU PIHU 14/2025 Pasal 86 umrah lewat PPIU, mandiri, atau Menteri; daftar di umrah.nusuk.sa/aplikasi; bisa pilih paket atau hanya hotel dan/atau transportasi; bayar digital; syarat mandiri antara lain bukti pembelian layanan dari penyedia resmi terdaftar di Sistem Informasi Kemenag.
+- Panduan Nusuk (dibaca 11 Nov): 1.156.750 kamar tersedia lewat Nusuk.
+
+## Adahi
+- SPA N2597972 (Mina, 25 Mei 2026) https://www.spa.gov.sa/en/N2597972 : 30 layanan baru Nusuk musim haji 1447 H, total >130; "Sacrificial Offerings service, which enables pilgrims and beneficiaries to directly request and purchase sacrifices through the Nusuk application, whether Udhiyah, Hady, charity, Fidyah, or Aqeeqah"; Nusuk >51 juta pengguna.
+- SPA N2121220 (Makkah, 12 Jun 2024) https://www.spa.gov.sa/en/N2121220 : Platform Adahi (www.adahi.org) diawasi Komisi Kerajaan untuk Kota Makkah dan Masyair Suci; layanan hadyu (hewan yang wajib disembelih jemaah haji), udhiyah, fidyah, sedekah, akikah; sesuai syariat, daging disalurkan ke yang berhak; bisa mewakilkan penyembelihan & distribusi; peringatan iklan menyesatkan & penjual tidak resmi.
+- Arab News 3 Jun 2025 https://www.arabnews.com/saudi-arabia/digital-solutions-to-support-hajj-sacrifices-this-year-2603254 : Proyek Adahi 7 kompleks lapangan >1 juta m2, >25.000 personel (600 ulama, >500 dokter hewan, 16.500 jagal & asisten, 400 teknisi); 770.000 ternak diterima (target 750.000); daging ke 13 wilayah Saudi & >27 negara.
+- haj.gov.sa FAQ: udhiyah bisa dibeli lewat aplikasi Nusuk sebagai layanan tambahan, hanya setelah membeli kontrak paket haji (konteks platform paket haji Nusuk).
+- haji.go.id 17 Mar 2026 https://haji.go.id/berita/kemenhaj-terbitkan-edaran-pilihan-jenis-haji-dan-tata-kelola-pembayaran-dam-1773725759715 : SE S-50/BN/2026; Dirjen Bina Penyelenggaraan Haji dan Umrah Puji Raharjo (16/03/2026); dam di Tanah Suci wajib lewat jalur resmi Pemerintah Saudi yakni program Adahi; pembayaran lewat Nusuk Masar sekitar 720 SAR atau mengikuti ketentuan musim berjalan; opsi dam di Tanah Air (BAZNAS, LAZ, ormas, KBIHU, mandiri).
+- Post kita 17526 (rilis Kemenhaj Sulsel 10/11/2026): dam tamattu 1448 H dibayar lewat VA Bank Penerima Setoran, terhubung Siskohat dan Nusuk Masar, batas 28 Januari.
+- Tidak tertulis: jemaah haji reguler Indonesia membeli sendiri lewat menu Adahi aplikasi Nusuk; ketentuan bagi jemaah umrah luar negeri.

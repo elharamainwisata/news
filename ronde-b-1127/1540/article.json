@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-27T15:40:00",
+ "category": 23,
+ "title": "Kemenhaj Jajaki Lele, Patin, dan Bandeng Indonesia untuk Menu Jemaah, Registrasi SFDA Jadi Ganjalan",
+ "excerpt": "Kemenhaj dan KKP menjajaki pasokan ikan dan olahan ikan Indonesia untuk konsumsi jemaah haji dan umrah, tetapi registrasi SFDA ikan budidaya masih jadi kendala.",
+ "tags": [
+  34,
+  22,
+  984,
+  514,
+  150
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/1540/utama-kemenhaj-kkp-perikanan.jpg",
+   "alt": "Pejabat Kementerian Haji dan Umrah RI berdiskusi dengan pejabat Kementerian Kelautan dan Perikanan di meja rapat di Jakarta",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Tiga pria di meja rapat kantor bertingkat: kiri berkemeja putih berlogo Kementerian Kelautan dan Perikanan, kanan dua pria berjas hitam dan peci, yang tengah berbicara sambil memegang pena; di meja ada air mineral, kudapan, kotak tisu.",
+   "evidence": "thumbnail resmi rilis haji.go.id https://haji.go.id/uploads/general/12d24043-1792-4c0c-84b1-a364aad6a829-1795746685802.jpeg (rilis 26/11/2026), crop 16:9",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/1540/sisipan-bandeng-pasar-jakarta.jpg",
+   "alt": "Ikan bandeng segar dipajang di atas daun pisang di lapak pasar di Jakarta",
+   "caption": "",
+   "seen": "Puluhan ikan bandeng segar berjajar di atas daun pisang, seorang pedagang (wajah tak tampak, kaus bertuliskan Festival Bandeng Rawa Belong) mengangkat seekor bandeng besar.",
+   "evidence": "Pexels 38242808 'Fresh fish market display in Jakarta, Indonesia' https://www.pexels.com/photo/fresh-fish-market-display-in-jakarta-indonesia-38242808/ (stok gratis, tanpa kredit); bandeng disebut di rilis",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 575,
+ "sources": [
+  "https://haji.go.id/berita/kemenhaj-jajaki-peluang-pasok-produk-perikanan-indonesia-untuk-konsumsi-jemaah-haji-dan-umrah-1795745461921"
+ ],
+ "haji_go_id": "pusat https://haji.go.id/berita/kemenhaj-jajaki-peluang-pasok-produk-perikanan-indonesia-untuk-konsumsi-jemaah-haji-dan-umrah-1795745461921",
+ "bpkh": "tidak - tidak ada rilis BPKH baru yang belum ditulis (bpkh.go.id 403; WebSearch: terbaru ISO 9001/37001 25/11 sudah 19723; NMVA Lombok 18/11 sudah 19464; Tanwir Muhammadiyah Palu 13-15/11 dan perpanjangan Anugerah Jurnalistik tidak relevan/lama)",
+ "notes": "Rilis pusat Kemenhaj (fallback brief karena BPKH kosong). Topik haji & umrah (ekosistem ekonomi), bukan haji reguler. Beda dari 19421 basmati & 18920 bumbu Gorontalo (rilis berbeda, komoditas ikan). Link keluar 1 (haji.go.id); link internal 18920 & 19421. Cadangan tidak dipakai: integritas pengadaan haji 2027 (pusat 26/11)."
+}

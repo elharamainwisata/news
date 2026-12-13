@@ -1,0 +1,30 @@
+{
+ "post_id": 17570,
+ "verdict": "PERBAIKI",
+ "versi_naskah": "nusuk-1111/e.final.html",
+ "alasan": "Sortir aman; tanpa travel lain; gaya bersih; versi e.final.html (11:04, = e.b.html + gambar 17569). Fakta 141/178 dan IG sesuai FAKTA-RESMI. Perbaikan: foto sisipan 17569 adegannya sama dengan foto Raudhah di 17591 (hari yang sama) -> hapus blok; kalimat 'jemaah tetap memerlukan izin' diselaraskan dengan bunyi resmi. Catatan: kalimat 13 juta izin Raudhah muncul juga di 17591 (pengulangan, tidak salah fakta, dibiarkan). Judul 99 dan excerpt 146 karakter (e.json) OK. Kata 463 setelah perbaikan.",
+ "gambar": [
+  {
+   "file": "nusuk-1111/nusuk-masjid-nabawi-jemaah-elharamain-malam.jpg",
+   "terlihat": "Empat jemaah perempuan bermukena berlanyard Elharamain tersenyum berpose di depan pagar pelataran, latar badan Masjid Nabawi dengan kubah hijau dan menara pada malam hari.",
+   "hasil": "LOLOS dengan catatan: badan masjid terlihat utuh, kepala tidak terpotong, caption benar; mutu agak lembut (1280x720 dari sumber 960 px) dan empat wajah berpose cukup menonjol, masih bisa diterima."
+  },
+  {
+   "file": "nusuk-1111/nusuk-musalla-dalam-masjid-nabawi.jpg",
+   "terlihat": "Jemaah perempuan bermukena motif bunga berlanyard Elharamain Wisata duduk dan berdiri di dalam Masjid Nabawi di antara tiang putih bergaris emas (area sekitar Raudhah), jemaah negara lain di belakang.",
+   "hasil": "GAGAL (adegan sama): adegannya nyaris identik dengan dua foto Raudhah di post 17591 yang terbit 16:20 hari yang sama (rombongan perempuan Elharamain dengan mukena yang sama di area tiang putih-emas). Beberapa wajah jemaah lain juga jelas. Usul: hapus blok sisipan ini (replacement #1)."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "<!-- wp:image {\"id\":17569,\"sizeSlug\":\"large\",\"linkDestination\":\"none\",\"align\":\"center\"} --><figure class=\"wp-block-image aligncenter size-large\"><img src=\"https://news.elharamainwisata.com/wp-content/uploads/2026/11/nusuk-musalla-dalam-masjid-nabawi-819x1024.jpg\" alt=\"Jemaah perempuan Elharamain Wisata bermukena duduk di area salat di dalam Masjid Nabawi\" class=\"wp-image-17569\"/><figcaption class=\"wp-element-caption\">Foto: Dokumentasi Elharamain Wisata</figcaption></figure><!-- /wp:image -->",
+   "new": ""
+  },
+  {
+   "old": "Untuk Raudhah, jemaah tetap memerlukan izin yang juga diurus lewat Nusuk.",
+   "new": "Kunjungan ke Raudhah diatur dengan izin yang juga diurus lewat Nusuk."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null
+}

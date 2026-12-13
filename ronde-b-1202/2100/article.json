@@ -1,0 +1,41 @@
+{
+ "slot": "2026-12-02T21:00:00",
+ "category": 23,
+ "title": "Kemenag Luncurkan Lembaga Al-Qur’an Inklusif Tunanetra, 90 Persen Belum Bisa Baca Braille",
+ "excerpt": "Kemenag meluncurkan Lembaga Pendidikan Al-Qur’an Inklusif bagi tunanetra di Istiqlal saat baru 10 persen dari 3,5 juta muslim tunanetra mampu membaca Braille.",
+ "tags": [
+  34,
+  21,
+  1487,
+  1229,
+  1087
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1202/2100/utama-festival-tunanetra-mengaji-istiqlal-hdi-2026.jpg",
+   "alt": "Pejabat Kemenag berpidato di podium Festival Tunanetra Mengaji HDI 2026 di Masjid Istiqlal Jakarta di hadapan ratusan peserta",
+   "caption": "",
+   "seen": "Pria berpeci dan baju koko putih berbicara di podium kayu, latar spanduk biru bertuliskan 'FESTIVAL TUNANETRA MENGAJI Masjid Istiqlal Jakarta' dan 'HDI 2026', tokoh duduk lesehan di panggung, ratusan peserta bermukena/berjilbab putih duduk di depan; kredit kecil 'Foto: Kemenag' kanan bawah. Judul tertebak karena gambar menunjukkan acara pengajian tunanetra HDI 2026 di Istiqlal tempat lembaga diluncurkan.",
+   "evidence": "Thumbnail rilis Kemenag XUZTt https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8SVT14S91NAAENMNX7S7RH2.jpeg, caption API: 'Direktur Bina Dakwah Pesantren dan Pendidikan Al-Qur’an, Mahrus (podium)'; asli 1586x942, crop atas 16:9 -> 1600x900 + kredit Foto: Kemenag",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1202/2100/sisipan-tangan-meraba-huruf-braille.jpg",
+   "alt": "Tangan meraba deretan huruf Braille timbul pada buku berjilid spiral",
+   "caption": "",
+   "seen": "Close-up tangan berkulit sawo matang meraba titik-titik huruf Braille timbul di buku spiral putih, tanpa wajah. Judul tertebak karena gambar menunjukkan aktivitas membaca huruf Braille.",
+   "evidence": "Pexels 7188870 'Disabled person reading book with braille text' https://www.pexels.com/photo/disabled-person-reading-book-with-braille-text-7188870/ (stok tanpa kredit), crop 16:9",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 487,
+ "sources": [
+  "https://kemenag.go.id/nasional/hdi-2026-kemenag-rilis-lembaga-pendidikan-al-quran-inklusif-bagi-penyandang-disabilitas-sensorik-netra-XUZTt (link keluar satu-satunya; API /api/articles/XUZTt)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "Gugur: Masjid Ramah Pemudik Nataru (Antara 5892623, isi tipis/tanpa angka baru); Silmy Karim Molina (kasus hukum); Saudi Airlines dolar Rp218 M (haji reguler, jatah S1); konsumsi haji 2027 menu nusantara (haji reguler); pergerakan jemaah Nabawi (dobel 20186/19730); ZISWAF Saudi & dana abadi pesantren (milik S2)."
+}

@@ -1,0 +1,4 @@
+SLOT 1140, 2026-12-06T11:40:00, MEDIA ARAB, kategori 29 (atau 25 bila bukan layanan jemaah).
+Calon: SPA N2743705 (5 Des) "Cooling and Shading Systems Keep Worshippers Comfortable at Prophet's Mosque" (https://www.spa.gov.sa/en/N2743705; API https://portalapi.spa.gov.sa/api/v1/news pakai curl). Cek dobel payung/pendingin/lantai Nabawi di artikel lama (kubah geser sudah 20983).
+Cadangan: SPA N2741717 (130,5 juta kunjungan dua masjid Q2 2026; harus beda jelas dari 20400) atau berita SPA/Arab News layanan jemaah 72 jam lain (/home/khaeruddien/elharamain-news/ronde-a-1206/spa_kw.txt; N2743143 milik 1340). Al-Ghamama sudah ditulis (20458). Tanpa politik/militer.
+Foto utama foto SPA peristiwa itu: crop buang logo SPA, kredit "Foto: SPA" di gambar, caption WP kosong.

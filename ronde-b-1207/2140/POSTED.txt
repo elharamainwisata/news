@@ -1,0 +1,5 @@
+post_id=21249
+jam=2026-12-07T21:40:00 (status future)
+media_id=21245
+kategori=31
+tags=34,196,724,1943,53

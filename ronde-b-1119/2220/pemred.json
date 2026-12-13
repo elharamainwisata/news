@@ -1,0 +1,15 @@
+{
+ "post_id": 18971,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "“Haji ini mesti direncanakan, bukan ditunggu sampai tua baru dipikirkan. Dengan menabung sejak muda, beban biaya tentu terasa lebih ringan,” katanya.",
+   "new": "“Haji ini mesti direncanakan, bukan ditunggu sampai tua baru dipikirkan,” katanya. Ia menambahkan, “Dengan menabung sejak muda, beban biaya tentu terasa lebih ringan.”"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Antrean haji di Mukomuko 32 tahun, Kemenhaj mendorong warga daftar sejak muda pada usia minimal 12 tahun dan menabung setoran awal Rp25 juta di bank.",
+ "gambar": "Foto utama menabung-haji-sejak-muda-rupiah.jpg (1600x900): close-up dua tangan berlengan kemeja putih memegang kipas lembaran uang Rp100.000 (tulisan 'Seratus Ribu Rupiah' terbaca), latar gelap, tanpa wajah; stok Pexels 31679217 tanpa kredit, tanpa caption; cocok dengan topik tabungan/biaya haji, nada netral, belum dipakai di paket lain -> LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Rilis bengkulu.haji.go.id dicek via API: 4.536 jemaah, masa tunggu 32 tahun, Kepala Kemenhaj Mukomuko Darmanto, kutipan usia 60 -> 92 tahun (persis, dipotong di akhir kalimat), BPS BPIH, layanan nol rupiah - cocok; publishDate 2026-11-18 = Rabu (rilis sendiri menulis 'Selasa (18/11/2026)', naskah benar memakai 'terbit Rabu'). Perbaikan: kutipan kedua menggabungkan kalimat ke-1 dan ke-4 kutipan asli tanpa penanda -> dipecah jadi dua kutipan persis. Permen Haji dan Umrah 3/2025 Pasal 2 (PDF di raw): usia minimal 12 tahun, daftar sepanjang tahun - cocok. detikHikmah d-8699950: Bipih 2027 Rp54.648.825, setoran awal Rp25 juta via BPS Bipih, VA ~Rp3,4 juta, subsidi Rp3,2 juta, pelunasan Rp23.048.825, BPKH, disepakati pemerintah & DPR - cocok. Hitungan Rp500 ribu x 50 bulan = Rp25 juta adalah aritmetika redaksi (benar). Link keluar 1 (rilis yang dikutip, HTTP 200); 2 link internal HTTP 200. Judul 77 karakter OK; excerpt lama dua kalimat -> diganti satu kalimat 149 karakter. Tak ada travel lain/nama bank, tak ada frasa AI terlarang/em dash."
+}

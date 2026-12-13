@@ -1,0 +1,20 @@
+{
+ "post_id": 20389,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Versi terbaru aplikasi Nusuk di App Store, 11.19.4, dirilis pada 22 November 2026. Catatan pembaruannya antara lain menyebut kompetisi Nusuk kini tersedia di aplikasi dan pemesanan kendaraan listrik (<em>electric cart</em>) sudah bisa dilakukan. Panduan layanan yang sama juga memuat fitur ibadah lain,",
+   "new": "Panduan layanan yang sama juga memuat fitur ibadah lain,"
+  },
+  {
+   "old": " Nama menu dan tampilan bisa berubah mengikuti pembaruan aplikasi.",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama: ponsel besar di kiri berisi layar resmi Nusuk (lingkaran arah Makkah Al-Mukarramah/Umm Al-Qura Calendar, '2206 km to Kabaa', 'Slightly right', daftar Fajr-Isha dengan ikon suara) di atas foto asli Ka'bah & mataf penuh jemaah berpakaian putih (Pexels 34999018), kredit kecil 'Tangkapan layar: Aplikasi Nusuk' kanan bawah; layar = App Store resmi gambar ke-4 (bukan UI karangan), sesuai aturan fitur Nusuk 1 Des; suasana Haram netral/umrah, tanpa caption - LOLOS. Tidak ada sisipan, tidak ada CC BY.",
+ "catatan": "Dicek: haj.gov.sa/en/E-Services/Services-Guide dibuka ulang (200; 'Last updated date 15/11/2026' cocok). Panduan hal. 12-13 PDF (raw/guide-35/36.png) dilihat: Qibla Direction (2 langkah, layanan elektronik arah kiblat via ponsel), Prayer Times (3 langkah, ikon pengeras suara untuk notifikasi & pengingat, berdasarkan lokasi), biaya 0, eksekusi fori/seketika, sasaran warga/penduduk/pengunjung, kanal iOS/Android/Huawei, bahasa Arab-Inggris-Urdu-Turki-Prancis, FAQ nusuk.sa/faq, klasifikasi informasi & pendukung, tanpa syarat/dokumen - semua cocok. Edisi 'September 2026' dari catatan penulis (tidak dibuka ulang PDF-nya). App Store lookup: penjual Ministry of Hajj and Umrah, v11.19.4 22/11/2026. Perbaikan: (1) dua kalimat versi 11.19.4 & catatan rilis (kompetisi, electric cart) dihapus karena tumpang tindih dengan slot 0800 (Nusuk AI) yang memuat isi sama; (2) kalimat pengisi 'Nama menu dan tampilan bisa berubah...' dihapus. Tidak tumpang tindih dengan 0800 (Nusuk AI) maupun 1220 (umrah tanpa mahram/FAQ Nusuk Umrah) secara topik. Link keluar 1 (haj.gov.sa Services Guide, halaman yang dikutip). Link internal: Mushaf/kuis (20167) & SIM tanpa kuota - keduanya 200 & relevan; klaim 'Agustus 2025' cocok dengan artikel internal tsb. Judul 86 kar, excerpt 152 kar satu kalimat. Setelah perbaikan ±440 kata (sedikit di bawah 450; isi faktual sudah lengkap, tidak ditambah klaim)."
+}

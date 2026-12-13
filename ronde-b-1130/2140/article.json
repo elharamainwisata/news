@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-30T21:40:00",
+ "category": 31,
+ "title": "Masjid Putra Putrajaya, Wisata Religi Merah Muda di Tepi Danau dengan Menara 116 Meter",
+ "excerpt": "Masjid Putra di Putrajaya, Malaysia, berdiri di tepi danau dengan granit merah muda, menara 116 meter, dan daya tampung hingga 15.000 jemaah.",
+ "tags": [34, 196, 724, 1028, 367],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/2140/utama-masjid-putra-putrajaya-danau.jpg",
+   "alt": "Masjid Putra berkubah merah muda di tepi Danau Putrajaya, Malaysia, dilihat dari udara",
+   "caption": "",
+   "seen": "Foto udara Masjid Putra utuh: kubah besar merah muda berukir, kubah-kubah kecil, menara tinggi di kanan, badan masjid menjorok ke danau, Dataran Putra (lapangan bundar) di kanan dan gedung pemerintahan serta hutan kota di latar.",
+   "evidence": "Pexels 31069425 'Aerial View of Putra Mosque in Putrajaya, Malaysia' https://www.pexels.com/photo/aerial-view-of-putra-mosque-in-putrajaya-malaysia-31069425/ (lisensi Pexels, tanpa kredit). Crop 16:9 1600x900.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/2140/sisipan-masjid-putra-bayangan-danau.jpg",
+   "alt": "Masjid Putra dan bayangannya di permukaan Danau Putrajaya saat langit berawan",
+   "caption": "",
+   "seen": "Masjid Putra utuh (kubah merah muda, menara, kubah kecil, dinding dasar) dari seberang danau, bayangan di air, rumput dan batu di tepi kanan bawah, langit berawan. 4:5 1080x1350.",
+   "evidence": "Pexels 38730282 'Scenic View of Putra Mosque Reflected on Putrajaya Lake' https://www.pexels.com/photo/scenic-view-of-putra-mosque-reflected-on-putrajaya-lake-38730282/",
+   "ai_prompt": ""
+  },
+  "3": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/2140/sisipan-masjid-putra-malam.jpg",
+   "alt": "Masjid Putra Putrajaya diterangi lampu saat senja dengan menara dan kompleks di tepi danau",
+   "caption": "",
+   "seen": "Masjid Putra saat senja diterangi lampu kuning, kubah utama dan kubah kecil, menara di kanan, dinding tepi danau dan dermaga di kiri, deretan palem dan bangunan kompleks di kanan bawah. 16:9 1600x900.",
+   "evidence": "Pexels 34017463 'Majestic Putra Mosque in Evening Light' https://www.pexels.com/photo/majestic-putra-mosque-in-evening-light-34017463/",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 471,
+ "sources": ["https://www.detik.com/hikmah/khazanah/d-8589455/cantiknya-masjid-pink-di-malaysia-dikelilingi-danau-dan-muat-15-ribu-jemaah", "https://republika.co.id/share/qgnodq327", "https://travel.detik.com/international-destination/d-5549908/dikelilingi-danau-berwarna-pink-ini-dia-masjid-putra-di-malaysia"],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "Bahan dari ronde-b-1128/2140/raw (detikHikmah 25/7/2026 mengutip laman resmi masjid; Republika 2020 dari Harian Republika 2006; detikTravel 2021). Tahun mulai bangun: detikHikmah/laman resmi = 1996, Republika = 1997; dipakai 1996 (laman resmi). Foto: diganti dari foto Wikimedia ronde 28 Nov (lisensi tak tercatat) ke Pexels tanpa kredit, identitas di judul Pexels. Foto Pexels 31730742 (gedung kubah hijau = Perdana Putra, bukan masjid) DITOLAK. Link keluar 1 = detikHikmah; internal 19175, 20051. Beda dari c[31] 14 hari (belum ada Malaysia)."
+}

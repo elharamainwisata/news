@@ -1,0 +1,72 @@
+{
+ "post_id": 17575,
+ "verdict": "PERBAIKI",
+ "alasan": "Poin G: tidak ada tanggal keberangkatan, maskapai, kota asal, bandara, nama jemaah, kutipan, atau angka di judul, isi, excerpt, alt, caption, maupun teks link (rentang tanggal grup hanya tampak di spanduk pada foto; slug URL link internal lama 'group-21-oktober-...' bukan teks link). Semua gambar dan video dari album Drive Elharamain 5 NOVEMBER 2026 12HARI. Pelanggaran: (1) paragraf meta 'Tanggal kegiatan dalam berita ini mengikuti tanggal berkas dokumentasi... tidak disebutkan dalam dokumentasi' wajib dihapus (pola kesalahan); (2) frasa meta 'terekam dalam album dokumentasi yang bertanggal', 'foto bertanggal', 'Video dokumentasi/Foto berikutnya memperlihatkan' ditulis ulang sebagai berita biasa; (3) 'Menara Jam Makkah' tidak terlihat jelas di foto rombongan depan Ka'bah, diganti 'bangunan Masjidil Haram'; (4) 'Pada sore hari' untuk unta/ATV tidak terdokumentasi (stempel waktu berkas WhatsApp bukan waktu pengambilan), dihapus. Hari-tanggal cocok (7/11 Sabtu ... 10/11 Selasa). Judul 89 karakter, excerpt 152, kata ~570 -> ~530 setelah perbaikan. Identitas Bir Ali disimpulkan dari arsitektur arkade lengkung bata, bukan tulisan (catatan).",
+ "gambar": [
+  {
+   "file": "group-november-2026-12-hari-jabal-uhud.jpg",
+   "terlihat": "Puluhan jemaah berseragam biru dongker membentangkan spanduk Elharamain Wisata (memuat rentang tanggal grup) di pelataran paving, beberapa berpayung, latar pegunungan batu kemerahan Uhud.",
+   "hasil": "LOLOS - foto Drive album grup; tanggal hanya di spanduk foto; gerbang 'JABAL UHUD' ada di album yang sama."
+  },
+  {
+   "file": "group-november-2026-12-hari-masjid-bir-ali.jpg",
+   "terlihat": "Sekitar 15 jemaah perempuan bergamis hitam/putih berfoto di lorong panjang beratap lengkung bata oranye, pohon kurma di kanan, siang hari.",
+   "hasil": "LOLOS dengan catatan - identitas Bir Ali dari arsitektur dan urutan foto (berihram -> stasiun), tidak ada tulisan nama masjid di foto."
+  },
+  {
+   "file": "group-november-2026-12-hari-stasiun-kereta-cepat-haramain.jpg",
+   "terlihat": "Puluhan jemaah pria berihram dan perempuan bergamis hitam membentuk huruf U dengan spanduk Elharamain Wisata di depan gedung stasiun berdinding kisi geometris dan atap lengkung khas stasiun Haramain.",
+   "hasil": "LOLOS - foto Drive; spanduk memuat tanggal grup hanya di foto."
+  },
+  {
+   "file": "group-november-2026-12-hari-depan-kabah.jpg",
+   "terlihat": "Rombongan malam hari di pelataran tawaf: pria berihram duduk di depan (beberapa mengacungkan jempol, ada anak-anak tidak sebagai fokus), perempuan bergamis hitam berdiri di belakang, Ka'bah dan gedung terang di latar; muka Menara Jam tidak tampak.",
+   "hasil": "LOLOS sebagai foto utama; teks 'Menara Jam Makkah' diganti."
+  },
+  {
+   "file": "(video) Drive 1Qd3ubYdDIs12GrYwH6-cknPgPhFWeotk, frame raw/vid.jpg",
+   "terlihat": "Rombongan berseragam biru dongker berjajar dengan spanduk Elharamain di halaman berkerikil berpohon kurma, menara dan kubah putih Masjid Quba di belakang.",
+   "hasil": "LOLOS - video Drive Elharamain."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "Rangkaian itu terekam dalam album dokumentasi rombongan yang bertanggal Sabtu (7/11/2026) hingga Selasa (10/11/2026).",
+   "new": "Rangkaian kegiatan itu berlangsung pada Sabtu (7/11/2026) hingga Selasa (10/11/2026)."
+  },
+  {
+   "old": "Foto-foto awal di Madinah memperlihatkan jemaah berkumpul di pelataran Masjid Nabawi.",
+   "new": "Di Madinah, jemaah berkumpul di pelataran Masjid Nabawi."
+  },
+  {
+   "old": "Dalam foto bertanggal Sabtu (7/11/2026), rombongan berkunjung",
+   "new": "Pada Sabtu (7/11/2026), rombongan berkunjung"
+  },
+  {
+   "old": "Video dokumentasi memperlihatkan jemaah berdiri berjajar",
+   "new": "Jemaah berdiri berjajar"
+  },
+  {
+   "old": "Pada sore hari, sebagian jemaah mencoba",
+   "new": "Sebagian jemaah juga mencoba"
+  },
+  {
+   "old": "Foto berikutnya memperlihatkan jemaah duduk di kursi gerbong kereta",
+   "new": "Di dalam gerbong, jemaah duduk di kursi kereta"
+  },
+  {
+   "old": "Setibanya di Makkah, foto bertanggal Selasa (10/11/2026) memperlihatkan rombongan berkumpul di pelataran tawaf.",
+   "new": "Setibanya di Makkah, pada Selasa (10/11/2026) rombongan berkumpul di pelataran tawaf."
+  },
+  {
+   "old": "dengan Ka’bah dan Menara Jam Makkah yang terang benderang di latar belakang",
+   "new": "dengan Ka’bah dan bangunan Masjidil Haram yang terang benderang di latar belakang"
+  },
+  {
+   "old": "<!-- wp:paragraph -->\n<p>Tanggal kegiatan dalam berita ini mengikuti tanggal berkas dokumentasi rombongan, sehingga bisa berbeda beberapa jam dari waktu pengambilan foto. Nama pembimbing atau <em>mutawif</em> yang mendampingi rombongan tidak disebutkan dalam dokumentasi.</p>\n<!-- /wp:paragraph -->\n\n",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null
+}

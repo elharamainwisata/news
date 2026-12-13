@@ -1,0 +1,19 @@
+{
+ "post_id": 17688,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Rilis Kemenhaj mencatat keterbatasan itu nyata. Kapasitas kamar",
+   "new": "Rilis Kemenhaj juga mencatat keterbatasan sarana. Kapasitas kamar"
+  },
+  {
+   "old": "inspeksi kesehatan lingkungan</a> menjelang musim haji 1448 H.",
+   "new": "inspeksi kesehatan lingkungan</a> sebelum memasuki masa operasional."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama asrama-haji-lombok-kunjungan-tim-pusat-kesehatan-haji.jpg (1280x720): pria berkemeja batik kuning-biru duduk di kursi kayu berukir, berbicara sambil mengacungkan telunjuk, di kanan depan peserta berjilbab merah tampak dari belakang/samping, latar tirai abu-abu. Identik dengan thumbnail rilis haji.go.id (raw/thumb.jpg, selisih piksel ~0), sesuai peristiwa kunjungan Tim Puskes Haji di Asrama Haji Lombok; caption 'Foto: Kementerian Haji dan Umrah RI' benar; alt tidak menamai tokoh (tepat, rilis tanpa keterangan foto). Tanpa gambar sisipan. LOLOS.",
+ "catatan": "Rilis haji.go.id (API, terbit 11/11/2026) dicek: SKLHI 87,80 predikat Sangat Memuaskan, embarkasi tertinggi di Indonesia, operasional 1447 H/2026 M; Lalu Madhan Kepala Asrama Haji Kelas I NTB; kunjungan Selasa (10/11/2026) - 10/11/2026 memang Selasa; kedua kutipan persis; lansia/disabilitas, antar makanan & suapi, cuaca terik, payung, kendaraan internal terbatas, kamar berkurang akibat bangunan rusak pascagempa, BKK/pengamanan/bandara/transportasi, jemaah tertunda karena kesehatan, klinik & OSS - semua cocok. Angka nasional IKLHI 83,28, bandara tertinggi (84,76) dan Armuzna terendah (79,70) dicocokkan dengan artikel tertaut kita sendiri (rilis BPS 6/8/2026), situs BPS tidak dibuka (di luar allowlist). Perbaikan: 'menjelang musim haji 1448 H' tidak ada di rilis IKL (rilis: 'sebelum memasuki masa operasional') -> disesuaikan; kalimat 'Rilis Kemenhaj mencatat keterbatasan itu nyata' dirapikan. Tidak ada salinan kalimat sumber yang perlu ditulis ulang, tanpa frasa terlarang/tanda pisah panjang, 474 kata, judul 99 karakter, excerpt 149. Catatan jadwal: article.json masih bertulis slot 10:20 (paket dari folder lama), jadwal post kini 13:40; hari ini juga ada 17663 09:00 (klinik Asrama Haji Lombok, rilis berbeda) - sudut berbeda, tidak dobel, tetapi tiga berita Lombok/Puskes dalam satu hari."
+}

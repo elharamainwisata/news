@@ -1,0 +1,39 @@
+{
+ "slot": "2026-11-18T13:00:00",
+ "category": 29,
+ "title": "Kemenhaj Maluku Minta Calon Haji 2027 Periksa Kesehatan Lebih Awal, Safari Wukuf Sudah Ditiadakan",
+ "excerpt": "Kanwil Kemenhaj Maluku minta calon haji 2027 periksa kesehatan lebih awal, sebab KKHI tak lagi rawat inap dan safari wukuf sudah ditiadakan dua tahun.",
+ "tags": [
+  34,
+  484,
+  43,
+  42,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/1300/sosialisasi-istitaah-kesehatan-haji-asrama-haji-ambon.jpg",
+   "alt": "Peserta berbicara memakai mikrofon dalam sesi tanya jawab sosialisasi istitaah kesehatan haji di Asrama Haji Ambon",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Perempuan berjilbab krem dan baju batik hijau-hitam berdiri berbicara memegang mikrofon dan ponsel di ruangan berdinding putih, di kanan seorang pria beruban berbatik duduk di kursi hijau; 1600x900, tajam.",
+   "evidence": "Foto IMG_4612 di badan rilis maluku.haji.go.id/uploads/general/7e7e905a-030f-4642-bfb4-20458ab1bd86-1794933502557.JPG (rilis 'Haji 2027 Makin Dekat, Jemaah Maluku Diimbau Siapkan Kesehatan', Asrama Haji Ambon 17/11/2026, EXIF Canon 2026:11:17). Rilis tidak memberi caption nama; alt sengaja tidak menyebut nama (bisa narasumber dr. Citra atau peserta tanya jawab).",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/1300/sambutan-kanwil-kemenhaj-maluku-sosialisasi-kmhu-82-2026.jpg",
+   "alt": "Pejabat Kanwil Kemenhaj Maluku berpeci hitam memberikan sambutan dengan mikrofon di podium sosialisasi KMHU 82 Tahun 2026 di Ambon",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berpeci hitam, berkacamata, kemeja batik abu-gelap dengan pin Garuda, tersenyum berbicara memegang mikrofon di balik podium kayu, latar dinding kayu; 4:5 (1080x1350).",
+   "evidence": "Foto IMG_4443 di badan rilis maluku.haji.go.id/uploads/general/526e4c52-4e14-4f66-9694-6770460e8ed4-1794933377477.JPG, dipasang rilis tepat setelah paragraf pembukaan oleh Kakanwil Djumadi Wali; tanpa caption nama di rilis, jadi alt/caption tidak menyebut nama. Sisipan via %%IMG2%% setelah paragraf kutipan Kakanwil.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 572,
+ "sources": [
+  "https://maluku.haji.go.id/berita/haji-2027-makin-dekat-jemaah-maluku-diimbau-siapkan-kesehatan-1794933680417"
+ ],
+ "haji_go_id": "maluku https://maluku.haji.go.id/berita/haji-2027-makin-dekat-jemaah-maluku-diimbau-siapkan-kesehatan-1794933680417",
+ "notes": "Berita imbauan (non-negatif) dengan foto resmi rilis. Data 367 wafat & 2.225 dirawat (haji 2026), KKHI tak rawat inap, safari wukuf ditiadakan, asuransi 200.000 riyal: semua dari paparan dr. Citra/Puskes Haji di rilis. Beda dari 18518 (Goes to School MAN Ambon) dan 18315 (tabungan haji/travel berizin); beda sudut dari 17902 (Puskes Palembang, Saudi perketat istitaah). referenceUrl API kosong; link dari pola /berita/<slug>. 1 link keluar; internal: 17661 (asuransi 14 juta riyal), 18520 (cek status istithaah Satu Haji). Thumbnail rilis (703x606, kolase dua foto grup) DITOLAK: terlalu kecil dan kolase; foto audfsfds.png (kolase peserta) DITOLAK: kolase berlapis. DIGUGURKAN: cadangan sumut 'Koordinasi Dinkes Pematangsiantar' tidak dipakai karena rilis utama kuat; selain itu Binjai monev puskesmas sudah 18724 (topik dekat)."
+}

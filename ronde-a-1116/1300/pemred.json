@@ -1,0 +1,23 @@
+{
+ "post_id": 18521,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Rilis Bone Bolango menambahkan, jemaah juga mendapat penjelasan langsung soal proses pengurusan dokumen perjalanan sehingga tidak kebingungan di loket.",
+   "new": "Rilis Bone Bolango menambahkan, pendampingan diharapkan membuat jemaah tidak kesulitan memenuhi persyaratan administrasi dan memperoleh informasi yang jelas soal pengurusan dokumen perjalanan."
+  },
+  {
+   "old": "Kemenhaj Kabupaten Gorontalo mengingatkan, data di paspor harus tepat dan sesuai agar tidak menimbulkan kendala pada tahap layanan haji berikutnya. Paspor menjadi dokumen utama perjalanan internasional yang wajib dimiliki setiap jemaah sebelum diberangkatkan ke Arab Saudi.",
+   "new": "Kemenhaj Kabupaten Gorontalo mengingatkan, identitas yang tercetak di paspor harus benar karena kekeliruan data bisa menghambat layanan haji pada tahap-tahap selanjutnya. Tanpa paspor, jemaah tidak dapat diberangkatkan ke Arab Saudi."
+  },
+  {
+   "old": "Rilis tersebut juga menyebut koordinasi dengan Kantor Imigrasi Kelas I TPI Gorontalo sebagai kunci kelancaran layanan.",
+   "new": "Rilis Kemenhaj Kabupaten Gorontalo juga menyebut koordinasi dengan Kantor Imigrasi Kelas I TPI Gorontalo sebagai bagian penting agar layanan paspor berjalan lancar."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (pendampingan-paspor-calon-jemaah-haji-gorontalo.jpg, 1600x900): enam orang (dua pria berjas hitam bersarung tenun, dua pria berkemeja, dua perempuan berjilbab) berpose dengan gestur tangan di ruang layanan kantor imigrasi; thumbnail rilis 12/11 Kemenhaj Kab. Gorontalo, kepala utuh, nada positif - LOLOS. Sisipan (pengurusan-paspor-kantor-imigrasi-gorontalo.jpg, 1050x591): petugas berjilbab bermasker di meja layanan, perempuan berjilbab dan petugas berseragam krem berdiri, jemaah lansia bermasker berpeci di kanan, standee Survey IKM; dicocokkan dengan thumbnail rilis 11/11 (crop tengah dari 1280x591), caption 'Foto: Kementerian Haji dan Umrah RI' sesuai - LOLOS.",
+ "catatan": "Fakta dicek via API gorontalo.haji.go.id: rilis utama 12/11 (Kamis, Kasi Bina dan Layanan Haji dan Umrah Wahyudi Ismail, Kanim Kelas I TPI Gorontalo, estimasi 1448 H/2027 M, fokus kesesuaian data identitas, koordinasi imigrasi); rilis 11/11 Kab. Gorontalo (Rabu, Kakan Rindah Kohongia, 'telah beberapa kali', meminimalkan kendala kelengkapan & kesesuaian data, kesiapan administrasi tak kalah penting dari kesehatan/mental/manasik); rilis Bone Bolango 11/11 (Kasubag TU Fitriyawati Tampolo, Kanim Kelas I Gorontalo, administrasi hingga pengambilan data) - semua cocok. Hari/tanggal benar. Link keluar 1 (rilis 12/11, HTTP 200, halaman yang dikutip); 2 link internal. Angka 21 persen/216 dari 601 diambil dari artikel internal, tidak dicek ulang ke sumbernya. Perbaikan: tambahan 'tidak kebingungan di loket' (tidak ada di rilis) diganti parafrase rilis Bone Bolango; dua kalimat yang nyaris menyalin rilis 12/11 ditulis ulang; 'kunci kelancaran' diganti sesuai rilis ('bagian penting') dan rujukan 'Rilis tersebut' yang ambigu diperjelas. Judul 90, excerpt 154 karakter satu kalimat - OK."
+}

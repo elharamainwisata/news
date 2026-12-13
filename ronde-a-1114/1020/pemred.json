@@ -1,0 +1,10 @@
+{
+ "post_id": 18310,
+ "verdict": "LOLOS",
+ "alasan_tahan": "",
+ "replacements": [],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: sekitar 20 peserta/pejabat (berpeci, berjas, berhijab) berfoto berjajar di ruang berkarpet hijau, dinding bertuliskan Arab 'مكتب شؤون حجاج جمهورية إندونيسيا' dengan Garuda dan foto presiden/wapres. Foto resmi rilis haji.go.id, cocok dengan subjek (Kantor Urusan Haji Jeddah), caption 'Foto: Kementerian Haji dan Umrah RI' sesuai aturan. Agak lembut karena diperbesar dari 792 px, masih layak. LOLOS.",
+ "catatan": "Fakta dicek ke API haji.go.id (rilis 'Kemenhaj Perkuat Kesiapan Petugas Haji 2027...'): ~80 persen materi sudah diterapkan, dua kutipan Menhaj persis (kutipan kedua dipotong pada kalimat pertama, kata-kata tetap persis), Kantor Urusan Haji Jeddah 09/11 (Senin 9/11/2026 benar), Dirjen Bina Petugas Haji Puji Raharjo, 11 PIC dan daftar bidangnya, murur/tanazul/mabit lewat tengah malam, pre-arrival, embarkasi Yogyakarta dan Kertajati - semua cocok. Klaim '11 bidang sama dengan 11 jalur pelatihan Saudi' dicocokkan dengan artikel internal (daftar jalur identik). Link keluar satu (rilis yang benar), 2 link internal HTTP 200. Sapaan 'Gus Irfan' tidak ada di rilis ini tetapi sapaan umum Menhaj. Judul 89 karakter, excerpt 147 karakter satu kalimat. Tidak ditemukan salinan kalimat yang perlu ditulis ulang, frasa AI terlarang, atau nama travel lain."
+}

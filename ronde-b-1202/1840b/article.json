@@ -1,0 +1,35 @@
+{
+ "slot": "2026-12-02T18:40:00",
+ "category": 29,
+ "title": "Zamzam di Masjidil Haram untuk Diminum, Jemaah Umrah Diminta Berwudu di Tempat Wudu",
+ "excerpt": "Otoritas Masjidil Haram meminta Zamzam dipakai untuk minum dan wudu di tempat wudu, meski mayoritas ulama membolehkan bersuci dengan air Zamzam.",
+ "tags": [
+  34,
+  218,
+  1043,
+  687,
+  1272
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1202/1840b/utama-petugas-isi-gelas-wadah-zamzam-masjidil-haram.jpg",
+   "alt": "Petugas Masjidil Haram mengisi gelas plastik di deretan wadah air Zamzam bertuliskan Saqya Zamzam",
+   "caption": "",
+   "seen": "Petugas berseragam krem dan bermasker, bersarung tangan biru, mengisi tumpukan gelas plastik pada deretan wadah air krem bertuliskan 'Zamzam Cold Water' dan 'سقيا زمزم' di pagar stainless, latar jemaah di dalam Masjidil Haram; kredit kecil 'Foto: SPA' kanan bawah, logo SPA dipotong. Judul tertebak karena gambar menunjukkan wadah air Zamzam di Masjidil Haram beserta gelas minumnya.",
+   "evidence": "SPA N2276724 (7/3/2025) 'Two Holy Mosques Authority Urges Following Guidelines on Zamzam Water Usage in Grand Mosque', foto https://portalcdn.spa.gov.sa/backend/original/202503/GwgL8nMRoRNtwvYjEm7fvEbA81UjcZYJvUzjrCd7.jpg (caption SPA = judul rilis); crop 0,130,1600,1030 + kredit spa_credit.py; caption WP kosong; belum dipakai (grep kosong)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 465,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2276724 (SPA 7/3/2025 imbauan otoritas; LINK KELUAR)",
+  "https://www.spa.gov.sa/en/N2594029 (SPA 21/5/2026 angka distribusi Zamzam; tanpa link)",
+  "https://lampung.nu.or.id/syiar/hukum-bersuci-dengan-air-zamzam-bolehkah-VKHhB (NU Online Lampung 1/12/2024, Yudi Prayoga; tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "PENGGANTI 20610 (ditarik ke draft, dobel 20192 'Salat Sunah setelah Subuh atau Asar di Masjidil Haram'). TIPS SPA + fiqih NU Online. Beda dari 19667 (doa/adab minum Zamzam, 25 Nov) dan 20198 (pesan Zamzam via Nusuk): fokus tata tertib fasilitas Zamzam & hukum wudu dengan Zamzam. Digugurkan: barang temuan/luqathah di Tanah Haram (tak ada foto spesifik; foto SPA hanya logo), haj.gov.sa Umrah-Pillars (tab dimuat JS, hanya bagian Ihram terbaca; ihram sudah sering), doa masuk Masjidil Haram (doa sering ditulis), Pexels zamzam 40646590/40646591 (dipakai 25 Nov). Sisipan SPA jemaah ambil Zamzam (foto ke-2 rilis) DITOLAK: close-up wajah satu jemaah; tanpa sisipan."
+}

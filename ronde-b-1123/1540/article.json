@@ -1,0 +1,44 @@
+{
+ "slot": "2026-11-23T15:40:00",
+ "category": 23,
+ "title": "Wamentan Siapkan Ekspor Beras Basmati Bekasi ke Arab Saudi, Dibidik untuk Konsumsi Jemaah Haji",
+ "excerpt": "Wamentan Muhammad Saleh Mustafa ingin basmati petani Kertasari, Bekasi, diekspor ke Arab Saudi dan ikut dikonsumsi jemaah haji Indonesia di Tanah Suci.",
+ "tags": [
+  34,
+  1155,
+  733,
+  71,
+  984
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1123/1540/beras-basmati-butir-panjang.jpg",
+   "alt": "Butiran beras basmati mentah yang ramping dan memanjang tersebar di atas kertas cokelat",
+   "caption": "",
+   "seen": "Ratusan butir beras putih mentah berbentuk ramping memanjang (khas basmati) tersebar dari kanan atas ke tengah di atas kertas cokelat bertekstur; separuh kiri bidang kosong; tanpa orang, tanpa teks/watermark.",
+   "evidence": "Pexels 7421207 'Rice grains on a brown paper' (alt Pexels: 'macro shot of uncooked basmati rice scattered on brown paper'), https://www.pexels.com/photo/rice-grains-on-a-brown-paper-7421207/ ; unduh images.pexels.com w=1600 (1600x1067) -> crop 16:9 1600x900 q82. Stok gratis, tanpa caption/kredit. Tidak ditemukan di paket ronde 16-23 Nov (grep ID).",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1123/1540/panen-padi-petani-jawa-barat.jpg",
+   "alt": "Petani memanen dan merontokkan padi dengan cara dibanting di sawah Jawa Barat",
+   "caption": "",
+   "seen": "Sawah menguning yang sudah dipanen; dua petani (perempuan berkerudung merah muda dan pria berjaket biru) membanting ikatan padi ke papan perontok, satu petani bertopi caping berdiri membelakangi kamera, di depan seorang perempuan berkerudung hijau duduk di atas terpal biru dengan karung; semua wajah membelakangi/tak tampak jelas; tanpa teks.",
+   "evidence": "Pexels 33940374 'Farmers harvesting rice in West Java, Indonesia' (https://www.pexels.com/photo/farmers-harvesting-rice-in-west-java-indonesia-33940374/), 1600x1067 -> crop 16:9 1600x900 q82. Ilustrasi panen padi di Jawa Barat (bukan lokasi Kertasari), stok gratis tanpa caption. Sisipan setelah paragraf produktivitas/LP2B.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 530,
+ "sources": [
+  "https://www.antaranews.com/berita/5871195/wamentan-siapkan-pasar-ekspor-arab-saudi-beras-basmati-bekasi (Antara, Minggu 22/11/2026 20:35 WIB; link keluar satu-satunya)",
+  "https://www.antaranews.com/berita/5871247/petani-kertasari-bekasi-siap-jadi-rantai-pasok-beras-pasar-ekspor (Antara 22/11/2026 21:18 WIB, kutipan Sardi; tanpa link)",
+  "https://www.antaranews.com/berita/5451879/pemerintah-ekspor-2280-ton-beras-untuk-jamaah-haji-ri-di-arab-saudi (Antara 4/3/2026, konteks 2.280 ton & kewajiban dapur jemaah; tanpa link)",
+  "internal 16494 (produk pangan Indonesia untuk haji 2027)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak - rilis BPKH terbaru yang belum ditulis: 'Nilai Manfaat VA Jemaah Haji Meningkat, BPKH Gandeng KBIHU Perluas Edukasi' (Lombok, 18/11/2026; rata-rata NMVA 1448 H Rp3,4 juta) hanya terlihat dari cuplikan WebSearch; bpkh.go.id 403 dan tidak ada liputan media allowlist -> dilewati sesuai aturan. Rilis 16/11 (aset Rp195,7 T per 31/10) sudah masuk 18668.",
+ "notes": "Slot Berita #1 S2 (fallback non-BPKH). Angle: ekosistem ekonomi haji (pangan jemaah), bukan haji reguler daerah. Pernyataan Wamentan 'jemaah haji masih konsumsi beras dari negara lain' tidak dikutip sebagai fakta; artikel menambahkan konteks Antara Maret 2026 (Bulog 2.280 ton, kewajiban dapur Makkah-Madinah musim 2026) agar tidak menyesatkan. Belum ada volume/jadwal ekspor basmati Kertasari -> paragraf kehati-hatian. Digugurkan: BPKH rilis 18 Nov (tak terbaca); BPKH aset Oktober (sudah 18668); Republika 18/11 expert panel tata kelola zakat Kemenag (dekat 19307/19174); Republika 20/11 UU Perampasan Aset untuk korban penipuan umrah (opini pengamat, ranah S3); Kemenag 22/11 Majelis Dai Kebangsaan & Rakornas Pesantren (badan berita kemenag.go.id tak terbaca, relevansi jemaah lemah); detik 23/11 Kemenhaj ubah istilah salat Arbain/Mina Jadid (haji reguler-PPIH, sebaiknya 0 reguler; catatan untuk induk); Kompas 22/11 BSI tabungan haji (dipakai slot 1740); halalhub 20/11 workshop halal UMKM (promosi bank); Hutan Wakaf App (acara 6/11)."
+}

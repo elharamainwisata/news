@@ -1,0 +1,44 @@
+{
+ "slot": "2026-11-13T09:40:00",
+ "category": 27,
+ "title": "Lembah Badar, Medan Perang Pertama Rasulullah SAW dan Tempat Peristirahatan 14 Syuhada",
+ "excerpt": "Lembah Badar menjadi lokasi kemenangan 313 sahabat atas sekitar 1.000 tentara Quraisy pada 17 Ramadan 2 H dan tempat dimakamkannya 14 syuhada.",
+ "tags": [
+  34,
+  171,
+  240,
+  977,
+  1289
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/0940/utama-badr.jpg",
+   "alt": "Hamparan area pemakaman di lokasi Perang Badar dengan perbukitan berbatu dan bukit pasir di belakang permukiman Badar",
+   "caption": "",
+   "seen": "Hamparan tanah berpasir dengan banyak batu nisan kecil dan semak kering di latar depan, permukiman rumah putih dan menara masjid di tengah, perbukitan cokelat dan bukit pasir di latar belakang, langit biru; kredit kecil 'Foto: R. Mortel/CC BY' di pojok kanan bawah.",
+   "evidence": "https://commons.wikimedia.org/wiki/File:General_view_of_the_battlefield_and_burial_ground_of_Badr,_Saudi_Arabia,_site_of_the_historic_battle_between_the_Prophet_Muhammad_and_the_Quraysh_in_624_(6).jpg | deskripsi 'Site of the Battle of Badr', Richard Mortel (Flickr), CC BY 2.0, diambil 9 Juni 2021",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/0940/sisipan-makam-badr.jpg",
+   "alt": "Batu-batu nisan sederhana di area pemakaman Badar, lokasi Perang Badar di Provinsi Madinah",
+   "caption": "",
+   "seen": "Foto tegak 4:5: tanah berpasir dipenuhi batu nisan kecil tanpa tulisan, semak kering dan tembok pembatas, rumah dan bukit berbatu di bagian atas; kredit kecil 'Foto: R. Mortel/CC BY' di pojok kanan bawah.",
+   "evidence": "https://commons.wikimedia.org/wiki/File:General_view_of_the_battlefield_and_burial_ground_of_Badr,_Saudi_Arabia,_site_of_the_historic_battle_between_the_Prophet_Muhammad_and_the_Quraysh_in_624_(3).jpg | 'Site of the Battle of Badr', Richard Mortel, CC BY 2.0",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 367,
+ "sources": [
+  "https://ihram.republika.co.id/berita/qa93v4320/lembah-badar-saksi-bisu-kemenangan-islam-di-perang-badar",
+  "https://www.detik.com/hikmah/foto/d-7416939/mengunjungi-monumen-para-syuhada-badar",
+  "https://khazanah.republika.co.id/berita/dunia-islam/islam-digest/17/06/10/orc9wp313-3-arena-perang-besar",
+  "https://nu.or.id/sirah-nabawiyah/al-khubab-bin-al-mundzir-pemilik-taktik-brilian-di-perang-badar-QIVTM",
+  "https://www.arabnews.com/node/2532466/saudi-arabia",
+  "https://www.spa.gov.sa/en/N2530287 (dibaca via portalapi.spa.gov.sa)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Topik Badar belum pernah ditulis (cek kategori 27 sejak Okt 2025 + search 'Badar'/'Badr'). Jarak: Republika 130 km ke Madinah, SPA jalur Badr Historical Path 157 km (keduanya disebut dengan atribusi). Gambar Wikimedia CC BY 2.0 (Richard Mortel) dengan kredit kecil 15 px di dalam gambar, caption WP kosong; tidak ada foto Badar di Drive (tak ada subfolder bernama Badar) dan Pexels/Unsplash tidak terbaca. Masjid Al-Arisy tidak ditulis karena sumber Republika rihlah redirect (tidak terbaca). Kandidat lain digugurkan: Masjid Namirah (sudah tersinggung di artikel Arafah 29 Okt), Sumur Utsman/Bir Rumah (foto Wikimedia hanya 1 dan identitas kurang jelas), Masjid Ali bin Abi Thalib Madinah (tidak ada foto bebas di Wikimedia)."
+}

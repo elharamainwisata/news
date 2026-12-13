@@ -1,0 +1,33 @@
+{
+ "slot": "2026-12-03T15:40:00",
+ "category": 29,
+ "title": "Tambah Pendamping di Nusuk: Wajib Disetujui dalam 24 Jam, Baru Bisa Dilepas setelah 15 Hari",
+ "excerpt": "Permintaan pendamping di aplikasi Nusuk perlu disetujui dalam 24 jam agar tidak batal, sedangkan tautan baru bisa dilepas 15 hari setelah ditambahkan.",
+ "tags": [
+  34,
+  135,
+  1133,
+  687
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/1540/nusuk-pendamping-companions-layar-resmi-nabawi.jpg",
+   "alt": "Tangkapan layar resmi aplikasi Nusuk berisi kartu Companions dengan tombol Add dan layar Al-Rawdah Al-Sharifah, berlatar pelataran payung Masjid Nabawi",
+   "caption": "",
+   "seen": "Kiri: potongan tangkapan layar resmi App Store Nusuk (Status=05, tidak diubah) berisi kartu 'Companions - 1 out of 14 maximum' dengan tombol hitam 'Add', baris 'Ahmed Mohamed (You)' berlabel 'Eligible', nama 'Fatima Ahmad' terpotong di bawah, lalu layar 'Al-Rawdah Al-Sharifah' dengan ilustrasi orang bersujud. Kanan: foto asli pelataran Masjid Nabawi di bawah payung raksasa, seorang pria berbaju cokelat dan seorang anak duduk di karpet dilihat dari belakang (wajah tidak tampak), pagar hijau dan rak di sisi kanan. Kredit kecil 'Tangkapan layar: Aplikasi Nusuk'. Judul tertebak karena gambar menunjukkan menu Companions/Add (menambah pendamping) di aplikasi Nusuk dengan latar dua orang pendamping di Masjid Nabawi.",
+   "evidence": "Layar: App Store Nusuk id 6469515422 (penjual Ministry of Hajj and Umrah, v11.19.4) screenshot Status=05 https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/22/6a/fb226a21-245e-2920-836b-2f065bda8f31/Status_U003d05_U002c_RTL_U003dOff.png (dipotong ke area kartu Companions, isi tidak diubah); identitas fitur: Services Guide layanan 18 Companion Management. Latar: Pexels 35638066 'Peaceful Moment at Mosque with Umbrellas' (Masjid Nabawi, Pexels License, tanpa kredit, belum dipakai 7 hari).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 471,
+ "sources": [
+  "https://haj.gov.sa/en/FAQ (diperbarui 15/11/2026 15:44 waktu Saudi: cara Add Companion, pending 24 jam, unlink 15 hari, batas 4 pendamping di luar tanggungan, Exceeded the maximum number of active permits)",
+  "https://www.haj.gov.sa/en/E-Services/Services-Guide (PDF v1.0 September 2026, layanan 18 Companion Management)",
+  "https://apps.apple.com/sa/app/nusuk/id6469515422 (screenshot Status=05)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "TIPS NUSUK / ULASAN FITUR (kabar Nusuk baru: kosong; SPA 3 halaman terbaru & App Store v11.19.4 dicek 02:40). Fitur Family and Friends pernah diulas 17744 (12 Nov, >14 hari) - artikel ini fokus aturan FAQ terbaru (pending 24 jam, unlink 15 hari, akses Settings>Companions) + link internal 17744. Perhatian redaktur: FAQ menyebut batas 4 pendamping di luar tanggungan, sedangkan contoh layar App Store menulis '1 out of 14 maximum' - ditulis sebagai perbedaan, minta cek di aplikasi. Digugurkan: sertifikat Nusuk dipindah ke 1740; pemesanan kereta Haramain via Nusuk (tak ada layar resmi khusus + dekat 20524 2 Des); View Permits/FAQ izin (dobel 19720); Reports Service (dekat 19829 jalur aduan); Adahi (17853, tanpa layar resmi); Haram Live (17592 & 19072 khutbah)."
+}

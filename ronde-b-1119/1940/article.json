@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-19T19:40:00",
+ "category": 29,
+ "title": "Manasik Mandiri Haji 2027 di Kepulauan Yapen Digelar Hibrida, Jemaah Belajar Doa Melihat Ka’bah",
+ "excerpt": "Kemenhaj Kepulauan Yapen menggelar manasik mandiri hibrida bagi jemaah haji 2027, cadangan, dan penggabungan mahram dengan pembimbing bersertifikat.",
+ "tags": [
+  34,
+  1711,
+  1284,
+  327,
+  2108
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/1940/manasik-mandiri-haji-2027-kepulauan-yapen.jpg",
+   "alt": "Pembimbing manasik berbicara di depan spanduk Bimbingan Manasik dan Perjalanan Haji Tahun 2027 di Serui",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Tiga orang duduk bersila di lantai aula: perempuan berjilbab marun berbicara memakai mikrofon, dua pria berkopiah di sampingnya; di belakang spanduk 'Bimbingan Manasik Dan Perjalanan Haji Tahun 2027, Serui, 18 November 2026' dan layar proyektor bertulisan Arab.",
+   "evidence": "thumbnail rilis papua.haji.go.id (uploads/general/efc3c7c6-...-1795046172581.jpeg); spanduk terbaca di foto",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/1940/peserta-manasik-haji-2027-yapen-serui.jpg",
+   "alt": "Peserta dan panitia manasik haji 2027 Kemenhaj Kepulauan Yapen berfoto bersama di aula",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Foto bersama sekitar dua puluhan orang (pria berkopiah jongkok di depan, perempuan berjilbab berdiri di belakang) di aula kuning dengan spanduk Bimbingan Manasik dan layar proyektor di belakang; seorang balita di pangkuan di barisan depan, bukan fokus.",
+   "evidence": "foto di isi rilis papua.haji.go.id (uploads/general/463c80a7-...-1795046109726.jpeg)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 475,
+ "sources": [
+  "https://papua.haji.go.id/berita/kemenhaj-kepulauan-yapen-gelar-manasik-mandiri-jemaah-haji-2027-hadirkan-pembimbing-bersertifikat-1795046172589",
+  "https://quran.nu.or.id/doa/doa-haji-umrah/doa-ketika-melihat-kabah (lafaz & arti doa; disebut nama tanpa link)"
+ ],
+ "haji_go_id": "papua - https://papua.haji.go.id/berita/kemenhaj-kepulauan-yapen-gelar-manasik-mandiri-jemaah-haji-2027-hadirkan-pembimbing-bersertifikat-1795046172589 (referenceUrl kosong; link dicek 200)",
+ "notes": "Cadangan Lampung pelunasan tidak dipakai (masih bebas untuk slot lain bila perlu). Rilis tidak menyebut jumlah peserta; tidak ditulis. Kutipan Suardi dipotong: bagian 'sangat penting ... tidak hanya ... tetapi juga' diparafrasakan agar tidak memicu frasa terlarang. Foto utama sumber 1080 px di-upscale ke 1280x720 (sedikit lembut, layak). Merauke manasik mandiri (15 Nov) belum ditulis, tapi tidak diambil (bukan penugasan). Link keluar 1 (rilis papua); internal 18856 dan 18427."
+}

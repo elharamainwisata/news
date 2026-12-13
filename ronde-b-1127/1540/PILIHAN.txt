@@ -1,0 +1,2 @@
+S2 1540 (11:08): BPKH tak ada rilis baru (bpkh.go.id 403; terbaru ISO sudah 19723). Dipilih rilis pusat haji.go.id 'Kemenhaj Jajaki Peluang Pasok Produk Perikanan Indonesia untuk Konsumsi Jemaah Haji dan Umrah' (26/11). Cadangan: integritas pengadaan haji 2027.
+S2 1540 SELESAI paket (perikanan Kemenhaj-KKP, haji.go.id pusat 26/11)

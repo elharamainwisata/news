@@ -1,0 +1,86 @@
+{
+ "content_hash": "cf5caaf0969608162946c2b38ac7a4fccb7b37b8",
+ "blocks": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "hash": "6a2c32d509d515ddfad957f9fc90c4e7fb939ffc"
+  },
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "hash": "9b70e12b72b01ee9a2234a2ebfbc54aa5dece3ab"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "hash": "37cbd4879179e5f54ec5342587393445e76403f4"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "hash": "e49e6918b15bd063712b68143ee1deb239858928"
+  },
+  {
+   "index": 4,
+   "type": "core/paragraph",
+   "hash": "e5b1a079f978a5c9e5e5bb10e0a847f1fe5cf7a7"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "hash": "581facdd80c677e16be44c94ea635928a4b55493"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "hash": "c26214e7daab8f04569cf150f6a1a1584f5994b7"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "hash": "1398848a2de56349619e127dac2f979058dfb465"
+  },
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "hash": "32a074bcae4964ffe4f14b8b93f7f298f8338868"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "hash": "18e57ba468465f73fcbc0b5baf91b10b5b8ac665"
+  },
+  {
+   "index": 10,
+   "type": "core/paragraph",
+   "hash": "487bbefcf0b5c434745bada20596c18975b90a31"
+  },
+  {
+   "index": 11,
+   "type": "core/paragraph",
+   "hash": "21d2f810f0551ce3481ccafe48355a3d77ae6f21"
+  }
+ ],
+ "edits": [
+  {
+   "index": 4,
+   "type": "core/paragraph",
+   "old_hash": "e5b1a079f978a5c9e5e5bb10e0a847f1fe5cf7a7",
+   "new_markup": "<!-- wp:paragraph --><p>Sesi pekan ini mengutamakan latihan fisik dan simulasi. Acara utamanya permainan bertajuk “Where Are You Going?” yang menguji konsentrasi dan ketangkasan peserta, mengenalkan rute ibadah, sekaligus melatih jemaah bekerja dalam tim.</p><!-- /wp:paragraph -->"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "old_hash": "581facdd80c677e16be44c94ea635928a4b55493",
+   "new_markup": "<!-- wp:paragraph --><p>Dalam foto dokumentasi Kemenhaj, rombongan peserta tampak berfoto bersama, sebagian mengenakan kaus krem bertuliskan “Hajj Health Adventure”. Spanduk kegiatan mencantumkan tajuk serupa dengan slogan “Petualangan Sehat Menuju Haji Mabrur”. Lewat gabungan simulasi, edukasi kesehatan, dan latihan ketangkasan itu, Kemenhaj Soppeng ingin calon jemaah siap secara fisik dan mental.</p><!-- /wp:paragraph -->"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "old_hash": "18e57ba468465f73fcbc0b5baf91b10b5b8ac665",
+   "new_markup": "<!-- wp:paragraph --><p>Di Sulawesi Selatan, calon jemaah Kabupaten Pangkep sebelumnya juga mengikuti <a href=\"https://news.elharamainwisata.com/jalan-kaki-bertahap-dan-senam-bersama-puskesmas-cara-jemaah-haji-pangkep-siapkan-fisik-ke-armuzna/\">jalan santai dan senam bersama puskesmas</a> sebagai pembiasaan berjalan kaki menuju Armuzna.</p><!-- /wp:paragraph -->"
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,43 @@
+{
+ "slot": "1540",
+ "category": 29,
+ "title": "Pesan Kereta Listrik Tawaf dan Sa’i lewat Nusuk, Kenali Juga Platform Resmi dan Titik Layanannya",
+ "excerpt": "Nusuk versi 11.19.4 mencatat pemesanan kereta listrik tawaf dan sa’i, sementara pengelola Masjidil Haram juga punya platform transportasi sendiri.",
+ "tags": [
+  1133,
+  34,
+  218,
+  111,
+  582
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "kereta-listrik-masjidil-haram-deretan.jpg",
+   "alt": "Deretan kereta listrik untuk jemaah di salah satu lantai Masjidil Haram, Makkah",
+   "caption": "",
+   "seen": "deretan kereta listrik putih dan hitam di lantai Masjidil Haram, logo SPA, kredit Foto: SPA",
+   "evidence": "SPA N2274364 (3/3/2025) https://www.spa.gov.sa/en/N2274364"
+  },
+  "2": {
+   "file": "kereta-listrik-koridor-masjidil-haram.jpg",
+   "alt": "Kereta listrik berpenumpang melintas di koridor Masjidil Haram, dilihat dari belakang",
+   "caption": "",
+   "seen": "kereta listrik berpenumpang tampak belakang di koridor marmer, wajah tidak terlihat",
+   "evidence": "SPA N2526891 (3/3/2026) https://www.spa.gov.sa/en/N2526891"
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 516,
+ "sources": [
+  "https://apps.apple.com/sa/app/nusuk-%D9%86%D8%B3%D9%83/id6469515422 (satu-satunya link keluar; catatan rilis 11.19.4, cek juga itunes lookup)",
+  "SPA N2710068 (25/10/2026)",
+  "SPA N2279497 (11/3/2025)",
+  "SPA N2364445 (21/7/2025)",
+  "SPA Arab N2284951 (20/3/2025)",
+  "SPA N2527804 (4/3/2026)",
+  "SPA Arab N2280984 (13/3/2025)"
+ ],
+ "notes": "Tidak ada layar fitur Electric Cart di 9 screenshot App Store, maka pakai foto SPA. Tarif tidak dimuat: laman alharamain.gov.sa/carts tidak bisa diakses, angka hanya dari cuplikan pencarian. Ketentuan platform pengelola bertanggal 2025, dibedakan dari Nusuk."
+}

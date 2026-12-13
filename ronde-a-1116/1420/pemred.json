@@ -1,0 +1,23 @@
+{
+ "post_id": 18542,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "saat <a href=\"https://news.elharamainwisata.com/plhut-manggarai-mulai-dibangun-kemenhaj-hadir-bantu-warga-terdampak-gempa/\">peletakan batu pertama PLHUT Manggarai</a>, Minggu (31/8/2026).",
+   "new": "saat <a href=\"https://news.elharamainwisata.com/plhut-manggarai-mulai-dibangun-kemenhaj-hadir-bantu-warga-terdampak-gempa/\">peletakan batu pertama PLHUT Manggarai</a> pada akhir Agustus 2026."
+  },
+  {
+   "old": "seperti disampaikan Gubernur NTT Melki Laka Lena kepada Antara.",
+   "new": "seperti disampaikan Gubernur NTT Melki Laka Lena di Kupang, dikutip Antara."
+  },
+  {
+   "old": " Angka penerima dapat bertambah seiring berjalannya penyaluran di desa-desa lain.",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Utama (bantuan-pangan-korban-gempa-manggarai-flores.jpg, ilustrasi AI): relawan perempuan berompi hijau polos menyerahkan kardus kepada perempuan lansia berkerudung, antrean warga desa berwajah Indonesia di depan balai beratap seng, perbukitan hijau dan pisang di latar; fotorealistik, tangan wajar, tanpa teks/logo/bendera/puing, tanpa unsur Elharamain, nada tenang; caption media 'Ilustrasi' sesuai aturan berita bencana - LOLOS. Tidak ada gambar sisipan; final.html tanpa figcaption.",
+ "catatan": "Nada: berita bantuan kemanusiaan, ditulis tenang tanpa dramatisasi korban; penutup praktis (donasi lewat lembaga resmi) wajar. Fakta dicek: SPA N2727234 (15/11/2026 Minggu, 273+273 paket, Desa Paralando, Reok Barat, Manggarai, 1.092 orang, proyek 2026) dan N2724788 (rilis 11/11, 'on Monday' = 9/11, 552+552, 2.208 orang) cocok; 1.092+2.208=3.300 benar. Antara 5834519 (Kamis 5/11/2026, Satar Kampas, Lamba Leda, Manggarai Timur, daftar hadirin, 15.000+15.000 paket, >75.000 orang, kutipan persis, kunjungan/penilaian kebutuhan) cocok. Antara 5707920 (BSPS 1.000 rumah, Manggarai/Manggarai Timur/Nagekeo, Gubernur Melki Laka Lena di Kupang, rapat 20 Agustus 2026) cocok; atribusi 'kepada Antara' diganti 'di Kupang, dikutip Antara'. Hari 'Minggu (31/8/2026)' salah kalender (31/8/2026 = Senin; artikel PLHUT lama juga menulis Minggu 31 Agustus) -> diganti 'akhir Agustus 2026' tanpa hari. Kalimat spekulatif 'Angka penerima dapat bertambah...' (tidak ada di sumber) dihapus. Ejaan 'Paralando' mengikuti SPA, belum terverifikasi sumber Indonesia. Link keluar 1 (SPA N2727234, rilis yang dikutip); 2 link internal 200. Judul 99, excerpt 149 karakter satu kalimat."
+}

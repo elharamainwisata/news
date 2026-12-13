@@ -1,0 +1,4 @@
+SLOT 1220, 2026-12-06T12:20:00, kategori Berita (23) #2. Dilarang berfokus haji reguler (jatah milik 0700).
+Calon: rilis pusat 4 Des "Menhaj: Potensi Ekonomi Jemaah Haji dan Umrah Harus Bermanfaat bagi Indonesia" (slug menhaj-potensi-ekonomi-jemaah-haji-dan-umrah-harus-bermanfaat-bagi-indonesia-17964442; API https://haji.go.id/api/news/<slug>). Sudut ekonomi nasional haji-umrah; 20972 (Kaltim) draft ditahan, jangan mengulang isinya; cek dobel search "ekonomi haji".
+Cadangan: Kemenag/halal/ekonomi syariah/pesantren 48 jam, beda dari c[23] 14 hari dan dari slot 0740 (BPKH). Hindari seremoni, investasi bermuatan politik.
+Foto: thumbnail resmi rilis (caption "Foto: Kementerian Haji dan Umrah RI").

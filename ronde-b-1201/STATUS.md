@@ -1,0 +1,4 @@
+- 11:10 WIB: 9 subagen (S1-S9) diluncurkan, tiap subagen posts-create sendiri; POSTED.txt per slot. 0 post 15:00-22:20 saat mulai.
+- Bila run berhenti: cadangan 14:00 cek posts future after 2026-12-01T14:30; paket = <slot>/article.json.
+- 11:14 WIB S2: 1540 -> post 20439 (KUA wakaf produktif), 1740 -> post 20469 (Kemenag pemulihan pascabanjir). Keduanya future.
+- 11:19 WIB: SELESAI 15 post future 20437-20473 (15:00-22:20 lengkap). 20468 foto diganti (pose rombongan → Masjid Tan'im).

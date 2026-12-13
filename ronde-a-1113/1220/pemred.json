@@ -1,0 +1,23 @@
+{
+ "post_id": 17851,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Atty juga menyoroti kebiasaan calon jemaah yang mudah percaya pada promosi lewat <em>flyer</em> dan <em>influencer</em> di media sosial tanpa mengecek legalitas penyelenggaranya.",
+   "new": "Dalam rilis yang sama, Kemenhaj mencatat banyak calon jemaah langsung percaya pada brosur digital (<em>flyer</em>) dan unggahan pemengaruh (<em>influencer</em>) di media sosial tanpa memeriksa izin travelnya."
+  },
+  {
+   "old": "Calon jemaah berhak meminta penjelasan itu secara jelas sebelum membayar.",
+   "new": "Karena itu, mintalah penjelasan tersebut sebelum membayar."
+  },
+  {
+   "old": "Pengawasan serupa juga dilakukan di daerah lain di Kalimantan Selatan, misalnya saat ",
+   "new": "Di Kalimantan Selatan, pengawasan haji dan umrah juga diperkuat lewat kerja sama, misalnya saat "
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (kemenhaj-tanah-bumbu-monitoring-perizinan-umrah): empat orang (pria berbatik-peci, dua perempuan berhijab berseragam krem, pria berpeci berseragam krem) duduk di sofa kulit merah marun di ruang tamu putih, meja berisi kue dan air kemasan; tidak ada logo/spanduk/nama travel; foto resmi rilis kalsel.haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI', 1600x900 - LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Semua 6 sumber haji.go.id dibaca via API. Cocok: Tanah Bumbu Rabu (11/11/2026), kutipan Abdul Hadi persis; Kemendes PDT: 189 pengaduan s.d. September 2026, 64 perkara/3.550 korban/Rp116,7 miliar s.d. 6 Juli 2026; Fauzin Selasa (29/9/2026) kutipan persis, batas bawah ~Rp27 juta masih rencana, anjuran hotline cek rekam jejak; Atty 3.631 PPIU, 50% tidak aktif, ~200 diblok karena belum sertifikasi; hotline 0811 888 5888 24 jam (rilis 20/10); Siti Mahmudah Jumat (28/8/2026) kutipan persis, 'banyak tergiur mitra PPIU belum berizin' dari Kasi Pujianto (atribusi ke Kemenhaj Batang benar). Nama travel di rilis kalsel (ada di slug sumber) TIDAK muncul di judul/isi/excerpt/alt/nama file/link; tidak ada nama PPIU lain. Perbaikan: kalimat flyer/influencer hampir menyalin sumber dan bukan ucapan langsung Atty -> ditulis ulang dan diatribusikan ke Kemenhaj; 'berhak' (klaim tak ada di sumber) dinetralkan; 'Pengawasan serupa juga dilakukan di daerah lain' (pola kalimat tambahan) diganti rujukan yang sesuai artikel MoU tertaut. 621 kata (<=700). Judul berpola Tanya Jawab rumah ('...? Ini Penjelasan Kemenhaj') dibiarkan; redaktur boleh merapikan bila dianggap ekor umpan klik."
+}

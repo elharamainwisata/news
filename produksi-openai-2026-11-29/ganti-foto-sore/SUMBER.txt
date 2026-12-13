@@ -1,0 +1,39 @@
+GANTI FOTO UTAMA - SORE (29 Nov 2026)
+Semua berkas 1200x675 JPEG q88, tanpa teks/overlay/kredit. Mentah di raw/. Semua sudah diunggah & dipasang (status post tetap future, teks/jadwal tidak diubah).
+
+1) 20210-koperasi-masjid-jemaah.jpg -> post 20210 (17:40), media lama 20209 -> baru 20244
+   Sumber : https://www.pexels.com/photo/muslims-performing-friday-prayer-in-mosque-36853542/ (raw/f36853542.jpg)
+   Lisensi: Pexels License (tanpa kredit)
+   Isi    : jemaah Indonesia (sarung, peci) salat berjamaah memenuhi saf masjid di Jakarta, difoto dari lantai atas; mihrab & mimbar kayu.
+   Ditolak: assets/koperasi-masjid-syarikat-islam.jpg (watermark ANTARA + kredit "Foto: Syarikat Islam", teks spanduk, lisensi tidak jelas).
+   Alt    : Jemaah menunaikan salat berjamaah memenuhi saf di dalam sebuah masjid di Jakarta
+
+2) 20220-kurma-pasar-madinah.jpg -> post 20220 (19:40), media lama 20219 -> baru 20245
+   Sumber : https://www.pexels.com/photo/close-up-photo-of-dried-dates-4469611/ (alt Pexels: "fresh dates in Medine market, Saudi Arabia")
+   Lisensi: Pexels License (tanpa kredit)
+   Isi    : close-up kurma sukkari di lapak pasar Madinah (belanja oleh-oleh jemaah).
+   Catatan: foto uang riyal asli bebas lisensi tidak ditemukan (Pexels/Unsplash/Wikimedia: hanya kartun/mata uang lain/CC BY-SA).
+            Pasar kurma pexels-30779251 tidak dipakai (pembeli berwajah Eropa).
+   Alt    : Kurma segar dijajakan di pasar Madinah, salah satu belanjaan oleh-oleh jemaah umrah
+
+3) 20214-gedung-dpr-mpr.jpg -> post 20214 (21:00), media lama 20213 -> baru 20246
+   Sumber : https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-X-2Q1RSteVY (Dino Januarsa, deskripsi "Gedung MPR / DPR Senayan Jakarta")
+            unduhan https://images.unsplash.com/photo-1607447670038-46b137e95441
+   Lisensi: Unsplash License (gratis, bukan Unsplash+, tanpa kredit)
+   Isi    : kompleks DPR/MPR Senayan dari udara, kubah hijau Gedung Nusantara di tengah.
+   Cadangan: raw/w-mprdpr.jpg (Wikimedia File:MPRDPRBuilding.jpg, Public Domain, 2008, tampak depan).
+   Alt    : Kompleks Gedung DPR/MPR RI di Senayan, Jakarta, dengan kubah hijau Gedung Nusantara dilihat dari ketinggian
+
+4) 20218-paspor-ri.jpg -> post 20218 (22:20), media lama 20217 -> baru 20247
+   Sumber : https://www.pexels.com/photo/indonesian-passport-held-at-yogyakarta-airport-39075598/
+   Lisensi: Pexels License (tanpa kredit)
+   Isi    : tangan (lengan baju hitam) memegang sampul paspor RI hijau, latar buram bandara YIA. Tanpa halaman biodata.
+   Catatan: stok/paspor/ milik Juragan tidak dipakai: 960x1280 tegak, paspor terpotong bila di-crop 16:9 dan sampul berselotip.
+   Alt    : Tangan memegang paspor Republik Indonesia bersampul hijau
+
+5) 20192-salat-masjidil-haram.jpg -> post 20192 (23:00), media lama 20228 -> baru 20248
+   Sumber : https://www.pexels.com/photo/believers-praying-in-the-courtyard-of-the-great-mosque-of-mecca-18996599/
+   Lisensi: Pexels License (tanpa kredit)
+   Isi    : jemaah berihram berdiri salat dan duduk berdoa (tangan menengadah) di pelataran mataf Masjidil Haram siang hari, serambi lengkung Haram (rambu "King Abdullah Gate") di latar.
+   Catatan: album Drive HAJJ 1447 indeks 675-734 dicek: semua pose/selfie, tidak ada adegan salat. Bukan media 20151/20152/20169/20157/20227/20234.
+   Alt    : Jemaah berihram menunaikan salat dan berdoa di pelataran mataf Masjidil Haram, Makkah

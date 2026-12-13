@@ -1,0 +1,26 @@
+[
+  {
+    "key": "hotel",
+    "pdf_page": 32,
+    "source": "https://haj.gov.sa/en/E-Services/Services-Guide",
+    "edition": "September 2026",
+    "checked": "29 November 2026",
+    "facts": "research/services-guide.txt dan PDF primer dibaca; bukan uji aplikasi"
+  },
+  {
+    "key": "companions",
+    "pdf_page": 41,
+    "source": "https://haj.gov.sa/en/E-Services/Services-Guide",
+    "edition": "September 2026",
+    "checked": "29 November 2026",
+    "facts": "research/services-guide.txt dan PDF primer dibaca; bukan uji aplikasi"
+  },
+  {
+    "key": "certificate",
+    "pdf_page": 37,
+    "source": "https://haj.gov.sa/en/E-Services/Services-Guide",
+    "edition": "September 2026",
+    "checked": "29 November 2026",
+    "facts": "research/services-guide.txt dan PDF primer dibaca; bukan uji aplikasi"
+  }
+]

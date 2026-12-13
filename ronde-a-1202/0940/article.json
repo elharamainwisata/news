@@ -1,0 +1,18 @@
+{
+ "slot": "2026-12-02T09:40:00",
+ "category": 27,
+ "title": "Masjid Dzulhulaifah di Bir Ali, Miqat Penduduk Madinah yang Ditetapkan Rasulullah SAW",
+ "excerpt": "Masjid Dzulhulaifah atau Bir Ali berdiri di miqat yang ditetapkan Rasulullah SAW bagi penduduk Madinah, kini kompleksnya seluas 178.000 meter persegi.",
+ "tags": [34, 1681, 38, 171, 1088],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1202/0940/utama-masjid-dzulhulaifah-bir-ali-madinah.jpg", "alt": "Masjid Miqat Dzulhulaifah di Bir Ali Madinah dengan menara tangga melingkar pada malam hari", "caption": "", "seen": "Malam hari: masjid putih bertembok bergerigi dengan kubah putih di kiri dan menara putih tinggi bertangga melingkar di tengah, tembok luar berlengkung disinari lampu kuning di bawah, bukit gelap di kanan; kredit kecil Foto: SPA di kanan bawah, logo SPA sudah dipotong. Judul tertebak karena gambar menunjukkan Masjid Dzulhulaifah dengan menara spiral khasnya (identitas tertulis di caption rilis SPA).", "evidence": "SPA N2065080 'Miqat Dhu Al-Hulayfah, A Welcoming Gateway in Madinah for Umrah Performers' (14/3/2024), media https://portalcdn.spa.gov.sa/backend/original/202403/ (spa_8 di raw/imgs.txt, caption rilis = nama Miqat Dhu Al-Hulayfah); crop 210,118-1600,900, kredit Foto: SPA via tools/spa_credit.py", "ai_prompt": ""},
+  "2": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1202/0940/sisipan-pelataran-masjid-miqat-dzulhulaifah.jpg", "alt": "Pelataran Masjid Miqat Dzulhulaifah dengan deretan pohon kurma dan serambi berlengkung", "caption": "", "seen": "Pelataran berlantai krem pada malam hari, deretan pohon kurma di kiri, serambi berlengkung putih-oranye di kanan, menara kecil di latar, jemaah berihram dan perempuan bercadar hitam berjalan; kredit Foto: SPA kanan bawah. Judul tertebak karena gambar menunjukkan kompleks masjid miqat Dzulhulaifah dengan jemaah berihram (identitas di caption rilis SPA).", "evidence": "SPA N2065080 (14/3/2024), spa_10 di raw/imgs.txt; crop 210,250-1600,1032, logo dipotong, kredit Foto: SPA", "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 0,
+ "sources": ["https://www.spa.gov.sa/en/N2065080", "https://www.arabnews.com/islam-perspective/historic-miqat-mosque", "https://ihram.republika.co.id/berita/rdbkex483/sekilas-mengenal-sejarah-bir-ali-tempat-miqat-jamaah-dari-madinah", "https://www.detik.com/hikmah/haji-dan-umrah/d-7350052/5-fakta-masjid-bir-ali-tempat-miqat-jemaah-haji-di-madinah"],
+ "haji_go_id": "tidak",
+ "notes": "Sejarah Islam (27). Digugurkan: Wadi Al-Aqiq (sudah 17385 & hujan wadi 20408), Masjid Abu Bakar/Ali Madinah (kawasan Mushalla = tema salat Id sama dgn Ghamamah 1 Des), Masjid Abdullah bin Abbas Thaif (sudah diulas 16180), Souq Ukaz (tak ada foto resmi terbaca), Perpustakaan Makkah (18534), Jabal Magnet (bukan sejarah). Jarak 14 km (SPA) vs 11 km (detik) disebut keduanya. Foto SPA 2024 resmi lembaga, kredit di gambar."
+}

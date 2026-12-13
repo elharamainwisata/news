@@ -1,0 +1,20 @@
+{
+ "post_id": 21081,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "topic_type": "UMROH",
+ "replacements": [
+  {
+   "old": "termasuk Sistem Komputerisasi Pengelolaan Terpadu Umrah dan Haji Khusus (Siskopatuh). Cocokkan nama perusahaan, nomor keputusan izin, alamat, pimpinan, dan statusnya.",
+   "new": "termasuk layanan informasi PPIU pada Siskopatuh. Data yang perlu sama dengan isi penawaran meliputi nama badan usaha, alamat, nama pimpinan, nomor surat keputusan izin, serta status izinnya."
+  },
+  {
+   "old": "Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak juga menyoroti pengelolaan uang jemaah di Asrama Haji Pondok Gede, Jakarta, Selasa (1/12/2026).",
+   "new": "Dalam pertemuan di Asrama Haji Pondok Gede, Jakarta, Selasa (1/12/2026), Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak juga menyoroti pengelolaan uang jemaah."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "utama (WP 21079, dilihat lewat raw/v768.jpg): ilustrasi perempuan Indonesia berjilbab meneliti kuitansi dengan kaca pembesar di meja berisi kain putih, paspor (lambang buram), brosur kosong, kalkulator; caption 'Ilustrasi'; tanpa nama travel, Ka'bah, atau unsur Elharamain. LOLOS.",
+ "catatan": "Berita sensitif, dicek ke himpuh.or.id 5269 (16/11/2026): enam modus dan saran perjanjian cocok. Rekening penampungan: PMHU 4/2025 Ps 46 dan 48 (raw/pdf/p4.txt) cocok; klaim HIMPUH soal Permen 2/2026 tidak dipakai. API haji.go.id rilis escrow (1/12/2026): nama, jabatan, lokasi, kutipan Dahnil PERSIS, pencairan bertahap. Kepanjangan Siskopatuh dilepas (sumber HIMPUH menyebutnya lain); kalimat daftar pencocokan ditulis ulang karena hampir menyalin HIMPUH. Susunan kalimat Wamenhaj dirapikan (lokasi pertemuan). Link internal 17851 dan 20381 hidup; link keluar 1 (HIMPUH). Tidak dobel topik 14 hari (20381 escrow dan 20502 satgas beda fokus); slot HIMPUH 13:00 (eSIM) beda. Astra: tidak ada temuan spesifik (setuju soal nomor peraturan)."
+}

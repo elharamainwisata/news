@@ -1,0 +1,43 @@
+{
+ "slot": "2026-11-23T21:40:00",
+ "category": 31,
+ "title": "Masjid Raya Sultan Riau Penyengat, Wisata Religi Kesultanan Riau-Lingga Berperekat Putih Telur",
+ "excerpt": "Masjid Raya Sultan Riau di Pulau Penyengat dibangun ulang pada 1832 dengan perekat putih telur, punya 13 kubah dan 4 menara yang melambangkan 17 rakaat salat.",
+ "tags": [
+  34,
+  53,
+  724,
+  196,
+  171
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1123/2140/masjid_penyengat_utama.jpg",
+   "alt": "Tangga hijau dan gerbang bertuliskan Masjid Raya Sultan Riau Penyengat dengan dua menara kerucut hijau",
+   "caption": "",
+   "seen": "Tampak depan Masjid Raya Sultan Riau berwarna kuning-hijau: tangga hijau lebar menuju pintu masjid, gerbang lengkung emas bertuliskan aksara Arab-Melayu dan 'Masjid Raya Sultan Riau Penyengat', dua menara kerucut hijau, kubah kuning, balai beratap hijau di kiri-kanan, pagar balustrade kuning; menara pemancar merah-putih di latar kiri; tanpa orang. Badan masjid dan puncak menara utuh.",
+   "evidence": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Masjid_sultan_Riau_Penyengat.JPG (deskripsi 'Riau Grand Mosque', judul file Masjid sultan Riau Penyengat; pengunggah Masgatotkaca, id.wikipedia; lisensi CC0) -> tanpa kredit. Asli 1600x1200, crop 16:9 y45-945 = 1600x900 q82. Nama masjid juga terbaca di papan gerbang pada foto.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1123/2140/masjid_penyengat_kompleks.jpg",
+   "alt": "Kompleks Masjid Raya Sultan Riau Pulau Penyengat berwarna kuning dengan bangunan beratap hijau di kiri dan kanan",
+   "caption": "",
+   "seen": "Kompleks masjid kuning utuh dari jalan di depannya: tangga hijau di tengah menuju pintu masjid berkubah dan dua menara kerucut, dua bangunan besar beratap hijau berjendela di kiri-kanan, papan bertuliskan 'Masjid Raya Sultan Riau Pulau Penyengat', tempat sampah warna-warni, zebra cross; langit biru; tanpa orang. Kredit kecil 'Foto: Liliaini/CC BY-SA' di pojok kanan bawah.",
+   "evidence": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Masjid_Raya_Sultan_Riau.jpg (deskripsi 'Masjid Raya Sultan Riau Pulau Penyengat merupakan salah satu simbol kiblat bangsa Melayu ...', Own work, Liliaini, 26 Nov 2019, CC BY-SA 4.0). Versi 1920x1280, crop 16:9 y100-1180 lalu 1600x900, kredit 15px format tools/spa_credit.py (aturan masjid CC BY-SA). Caption WP kosong.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 567,
+ "sources": [
+  "https://www.cnnindonesia.com/nasional/20240307171212-20-1071752/masjid-sultan-riau-yang-ditempel-dengan-putih-telur-di-pulau-penyengat",
+  "https://www.detik.com/sumut/detiksumut/d-7076840/sejarah-pembangunan-masjid-raya-sultan-riau-penyengat",
+  "https://khazanah.republika.co.id/berita/q43oen430/masjid-raya-sultan-riau-ikon-pulau-penyengat"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "Wisata Halal Indonesia (Kepri), belum pernah ditulis (search 'Penyengat' kosong). Link keluar 1 (CNN Indonesia 16/3/2024); detikSumut & Republika disebut tanpa link. Angka: tahun 1803 (CNN, Alhafiz) vs 1761-1812 (detik/Republika) -> dipakai versi Ketua Masjid; tanggal Hijriah 1249 (detik) vs 1248 (Republika) -> tidak ditulis, cukup '1 Syawal' + 1832. Tarif boat Maret 2024 ditandai bisa berubah. Pintu: CNN/detik 5 pintu, Republika 7 pintu -> dipakai versi Ketua Masjid (5). Digugurkan: Masjid Agung Palembang (foto CC0 ada tapi sumber teks belum dibaca; cadangan), Istiqlal/Menara Kudus/Masjid Agung Jateng/Sumbar/Suleymaniye/Hagia Sophia (sudah ditulis Okt-Nov)."
+}

@@ -1,0 +1,14 @@
+1500 ID 18721: SAMA | status=future | date=2026-11-17T15:00:00 | featured_media=18702
+1540 ID 18722: SAMA | status=future | date=2026-11-17T15:40:00 | featured_media=18704
+1700 ID 18723: SAMA | status=future | date=2026-11-17T17:00:00 | featured_media=18706
+1740 ID 18724: SAMA | status=future | date=2026-11-17T17:40:00 | featured_media=18708
+1820 ID 18725: BEDA (kosmetik: WP menyimpan simbol hati sebagai entitas &#x2665;, final.html berisi karakter literal U+2665; setelah disamakan isinya identik, tampilan sama) | status=future | date=2026-11-17T18:20:00 | featured_media=18709
+    -<p>Di kawasan itu berdiri gapura batu melengkung bertuliskan penggalan kalimat “loves us, and we love it”. Kalimat tersebut merujuk pada sabda Rasulullah SAW tentang Gunung Uhud yang dikutip <a href="https://www.detik.com/hikmah/kisah/d-8601285/mengapa-gunung-uhud-disebut-gunung-surga-ini-kisah-dan
+    +<p>Di kawasan itu berdiri gapura batu melengkung bertuliskan penggalan kalimat “loves us, and we love it”. Kalimat tersebut merujuk pada sabda Rasulullah SAW tentang Gunung Uhud yang dikutip <a href="https://www.detik.com/hikmah/kisah/d-8601285/mengapa-gunung-uhud-disebut-gunung-surga-ini-kisah-dan
+1940 ID 18726: SAMA | status=future | date=2026-11-17T19:40:00 | featured_media=18713
+2020 ID 18727: SAMA | status=future | date=2026-11-17T20:20:00 | featured_media=18715
+2100 ID 18728: SAMA | status=future | date=2026-11-17T21:00:00 | featured_media=18716
+2140 ID 18729: SAMA | status=future | date=2026-11-17T21:40:00 | featured_media=18718
+2220 ID 18730: SAMA | status=future | date=2026-11-17T22:20:00 | featured_media=18720
+
+Ringkasan: 9/10 SAMA, 1/10 BEDA (hanya entitas &#x2665; vs karakter literal di slot 1820, tidak substantif). Semua status future, featured_media terisi. Tidak ada perubahan di WordPress (verifikasi read-only, 17 Nov 2026).

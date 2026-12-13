@@ -1,0 +1,36 @@
+{
+ "slot": "2026-11-30T15:00:00",
+ "category": 29,
+ "title": "Kemenhaj Temukan Catatan pada 1.499 PPIU, Calon Jemaah Umrah Diminta Cek Izin sebelum Bayar",
+ "excerpt": "Verifikasi Kemenhaj atas 3.634 PPIU memakai 18 variabel; 1.499 bercatatan, dan calon jemaah diminta memastikan izin penyelenggara sebelum membayar paket umrah.",
+ "tags": [
+  34,
+  688,
+  1837,
+  687,
+  22
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "",
+   "alt": "Calon jemaah umrah memeriksa dokumen izin biro perjalanan dan kuitansi di meja sebelum membayar paket",
+   "caption": "Ilustrasi",
+   "seen": "(belum ada - induk membuat ilustrasi AI dari ai_prompt; berita bernada pengawasan dianggap negatif, tanpa foto Elharamain)",
+   "evidence": "aturan berita negatif -> ilustrasi AI (prompt_ronde_b 5A); thumbnail rilis haji.go.id 828px & bukan foto relevan",
+   "ai_prompt": "Ultra-realistic documentary news photograph, shot on full-frame DSLR with 50mm lens, natural available window light, inside a modest family living room in Indonesia. An Indonesian Southeast Asian married couple in their forties with tan brown skin, the woman wearing a simple hijab and the man a plain batik shirt, sit at a wooden table carefully comparing a printed travel brochure, a payment receipt and a stapled contract document, the man holding a smartphone showing a blank government-style web form, the woman pointing at the receipt with a calm, careful expression. Realistic skin texture with pores and fine wrinkles, natural imperfect expressions, candid unposed moment, authentic everyday clothing and setting, slight film grain, shallow depth of field, true-to-life colors, not CGI, not 3D render, not painting, not illustration, not plastic or airbrushed skin. No readable text anywhere (brochure and documents blurred or text illegible), no logos, no brand names, no flags, no weapons, all people fictional (not real public figures), modest Muslim clothing, no Kaaba, no Masjid al-Haram, no Masjid an-Nabawi, no Caucasian, no Western-looking people. 16:9 landscape."
+  }
+ },
+ "sensitive": true,
+ "topic_type": "UMROH",
+ "word_count": 538,
+ "sources": [
+  "https://haji.go.id/berita/menhaj-1499-ppiu-memiliki-catatan-verifikasi-pengawasan-diperketat-untuk-lindungi-jemaah-umrah-1795961002579",
+  "https://haji.go.id/api/news (rilis 17/9/2026 'Tegakkan Pelindungan Jemaah...' - hanya kalimat imbauan cek SISKOPATUH & tahan pembayaran; nama travel di rilis itu TIDAK dipakai)",
+  "post internal 19120 (pendataan ulang 3.600 PPIU, Dahnil 10/11)",
+  "post internal 17851"
+ ],
+ "haji_go_id": "pusat https://haji.go.id/berita/menhaj-1499-ppiu-memiliki-catatan-verifikasi-pengawasan-diperketat-untuk-lindungi-jemaah-umrah-1795961002579",
+ "bpkh": "tidak",
+ "notes": "Sudut baru vs 19120: hasil verifikasi 3.634 PPIU, 18 variabel, rincian angka (149/9 blokir, 131, 257, 269, 39, 115, aduan 82/110), tenggat akreditasi 31 Des 2026 (SE 26/2026), blokir otomatis. Tanpa nama travel. Ditulis tenang sebagai imbauan; dianggap negatif -> ilustrasi AI (induk buat, caption 'Ilustrasi'). Link keluar 1 (haji.go.id). Calon digugurkan: tidak ada untuk slot ini (ditetapkan brief)."
+}

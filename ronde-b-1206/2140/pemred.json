@@ -1,0 +1,36 @@
+{
+ "post_id": 21119,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "terutama setelah kota ini pada abad ke-17 menjadi persinggahan di jalur dagang Istanbul–Sinop.",
+   "new": "antara lain berkat posisinya pada abad ke-17 sebagai persinggahan penting di jalur dagang Istanbul–Sinop."
+  },
+  {
+   "old": "batu berpori yang ringan, bata tanah liat,",
+   "new": "batu berpori yang ringan, bata jemur (<em>adobe</em>),"
+  },
+  {
+   "old": "sementara jendela yang menghadap taman diberi kisi.",
+   "new": "sementara jendela-jendelanya diberi kisi."
+  },
+  {
+   "old": "Di antara keduanya dipasang lemari putar, sehingga hidangan dapat disalurkan kepada tamu tanpa membuat perempuan di dalam rumah terlihat.",
+   "new": "Salah satu pengaturan privasinya berupa lemari putar di antara kedua bagian itu, yang memungkinkan hidangan disalurkan kepada tamu tanpa membuat perempuan di dalam rumah terlihat."
+  },
+  {
+   "old": "Bagi yang tertarik pada peninggalan Utsmaniyah, perjalanan dapat dipadukan dengan bacaan tentang ",
+   "new": "Pembaca yang berminat pada peninggalan Utsmaniyah dapat pula menyimak ulasan tentang "
+  },
+  {
+   "old": "Hingga berita ini disusun pada Minggu, 6 Desember 2026, jumlah kamar, layanan, dan ketentuan kunjungan di atas masih merujuk pada keterangan yang terbit beberapa tahun lalu sehingga dapat berubah.",
+   "new": "Hingga berita ini disusun pada Minggu (6/12/2026), rincian kamar, kunjungan tanpa biaya, dan layanan hamam di atas masih bersumber dari laporan 2019 sehingga kondisi terkininya perlu dipastikan kepada pengelola."
+  }
+ ],
+ "title_new": "Safranbolu, Kota Tua Utsmaniyah di Turki dengan Karavanserai sejak 1645 yang Dipugar Jadi Hotel",
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama (kota-lama-safranbolu-turki-atap-merah.jpg, media 21114): panorama kota tua beratap genting merah dengan bangunan berkubah, dua menara, bangunan batu besar, dan tebing berbendera Turki -> LOLOS. Sisipan (rumah-utsmaniyah-safranbolu-jalan-batu.jpg, media 21115): rumah rangka kayu tiga lantai di balik tembok batu dan jalan berbatu; papan nama penginapan kecil di latar (zoom: 'Şehzade', 'Kara... Konak'), bukan biro perjalanan -> LOLOS. Tanpa kredit, caption kosong. Halaman Pexels 8391270/32263956 menolak akses otomatis (403), label lokasi hanya dari catatan ronde; ciri visual cocok dengan Safranbolu.",
+ "catatan": "Verifikasi ulang LANGSUNG (curl, teks penuh, semua HTTP 200): ktb.gov.tr EN-113772 (batu kapur biru, kufunk, adobe, genting dibentuk tangan & dibakar di desa, kayu cemara/pinus, tembok tinggi & jendela berkisi, harem/selamlik pada rumah keluarga sangat berada, lemari putar, tempat mandi besar tiap kamar, tanpa ruang salat khusus, rumah musim panas/dingin, taman & kolam); EN-36243 (nama dari saffron, Romawi/Bizantium/Seljuk/Utsmaniyah, 1196, jalur Istanbul-Sinop abad 17, rumah kayu & stucco); AA EN 28/7/2018 (UNESCO 1994); AA TR 30/12/2019 (Cinci Han 1645, Sultan Ibrahim I, Huseyin Efendi, dua lantai 63 kamar, pugar 2004, 22 standar+2 suite+1 kamar han aga, hotel-restoran, pelihat tak dipungut biaya); AA TR 22/2/2019 (hamam 50 meter, dua kubah, bagian pria-wanita, masih melayani). Tambahan: laman safranbolu.bel.tr Cinci Han & Hamami menyebut hamam 1645 'masih melayani' (tak bertanggal). UNESCO tidak dibuka (ronde: 403). Diubah: 'bata tanah liat'->bata jemur, 'jendela menghadap taman' (tak ada di sumber), lemari putar tidak digeneralisasi, sebab kejayaan, kalimat janggal 'perjalanan dipadukan dengan bacaan', paragraf Hingga (format tanggal, tanpa pengisi), judul 'Kini Jadi Hotel'->'Dipugar Jadi Hotel' karena status hanya terdokumentasi 2019. Catatan: uraian rumah di laman kementerian bersifat historis/studi lama. Tiga link internal/elharamainwisata HTTP 200; 1 link keluar (ktb). Tidak ada Safranbolu di judul 14 hari. Astra: tidak ada temuan (BERSIH)."
+}

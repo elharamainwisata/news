@@ -1,0 +1,28 @@
+{
+ "slot": "2026-12-04T21:00:00",
+ "category": 23,
+ "title": "Masjid Ramah Pemudik Kembali Dibuka Kemenag saat Libur Natal dan Tahun Baru 2027",
+ "excerpt": "Kemenag kembali menyiapkan masjid di jalur mudik sebagai tempat singgah saat libur Natal dan Tahun Baru 2027, setelah membuka 6.919 masjid tahun lalu.",
+ "tags": [34, 21, 53, 403],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-b-1204/2100/utama-spanduk-masjid-ramah-pemudik-purwakarta.jpg",
+        "alt": "Petugas KUA Bungursari berdiri di depan spanduk Masjid Ramah Pemudik di Masjid Nurul Yaqin, Purwakarta",
+        "caption": "",
+        "seen": "Lima orang (dua perempuan berjilbab berseragam putih, tiga pria berseragam putih/hitam berpeci) berfoto di depan masjid berdinding keramik dengan spanduk besar bertuliskan 'MASJID RAMAH PEMUDIK Natal 2025 dan Tahun Baru 2026', 'Masjid Jamie Nurul Yakin ... Kab. Purwakarta', 'Kantor Urusan Agama Kec. Bungursari', logo Polri/TNI/Kemenag/Kemenhub/BSI; kredit kecil 'Foto: Kemenag'. Judul tertebak karena gambar menunjukkan spanduk program Masjid Ramah Pemudik Natal-Tahun Baru di sebuah masjid.",
+        "evidence": "Foto resmi rilis Kemenag Jabar 'Masjid Ramah Pemudik, Tim KUA Bungursari Pasang Spanduk di Masjid Nurul Yaqin' (22/12/2025) https://jabar.kemenag.go.id/assets/uploads/2025/berita/3d7ad2e245409030fe2fd14d5d44e9cb.jpeg; crop 1600x900 + kredit kecil.",
+        "ai_prompt": ""},
+  "2": {"file": "/home/khaeruddien/elharamain-news/ronde-b-1204/2100/sekjen-kemenag-kamaruddin-amin-hab-81.jpg",
+        "alt": "Sekretaris Jenderal Kementerian Agama Kamaruddin Amin berbicara memegang mikrofon dengan kaus berlogo HAB 81",
+        "caption": "",
+        "seen": "Pria berkaus putih berlogo '81 HAB' berbicara memegang mikrofon, latar abu-abu buram, sosok buram di kiri depan; kredit kecil 'Foto: Kemenag'. Cocok dengan paragraf kutipan Sekjen Kemenag usai membuka rangkaian HAB ke-81.",
+        "evidence": "Thumbnail resmi rilis Kemenag P4MdH https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8WED7ZZ1X7381E1TXCMK1F6.jpeg, caption API: 'Sekretaris Jenderal Kementerian Agama Kamaruddin Amin'.",
+        "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 0,
+ "sources": ["https://kemenag.go.id/nasional/kemenag-siapkan-rumah-ibadah-sepanjang-jalur-mudik-layani-warga-saat-nataru-P4MdH (link keluar satu-satunya; 2/12)", "https://news.republika.co.id/berita/tnjbyp483/kemenag-siapkan-masjid-ramah-pemudik-selama-libur-nataru-2027 (tanpa link)", "https://www.antaranews.com/berita/5320195/kemenag-6919-masjid-siap-beri-layanan-pemudik-musafir-pada-nataru (Nataru 2025/26; tanpa link)", "https://jabar.kemenag.go.id/daerah/masjid-ramah-pemudik-tim-kua-bungursari-pasang-spanduk-di-masjid-nurul-yaqin-KuJMkC (foto & contoh daerah; tanpa link)"],
+ "haji_go_id": "tidak",
+ "notes": "Topik tahan lama hingga akhir Desember. Foto utama spanduk periode Nataru 2025/2026 (program sama, tahun lalu) dari Kemenag Jabar; teks menyebut jelas itu contoh 2025. Cadangan digugurkan: ZISWAF dampak ekologis ZaCyW (wakaf/zakat sudah sering: 20523, 20796, 20439), RKMA ekonomi pesantren SkMJ4, RUU Sisdiknas (politik)."
+}

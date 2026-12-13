@@ -1,0 +1,1 @@
+Pemred 25 Nov sore 16:30-16:45: QC ulang 11 post future 17:00-22:20 (19659-19669). Semua LOLOS, 0 diperbaiki, 0 ditahan. Tidak ada perubahan sejak QC siang 12:36. 11 foto utama dilihat ulang (cocok, aturan umrah/haji terpenuhi). Fakta 19664 dicek ulang ke API haji.go.id: cocok. Haji reguler hari ini 1 (19592).

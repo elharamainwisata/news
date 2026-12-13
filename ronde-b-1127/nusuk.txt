@@ -1,0 +1,7 @@
+RONDE B 27 Nov 2026, S4, dicek 11:02-11:06 WIB
+STATUS: KOSONG - tidak ada kabar Nusuk BARU setelah 27 Nov 05:00 WIB.
+Sumber dicek:
+- SPA portalapi.spa.gov.sa/api/v1/news?page=1..8&locale=en (sampai ±25 Nov): tidak ada judul/isi memuat "Nusuk" setelah 05:00 WIB. Item terkait Haramain/Makkah/Madinah terbaru: N2737405 Wadi Qanat Madinah (wisata), N2737165 Makkah Winter edisi 2 (hiburan), N2736841 mobilitas Masjidil Haram (SUDAH dipakai 19921), N2736600 Kemenhaj Saudi capaian 2026/Nusuk 70 juta (SUDAH dipakai Ronde B 26 Nov).
+- Arab News rss.xml (50 item terbaru s.d. 27 Nov 03:18 GMT): tidak ada item memuat "Nusuk".
+- web_search tidak tersedia; www.nusuk.sa tidak diakses (blokir bot).
+Saran S8: pakai jalur ULASAN/PANDUAN fitur Nusuk dari halaman umrah.nusuk.sa yang belum dipakai / haj.gov.sa bagian lain.

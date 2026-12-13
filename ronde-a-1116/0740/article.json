@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-16T07:40:00",
+ "category": 23,
+ "title": "Kemenhaj Balangan Hadirkan Layanan BSI di Kantor, Jemaah Tak Perlu ke Tanjung untuk Lunasi Bipih",
+ "excerpt": "Kemenhaj Balangan menggandeng BSI KC Tanjung membuka layanan pelunasan Bipih di kantornya, jemaah haji reguler tak perlu lagi mendatangi kantor cabang bank.",
+ "tags": [
+  34,
+  324,
+  211,
+  573,
+  22
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/0740/kemenhaj-balangan-sapa-jemaah-pelunasan-haji.jpg",
+   "alt": "Pejabat Kemenhaj Balangan menyalami calon jemaah haji yang menunggu layanan pelunasan di ruang tunggu kantor",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berjas hitam, peci, dan sarung menyalami jemaah lansia (pria berbaju batik, peci) yang duduk di ruang tunggu berlantai karpet hijau dengan rak buku; beberapa jemaah perempuan berjilbab duduk di belakang.",
+   "evidence": "Thumbnail resmi rilis kalsel.haji.go.id (uploads/general/ab43a1ac-...-1794671120966.jpeg) untuk berita Jemput Bola Pelunasan Haji Reguler Kemenhaj Balangan, 12/11/2026",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/0740/loket-layanan-terpadu-kemenhaj-balangan.jpg",
+   "alt": "Loket Pelayanan Haji dan Umrah Terpadu Kantor Kemenhaj Kabupaten Balangan saat melayani jemaah",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Meja layanan panjang dengan papan nama kuning 'Pelayanan Haji dan Umrah Terpadu Kantor Kementerian Haji dan Umrah Kabupaten Balangan'; empat petugas duduk di balik meja melayani seorang pria berkemeja oranye-hitam, satpam dan pegawai perempuan berdiri di kanan.",
+   "evidence": "Foto di badan rilis kalsel.haji.go.id (uploads/general/5579e7b2-...-1794670707711.jpeg, 20261112_094712); nama kantor terbaca di papan",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 517,
+ "sources": [
+  "https://kalsel.haji.go.id/berita/jemput-bola-pelunasan-haji-reguler-kemenhaj-balangan-gandeng-bsi-kc-tanjung-hadirkan-layanan-langsung-di-kantor-1794671120980",
+  "https://kalsel.haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794276111128 (konteks jadwal/Bipih, tanpa link)"
+ ],
+ "haji_go_id": "kalsel https://kalsel.haji.go.id/berita/jemput-bola-pelunasan-haji-reguler-kemenhaj-balangan-gandeng-bsi-kc-tanjung-hadirkan-layanan-langsung-di-kantor-1794671120980",
+ "notes": "Rilis Balangan tipis (tanpa angka jemaah); dilengkapi jadwal tahap I/II, Bipih Embarkasi Banjarmasin Rp50.128.779, subsidi, dan syarat pelunasan dari rilis Kemenhaj 9/11/2026 (dimuat kalsel.haji.go.id), disebut tanpa link. referenceUrl API kosong; link sumber disusun dari pola https://kalsel.haji.go.id/berita/<slug>. Foto tidak memperlihatkan logo/petugas BSI, jadi caption/alt tidak mengklaim BSI. Kutipan jemaah bahasa Banjar dikutip apa adanya + parafrase (jemaah tidak bernama di rilis). Tidak ada rilis yang digugurkan."
+}

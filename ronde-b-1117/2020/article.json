@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-17T20:20:00",
+ "category": 28,
+ "title": "Qanaah, Kekayaan yang Tak Habis: Renungan Ar-Risalah Al-Qusyairiyyah bagi Jemaah di Tanah Suci",
+ "excerpt": "Al-Qusyairi menyebut qanaah sebagai kekayaan yang tak sirna. Renungan bagi jemaah saat kamar, menu, dan jarak hotel tak sesuai bayangan di Tanah Suci.",
+ "tags": [
+  34,
+  113,
+  147,
+  687,
+  2089
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/2020/jemaah-makan-bersama-satu-nampan.jpg",
+   "alt": "Jemaah duduk lesehan di atas karpet merah makan bersama dari satu nampan nasi",
+   "caption": "",
+   "seen": "Tiga jemaah duduk lesehan di karpet merah beralas plastik: pria berpeci putih berkemeja abu-abu dengan lanyard biru bertuliskan Elharamain Wisata makan dengan tangan, di depannya satu nampan nasi dengan lauk dan paprika merah, dua botol air; seorang jemaah perempuan bercadar/kerudung hitam (membelakangi kamera) dan pria berkemeja putih (menunduk) ikut makan dari nampan yang sama. Foto tegak dipasang di tengah bingkai 16:9 dengan latar kiri-kanan versi buram. Tidak ada close-up ekstrem; wajah pria berpeci tampak jelas setengah badan.",
+   "evidence": "Drive Elharamain perpustakaan 1cg353egFOuGmZVuvhLQ3KhUdHNiv-3x9 > KULINER MADINAH > ROMANSIAH (1Y1DvQ1UWSZ10Z0lyVRiG2_A_CvB8ODot), video IMG_5877.MOV (file 1F5taIRV3FIlyV5l0OYLKVFM9Vn1Pt7bO), thumbnail Drive 1080x1920, crop y200-1700 diskalakan ke tinggi 900 di tengah, sisi kiri-kanan blur; 1600x900 q82. ID tidak ada di article.json ronde 13-17 Nov. Ilustrasi Elharamain -> tanpa caption.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 489,
+ "sources": [
+  "https://nu.or.id/tasawuf-akhlak/qanaah-atau-kelapangan-hati-dalam-kajian-tasawuf-JVWSa (link keluar satu-satunya)",
+  "https://islam.nu.or.id/quote-islami/menjadi-kaya-raya-tanpa-harta-TYoU5 (hadits ghina an-nafs, disebut tanpa link)",
+  "https://khazanah.republika.co.id/berita/re7ta7320/jadilah-orang-yang-neriman-alias-qanaah-dan-raihlah-cinta-allah-swt (hadits Tirmidzi, disebut tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Hikmah evergreen: qanaah (rela menerima pemberian Allah) dari Ar-Risalah Al-Qusyairiyyah via NU Online (Alhafiz Kurniawan, 12/6/2021). Beda dari Hikmah 14 hari (diam saat ragu, tabayyun, waktu, itsar, malu unggah foto, merendahkan suara, salat malam, amarah, rendah hati, doa keluar rumah, tobat, sabar-syukur, amanah, An-Nisa 9, ikhlas); search WP 'qanaah' kosong. CEK: ringkasan WebFetch NU Online menulis 'QS Al-An'am 97', tetapi teks Arab yang dikutip (man 'amila shalihan min dzakarin aw untsa ... hayatan thayyibah) adalah An-Nahl 97 -> ditulis An-Nahl 97. Riwayat Jabir 'al-qana'atu kanzun la yafna' disebut sebagai riwayat yang dicantumkan Al-Qusyairi (tidak diklaim sahih). Contoh kamar/menu/jarak hotel/oleh-oleh = penerapan redaksi, bukan klaim layanan. Link internal: 17033, 18382. Calon digugurkan: husnuzan (dekat dengan tabayyun 18631), menjaga kebersihan (dalil kurang kuat terbaca). Hanya 1 gambar: foto Drive lain di folder (ikan bakar dengan tangan, close-up pria makan) kurang rapi/close-up wajah."
+}

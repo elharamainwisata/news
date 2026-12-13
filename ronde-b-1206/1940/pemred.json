@@ -1,0 +1,18 @@
+{
+ "post_id": 21129,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "sekitar 1.500 meter di timur laut Masjid Quba.",
+   "new": "sekitar 1.500 meter di timur laut Masjid Quba. Rilis SPA pada 2024 dan 2025 mencantumkan angka 1.500 meter sebagai jarak di selatan Masjid Nabawi."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Berkas final yang di-crop ulang (cap waktu 02:46) diperiksa, pojok kiri atas diperbesar: tanpa logo SPA, tidak tampak tambalan/cermin. Utama sumur-ghars-madinah-mulut-batu.jpg (media 21143): dinding batu melingkar mulut sumur di bawah atap kubah rangka, kredit 'Foto: SPA'; judul tertebak karena tampak sumur batu tua (identitas dari rilis SPA N2130043); LOLOS. gerbang-sumur-ghars-madinah.jpg (21144): gerbang kayu bertulisan 'Bi'r Ghars / GHARS WELL', pengunjung, 'Foto: SPA'; LOLOS. dalam-sumur-ghars-dari-atas.jpg (21145): bagian dalam sumur dari atas, kisi segi delapan, tangga, 'Foto: SPA'; LOLOS. Berkas lama bernama -mulut-sumur-batu/-masuk-/bagian-dalam- (berlogo, media 21123-21125) jangan dipakai.",
+ "cek_induk": "POSTED.txt masih menulis featured_media=21123 dan media=21123-21125 (lama). Pastikan di WP featured_media post 21129 = 21143 (menurut LAPORAN); final.html sudah memakai 21144 dan 21145.",
+ "catatan": "Dibuka ulang 6/12: SPA N2370746 (31/7/2025, EN): milik Sa'ad bin Khaitsamah, air disukai & didoakan berkah, wasiat dimandikan 7 geriba, pemugaran, 1.500 m selatan Nabawi; SPA N2524405 (28/2/2026, AR): minum, berkah, wasiat kepada Ali 7 geriba, selatan Nabawi 1.500 m timur laut Quba, air untuk peziarah, cegah praktik tak resmi; SPA N2129922 (27/6/2024): pengunjung minum & berfoto, 1.500 m selatan Nabawi; N2524896 & N2130043 cocok; saudipedia.com/en/ghars-well: Qurban, simpang Al-Hijrah/Ali bin Abi Thalib, Malik bin An-Nahhat, arti nama, minum & wudu, banjir, air kehijauan tawar, diperbarui, Al-Qawani, tujuh sumur = cocok. Jarak beda antarrilis: ditambah satu kalimat transparan. Derajat hadis tujuh geriba (HR Ibnu Majah, juga disebut detikHikmah d-8638678) TIDAK dapat diverifikasi (detik/republika/nu tidak memberi derajat; sunnah.com 403, tidak diakali). Kalimat artikel hanya 'Riwayat yang dikutip SPA juga menyebutkan', tidak mengklaim sahih, jadi dipertahankan; bila induk ingin lebih hati-hati, hapus kalimat itu (sisa artikel tetap di atas 250 kata). Link keluar 1 (SPA N2370746, sesuai); internal 19370 & 21011 hidup. Astra: BERSIH (setuju; hanya ditambah penjelasan jarak).",
+ "hapus_opsional": "Riwayat yang dikutip SPA juga menyebutkan, Rasulullah SAW berpesan kepada Ali bin Abi Thalib radhiyallahu ‘anhu agar memandikan beliau dengan tujuh geriba air dari Sumur Ghars apabila wafat. "
+}

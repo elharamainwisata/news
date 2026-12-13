@@ -1,0 +1,36 @@
+{
+ "slot": "2026-12-01T19:00:00",
+ "category": 25,
+ "title": "Akademi Fikih Islam OKI Bersidang di Malaysia, Ulama Kaji AI hingga Keuangan Islam dalam 139 Makalah",
+ "excerpt": "Sidang ke-27 Akademi Fikih Islam Internasional OKI di Putrajaya dihadiri Imam Masjidil Haram Saleh bin Humaid dan membahas 139 makalah isu kontemporer.",
+ "tags": [
+  34,
+  1377,
+  359,
+  2084,
+  367
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1201/1900/saleh-bin-humaid-presiden-akademi-fikih-islam.jpg",
+   "alt": "Syekh Saleh bin Humaid, Presiden Akademi Fikih Islam Internasional dan imam Masjidil Haram, berbicara memegang mikrofon di sebuah forum",
+   "caption": "",
+   "seen": "Syekh Saleh bin Humaid (bersorban merah-putih, bisht krem bergaris emas) duduk di kursi forum sambil berbicara dengan mikrofon, bunga putih di meja depan; kredit kecil 'Foto: SPA'. Judul tertebak karena gambar menunjukkan Presiden IIFA, tokoh ulama yang disebut dalam berita sidang Akademi Fikih Islam.",
+   "evidence": "SPA N2592600 'Sheikh Saleh bin Humaid: Saudi Arabia's Hajj Experience Represents a Global Model in Serving Pilgrims' (21/5/2026, identitas tokoh tertulis di rilis) https://portalcdn.spa.gov.sa/backend/original/202605/M10054714.jpg; crop 170,100,1280,724 (logo SPA terpotong) + kredit 'Foto: SPA'. Foto rilis sidang (M11344643) ditolak CDN SPA 'Request Rejected', foto rilis lain IIFA hanya logo OKI.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 459,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2739049",
+  "https://saudigazette.com.sa/article/666641",
+  "https://www.spa.gov.sa/en/N2592600",
+  "https://www.spa.gov.sa/en/N2095328"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "CADANGAN (2) DUNIA ISLAM: ulasan Nusuk tersisa diambil S8 (1600 pesan hotel) / tanpa layar resmi (cart, kompetisi, live, sibha); tips HIMPUH >5394 dobel/berita; SPA/haji.go.id 72 jam tanpa imbauan baru. Digugurkan Dunia islam: kursus imam Jepang N2740134 (mirip 19926 Peru), lomba hafalan Quran Afrika Selatan N2739653 (rilis 2 kalimat, foto logo), KSrelief Saudi Pulse operasi jantung anak Jakarta N2739105 (medis/anak, tipis). Jumlah peserta 275 (SPA) vs ~250 (Saudi Gazette) disebut keduanya. Keputusan sidang belum keluar (ditutup Kamis 3/12)."
+}

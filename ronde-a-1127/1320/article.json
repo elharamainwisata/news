@@ -1,0 +1,42 @@
+{
+ "slot": "2026-11-27T13:20:00",
+ "category": 29,
+ "title": "Jemaah di Arab Saudi Dilarang Memotret Orang Lain tanpa Izin, Ini Adab yang Diingatkan KJRI Jeddah",
+ "excerpt": "KJRI Jeddah mengingatkan jemaah di Arab Saudi agar tidak memotret orang lain tanpa izin, tidak membentangkan spanduk, serta menjaga adab setempat.",
+ "tags": [
+  34,
+  1835,
+  1157,
+  71,
+  1272
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/1320/utama-pelataran-nabawi.jpg",
+   "alt": "Jemaah berlalu lalang di pelataran Masjid Nabawi di bawah payung raksasa",
+   "caption": "",
+   "seen": "Puluhan jemaah pria berbaju gamis/peci dari berbagai bangsa berjalan di pelataran marmer Masjid Nabawi di bawah payung-payung raksasa, papan 'Entry point for visiting the Rawdah' di kanan, crane proyek di latar; tidak ada wajah close-up, tanpa watermark/teks tambahan",
+   "evidence": "Pexels 20279548 'A crowd walking under canopies of the Prophet's Mosque' (https://www.pexels.com/photo/a-crowd-walking-under-canopies-of-the-prophets-mosque-20279548/), stok bebas tanpa kredit; crop 16:9 y950-1850; tidak ada di paket 7 hari terakhir (grep ronde-*-11*/haji-khusus-2027)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/1320/sisipan-kubah-hijau-nabawi.jpg",
+   "alt": "Masjid Nabawi dengan Kubah Hijau dan menara, jemaah berjalan dan memotret di pelataran",
+   "caption": "",
+   "seen": "Masjid Nabawi tampak samping dengan Kubah Hijau, kubah perak, dan menara di bawah langit biru; di bawah, barisan jemaah berjalan, beberapa mengangkat ponsel memotret; 16:9, tanpa watermark",
+   "evidence": "Pexels 20277839 'People at Prophet's Mosque in Medina' (https://www.pexels.com/photo/people-at-prophets-mosque-in-medina-20277839/), stok bebas tanpa kredit; crop 16:9 tengah; tidak ada di paket 7 hari terakhir; ditaruh dekat paragraf aturan memotret",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 495,
+ "sources": [
+  "https://khazanah.republika.co.id/berita/tp3n58502/orang-indonesia-terkenal-ramah-di-arab-saudi-adab-dan-budaya-setempat-ini-wajib-ditaati (Republika 26/11/2026 14:51 WIB; paparan Staf Teknis Urusan Haji KJRI Jeddah Muhammad Ilham Effendy di Diklat Online PPIH 1448 H, Rabu 25/11/2026; dibaca curl 27/11 05:10 WIB) - SATU-SATUNYA link keluar",
+  "https://haji.go.id/berita/menhaj-imbau-jemaah-umrah-jaga-kesantunan-di-tanah-suci-1794062908152 (rilis Kemenhaj 7/11/2026, konteks; tanpa link, sudah ditulis 17269 -> link internal)",
+  "internal 17269 (Menhaj kesantunan), 17908 (malu mengunggah foto ibadah)"
+ ],
+ "haji_go_id": "tidak (rilis pusat 7/11 hanya konteks lewat link internal 17269)",
+ "notes": "Slot tengah Nusuk 13:20 (S5), tandai TIPS KJRI JEDDAH (adab & aturan di Arab Saudi). Sumber TIPS RESMI urutan brief dicek dan tidak memberi bahan baru yang tak dobel: SPA API hal. 1-75 (imbauan Haramain 72 jam hanya N2736841 mobilitas Masjidil Haram = diklaim S6 1140; khutbah 11 bahasa = 19072; Raudhah jam kunjungan = 17905; stroller, gelang, AI, 124 menit sudah ditulis), haji.go.id pusat+provinsi (imbauan umrah terbaru sudah dipakai: kesantunan 17269, bagasi 19159, Batam 19602; Inhil milik S1), umrah.nusuk.sa (FAQ dipakai S8 0800/1040; /nusuk/guidelines hanya tautan ke pha.gov.sa di luar allowlist), NU Online (/haji mengarah ke beranda; artikel tips pelataran Ka'bah ternyata 2024). Karena itu dipakai pernyataan pejabat resmi RI (KJRI Jeddah) yang dilansir media allowlist; bila redaktur menilai sumber kurang 'resmi', slot ini bisa ditukar. Paparan aslinya untuk petugas & jemaah haji (Diklat PPIH); artikel menyebut itu terang-terangan dan hanya menarik aturan ruang publik Saudi yang berlaku umum (privasi foto, spanduk, antre) - bukan berita haji reguler. Tanpa nama travel. Kutipan langsung Ilham diambil persis dari Republika (diubah 'jamaah'->'jemaah' sesuai ejaan rumah). Foto: stok Pexels Masjid Nabawi (bukan foto Elharamain), artikel umum/umrah, tanpa caption."
+}

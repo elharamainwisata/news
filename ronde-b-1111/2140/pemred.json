@@ -1,0 +1,33 @@
+{
+ "post_id": 17603,
+ "verdict": "PERBAIKI",
+ "alasan": "Sortir lolos (wisata religi). Tanpa travel lain. Fakta dicek vs detikJabar d-7288224, Kompas 2023 & Des 2025, Kompas Travel Jan 2026, 20detik 3/1/2026, detikJabar Lebaran 2026: alamat, julukan, 2015/Aher, 29/12/2017, 30/12/2022, angka 99, batik 27 kab/kota, 5 bola penangkal petir, kapasitas 33.000 (9.822/3.188/16.633), fasilitas, galeri 09.00-15.00/2 sesi/gratis Sapawarga/400 per hari, DKM Tata Sukayat, buka pukul 04.00 sebelumnya, 4,5 juta pengunjung, Farhan - semua cocok; kutipan Tata persis. Perbaikan: (1) sumber menyebut 'pengunjung dari berbagai daerah', bukan 'rombongan dari luar kota'; (2) 'kata Tata kepada Kompas.com' - artikel Kompas sebagian dari TribunJabar, diganti 'seperti dikutip'; (3) paragraf kehati-hatian berisi kalimat pengisi ('dapat berubah sewaktu-waktu') diganti keterangan konkret bahwa info galeri merujuk Januari 2026; (4) excerpt 'berdesain serba 99 meter' tidak tepat (lantai 99x99 m, bentang 99 m, menara 99 m). Gaya: pembuka benar, tanpa em-dash/frasa terlarang/subjudul, 510 kata, penutup praktis + CTA. Judul 99 karakter.",
+ "gambar": [
+  {
+   "file": "2140/masjid-raya-al-jabbar-bandung.jpg",
+   "terlihat": "Siang berawan, bangunan Masjid Raya Al Jabbar utuh dengan kubah putih berpanel kaca hijau-biru bersisik, dua menara bermotif warna di kiri-kanan dan dua menara putih di belakang, papan huruf 'Al Jabbar' di taman depan.",
+   "hasil": "LOLOS - foto asli masjid yang diberitakan, badan masjid terlihat utuh, identitas tertulis di foto (papan Al Jabbar) dan judul Pexels 35305377; Pexels bebas kredit, caption kosong sesuai. Judul halaman Pexels tidak dibuka ulang (Pexels sering menolak curl)."
+  },
+  {
+   "file": "2140/masjid-al-jabbar-senja-danau.jpg",
+   "terlihat": "Senja dari ketinggian, Masjid Al Jabbar utuh dengan lampu menyala, empat menara, danau di kedua sisi, plaza melingkar berisi taman dan pengunjung kecil; kredit 'Foto: Arifmuttaqin/CC BY-SA' kecil di pojok kanan bawah.",
+   "hasil": "LOLOS - Wikimedia File:Al Jabbar Grand Mosque.jpg (CC BY-SA 4.0, deskripsi menyebut Al-Jabbar Grand Mosque Bandung, diambil 26/2/2026), kredit kecil di dalam gambar dan caption kosong sesuai aturan masjid."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "banyak rombongan dari luar kota tiba pukul 01.00-02.00 dini hari",
+   "new": "banyak pengunjung dari berbagai daerah tiba pukul 01.00-02.00 dini hari"
+  },
+  {
+   "old": "kata Tata kepada <a href=",
+   "new": "kata Tata seperti dikutip <a href="
+  },
+  {
+   "old": "Hingga berita ini disusun, jam operasional galeri dan ketentuan kunjungan dapat berubah sewaktu-waktu sesuai kebijakan pengelola.",
+   "new": "Hingga berita ini disusun, informasi jam buka dan kuota Galeri Rasulullah di atas masih merujuk pada keterangan Januari 2026, sehingga pengunjung sebaiknya mengecek ketentuan terbaru di aplikasi Sapawarga."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Masjid Raya Al Jabbar di Gedebage, Bandung, dirancang dengan angka 99, punya Galeri Rasulullah gratis lewat Sapawarga, dan dibuka 24 jam sejak awal 2026."
+}

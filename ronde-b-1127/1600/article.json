@@ -1,0 +1,35 @@
+{
+ "slot": "2026-11-27T16:00:00",
+ "category": 29,
+ "title": "Hadiahkan Umrah lewat Nusuk Umrah, Paket Tak Bisa Dibatalkan dan Penerima Wajib Jawab dalam 5 Hari",
+ "excerpt": "Nusuk Umrah punya menu Gift Umrah untuk menghadiahkan paket; pembelian tak bisa dibatalkan, dana kembali hanya bila penerima menolak atau paket kedaluwarsa.",
+ "tags": [
+  34,
+  135,
+  998,
+  131
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/1600/jemaah-berihram-di-pelataran-kabah.jpg",
+   "alt": "Jemaah berpakaian ihram berjalan di pelataran Ka'bah, Masjidil Haram, menjelang petang",
+   "caption": "",
+   "seen": "Ka'bah di tengah mataf Masjidil Haram saat langit senja, dua menara di belakang, puluhan jemaah pria berihram dan jemaah perempuan berjalan di depan pagar pembatas putih; wajah kecil/dari belakang, tanpa teks/watermark",
+   "evidence": "Pexels 40108661 'Pilgrims performing rituals at the Kaaba, Al-Masjid Al-Haram in Makkah at sunset' (images.pexels.com w=1600, crop 16:9 dari 1600x2133; stok bebas tanpa kredit; tidak ada di paket 7 hari terakhir). Foto UMRAH (ihram di mataf), bukan atribut haji.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 473,
+ "sources": [
+  "https://umrah.nusuk.sa/umrah-gift (laman Gift Umrah: ajakan menghadiahkan umrah, filter tanggal fleksibel ±7 hari, jumlah jemaah 1-9, kewarganegaraan/negara tinggal, filter penyedia & bintang hotel, tab 'Packages Gifted to You' / 'Sent Packages', cek via nomor HP + OTP 6 digit WhatsApp, cari nomor pemesanan hilang; dibaca curl 27/11 ±11:10 WIB) - SATU-SATUNYA link keluar",
+  "https://umrah.nusuk.sa/gift-package/c02b0000-a6c6-56b2-295c-08df4402888e (contoh paket kategori Gift Package: 2 malam Makkah, kamar+sarapan, hotel 4+ bintang, antar bandara-hotel, TIDAK termasuk visa; 'Gift Policy' 7 butir: tak bisa dibatalkan setelah beli, penerima terima dalam 5 hari atau sampai kapasitas terakhir sebelum kedaluwarsa, ditolak=refund penuh ke metode bayar semula, diterima=tak bisa batal/refund, kedaluwarsa=refund penuh, refund tergantung respons penerima; nama penyedia & hotel sengaja TIDAK ditulis; harga tanpa mata uang -> tidak ditulis; tanpa link)",
+  "https://umrah.nusuk.sa/available-packages (kategori: Economic/Premium/Luxury Makkah atau Makkah & Madinah + Gift Package; tanpa link)",
+  "internal 19915 (dompet Nusuk Umrah 3%), 17851 (cek travel berizin)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "ULASAN NUSUK (slot tengah S8). Kabar Nusuk baru: SPA en hal.1-6 s.d. 27 Nov pagi tidak ada (N2736600 sudah dipakai 19839); ../nusuk.txt S4 belum ada saat menulis. Ronde A 0800 sempat menggugurkan umrah-gift karena 'hanya form pencarian'; ternyata halaman detail paket gift memuat 'Gift Policy' tertulis -> dipakai. Tidak menyebut nama penyedia/hotel/harga. Tidak mengklaim WNI bisa/tidak bisa memakai (halaman tak menjelaskan) -> ditulis apa adanya. Sisipan tidak dipasang: kandidat Pexels kotak hadiah bertuliskan 'Eid Mubarak' (tidak cocok). Digugurkan: /TermsOfUse (sudah digugurkan Ronde B 26 Nov, sensitif PPIU), /nusuk/guidelines (Health Guidelines ke pha.gov.sa di luar allowlist), /SiteMap (tanpa isi)."
+}

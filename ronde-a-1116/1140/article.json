@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-16T11:40:00",
+ "category": 25,
+ "title": "Musabaqah Al-Qur’an dan Sunnah Raja Salman di Mauritania Diikuti 160 Peserta dari 16 Negara",
+ "excerpt": "Musabaqah hafalan Al-Qur’an dan Sunnah edisi kedua dibuka di Nouakchott, diikuti 160 peserta dari 16 negara dengan total hadiah 1,14 juta riyal.",
+ "tags": [
+  34,
+  1087,
+  1539,
+  1377,
+  71
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/1140/pembukaan-musabaqah-quran-sunnah-nouakchott-spa.jpg",
+   "alt": "Suasana pembukaan Musabaqah Hafalan Al-Qur’an dan Sunnah Raja Salman untuk negara Afrika Barat di Nouakchott, Mauritania",
+   "caption": "",
+   "seen": "Aula pembukaan: panggung dengan spanduk kaligrafi Arab nama musabaqah (tertulis periode 15-19/11/2026), empat tokoh duduk di panggung, seorang pria bergamis dan bisht berpidato di podium hijau-putih, ratusan tamu berjubah putih/biru dan berjas duduk dari belakang. Kredit 'Foto: SPA' kecil di kanan bawah, logo SPA terpotong.",
+   "evidence": "Foto resmi SPA rilis N2727381 (https://www.spa.gov.sa/en/N2727381), file https://portalcdn.spa.gov.sa/backend/original/202611/M11240606.jpg, caption media = judul rilis 'Second Custodian of the Two Holy Mosques Quran, Sunnah Competition for West Africa Opens in Nouakchott'. Crop 210,116,1600,898 -> 1600x900 + tools/spa_credit.py.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/1140/syekh-podium-pembukaan-musabaqah-nouakchott-spa.jpg",
+   "alt": "Seorang syekh berbicara di podium pada pembukaan musabaqah Al-Qur’an dan Sunnah di Nouakchott",
+   "caption": "",
+   "seen": "Seorang syekh bersorban putih dan bisht hitam-emas menunduk membaca di depan mikrofon, latar kaligrafi Arab spanduk musabaqah, tepi podium hijau di kiri bawah. Potret 4:5 (853x1066), kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "Foto resmi SPA rilis N2727381, file https://portalcdn.spa.gov.sa/backend/original/202611/M11240607.jpg (caption media = judul rilis). Crop 620,0,1473,1066 (4:5, logo terbuang) + kredit. Nama syekh tidak disebut di rilis, jadi tidak dinamai di naskah/alt.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 476,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2727381 (link keluar satu-satunya; pembukaan 15/11)",
+  "https://www.spa.gov.sa/en/N2726668 (tanpa link; kedatangan peserta, daftar 16 negara, 5 subkategori)",
+  "https://www.spa.gov.sa/en/N2725214 (tanpa link; pengumuman 12/11, tujuan lomba)"
+ ],
+ "haji_go_id": "tidak (MEDIA ARAB, sumber SPA)",
+ "notes": "MEDIA ARAB. Kategori 25 (kabar dunia Islam dari Saudi, bukan aturan jemaah). Nilai hadiah 1,14 juta riyal tidak dikonversi ke rupiah. Topik awal N2726815 (gelang keselamatan Masjidil Haram) DIBATALKAN karena ditugaskan induk ke slot 0900; foto SPA-nya via Arab News (gelang di pergelangan tangan & kios pendaftaran) ada di 1140/batal-gelang/ bila slot 0900 butuh. Digugurkan: Madinah Health Cluster award (foto SPA hanya logo), Islamic University ranking (sudah ditulis 6 Nov), hujan Makkah/prakiraan NCM (tipis, foto jalan berlogo KFC), MWL Andalusia & Tolerance Forum (kurang relevan bagi jemaah), serangan Houthi ke Makkah (politik/militer)."
+}

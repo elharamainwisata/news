@@ -1,0 +1,10 @@
+RISET TOPIK VIRAL - Ronde B 30 Nov 2026 (S1, 11:05-11:40 WIB). Dicari yang BARU setelah 29 Nov (melanjutkan ronde-b-1127 & ronde-a-1129/viral.txt).
+Dicek: indeks detikHikmah haji-dan-umrah (terbaru d-8776136), Antara tag umrah, WebSearch allowlist ("umrah jemaah viral 29 30 November 2026", "haji khusus PIHK umrah Kemenhaj 29 November 2026"), haji.go.id API pusat+provinsi (rilis.txt).
+Yang ramai 29-30 Nov: (a) Menhaj ungkap 1.499 PPIU bercatatan (detik d-8775625, haji.go.id) -> DIPAKAI S1 1500 sebagai imbauan cek izin PPIU; (b) diklat 1.964 calon petugas haji 2027 di Pondok Gede (banyak liputan detik/Antara: ancaman coret, Marwan Dasopang, Armuzna) -> DIPAKAI S1 1940 (jatah haji reguler 1/hari, kebijakan nasional).
+DIGUGURKAN:
+- WNI Malika pemenang ke-29 umrah gratis Nusuk (detik d-8776136) - topik undian Nusuk sudah 19655 & 18772; perorangan.
+- Kasus 52/53 jemaah Boyolali terdampar di Bangkok, penggeledahan travel di Madina (Kompas/detik/CNN/Antara 21-26 Nov) - kasus biro tertentu, >72 jam, sudah digugurkan.
+- "Era full board: petugas haji pelayan bukan juragan" (detik opini d-8775663) - opini.
+- 53 ribu calon haji Iran gagal berangkat (detik d-8774368) - perang/sanksi, politik.
+- Isu peleburan BPKH ke Kemenhaj (detik) - polemik.
+- Garuda umrah Solo-Jeddah (Kompas 23/11) - sudah 7 hari & melibatkan mitra operator bermerek (nama travel/charter) - gugur.

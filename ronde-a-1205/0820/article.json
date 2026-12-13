@@ -1,0 +1,24 @@
+{
+ "slot": "2026-12-05T08:20:00",
+ "category": 29,
+ "title": "Kemenhaj Saudi Rilis Nusuk Qiyas, Aplikasi Survei Kepuasan Jemaah yang Bisa Pindai Kartu Nusuk",
+ "excerpt": "Nusuk Qiyas dipakai petugas lapangan berakun Kementerian Haji Saudi untuk mengukur kepuasan jemaah, bisa jalan tanpa internet dan memindai QR Kartu Nusuk.",
+ "tags": [34, 135, 185, 218],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1205/0820/nusuk-qiyas-survei-kepuasan-layar-resmi.jpg",
+   "alt": "Tangkapan layar resmi aplikasi Nusuk Qiyas berisi kuesioner kepuasan toilet Masjidil Haram dengan skala nilai 1 sampai 5, berlatar Ka'bah dan pelataran Masjidil Haram yang dipadati jemaah",
+   "caption": "",
+   "seen": "Kiri: kartu tangkapan layar resmi App Store Nusuk Qiyas (screenshot 03) berjudul Arab 'استبانة الرضا عن دورات المياه' (kuesioner kepuasan toilet), kolom kewarganegaraan, empat pertanyaan skala 1-5 soal kebersihan toilet di Masjidil Haram, sabun/tisu/pembersih, ventilasi, dan kemudahan akses toilet di Haram. Kanan: foto asli Ka'bah dan mataf Masjidil Haram dipadati jemaah, serambi berlengkung dan gedung tinggi di belakang. Kredit kecil 'Tangkapan layar: Aplikasi Nusuk Qiyas'. Judul tertebak karena gambar menunjukkan layar kuesioner kepuasan aplikasi Nusuk Qiyas tentang fasilitas Masjidil Haram.",
+   "evidence": "Layar: App Store NUSUK QIYAS id 6821601432 (penjual/artist Ministry of Hajj and Umrah, v1.0, 3 Nov 2026) screenshot 03.png https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/c5/0b/98c50b59-3226-c1c1-d46b-83d4a5fd61b5/03.png/1290x2796bb.png dipotong (y60-2250), isi tidak diubah. Screenshot 02 (memuat nama orang) sengaja tidak dipakai. Latar: Pexels 34246982 (ronde-a-1125/1200/raw, belum pernah masuk article.json; Pexels License tanpa kredit).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 0,
+ "sources": ["https://apps.apple.com/sa/app/nusuk-qiyas/id6821601432 (iTunes lookup: deskripsi Arab, rilis 2026-11-03, v1.0, minimum iOS 16, gratis, seller Ministry of Hajj and Umrah, 4 screenshot)"],
+ "haji_go_id": "tidak",
+ "notes": "KABAR/ULASAN NUSUK (nusuk.txt S4 = kosong). Nusuk Qiyas belum pernah ditulis (search WP 'qiyas' kosong). Fakta hanya dari deskripsi App Store; contoh kuesioner toilet dari screenshot resmi (contoh tampilan, ditulis 'contoh tangkapan layar'). Angka 13K/target 1/8 di screenshot tidak dipakai (data contoh). Tidak menulis bahwa petugas pasti mendatangi jemaah Indonesia. Digugurkan: Museum Booking (sudah di 20774), Habits & Reports Service (20167), View Permits (17761/19720), Haircut (tanpa layar resmi), Al-Adahi (17853), Nusuk Business & 'Maak' (untuk pelaku industri/pegawai, bukan jemaah)."
+}

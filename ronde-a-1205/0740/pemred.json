@@ -1,0 +1,20 @@
+{
+ "post_id": 20972,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Perputaran uang dari penyelenggaraan haji dan umrah ditaksir lebih dari Rp100 triliun per tahun, tetapi belum sepenuhnya dinikmati pelaku usaha dalam negeri.",
+   "new": "Potensi ekonomi penyelenggaraan haji dan umrah ditaksir lebih dari Rp100 triliun, tetapi belum sepenuhnya dinikmati pelaku usaha dalam negeri."
+  },
+  {
+   "old": "Masalahnya, kebutuhan jemaah masih banyak dipenuhi produk dari luar negeri.",
+   "new": "Namun, pelaku usaha dalam negeri belum akan merasakan manfaat penuh selama belanja kebutuhan jemaah masih dikuasai barang impor."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Narasumber FGD di Samarinda menaksir potensi ekonomi haji dan umrah lebih dari Rp100 triliun, tetapi manfaatnya bagi usaha dalam negeri belum optimal.",
+ "topic_type": "LAIN",
+ "gambar": "Utama: forum diskusi; layar paparan '80% nilai ekonomi mengalir ke luar negeri', narasumber berpeci memegang mikrofon, peserta tampak belakang; kredit Kemenhaj; tanpa nama travel: LOLOS. Sisipan: narasumber berpeci tampak samping memegang mikrofon di depan layar 'Ekosistem Ekonomi Terintegrasi'; kredit Kemenhaj: LOLOS.",
+ "catatan": "Dicek ke API kaltim.haji.go.id (terbit 4/12/2026): lebih dari 3 juta jemaah, >Rp100 T, Ikhwan Saputera & judul materi, Plt Kakanwil Taty Suryani, tiga kutipan persis, daftar sektor, rekomendasi: cocok. 'per tahun' tidak tertulis eksplisit di rilis -> dilepas dari lead dan excerpt. Link keluar 1 (rilis), 2 internal HTTP 200. Angka 80% di foto tidak dikutip di teks. PERLU PUTUSAN INDUK (A2): ini FGD UMKM Haji dan Umrah tingkat Kanwil; prompt Pemred menyebut 'sosialisasi/UMKM haji daerah' sebagai haji reguler daerah. Dinilai LAIN karena membahas ekonomi haji-umrah gabungan, bukan layanan haji reguler (sependapat dengan Astra); bila induk membaca aturan secara ketat, tahan. Astra: BERSIH."
+}

@@ -1,0 +1,5 @@
+post 20616 future 2026-12-02T22:20 c32
+media utama 20611 https://news.elharamainwisata.com/wp-content/uploads/2026/12/utama-berbuka-kurma-dan-segelas-susu.jpg
+media sisipan 20612 https://news.elharamainwisata.com/wp-content/uploads/2026/12/sisipan-kurma-teh-dan-tasbih.jpg
+dibuat 11:15 WIB; meta jetpack_publicize dropped (warning)
+AUDIT: utama 768x432 LOLOS (tangan pegang susu & kurma berbuka); sisipan 768x432 LOLOS (kurma, teh, tasbih)

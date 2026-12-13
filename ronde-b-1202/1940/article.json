@@ -1,0 +1,43 @@
+{
+ "slot": "2026-12-02T19:40:00",
+ "category": 29,
+ "title": "Standar Haji 2027: Hotel Makkah Maksimal 30 Menit ke Masjidil Haram, Bus Paling Tua 5 Tahun",
+ "excerpt": "Kemenhaj memaparkan standar hotel, dapur katering, bus, dan layanan Masyair haji 2027, termasuk menu lunak bagi jemaah lansia yang diminta lewat ketua kloter.",
+ "tags": [
+  34,
+  1711,
+  484,
+  486,
+  902
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1202/1940/utama-rombongan-jemaah-haji-menara-jamarat-mina.jpg",
+   "alt": "Rombongan jemaah haji berfoto di depan Escalator Building 7 kompleks Jamarat, Mina",
+   "caption": "",
+   "seen": "Rombongan besar jemaah haji berompi dan bertopi berfoto di depan menara bertuliskan Escalator Building (7) kompleks Jamarat Mina, di bawah jembatan layang Jamarat; judul tertebak karena gambar menunjukkan rombongan jemaah haji di kawasan Masyair (Mina) tempat layanan haji diberikan",
+   "evidence": "Drive Elharamain album HAJJ 1447 H (1vD09YXp1ae-7-rfp3OSL0gcomkDpCSiR) indeks 454 id 1SSiTPJN-cXU61ZX5mbeZx59gv2mru248 (2026-05 Mina); tidak ada di article.json 7 hari; beda sesi dari featured 19844/19528/20453",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1202/1940/sisipan-bus-shalawat-jemaah-haji-makkah.jpg",
+   "alt": "Jemaah haji berihram naik bus selawat menuju Masjidil Haram di Makkah",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Jemaah haji berihram naik bus kuning bertuliskan Transport from and to Al-Masjid Al-Haram di depan hotel Makkah; judul tertebak karena gambar menunjukkan bus selawat jemaah haji yang standarnya diatur",
+   "evidence": "haji.go.id thumbnail rilis 21/5/2026 'Jelang Puncak Haji Bus Shalawat Berhenti Sementara...' https://haji.go.id/uploads/general/fd6820e8-eaac-46f1-aa2d-18f42c24243b-1779349785804.JPG",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI REGULER",
+ "word_count": 540,
+ "sources": [
+  "https://himpuh.or.id/blog/detail/5417/siapkan-haji-2027-kemenhaj-tetapkan-standar-ketat-hotel-hingga-katering",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8777531/konsumsi-haji-2027-bercita-rasa-nusantara-jemaah-bisa-minta-menu-lunak",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8777535/kemenhaj-terapkan-skema-full-board-untuk-layanan-haji-2027-apa-artinya"
+ ],
+ "haji_go_id": "tidak (foto sisipan saja)",
+ "bpkh": "tidak",
+ "notes": "Jatah HAJI REGULER hari ini (kebijakan nasional, raker DPR 30/11). Gugur: tim penyediaan layanan (sudah di 20460), pelunasan Bipih reguler (rilis sudah dipakai 20407), daker Armuzna (20348), Saudi Airlines dolar/pinjaman dana petugas (pembiayaan, rawan polemik). Foto utama haji.go.id 5bbdd402 ditolak (ihram bertuliskan nama travel lain), 4a6d67c1 ditolak (sudah dipakai 20407/20460)."
+}

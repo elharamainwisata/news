@@ -1,0 +1,27 @@
+{
+ "post_id": 17898,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Aspek perizinan dan kesesuaian prosedur pelayanan dengan regulasi juga ikut diperiksa.",
+   "new": "Petugas juga mengecek izin travel tersebut dan memastikan prosedur layanannya sesuai aturan."
+  },
+  {
+   "old": "Menurut dia, pemeriksaan di lapangan memberi gambaran nyata tentang cara travel melayani calon jemaah sejak mendaftar.",
+   "new": "Menurut dia, layanan kepada jemaah harus tertib, transparan, dan mengutamakan perlindungan jemaah."
+  },
+  {
+   "old": "Informasi tentang proses pendaftaran, persyaratan administrasi, dan tahapan pemberangkatan harus disampaikan dengan jelas agar jemaah tahu prosedur yang harus diikuti dan layanan apa yang akan mereka terima.",
+   "new": "Calon jemaah, kata dia, perlu mendapat penjelasan yang gamblang soal cara mendaftar, syarat administrasi, dan tahapan sebelum berangkat, sehingga paham prosedurnya dan tahu layanan yang akan diterima."
+  },
+  {
+   "old": "Di tingkat provinsi, peran kantor wilayah dalam verifikasi izin juga diatur dalam skema perizinan berbasis risiko, sebagaimana diulas dalam artikel ",
+   "new": "Adapun peran kantor wilayah dalam verifikasi izin diatur dalam skema perizinan berbasis risiko, sebagaimana diulas dalam artikel "
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (kemenhaj-tanah-bumbu-monitoring-travel-umrah.jpg, 1600x900): empat orang (pria berbatik berpeci di kiri; dua perempuan berhijab dan pria berpeci berbaju krem di kanan) berbincang di sofa kulit merah marun di ruang tamu berdinding putih; thumbnail resmi rilis kalsel.haji.go.id, tanpa logo/spanduk travel terlihat; caption 'Foto: Kementerian Haji dan Umrah RI' sesuai aturan - LOLOS.",
+ "catatan": "Sumber dicek via API kalsel.haji.go.id/api/news (rilis 'Perkuat Perlindungan Jemaah Umrah, Kemenhaj Tanah Bumbu Koordinasikan Perizinan dan Monitoring Travel', publish 11/11/2026): Rabu (11/11/2026), Kepala Kantor H. Abdul Hadi, dua kutipan langsung persis, butir pendaftaran/administrasi/persiapan pemberangkatan, legalitas-administrasi-SOP, komitmen pembinaan lanjutan, tidak ada temuan pelanggaran - cocok. Nama travel yang dikunjungi (ada di rilis) tidak muncul di judul/isi/excerpt/alt/nama file - aman. Perbaikan: kalimat yang diatribusikan ke Abdul Hadi tapi tidak ada di rilis ('gambaran nyata...') diganti isi rilis; dua kalimat yang hampir menyalin rilis ditulis ulang; 'Di tingkat provinsi' dihapus karena artikel Kalbar ditaut dalam konteks Kalsel (menyesatkan). Isi artikel internal Banjar/Kalbar tidak diverifikasi ulang."
+}

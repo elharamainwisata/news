@@ -1,0 +1,26 @@
+media WP (diunggah 2 Des 16:27 WIB, MCP wpcom)
+01 utama 20669 | 01 isi1 20670
+02 utama 20671 | 02 isi1 20672
+03 utama 20673 | 03 isi1 20674
+04 utama 20675 | 04 isi1 20676
+05 utama 20677 | 05 isi1 20678
+06 utama 20679 | 06 isi1 20680
+07 utama 20681 | 07 isi1 20682
+08 utama 20683 | 08 isi1 20684
+09 utama 20685 | 09 isi1 20686
+10 utama 20687 | 10 isi1 20688
+11 utama 20689 | 11 isi1 20690 | 11 isi2 20691
+--- status draf: (diisi saat update)
+VERIFIKASI WP 16:33 (posts-get context=edit): 
+01 20653 draft fm=20669 isi=20670 OK
+02 20654 draft fm=20671 isi=20672 OK
+03 20661 draft fm=20673 isi=20674 OK
+04 20642 draft fm=20675 isi=20676 OK
+05 20644 draft fm=20677 isi=20678 OK
+06 20646 draft fm=20679 isi=20680 OK
+07 20662 draft fm=20681 isi=20682 OK
+08 20663 draft fm=20683 isi=20684 OK
+09 20664 draft fm=20685 isi=20686 OK
+10 20643 draft fm=20687 isi=20688 OK
+11 20645 draft fm=20689 isi1=20690 + isi2 infografik 20691 (sebelum subjudul "Yang harus disiapkan") OK
+Media lama (20647-20660, 20634-20641) tidak dihapus.

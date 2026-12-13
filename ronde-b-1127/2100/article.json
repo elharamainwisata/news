@@ -1,0 +1,42 @@
+{
+ "slot": "2026-11-27T21:00:00",
+ "category": 23,
+ "title": "PAPDI Ingatkan Vaksin Meningitis untuk Umrah, Vaksinasi Ideal 4–6 Minggu sebelum Berangkat",
+ "excerpt": "Jelang libur akhir tahun, PAPDI sarankan vaksin flu, meningitis bagi calon jemaah umrah, dan kontrol penyakit kronis paling lambat dua pekan sebelum berangkat.",
+ "tags": [
+  34,
+  1098,
+  1068,
+  583,
+  582
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/2100/vaksinasi-lengan-sebelum-bepergian.jpg",
+   "alt": "Petugas kesehatan bersarung tangan biru menyuntikkan vaksin ke lengan atas pasien",
+   "caption": "",
+   "seen": "Tangan petugas kesehatan berseragam hijau dengan stetoskop dan sarung tangan biru memegang jarum suntik di lengan atas pasien; wajah tidak terlihat, latar putih bersih.",
+   "evidence": "Pexels 5207032 'a person injecting vaccine' (https://www.pexels.com/photo/a-person-injecting-vaccine-5207032/), stok gratis tanpa kredit; tidak ada di paket 7 hari (grep 5207032)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/2100/lansia-menyiapkan-obat-rutin.jpg",
+   "alt": "Tangan lansia menata obat rutin ke dalam kotak obat mingguan di atas meja",
+   "caption": "",
+   "seen": "Tangan orang tua bersweter cokelat menata tablet ke kotak obat mingguan kuning-biru, ada blister obat di meja; tanpa wajah. Label hari di kotak berhuruf Sirilik kecil.",
+   "evidence": "Pexels 8088898 'Senior adult organizing daily medications using a weekly pill organizer', stok gratis tanpa kredit; ditaruh dekat paragraf penyakit kronis/obat cadangan",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 537,
+ "sources": [
+  "https://www.antaranews.com/berita/5881475/dokter-lengkapi-vaksinasi-hingga-cek-kesehatan-jelang-libur-nataru (Antara, 26/11/2026 22:58 WIB; DR. Dr. Sukamto Koesnoe Sp.PD K-AI, Wakil Ketua I PP PAPDI, Kamis) - SATU-SATUNYA link keluar",
+  "internal 19669 (syarat vaksin Saudi), 19854 (izin obat SFDA), 19848 (latihan fisik)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "Berita kesehatan calon jemaah umrah (meningitis untuk umrah disebut langsung oleh narasumber). Sudut beda dari 19669 (syarat vaksin Saudi): fokus waktu vaksinasi 4-6 minggu, flu puncak Desember, penyakit kronis, lansia. Kalimat 'umrah pada akhir tahun' di penutup adalah tips redaksi berbasis pernyataan narasumber (jadwal mundur dari keberangkatan, jeda 2 minggu). Gambar sisipan: label hari di kotak obat berhuruf Sirilik kecil (stok asli) - ganti/buang bila Pemred keberatan. DIGUGURKAN: dam tamattu di Tanah Air (Muhammadiyah Kompas 27/11 & Mudzakarah MUI DKI Republika 26/11) - polemik, MUI pusat Mei 2026 menolak; aplikasi Lapor Pak Haji (rilis pusat 24/11) - pengendalian gratifikasi internal ASN, bukan perlindungan jemaah, dekat cadangan S2 integritas; mediasi refund 53 jemaah umrah Bangkok (Republika) - kasus biro tertentu, lanjutan 19239; biaya umrah naik imbas maskapai batal (detik) - akar konflik Houthi; Imigrasi/KJRI: tidak ada rilis umrah baru 72 jam; istitaah/MCU 172 ribu - haji reguler, sudah ditulis."
+}

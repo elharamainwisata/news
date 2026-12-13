@@ -1,0 +1,41 @@
+{
+ "slot": "2026-12-02T19:00:00",
+ "category": 29,
+ "title": "Empat Pasar di Madinah yang Direkomendasikan Kemenhaj Saudi, dari Al-Tabakha hingga Al-Manakhah",
+ "excerpt": "Kemenhaj Saudi merekomendasikan Pasar Al-Tabakha, Al-Manakhah, Pasar Masjid Bilal, dan Al-Ainya bagi jemaah yang ingin berbelanja dan mencicipi kuliner Madinah.",
+ "tags": [
+  34,
+  1272,
+  240,
+  709
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1202/1900/utama-pasar-al-ainya-madinah.jpg",
+   "alt": "Pasar Al-Ainya di Madinah bernuansa warisan dengan dinding bata dan kios berpintu kayu",
+   "caption": "",
+   "seen": "Interior pasar bernuansa warisan: dinding bata, jendela kayu berkisi (rawasin), kios-kios putih berpintu kayu berisi rak barang, pengunjung pria bergamis-bersyemagh dan perempuan berabaya berjalan, lentera di kanan, kredit kecil Foto: Kemenhaj Saudi kanan bawah. Judul tertebak karena gambar menunjukkan pasar tradisional Madinah (Al-Ainya, identitas tertulis: berkas Al-Ainya-Market.jpeg di entri Al-Ainya Market laman haj.gov.sa).",
+   "evidence": "https://haj.gov.sa/-/media/Project/HAJJ/IMAGES/Makkah-and-Madinah/Madinah-Page/Sites-to-visit-madinah/Al-Ainya-Market.jpeg; crop 0,44-1920,1124 → 1600x900",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1202/1900/sisipan-pasar-tabakha-madinah.jpg",
+   "alt": "Deretan rumah makan di Pasar Al-Tabakha Madinah beratap peneduh kisi",
+   "caption": "",
+   "seen": "Lorong pasar beratap kisi peneduh, papan nama rumah makan berhuruf Arab (ikan bakar/goreng), meja-kursi pengunjung di kiri, kredit Foto: Kemenhaj Saudi kanan bawah. Judul tertebak karena gambar menunjukkan rumah makan di Pasar Al-Tabakha (identitas: berkas Tabakha-Market.jpg di entri Al-Tabakha Market laman haj.gov.sa).",
+   "evidence": "https://haj.gov.sa/-/media/Project/HAJJ/IMAGES/Makkah-and-Madinah/Madinah-Page/Sites-to-visit-madinah/Tabakha-Market.jpg; crop 0,110-1024,686",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 458,
+ "sources": [
+  "https://www.haj.gov.sa/en/Al-Madinah-Al-Munawwarah/Sites-to-Visit-in-Madinah",
+  "https://ihram.republika.co.id/berita/os8w0k385/pasar-zaman-nabi-saouq-almanakah-madinah-hadir-kembali"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "TIPS haj.gov.sa (cadangan 1 slot grid Nusuk 19:00). Foto Pasar Masjid Bilal di haj.gov.sa ternyata foto pasar tekstil Andes (bukan Madinah) dan foto Manakhah = festival unta, keduanya DITOLAK. Digugurkan: lihat 1620/article.json notes."
+}

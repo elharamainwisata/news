@@ -1,0 +1,33 @@
+{
+ "slot": "2026-12-04T17:00:00",
+ "category": 29,
+ "title": "Saudi Gelar 384 Ribu Inspeksi Angkutan Darat pada November, Mobil Pribadi Tanpa Izin Ditindak",
+ "excerpt": "Otoritas Transportasi Umum Arab Saudi mencatat 89.926 pelanggaran angkutan darat pada November 2026, termasuk angkutan penumpang mobil pribadi tanpa izin.",
+ "tags": [
+  34,
+  71,
+  1212,
+  687,
+  1272
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "WP media 20900",
+   "alt": "Petugas transportasi Arab Saudi memeriksa kartu pengemudi di samping taksi di tepi jalan",
+   "caption": "Ilustrasi",
+   "seen": "Petugas berseragam krem dan bertopi memegang tablet menerima kartu dari pengemudi taksi sedan putih di tepi jalan kota berpohon kurma; judul tertebak karena gambar menunjukkan pemeriksaan kartu pengemudi angkutan oleh petugas di Saudi.",
+   "evidence": "Foto SPA N2742328 hanya logo TGA (M11372568) -> berita penertiban/pelanggaran = ilustrasi",
+   "ai_prompt": "Ultra-realistic documentary news photograph, shot on full-frame DSLR with 35mm lens, natural late-afternoon available light: a Saudi Arab male transport inspector in a plain light-colored uniform shirt and cap, holding a tablet, checking a driver's card handed by a Saudi Arab taxi driver through the open window of a white sedan taxi parked at the roadside of a wide city street in Jeddah, Saudi Arabia, palm trees and low beige buildings in the background, candid unposed moment, realistic skin texture with pores and fine wrinkles, slight film grain, shallow depth of field, true-to-life colors, not CGI, not 3D render, not painting, not illustration, not plastic or airbrushed skin. Saudi Arab people, no Caucasian, no Western-looking people. No readable text, no logos, no brand names, no flags, no license plate numbers, no weapons, all people fictional (not real public figures), no Kaaba, no Masjid al-Haram, no Masjid an-Nabawi, no mosque."
+  }
+ },
+ "sensitive": true,
+ "topic_type": "UMROH",
+ "word_count": 460,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2742328",
+  "https://saudigazette.com.sa/article/665309/saudi-arabia/tga-impounds-3449-vehicles-issues-11107-warnings-to-violators-in-september"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "MEDIA ARAB. Digugurkan: Nabteker & akreditasi inovasi Kemenhaj Saudi N2740025/N2741708 (foto logo, login Nafath, sudah gugur berkali-kali); pelepah kurma Museum Al-Qur'an N2739578 (mirip 19599, gugur 4x); Darb Zubaydah N2738960 (dobel 19841); pedoman arsitektur Makkah N2741764; Majanna Makkah Winter N2739668; Wadi Aqiq N2739554; MoI teknologi Absher N2742221 (warga/residen); langit Desember N2740319 (tak relevan)."
+}

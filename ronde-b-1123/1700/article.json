@@ -1,0 +1,44 @@
+{
+ "slot": "2026-11-23T17:00:00",
+ "category": 25,
+ "title": "Madinah Gelar Forum Arsitektur Internasional 10 Desember, Bahas Rua Al Madinah dan Wadi Al-Aqiq",
+ "excerpt": "Forum Arsitektur Internasional Madinah 2026 digelar 10 Desember, membahas rencana induk Rua Al Madinah dekat Masjid Nabawi hingga pemulihan Wadi Al-Aqiq.",
+ "tags": [
+  34,
+  240,
+  754,
+  1028,
+  1327
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1123/1700/madinah-jalan-menuju-masjid-nabawi-spa.jpg",
+   "alt": "Jalan berpohon di kawasan pusat Madinah pada malam hari dengan menara Masjid Nabawi di latar belakang",
+   "caption": "",
+   "seen": "Jalan kawasan pusat Madinah malam hari: dua mobil (taksi hijau) melaju ke arah gerbang berlengkung, lima menara Masjid Nabawi (satu berkubah hijau) menyala di latar, pepohonan baru dan gedung batu di kanan, beberapa pejalan kaki kecil; logo SPA kiri atas sudah terpotong, kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "SPA N2622700 (27 Jun 2026) 'Integrated Development Projects Accelerate Madinah's Growth...' foto https://portalcdn.spa.gov.sa/backend/original/202606/M10339010.jpg (caption = judul rilis). Rilis forum N2734022 TIDAK punya foto (media_images kosong, versi Arab N2733993 juga), jadi dipakai foto SPA proyek pembangunan Madinah dari rilis terkait.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1123/1700/madinah-kawasan-pusat-menara-nabawi-spa.jpg",
+   "alt": "Gedung bergaya arsitektur Madinah, lampu jalan, dan pepohonan dengan menara serta payung Masjid Nabawi di kejauhan",
+   "caption": "",
+   "seen": "Malam hari: gedung krem bergaya lengkung khas Madinah dengan menara Masjid Nabawi menjulang di belakangnya, tiang lampu hias, deretan pohon; di kanan bawah tampak menara lain dan payung putih Masjid Nabawi; tanpa wajah orang; kredit 'Foto: SPA'.",
+   "evidence": "SPA N2622700 foto https://portalcdn.spa.gov.sa/backend/original/202606/M10339008.jpg (caption = judul rilis proyek pembangunan Madinah)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 475,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2734022 (link; portalapi N2734022 en + N2733993 ar, 23 Nov 2026)",
+  "https://portalapi.spa.gov.sa/api/v1/news/N2043143?locale=en (Rua Al Madinah 1,5 juta m2, 47.000 unit, 149.000 pengunjung 2030, 25% infrastruktur; Feb 2024)",
+  "https://portalapi.spa.gov.sa/api/v1/news/N2551649?locale=en (Kadin Madinah: butuh 79.000 kamar hingga 2030; Apr 2026)",
+  "https://portalapi.spa.gov.sa/api/v1/news/N2622700?locale=en (proyek Madinah: Distrik Dunia Islam, Madinah Gate, humanisasi kawasan pusat, situs Khandaq; Jun 2026; sumber foto)"
+ ],
+ "haji_go_id": "tidak (MEDIA ARAB, SPA)",
+ "bpkh": "tidak",
+ "notes": "MEDIA ARAB (SPA), kategori Dunia islam 25. Kredit foto ditanam di gambar ('Foto: SPA', spa_credit.py; logo SPA terpotong), caption WP kosong. CATATAN REDAKTUR: rilis forum sendiri tanpa foto; foto dari rilis SPA Juni 2026 tentang proyek pembangunan Madinah (bukan foto forum) - subjek = pembangunan/penataan kota Madinah. Link keluar 1 (SPA); link pendaftaran miaf.bokaticket.com sengaja tidak dipasang. Internal: 19068, 17385. Nusuk baru: kosong (lihat ../nusuk.txt). Calon digugurkan: (1) N2733578 layanan Masjid Nabawi saat pengunjung naik - sudah dipakai Ronde A hari ini (19374/1140). (2) N2734002 RCMC bintang lima EFQM - foto hanya 256x144 (logo) & nilai jemaah rendah. (3) N2733936 flamingo pesisir Al-Lith - tidak relevan jemaah. (4) N2733322 NCM hujan ringan Makkah - sudah dicakup 19172. (5) N2729654 Kadin Madinah terima Konjen RI Jeddah (17/11) - hanya 2 kalimat, perdagangan. (6) N2730399 Kadin Makkah peran perempuan sektor haji-umrah (18/11) - seremoni rapat. (7) N2733976 Gubernur Taif hiburan musim dingin - mirip 19238 Thaif. (8) N2732702 Museum Laut Merah timbangan mutiara - mirip 19115. (9) Arab News 72 jam: kurma AlUla (mirip 19378), lainnya politik/militer/ekonomi."
+}

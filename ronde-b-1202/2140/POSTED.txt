@@ -1,0 +1,6 @@
+post 20617 | future 2026-12-02T21:40 WIB | c31 Wisata Halal | dibuat ±11:15 WIB
+media utama 20613 utama-masjid-ulu-cami-bursa-20-kubah.jpg (Pexels 41279702)
+media sisipan 20614 sisipan-kaligrafi-mihrab-ulu-cami-bursa.jpg (Pexels 14350975)
+media sisipan 20615 sisipan-sadirvan-ulu-cami-bursa.jpg (Pexels 27141342)
+audit -768x: LOLOS ketiganya; -819x1024 di konten 200
+catatan: meta jetpack_publicize_feature_enabled dibuang server (_content_warnings meta_keys_dropped)

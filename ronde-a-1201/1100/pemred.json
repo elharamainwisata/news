@@ -1,0 +1,27 @@
+{
+ "post_id": 20401,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Dokumentasi album grup ini juga merekam suasana ibadah di pelataran Masjid Nabawi saat malam. Di bawah cahaya lampu pelataran,",
+   "new": "Rombongan juga beribadah di pelataran Masjid Nabawi saat malam. Di bawah cahaya lampu pelataran,"
+  },
+  {
+   "old": "Keutamaan salat di masjid ini menjadi salah satu alasan jemaah betah berlama-lama di sana. Dilansir",
+   "new": "Salat di Masjid Nabawi memiliki keutamaan tersendiri. Dilansir"
+  },
+  {
+   "old": "Pada siang hari, jemaah juga terlihat duduk bersila di atas karpet di bawah payung raksasa. Mereka duduk berkelompok, sebagian bersandar pada tas punggung, dengan pagar pembatas hijau dan bangunan masjid di belakang.",
+   "new": "Pada malam yang sama, sebagian jemaah duduk bersila berkelompok di atas karpet pelataran, dengan pagar pembatas hijau dan bangunan masjid di belakang."
+  }
+ ],
+ "hapus_blok_gambar": [
+  "sisipan-salat-berjamaah-pelataran-nabawi-malam.jpg"
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama (Drive 0082): sekitar 45 jemaah, perempuan bermukena putih bermotif bunga seragam, kartu tali biru, berfoto di pelataran Nabawi berlatar menara hijau, Kubah Hijau, payung raksasa terbuka, pagi cerah - LOLOS (foto asli Drive, caption dokumentasi peristiwa boleh). Sisipan arahan (0085): pembimbing bergamis cokelat di tengah mengangkat tangan, jemaah melingkar di pelataran Nabawi, payung & menara - LOLOS. Sisipan salat malam (0171): close-up wajah lima jemaah perempuan sedang salat (momen pribadi/close-up wajah) dan papan nama hotel 'Dar Al Taqwa Hotel' terbaca jelas di latar (Kegiatan: tanpa nama hotel) - GAGAL, hapus blok. Sisipan bukit (0831): 11 jemaah di bukit batu, Menara Jam Makkah di kejauhan, langit jingga berkabut, anak tidak jadi fokus - LOLOS. Semua dari Drive Elharamain; tidak dipakai di slot lain hari ini.",
+ "catatan": "Kegiatan: Drive folder 15 NOV 12 HARI BUS 1; urutan Madinah (16-17/11) -> Makkah (22/11) sesuai stempel berkas; tanpa tanggal keberangkatan/nama jemaah/maskapai/hotel/kota asal di teks, alt, judul. Klaim teks dicocokkan dengan raw/full (060/062/098/130/134/142/563/590/593): jaket, tas & sandal dekat kaki, jemaah laki-laki bersaf (098/134) terbukti; kalimat 'siang hari duduk bersila di bawah payung raksasa, bersandar tas punggung' TIDAK terbukti - foto duduk bersila (142) diambil malam tanpa payung terbuka -> dikoreksi. Kalimat meta 'Dokumentasi album grup ini juga merekam' -> narasi biasa; klaim motif 'alasan jemaah betah berlama-lama' dihapus. Hadis seribu salat (HR Bukhari dari Abu Hurairah) cocok dengan NU Online 'Dalil Shalat Arbain di Masjid Nabawi' (dibuka ulang, 200) - link keluar 1, halaman benar. Link internal 20162 & Platinum Nabawi hidup (200) & relevan. Judul 93 kar, excerpt 156 kar satu kalimat ('salat bersaf malam' tetap benar dari teks). ±470 kata."
+}

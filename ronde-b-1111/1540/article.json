@@ -1,0 +1,31 @@
+{
+ "slot": "2026-11-11T15:40:00",
+ "category": 23,
+ "title": "Itjen Kemenhaj: 400 Ribu Lebih Calon Jemaah Haji di Daftar Tunggu Belum Padan dengan Data Dukcapil",
+ "excerpt": "Inspektorat Jenderal Kemenhaj mencatat lebih dari 400 ribu calon jemaah di daftar tunggu belum padan dengan data Dukcapil, 20 ribu di antaranya di Kaltim.",
+ "tags": [
+  34,
+  1349,
+  2030,
+  730,
+  2065
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/1540/itjen-kemenhaj-pembinaan-asn-kaltim.jpg",
+   "alt": "Pembinaan ASN oleh Inspektorat Jenderal Kemenhaj di Kantor Wilayah Kementerian Haji dan Umrah Provinsi Kalimantan Timur, Samarinda",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berkacamata dan berbatik putih-hitam berbicara memegang mikrofon di depan sofa, berlatar banner bertuliskan 'Kanwil Kementerian Haji dan Umrah Provinsi Kalimantan Timur' dengan foto Plt. Kakanwil Taty Suryani.",
+   "evidence": "Thumbnail resmi rilis haji.go.id/berita/perkuat-pengawasan-dan-integritas-asn-kemenhaj-kawal-transformasi-layanan-haji-2027-1794369142816 (https://haji.go.id/uploads/general/9c842715-16ba-46c8-99ef-ce31a69c268c-1794369142780.jpeg); lokasi terbukti dari banner. Nama pembicara TIDAK tertulis di rilis, jadi alt/caption tidak menyebut nama.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 467,
+ "sources": [
+  "https://haji.go.id/berita/perkuat-pengawasan-dan-integritas-asn-kemenhaj-kawal-transformasi-layanan-haji-2027-1794369142816"
+ ],
+ "haji_go_id": "pusat - https://haji.go.id/berita/perkuat-pengawasan-dan-integritas-asn-kemenhaj-kawal-transformasi-layanan-haji-2027-1794369142816",
+ "notes": "PENGGANTI. Rilis 'Bandit Agama' (slug ...1794362140017) DIGUGURKAN: peristiwa sama dengan 17548 (Wamenhaj Dahnil, Jakarta 10/11/2026, kutipan 70 persen korban kelompok rentan); isi 17548 via API v1.1 ditolak (unauthorized), dibandingkan dari judul + isi rilis. Rilis DKI pelunasan dipakai subagen 17:40 jadi tidak diambil. Calon lain digugurkan: optimalisasi aset negara Denpasar (seremonial/kelembagaan), pengawasan keberangkatan umrah Soetta 9 Nov (sudah ditulis 17381), Rakor data kependudukan Jabar (mirip 17545), Bengkalis pelabuhan umrah (mirip artikel Riau 9 Nov), pelunasan Bali (bentrok topik pelunasan 17:40), Pusat Kesehatan Haji Kaltim istitaah (istithaah sudah 3 artikel hari ini), Koordinasi pengendalian Gorontalo (topik penegakan hukum sama dengan 17548). Sudut berita: angka 400 ribu+ calon jemaah tidak padan Dukcapil (belum pernah ditulis), plus pengawasan Itjen. Thumbnail asli hanya 902 px, diperbesar ke 1280x720 sehingga agak lembut; redaktur boleh menilai."
+}

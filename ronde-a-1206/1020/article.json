@@ -1,0 +1,32 @@
+{
+ "slot": "1020",
+ "category": 29,
+ "title": "Menu Paket di Laman Nusuk Umrah: Ada Pilihan Termasuk Visa, Tanpa Visa, hingga Rancang Sendiri",
+ "excerpt": "Laman Nusuk Umrah memuat paket termasuk visa, tanpa visa, dan paket yang bisa disesuaikan, lengkap dengan saringan hotel serta kebijakan pembatalan.",
+ "tags": [
+  135,
+  121,
+  40,
+  69,
+  34
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "laman-paket-umrah-nusuk.jpg",
+   "alt": "Tangkapan layar menu paket di laman Nusuk Umrah di samping jemaah yang salat malam di bawah menara masjid di Makkah",
+   "caption": "",
+   "seen": "jemaah salat malam di bawah menara; layar laman Nusuk Umrah menu Nusuk Packages (Comprehensive Packages, ikon layanan)",
+   "evidence": "screenshot umrah.nusuk.sa 6 Des 2026; Drive Tahajjud Makkah IMG_3839.JPG"
+  },
+  "2": {}
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 490,
+ "sources": [
+  "https://umrah.nusuk.sa/",
+  "https://umrah.nusuk.sa/available-packages"
+ ],
+ "notes": "TIPS/ULASAN NUSUK. Digugurkan: Umrah Journey (sudah 19593), Makkah & Madinah (19597), Guidelines (19603), aduan/FAQ kontak (20986), Services Guide haj.gov.sa tak memuat isi terbaca soal Nusuk. Rincian pembatalan/3,45% dari satu halaman rincian paket (nama tidak disebut)."
+}

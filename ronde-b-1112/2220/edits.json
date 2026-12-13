@@ -1,0 +1,75 @@
+{
+ "content_hash": "0d0ae2abf9a545f01d509236e9941eb4786ce5e2",
+ "blocks": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "hash": "852ba597e0f0e44a1c586924625d7957bac285dc"
+  },
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "hash": "f5f48fd393f413db244dc9c428e2d96f2616cae2"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "hash": "9b5d10de373a4a7c308a0cdbefc5e3c51528a28d"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "hash": "0a3921494d47dd039980b60f2e69d0a9e7328b94"
+  },
+  {
+   "index": 4,
+   "type": "core/paragraph",
+   "hash": "f141433e66e71d4d41ccadc6ba763adf79fecb09"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "hash": "91e26438fa235f28926b382bae79a2b7bb019691"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "hash": "4314d6878e2ca4fce0d82be2ffeb6fd1de2f0090"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "hash": "6cfe7f62835d29e9248ff18e6139bd2d86364f7e"
+  },
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "hash": "a07075d35c0ee494b225eb221a7566fed2e14db1"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "hash": "c6697be7a98c5be776d32b96f666cf5b8a4505a1"
+  },
+  {
+   "index": 10,
+   "type": "core/paragraph",
+   "hash": "21d2f810f0551ce3481ccafe48355a3d77ae6f21"
+  }
+ ],
+ "edits": [
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "old_hash": "91e26438fa235f28926b382bae79a2b7bb019691",
+   "new_markup": "<!-- wp:paragraph --><p>Menurut Imran, faktor lain adalah perubahan iklim dan lingkungan yang ekstrem serta kurangnya persiapan fisik sebelum berangkat. Otot jemaah yang jarang dilatih kaget ketika harus menanggung beban fisik selama haji. Dehidrasi dan posisi tidur yang tidak ergonomis ikut memperburuk keluhan.</p><!-- /wp:paragraph -->"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "old_hash": "4314d6878e2ca4fce0d82be2ffeb6fd1de2f0090",
+   "new_markup": "<!-- wp:paragraph --><p>Pencegahannya bisa dimulai di Tanah Air. Kemenkes meminta calon jemaah rutin berlatih jalan kaki sebelum berangkat. Di Tanah Suci, Imran menyarankan istirahat cukup, peregangan ringan, kompres area yang nyeri, serta minum air putih teratur. Minuman isotonik atau oralit membantu mengganti elektrolit, sedangkan pisang dan sayuran hijau yang kaya kalium dan magnesium baik untuk kesehatan otot.</p><!-- /wp:paragraph -->"
+  }
+ ],
+ "missing": []
+}

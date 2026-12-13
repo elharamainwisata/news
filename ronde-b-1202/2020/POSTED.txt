@@ -1,0 +1,5 @@
+post 20584 | future 2026-12-02T20:20 WIB | c28 Hikmah | dibuat ±11:08 WIB, sisipan diganti ±11:12
+media utama 20580 utama-membaca-mushaf-di-rehal-masjid.jpg (Pexels 30890556)
+media sisipan 20594 sisipan-pria-bersorban-membaca-mushaf-di-masjid.jpg (Pexels 33940908) -- menggantikan 20581 (versi resize 400 di CDN; 20581 tidak dipakai, yatim di media library)
+audit -768x: LOLOS keduanya
+catatan: meta jetpack_publicize_feature_enabled dibuang server (_content_warnings meta_keys_dropped)

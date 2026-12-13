@@ -1,0 +1,35 @@
+{
+ "slot": "2026-12-03T17:40:00",
+ "category": 29,
+ "title": "Sertifikat Umrah dan Raudhah di Nusuk Butuh Izin Sah, Versi Cetak Muncul di Nusuk Market",
+ "excerpt": "Sertifikat selesai umrah, haji, atau kunjungan Raudhah di Nusuk mensyaratkan akun aktif dan izin yang valid, sementara pilihan cetaknya tampil di Nusuk Market.",
+ "tags": [
+  34,
+  135,
+  1133,
+  1714,
+  191
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/1740/nusuk-sertifikat-layar-resmi-kabah.jpg",
+   "alt": "Tangkapan layar resmi Nusuk Market di aplikasi Nusuk dengan ubin Print Nusuk Certificate, berlatar Ka'bah dan pelataran Masjidil Haram pada malam hari",
+   "caption": "",
+   "seen": "Kanan: potongan tangkapan layar resmi App Store Nusuk (Status=08, isi tidak diubah) bertuliskan 'Nusuk Market', 'Delivery Location', kolom Search, ubin 'SIM Cards & Services', 'Zamzam Water', 'Dates', lalu deretan ubin 'Personal Care', 'Ihram', 'Print Nusuk Certificate' (dengan ikon pita/medali), 'Prayer Essentials', 'Gifts'. Kiri: foto asli Ka'bah dan pelataran Masjidil Haram malam hari dari balik lengkungan putih, ribuan jemaah bersaf, menara masjid. Kredit kecil 'Tangkapan layar: Aplikasi Nusuk'. Judul tertebak karena gambar menunjukkan ubin Print Nusuk Certificate di Nusuk Market dengan latar Ka'bah (umrah).",
+   "evidence": "Layar: App Store Nusuk id 6469515422 (penjual Ministry of Hajj and Umrah, v11.19.4) screenshot Status=08 https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/18/34/6f183464-6a6d-708c-1be8-21b56c0d8e5c/Status_U003d08_U002c_RTL_U003dOn.png (dipotong area Market, tidak diubah); layar Status=08 tidak dipakai Ronde A/B hari ini. Latar: Pexels 31339194 'Night View of Kaaba in Masjid al-Haram, Makkah' (Pexels License, tanpa kredit, belum dipakai 7 hari).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 454,
+ "sources": [
+  "https://www.haj.gov.sa/en/E-Services/Services-Guide (PDF v1.0 September 2026, layanan 14 Certificate Issuance: prasyarat akun aktif & izin valid, biaya 0)",
+  "https://haj.gov.sa/en/Media-Center/Ministry-News/Ministry-of-Hajj-and-Umrah-Invites-Pilgrims-to-Obtain-Hajj-Completion-Certificates-via-Nusuk (terbit 19 Juni 2024)",
+  "https://www.spa.gov.sa/en/w2337526 (SPA 9 Juni 2025)",
+  "https://apps.apple.com/sa/app/nusuk/id6469515422 (screenshot Status=08)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "ULASAN FITUR Nusuk. Layanan sertifikat pernah ditulis 17766 (12 Nov, >14 hari) - sudut baru: prasyarat akun aktif & izin valid + pilihan 'Print Nusuk Certificate' di Nusuk Market (dari layar resmi; harga/pengiriman tidak tertulis, sudah dinyatakan) + link internal 17766, 20202, 20341. Bila Pemred menilai terlalu dekat dengan 17766, alternatif: Haram Live (layanan 17, layar Status=03). Digugurkan: kereta Haramain via Nusuk (tanpa layar resmi, dekat 20524); View Permits/FAQ izin (dobel 19720); Reports Service (dekat 19829); Adahi (17853, tanpa layar)."
+}

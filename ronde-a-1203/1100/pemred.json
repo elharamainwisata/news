@@ -1,0 +1,44 @@
+{
+ "post_id": 20770,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Setelah pindah ke Makkah, rombongan yang sama berfoto di",
+   "new": "Di Makkah, rombongan yang sama berfoto di"
+  },
+  {
+   "old": "terpahat kaligrafi potongan ayat “udkhuluha bisalamin aminin” yang berarti masuklah dengan damai dan aman.",
+   "new": "terpahat kaligrafi potongan ayat <em>udkhuluha bisalamin aminin</em> yang berarti “masuklah ke dalamnya dengan sejahtera lagi aman”."
+  },
+  {
+   "old": "Dokumentasi Madinah juga merekam suasana santai di pelataran. Jemaah duduk berkelompok di atas karpet bersama banyak peziarah lain, sebagian tampak berbincang.",
+   "new": "Di waktu lain, jemaah duduk santai berkelompok di atas karpet pelataran bersama banyak peziarah lain, sebagian tampak berbincang."
+  },
+  {
+   "old": "Rangkaian ini melengkapi dokumentasi rombongan yang sama, yang sebelumnya diberitakan dalam artikel ",
+   "new": "Kegiatan lain rombongan ini dapat dibaca dalam artikel "
+  },
+  {
+   "old": "Pada beberapa foto, matahari terlihat bulat jingga di dekat menara, sementara langit berkabut tipis.",
+   "new": "Matahari juga tampak bulat jingga di dekat menara, sementara langit berkabut tipis."
+  },
+  {
+   "old": "Tidak jauh dari tempat berfoto, jemaah menggelar karpet merah bermotif di antara bongkahan batu. Mereka duduk melingkar dan makan bersama,",
+   "new": "Di bukit itu, jemaah juga duduk melingkar di atas karpet merah bermotif di antara bongkahan batu. Mereka makan bersama,"
+  },
+  {
+   "old": "Sebagian berkacamata hitam, sebagian duduk bersimpuh di barisan depan.",
+   "new": "Sebagian berkacamata hitam, sebagian duduk bersimpuh di barisan depan. Beberapa di antaranya membentuk tanda hati dengan jemari saat difoto, sementara payung-payung pelataran lain tampak berjajar di kejauhan."
+  },
+  {
+   "old": "pintu nomor 18. Di atas pintu itu",
+   "new": "pintu nomor 18. Papan serupa beraksara Arab terpasang di sisi seberangnya. Di atas pintu itu"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama (20763): rombongan +-40 jemaah Elharamain duduk/berdiri di karpet pelataran Nabawi berpayung, tas Elharamain, lanyard biru-putih; dizoom, tak ada nama travel lain -> LOLOS. Sisipan 20764: jemaah perempuan bermukena berlatar Kubah Hijau -> LOLOS. 20765: sepasang jemaah di Pintu Umar bin Al-Khattab No. 18 (papan nama terbaca), kaligrafi ayat cocok -> LOLOS. 20766: tujuh jemaah di bukit berlatar Menara Jam -> LOLOS. Semua foto Drive Elharamain, foto umrah, tidak kembar.",
+ "catatan": "Dicek: foto asli di raw/full (101-609) mendukung jaket biru tua, foto di dalam masjid, duduk santai di karpet, matahari jingga, makan bersama di karpet merah (karpet digelar jemaah tidak terbukti -> diubah). Urutan Madinah lalu Makkah tak terdokumentasi pasti -> 'Setelah pindah' dinetralkan. detikHikmah d-8287353 (HTTP 200): payung buka setelah Subuh/tutup setelah Magrib, hampir 20 m, +-800 orang (cocok; sumber sendiri juga menulis 'sebelum azan Subuh'). Link internal 200. 1 link keluar. Tanpa tanggal keberangkatan/nama/maskapai/hotel. Kalimat meta dirapikan. Panjang awal 439 kata tanpa CTA (<450); ditambah dua kalimat deskriptif yang terlihat di img2/img3."
+}

@@ -1,0 +1,7 @@
+nusuk.txt (S6, ditulis 28 Nov 2026 ~05:08 WIB)
+STATUS: KOSONG — tidak ada kabar Nusuk BARU setelah 27 Nov 11:00 WIB.
+Dicek:
+- SPA API portalapi.spa.gov.sa/api/v1/news?page=1..8&locale=en (rentang 26 Nov 05:50 s.d. 28 Nov 04:08 WIB): tidak ada judul memuat Nusuk/Umrah baru. Satu-satunya isi bermuatan Nusuk = N2736600 "Hajj and Umrah Ministry Reviews 2026 Achievements" (26 Nov 07:15 WIB, Nusuk 70 juta pengguna, cloud) -> SUDAH DITULIS 19839, jangan dipakai.
+- Item Haram terkait (bukan Nusuk): N2737632 "Integrated System Serves Worshippers at Grand Mosque on Friday" (27 Nov), N2736841 sustainable mobility Grand Mosque (26 Nov; mirip 19921 kereta listrik/arus jemaah) -- tidak memuat kata Nusuk.
+- Arab News RSS (s.d. 27 Nov 21:54 GMT): tidak ada berita Nusuk/umrah.
+Saran S8: pakai jalur (0) ULASAN/PANDUAN fitur Nusuk dari umrah.nusuk.sa / haj.gov.sa halaman yang belum dipakai.

@@ -1,0 +1,24 @@
+{
+ "post_id": 20887,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Setelah itu pengguna mengisi formulir permohonan layanan.",
+   "new": "Setelah itu pengguna mengisi formulir permohonan layanan. Untuk pertanyaan yang sering diajukan, panduan mengarahkan pengguna ke halaman tanya jawab di situs Nusuk."
+  },
+  {
+   "old": "tulisan Nusuk Wallet berikon dompet berada di pojok kanan atas, di samping ikon notifikasi.",
+   "new": "tulisan Nusuk Wallet berikon dompet berada di bagian kanan atas, di samping ikon notifikasi."
+  },
+  {
+   "old": "Nusuk Wallet di aplikasi berbeda dengan dompet di platform Nusuk Umrah yang dipakai untuk membeli paket, sebagaimana dijelaskan dalam artikel <a href=\"https://news.elharamainwisata.com/beli-paket-di-nusuk-umrah-wajib-lewat-dompet-platform-tarik-saldo-dipotong-3-persen/\">dompet platform Nusuk Umrah</a>.",
+   "new": "Adapun ketentuan dompet di akun platform Nusuk Umrah, yang dipakai saat membayar paket, diulas tersendiri dalam artikel <a href=\"https://news.elharamainwisata.com/beli-paket-di-nusuk-umrah-wajib-lewat-dompet-platform-tarik-saldo-dipotong-3-persen/\">dompet platform Nusuk Umrah</a>."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "nusuk-wallet-layar-resmi-menara-jam-makkah.jpg (utama): layar App Store Nusuk menampilkan beranda dengan tulisan 'Nusuk Wallet' berikon dompet, di samping foto menara Masjidil Haram dan Menara Jam Makkah; tanpa nama travel; kredit 'Tangkapan layar: Aplikasi Nusuk'; caption kosong; foto latar Pexels tanpa kredit. LOLOS.",
+ "catatan": "Sumber dibuka: haj.gov.sa Services Guide (diperbarui 15/11/2026) + PDF v1.0 hlm 29 (dirender): layanan 06, SNB, 4 langkah, 6 ketentuan, 5 data, tanpa biaya, seketika, warga/mukim/pengunjung, iOS/Android/Huawei, Arab-Inggris. Dua tautan internal 200 dan relevan (artikel 13 Nov: peluncuran 3/6/2024 dengan SNB; artikel 27 Nov: dompet platform Nusuk Umrah). Topik 17843 (13 Nov) di luar 14 hari, sudut beda. Panjang isi tanpa CTA ±440 kata (dengan CTA >450). Identitas foto latar Pexels 36571280 tidak diverifikasi ulang ke halaman Pexels; landmark Menara Jam jelas dari foto."
+}

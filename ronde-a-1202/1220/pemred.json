@@ -1,0 +1,28 @@
+{
+ "post_id": 20515,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Ulama mazhab Syafi’i memberi patokan sederhana:",
+   "new": "Penjelasan ulama yang dimuat NU Online memberi patokan sederhana:"
+  },
+  {
+   "old": "<p>Cara ini disamakan dengan orang yang ragu jumlah rakaat dalam salat. Yang sudah pasti dikerjakan dijadikan pegangan, sedangkan yang masih diragukan dianggap belum dikerjakan.</p>",
+   "new": "<p>NU Online menyebut kasus ini mirip dengan keraguan jumlah rakaat dalam salat.</p>"
+  },
+  {
+   "old": "Di sana disebutkan tawaf harus dilakukan secara yakin sebanyak tujuh kali; bila ragu, pelaku mengambil jumlah paling sedikit lalu menambah putarannya.",
+   "new": "Menurut kajian itu, jemaah harus yakin telah menuntaskan tujuh putaran. Jika bimbang, hitungan terkecil yang dipakai, lalu kekurangannya ditambah."
+  },
+  {
+   "old": "begitu seterusnya hingga tujuh kali dan berakhir di Marwah.",
+   "new": "dan demikian berikutnya sampai hitungan ketujuh yang selesai di Marwah."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Featured utama-tawaf-ragu-putaran.jpg (WP 20514): Ka'bah berkiswah hitam bersabuk kaligrafi emas, lentera hijau, malam hari; jemaah berpakaian putih kabur bergerak tawaf di bawah. Pexels 15463931, tanpa caption. Foto umrah/tawaf, cocok judul, tidak sama dengan foto tawaf malam 19915/19922. LOLOS.",
+ "catatan": "Dibuka: app.nu.or.id/faq/haji-umrah/bagaimana-saat-ragu-ragu-dalam-hitungan-tawaf-atau-sa-i (200, judul cocok = link keluar satu-satunya) dan nu.or.id/syariah/sembilan-syarat-tawaf-yang-harus-dipenuhi-59Gg3 (M. Mubasysyarum Bih; referensi Syekh Muhammad Nawawi al-Bantani, al-Tsimar al-Yani'ah Syarh Riyadl al-Badi'ah hlm 128-129). Hukum cocok: ragu di tengah tawaf -> ambil bilangan terkecil (contoh 2 atau 3 -> 2), mirip ragu rakaat salat; ragu setelah selesai tidak memengaruhi keabsahan; sa'i Shafa->Marwah = 1, berakhir di Marwah, ambil terkecil; lebih baik melebihkan daripada mengurangi; putaran sebelum Hajar Aswad tidak dihitung; daftar syarat tawaf cocok. Perbaikan atribusi: 'Ulama mazhab Syafi'i' tidak tertulis di sumber -> 'penjelasan ulama yang dimuat NU Online'; kalimat gloss 'yang pasti dijadikan pegangan, yang diragukan dianggap belum dikerjakan' tidak ada di sumber -> dihapus; 'Di sana disebutkan' (ambigu seolah kutipan kitab) -> 'Menurut kajian itu' dan ditulis ulang karena hampir menyalin; ekor kalimat sa'i yang menyalin sumber ditulis ulang. Kalimat praktis (berjalan dulu sejajar Hajar Aswad; tasbih/penghitung) adalah saran redaksi, wajar. Link internal 124 menit & wudu batal hidup (200) dan relevan. Topik tidak dobel 14 hari (20403 sa'i saat haid berbeda; 0820 hari ini soal tahalul plontos). Kata ~548, judul 87, excerpt 157."
+}

@@ -1,0 +1,15 @@
+{
+ "post_id": 17590,
+ "verdict": "LOLOS",
+ "alasan": "Sortir layak (informasi biaya haji resmi). Tanpa travel lain. FAKTA dicocokkan dengan API riau.haji.go.id (publishDate 2026-11-09T22:43Z = Selasa 10/11/2026 05:43 WIB): BiPIH 2027 Rp51.531.280, 2026 Rp54.125.422, turun Rp2.594.142 (4,79%), BPIH Rp98.548.806, nilai manfaat Rp43.817.526, APBN Rp3.200.000, setoran awal Rp25.000.000, perkiraan VA Rp3.400.000, pelunasan Rp23.131.280 - semua cocok; nama/jabatan Defizon Kakanwil Kemenhaj Riau cocok; dua kutipan langsung persis sama dengan rilis. Paragraf nasional dicocokkan dengan API haji.go.id rilis pusat 9/11/2026: tahap I 10 Nov-10 Des 2026 hari kerja 08.00-15.00 WIB, tahap II 16-31 Des bila ada sisa kuota, syarat SISKOHAT aktif, usia min 16 th per 10 April 2027, JKN aktif, istitaah, bayar via ATM/mobile banking/kas keliling, lapor ke kantor kabupaten/kota - cocok. Angka 52 persen hasil hitung (52,3%) benar. Catatan: pusat mencantumkan Batam Rp51.531.279 vs Riau Rp51.531.280 (selisih Rp1, artikel konsisten memakai angka Riau). Tidak ada kalimat salinan yang perlu ditulis ulang; gaya bersih, tanpa —, pembuka dan CTA baku ada, penutup praktis ada. Judul 83 karakter, excerpt 149, 481 kata. Catatan kecil (tidak wajib): paragraf ke-6 sedikit mengulang paragraf ke-4.",
+ "gambar": [
+  {
+   "file": "kakanwil-kemenhaj-riau-defizon-bipih-2027.jpg",
+   "terlihat": "Pria berpeci hitam dan berkacamata berseragam putih duduk di balik meja kayu, diapit bendera Merah Putih dan bendera Kemenhaj, papan nama 'H. DEFIZON, S.Kom, M.Si' di meja.",
+   "hasil": "LOLOS - thumbnail rilis riau.haji.go.id, identitas tertulis di papan nama, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai; agak lunak karena diperbesar dari 700 px tetapi layak."
+  }
+ ],
+ "replacements": [],
+ "title_new": null,
+ "excerpt_new": null
+}

@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-14T15:40:00",
+ "category": 23,
+ "title": "Dirjen Puji Raharjo Hadiri Seleksi Petugas Haji Daerah Lampung, 49 dari 53 Pendaftar Ikut Seleksi",
+ "excerpt": "Dirjen Bina Penyelenggaraan Haji dan Umrah Puji Raharjo hadir di seleksi PHD Lampung 2027 yang diikuti 49 dari 53 pendaftar, hasil diumumkan 16 November.",
+ "tags": [
+  34,
+  2075,
+  1797,
+  1815,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/1540/seleksi-phd-lampung-peserta-cat.jpg",
+   "alt": "Peserta seleksi Petugas Haji Daerah Lampung berkemeja putih mengerjakan tes dengan laptop di aula Asrama Haji Lampung",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Puluhan peserta berkemeja putih dan bawahan hitam (sebagian berpeci/berjilbab hitam) duduk di kursi biru aula berkorden cokelat, mengerjakan tes dengan laptop dan ponsel.",
+   "evidence": "thumbnail rilis lampung.haji.go.id (https://lampung.haji.go.id/uploads/general/36bec9a2-40a9-478a-b25b-3c64dbafb76f-1794628090573.jpg), kolase 2 foto; ini potongan foto bawah, crop 16:9",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/1540/seleksi-phd-lampung-dirjen-kakanwil.jpg",
+   "alt": "Dirjen Bina Penyelenggaraan Haji dan Umrah Puji Raharjo duduk di meja pimpinan dengan latar spanduk Seleksi Petugas Haji Daerah Tahun 1448 H",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Tiga pejabat di meja pimpinan (papan nama GUBERNUR, DIRJEN, KA. KA...), pria tengah berompi bertuliskan PUJI RAHARJO; spanduk belakang bertuliskan SELEKSI PETUGAS HAJI DAERAH TAHUN 1448H dan Asrama Haji Rajabasa.",
+   "evidence": "thumbnail rilis yang sama (foto atas kolase), crop 16:9; nama Puji Raharjo terbaca di rompi",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 484,
+ "sources": [
+  "https://lampung.haji.go.id/berita/kanwil-kemenhaj-lampung-gelar-seleksi-petugas-haji-daerah-1448-h2027-49-peserta-ikuti-tahapan-seleksi-1794628090582",
+  "https://haji.go.id/berita/seleksi-petugas-haji-daerah-2027-dimulai-kemenhaj-tekankan-transparansi-1793866849497 (konteks, tanpa link)",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483 (kuota 864 PHD, tanpa link)"
+ ],
+ "haji_go_id": "lampung + https://lampung.haji.go.id/berita/kanwil-kemenhaj-lampung-gelar-seleksi-petugas-haji-daerah-1448-h2027-49-peserta-ikuti-tahapan-seleksi-1794628090582",
+ "notes": "Sudut: Dirjen hadir + pesan pelayanan + syarat/jadwal/APBD/kuota 864 (beda dari 17897 verifikasi berkas DKI, 17075 pendaftar DKI, 16831 pembukaan Gorontalo, 17386 tanya jawab). Rilis Lampung tidak eksplisit menyebut 'CAT'; naskah menulis 'bertepatan dengan jadwal tes CAT nasional 14 Nov' (jadwal dari rilis pusat) dan foto memperlihatkan peserta dengan laptop. Alasan 4 pendaftar tidak ikut tidak disebut rilis, tidak ditulis. Papan nama 'GUBERNUR' di foto sisipan: perempuan berjilbab tidak disebut di rilis, tidak dinamai di naskah. Cadangan kalteng Pulang Pisau DIGUGURKAN: isinya hanya 4 paragraf koordinasi seremonial tanpa angka/jadwal. Calon lain yang tidak diambil (milik/serupa slot lain atau sudah serupa): kepri '11 Peserta Ikuti Seleksi PHD Kepri', malut 'Delapan Peserta Ikuti CAT PHD Malut', gorontalo 'Kakanwil Tekankan Integritas pada Seleksi PHD', pabar 'Seleksi PHD 2027 Dimulai' (topik sama, cukup satu)."
+}

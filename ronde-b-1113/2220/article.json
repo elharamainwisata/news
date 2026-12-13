@@ -1,0 +1,39 @@
+{
+ "slot": "2026-11-13T22:20:00",
+ "category": 32,
+ "title": "Satgas Istitha'ah Jembrana Datangi Jemaah Belum Lolos, Ini Bekal Fisik sejak Masa Tunggu",
+ "excerpt": "Satgas Istitha'ah Jembrana mendampingi dua jemaah yang belum lolos syarat kesehatan, sementara Kemenkes menganjurkan jalan kaki 30 menit setiap hari.",
+ "tags": [
+  34,
+  43,
+  42,
+  1804,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/2220/satgas-istithaah-periksa-tensi-jemaah-lansia.jpg",
+   "alt": "Petugas kesehatan memeriksa tekanan darah calon jemaah haji lansia di teras rumah, didampingi keluarga",
+   "caption": "Ilustrasi",
+   "seen": "",
+   "evidence": "ilustrasi dibuat induk (berita sensitif: jemaah belum lolos istithaah)",
+   "ai_prompt": "Ultra-realistic documentary news photograph, shot on full-frame DSLR with 35mm lens, natural available morning light. On the tiled front porch of a modest village house in Bali, Indonesia, a female Indonesian community health worker in a plain light-blue uniform and simple hijab kneels beside an elderly Indonesian Muslim man (around 65 years old, wearing a black peci cap and batik shirt) seated on a woven mat, wrapping a blood pressure cuff around his upper arm while holding a digital tensimeter; an adult daughter in a modest hijab sits beside him listening calmly, and a middle-aged Indonesian man in a black peci and plain dark shirt sits nearby holding a folder of medical papers. Calm, supportive, caring atmosphere, candid unposed moment. Indonesian Southeast Asian people with tan brown skin, realistic skin texture with pores and fine wrinkles, natural imperfect expressions, authentic everyday clothing and setting in Indonesia, potted plants and plastered wall in the background, slight film grain, shallow depth of field, true-to-life colors, 16:9 aspect ratio. Not CGI, not 3D render, not painting, not illustration, not plastic or airbrushed skin. No readable text, no logos, no brand names, no flags, no uniforms with insignia, no weapons/blood/fire/explosion, all people fictional (not real public figures), modest Muslim clothing, no Kaaba, no Masjid al-Haram, no Masjid an-Nabawi, no mosque. No Caucasian, no Western-looking people.",
+   "fallback_file": "/home/khaeruddien/elharamain-news/ronde-b-1113/2220/tensimeter-digital-pemeriksaan-kesehatan.jpg",
+   "fallback_alt": "Tensimeter digital dan manset pengukur tekanan darah di atas kain putih",
+   "fallback_caption": "",
+   "fallback_seen": "Tensimeter digital putih dengan layar kosong (label SYS/DIA/PUL, tombol power) tersambung selang ke manset krem di bagian bawah, di atas kain putih; tanpa orang, tanpa merek terbaca (logo manset terpotong).",
+   "fallback_evidence": "Pexels foto 8088865 'top view of a digital BP monitor and cuff' https://www.pexels.com/photo/8088865/ (lisensi Pexels, tanpa kredit), crop 16:9 1600x900"
+  }
+ },
+ "sensitive": true,
+ "word_count": 460,
+ "sources": [
+  "https://bali.haji.go.id/berita/satgas-istithaah-jembrana-sambangi-jemaah-belum-lolos-istithaah-1794541608707",
+  "https://khazanah.republika.co.id/berita/thk1bx366/kemenhaj-perketat-istithaah-kesehatan-jamaah-tak-mandiri-berpotensi-gagal-berangkat",
+  "https://haji.go.id/berita/kemenhaj-perkuat-satgas-istitaah-kesehatan-dorong-koordinasi-hingga-tingkat-kabupatenkota-1793697789543",
+  "https://www.badankebijakan.kemkes.go.id/sinergi-germas-dan-manasik-fisik-jemaah-haji/"
+ ],
+ "haji_go_id": "bali https://bali.haji.go.id/berita/satgas-istithaah-jembrana-sambangi-jemaah-belum-lolos-istithaah-1794541608707",
+ "notes": "SENSITIF (jemaah belum lolos istithaah) => foto utama ilustrasi AI, tanpa foto Elharamain. Thumbnail rilis bali (kolase 3 foto) DITOLAK: panel kiri memperlihatkan jemaah yang belum lolos dan keluarganya di rumahnya (privasi/sensitif), panel kanan rapat kantor yang identitas pesertanya tidak tertulis. Fallback foto utama = Pexels tensimeter tanpa orang (aturan: berita negatif jangan foto stok orang sungguhan); sisipan 2 tidak punya fallback aman, buang %%IMG2%% bila AI tidak dibuat. Rilis Jembrana pendek (~180 kata) sehingga naskah dilengkapi konteks: Republika 3/7/2026 (Wamenhaj Dahnil, pengetatan istithaah 2027), rilis pusat 3/11/2026 Banten (Wahono, rekonsiliasi pemblokiran; rilis ini sudah dipakai 17082 TJ, di sini hanya konteks 1 kalimat + link 17082), BKPK Kemenkes 15/4/2026 (jalan kaki 30 menit/hari, simulasi jarak Mina ~27 km, latihan 3-6 bulan, sepatu). Tidak memakai rilis pusat 'Kawal Penerapan KMHU' (milik slot 19:40). Nama/jenis penyakit kedua jemaah tidak disebut (rilis pun tidak). Tag: 34, 43 istithaah kesehatan, 42 kesehatan haji, 1804 Bali, 1711 Haji 2027. Ejaan istitha'ah mengikuti rilis; judul memakai apostrof lurus, ganti ke ’ bila perlu."
+}

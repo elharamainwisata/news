@@ -1,0 +1,42 @@
+{
+ "slot": "2026-12-01T07:40:00",
+ "category": 23,
+ "title": "BPJPH Minta Fasilitasi Halal 2027 Sasar RPH dan Penggilingan Daging yang Tak Bisa Self-Declare",
+ "excerpt": "BPJPH meminta fasilitasi sertifikasi halal UMKM pada 2027 diarahkan ke rumah potong hewan dan penggilingan daging yang tak bisa memakai jalur self-declare.",
+ "tags": [
+  34,
+  197,
+  388,
+  198,
+  768
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1201/0740/halal-daging-pasar-utama.jpg",
+   "alt": "Pembeli memilih daging sapi di lapak daging pasar modern di Indonesia",
+   "caption": "",
+   "seen": "Judul tertebak karena gambar menunjukkan lapak daging sapi di pasar Indonesia dengan pembeli memilih daging, potongan daging tergantung di kait dan papan \"Sedia: daging sapi ... daging giling\" (subjek: penjualan daging/penggilingan, sektor yang disasar fasilitasi halal). Lapak daging sapi di pasar modern Indonesia: potongan daging tergantung di kait, pedagang di belakang timbangan, seorang perempuan berjilbab hitam menunjuk daging dan seorang pria berkacamata menunggu; papan kecil 'Sedia: daging sapi, daging slice, daging kambing, daging giling, dendeng sapi' terbaca. Spanduk nama/nomor telepon pedagang dipotong dari bingkai.",
+   "evidence": "Pexels 41176313 'Busy Indonesian meat market with customers' (https://www.pexels.com/photo/busy-indonesian-meat-market-with-customers-41176313/), lisensi Pexels bebas kredit; crop 16:9 y=330-1230 dari 1600x1280",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1201/0740/halal-tukang-daging-sisipan.jpg",
+   "alt": "Penjual daging halal memotong dan menyiapkan daging giling di kiosnya",
+   "caption": "",
+   "seen": "Judul tertebak karena gambar menunjukkan penjual daging memotong dan menyiapkan daging cincang di kios. Seorang penjual daging berpeci putih dan jaket hitam memotong daging di kios sederhana; di meja ada potongan daging sapi, baskom berisi daging cincang, dan hati; daging tergantung di kait, mesin di belakangnya.",
+   "evidence": "Pexels 38230882 'Traditional meat market stall in Pakistan' (alt: butcher preparing halal meat at a local market in Mingora), lisensi Pexels bebas kredit; 16:9 asli 1600x900",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 505,
+ "sources": [
+  "https://halalhub.republika.co.id/berita/tp7yl8416/bri-lppom-dan-bpjph-dorong-perluasan-sertifikasi-halal-umkm",
+  "https://www.antaranews.com/berita/5847863/ombudsman-sampaikan-hasil-pengawasan-sertifikasi-halal-ke-bpjph (disebut tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak (cek www.bpkh.go.id/publikasi/siaran-pers 11:05: rilis terbaru 27 Nov ASRRAT = sudah 20154; 25 Nov ISO 9001/37001 sudah dipakai; tak ada rilis 28-30 Nov)",
+ "notes": "Slot Berita #1 pengganti BPKH (tak ada rilis BPKH baru). Sumber utama Republika Halalhub Sabtu 28/11/2026 22:50 WIB (keterangan resmi BRI/LPPOM/BPJPH); konteks Ombudsman dari Antara 11/11/2026 (tanpa link). Beda dari 18476 (penundaan 2028), 19719 (ISEO), 19531 (LPPOM kosmetik), 19233 (ekonomi halal PDB), 20214 (KNEKS RUU): sudut = arah fasilitasi 2027 ke RPH & penggilingan daging. Nama bank disebut karena pemberi program, bukan travel. Calon digugurkan: BEI investor saham syariah naik 150,8% (Republika 28/11; mirip 19523 OJK reksa dana syariah, pernah digugurkan 28 Nov); PNM reward umrah 106 nasabah Mekaar (Republika 30/11; rilis korporasi/PR + testimoni pribadi); wakaf sumur pesantren Reneturos-Nurul Hayat (PR lembaga, kecil); Waqf Run/BWI & Menag wakaf (dobel 20208/19914/19656); koperasi pesantren-masjid ke Kopdes (dobel 20210/19918); Kemenag sertifikasi musyrif cegah kekerasan pesantren (dobel 19526 + nuansa kekerasan, kasus Malang sedang ramai); Prof Oman di Tokyo (isi kemenag.go.id tak terbaca curl, tak ada liputan media); Sarasehan KUA wirausaha (isi tak terbaca). | 1 Des R1: dipakai ulang Ronde A 07:40; QC: \"bulan ini\" -> Rabu (11/11/2026), kalimat pengait diringkas."
+}

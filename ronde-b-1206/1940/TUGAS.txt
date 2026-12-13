@@ -1,0 +1,4 @@
+SLOT 1940, 2026-12-06T19:40:00, Sejarah Islam (27), 250-450 kata (aturan prompt). Tempat/peristiwa bersejarah Makkah/Madinah/Thaif dll.
+Cek dobel via grep judul_14hari.txt DAN search WP seluruh arsip. Sudah 14 hari: Bani Unaif, Jabal Rahmah, perluasan Masjidil Haram, Ain Zubaidah, Ji'ranah, Sadd Samallaqi, Al-Ijabah, Dzulhulaifah, Ghamamah, Mustarah, Makkah/Bakkah, Qarnul Manazil, Baqi, As-Sajdah, Raumah, Khaif, Addas, As-Suqya.
+Ide (cek dulu): Maqam Ibrahim, Hijr Ismail, Masjid Qiblatain, Masjid Al-Fath/Khandaq, Tan'im, Jabal Tsur, Hudaibiyah.
+Sumber: haj.gov.sa, SPA, NU Online, detikHikmah, Republika. Masjid/landmark WAJIB foto asli tempat itu berbukti identitas (SPA berkredit, Pexels, CC0, Drive; CC BY-SA boleh utk masjid dgn kredit kecil).

@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-16T09:00:00",
+ "category": 29,
+ "title": "Masjidil Haram Sediakan Gelang Keselamatan Gratis bagi Anak, Lansia, dan Penyandang Disabilitas",
+ "excerpt": "Otoritas Masjidil Haram membagikan gelang identitas gratis bagi anak, lansia, dan penyandang disabilitas di lima titik agar mudah dikenali bila terpisah.",
+ "tags": [
+  34,
+  218,
+  582,
+  687,
+  1113
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/0900/gelang-keselamatan-masjidil-haram-petugas-jemaah-anak.jpg",
+   "alt": "Petugas Masjidil Haram berompi cokelat membantu seorang anak berpakaian ihram di depan layar kios digital",
+   "caption": "",
+   "seen": "Petugas berkeffiyeh merah-putih, berompi cokelat dan berkartu identitas menunjuk layar kios sentuh (formulir berbahasa Arab, logo Visi 2030) di samping anak laki-laki berihram yang terlihat dari belakang; logo SPA sudah terpotong, kredit kecil 'Foto: SPA' di kanan bawah.",
+   "evidence": "Foto resmi SPA rilis versi Arab N2726771 (rilis sama dgn N2726815): https://portalcdn.spa.gov.sa/backend/original/202611/F11236240.jpg ; crop 200,0,1600,788 -> 1600x900",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/0900/gelang-keselamatan-masjidil-haram-dipasang.jpg",
+   "alt": "Petugas memasangkan gelang keselamatan merah di pergelangan tangan jemaah berpakaian ihram di Masjidil Haram",
+   "caption": "",
+   "seen": "Close-up dua tangan petugas berbaju putih memasangkan gelang merah bertuliskan huruf Arab di pergelangan tangan jemaah berbalut kain ihram putih; tanpa wajah; kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "Foto resmi SPA rilis N2726771: https://portalcdn.spa.gov.sa/backend/original/202611/F11236241.jpg ; crop 0,150,1600,1050 (logo SPA terbuang)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 474,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2726815",
+  "https://www.spa.gov.sa/N2726771",
+  "https://www.arabnews.com/saudi-arabia/grand-mosque-extends-safety-wristband-scheme-for-visitors-3012040"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sumber utama SPA (link keluar satu: versi Inggris N2726815). Lima titik pengambilan (Pintu Raja Abdulaziz 1, Raja Fahd 79, Ismail 6, pelataran timur samping kantor barang hilang, pelataran timur seberang toilet 9) diambil dari versi Arab rilis yang sama (N2726771) dan dikonfirmasi Arab News 15/11/2026; versi Inggris SPA tidak memuat daftar lokasi. Info 'sejak Juli tahun lalu, awalnya anak/lansia/tunanetra, 2 titik jadi 5, kini diperluas ke semua penyandang disabilitas fisik' diatribusikan ke Arab News (disebut nama, tanpa link). Jam layanan & dokumen tidak tertulis di sumber, ditulis eksplisit tidak dirinci. Foto: dari 3 foto SPA, foto Ka'bah-menara (M11236189, tegak, generik) tidak dipakai; foto utama anak dilihat dari belakang (bukan close-up wajah). Isi layar kios di foto utama tidak diklaim sebagai pendaftaran gelang. Internal link: post 13866 (gelang anak Masjid Nabawi, Juni 2026) dan 15241 (peta interaktif). Cek tumpang tindih: post 18469 (15 Nov) soal gelang pintar kesehatan di Konferensi Haji, topik berbeda; slot 1140 punya folder batal-gelang (pastikan MEDIA ARAB tidak memakai rilis yang sama)."
+}

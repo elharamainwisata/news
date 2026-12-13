@@ -1,0 +1,20 @@
+{
+ "post_id": 21120,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "dibaca per Desember 2026. Tampilan menu, syarat, serta ketersediaan jadwal dapat berubah mengikuti kebijakan otoritas Arab Saudi.",
+   "new": "dibaca per Desember 2026."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "alt_utama_new": {
+  "media_id": 21116,
+  "alt": "Dua layar aplikasi Nusuk berbahasa Arab dari laman App Store, berisi tombol penerbitan izin umrah dan contoh kartu izin ber-QR bertanggal 2023, di samping Ka’bah yang dikelilingi jemaah"
+ },
+ "gambar": "Utama (izin-umrah-aplikasi-nusuk-masjidil-haram.jpg): dua layar ponsel Nusuk berbahasa Arab (beranda dengan tombol 'Umrah - terbitkan izin' dan kartu izin umrah ber-QR bertanggal 10 Januari 2023, nama contoh) di samping foto Ka'bah, Menara Jam, dan jemaah bertawaf malam hari; kredit kecil 'Tangkapan layar: Aplikasi Nusuk'. Judul tertebak karena gambar menunjukkan tombol terbitkan izin umrah di Nusuk dan Masjidil Haram. LOLOS (layak): layar asli dan masih dipajang di laman App Store Saudi (Arab) per pagi ini, desain lama; alt dibuat jujur (contoh bertanggal 2023). Tidak ada sisipan.",
+ "catatan": "Sumber dibuka ulang 6/12 ±06:35: PDF Panduan Layanan haj.gov.sa (HTTP 200, identik dengan raw/guide.pdf; sampul September 2026; hlm. entri 01 Umrah Permit Application dan 04 View Permits dirender dan dibaca): 6 langkah platform, 5 langkah aplikasi, biaya 0, instan, sasaran warga/GCC/mukimin/pengunjung, kanal iOS/Android/Huawei/portal, bahasa Arab-Inggris, 3 syarat, 3 data, entri View Permits sasaran warga & mukimin = cocok. FAQ haj.gov.sa (arsip raw/faq.txt, diperbarui 15/11/2026): daftar dari luar Saudi dengan visa berlaku, tanpa nomor Saudi, Tawakkalna, aktif seketika, tarik layar, tanpa batas jumlah, satu izin aktif, pesan galat = cocok. Link keluar 1 (resmi, hidup); internal 17761 & 19720 hidup. App Store: lookup country=sa (versi 11.19.4, penjual Ministry of Hajj and Umrah) masih memuat screenshot iOS_AR no.2 & 4; screenshot desain baru (storefront lain) tidak memuat layar terbit izin umrah, jadi layar lama dipertahankan. Tidak ditemukan pemakaian screenshot yang sama di paket 29/11-6/12. Topik: 17761 (12/11, >14 hari) berfokus jalur platform; sudut aplikasi+syarat berbeda. Perubahan: hapus kalimat pengisi 'dapat berubah'. Astra: BERSIH (setuju, selain kalimat pengisi)."
+}

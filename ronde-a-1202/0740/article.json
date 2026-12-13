@@ -1,0 +1,18 @@
+{
+ "slot": "2026-12-02T07:40:00",
+ "category": 23,
+ "title": "Kemenag Siapkan Sertifikasi Musyrif Pesantren, Standar Kepengasuhan Disusun bersama BNSP",
+ "excerpt": "Kemenag menyiapkan sertifikasi kompetensi bagi musyrif dan musyrifah pesantren, didahului pelatihan 176 pengasuh dan standar nasional yang disusun bersama BNSP.",
+ "tags": [34, 21, 2082],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1202/0740/utama-pelatihan-musyrif-pesantren-kemenag.jpg", "alt": "Peserta dan pejabat Kemenag berfoto bersama dengan gestur tangan menolak kekerasan pada pelatihan pencegahan kekerasan bagi musyrif dan musyrifah pesantren", "caption": "", "seen": "Puluhan peserta laki-laki berpeci hitam dan perempuan berjilbab berdiri di aula berpilar ornamen, barisan depan pejabat berbatik mengangkat telapak tangan (gestur stop kekerasan); kredit kecil 'Foto: Kemenag' kanan bawah. Judul tertebak karena gambar menunjukkan pelatihan pengasuh pesantren dengan gestur menolak kekerasan.", "evidence": "Thumbnail rilis Kemenag 9xvpJ (29/11/2026) https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8JZSEFXKY27AV7501WQRGF5.jpeg, caption API: 'Kemenag latih 176 musyrif dan musyrifah untuk pencegahan dan penanganan kekerasan di pesantren'; asli 1280x880, crop 16:9 + perbesar 1600x900 + kredit Foto: Kemenag", "ai_prompt": ""},
+  "2": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1202/0740/sisipan-pemateri-pelatihan-musyrif.jpg", "alt": "Pemateri berjilbab berbicara di podium dengan latar spanduk pelatihan pencegahan kekerasan di pesantren", "caption": "", "seen": "Perempuan berjilbab krem berkacamata berbicara di podium hitam, latar spanduk hijau bertuliskan 'PENCEG...' dan 'KEK...'; kredit 'Foto: Kemenag'. Judul tertebak karena gambar menunjukkan sesi pelatihan pencegahan kekerasan.", "evidence": "Thumbnail rilis Kemenag QfX3L 'Kemenag Siapkan Sertifikasi Kompetensi bagi Musyrif dan Musyrifah Pesantren' (29/11/2026) https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8K8HFAPQ152Z6676DZRAGND.jpeg; nama pembicara tidak tertulis di caption sehingga tidak disebut", "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 0,
+ "sources": ["https://kemenag.go.id/nasional/kemenag-siapkan-sertifikasi-kompetensi-bagi-musyrif-dan-musyrifah-pesantren-QfX3L (link keluar satu-satunya; API /api/articles/QfX3L)", "https://kemenag.go.id/api/articles/9xvpJ (Ali Ramdhani, pembukaan 28/11; tanpa link)", "https://kemenag.go.id/api/articles/4zhLm (Basnang Said; tanpa link)", "https://jabar.nu.or.id/nasional/kemenag-susun-standar-nasional-pengasuhan-pesantren-ramah-anak-zgd66 (27/11; tanpa link)", "https://www.detik.com/hikmah/khazanah/d-8777853/upaya-kemenag-mencegah-kekerasan-di-pesantren-melalui-sertifikasi-pendamping-santri (1/12; konfirmasi)"],
+ "haji_go_id": "tidak",
+ "notes": "Beda dari 19526 (MOOC Pintar 24 Nov): sudut sertifikasi & standar nasional BNSP-Kemnaker, jadwal prakonvensi, gelombang II 2-6 Des. BPKH dicek: ISEO 1/12 (angka 188 T/target NM sudah di 18668), KBIHU 25/11 (Rp3,4 juta sudah 19464/19838), Muhammadiyah 14/11 seremonial -> gugur."
+}

@@ -1,0 +1,40 @@
+{
+ "slot": "2026-12-04T07:00:00",
+ "category": 29,
+ "title": "Kemenhaj Sulsel: PPIU Dilarang Jual Haji Khusus, Pinjam Akun Siskopatuh Berujung Sanksi",
+ "excerpt": "Kanwil Kemenhaj Sulsel menegaskan PPIU hanya boleh melayani umrah, haji khusus wewenang PIHK, dan meminjamkan akun Siskopatuh bisa berujung cabut izin.",
+ "tags": [
+  34,
+  36,
+  281,
+  688,
+  1793
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1204/0700/sosialisasi-haji-khusus-kemenhaj-takalar.jpg",
+   "alt": "Peserta dan narasumber berfoto bersama di depan layar bertuliskan Sosialisasi Kebijakan Pendaftaran dan Pembatalan Haji Khusus (PIHK) di Kantor Kemenhaj Kabupaten Takalar",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Sembilan orang (pejabat Kemenhaj berompi dan peserta berbatik/berhijab) berfoto di depan layar bertuliskan 'Sosialisasi Kebijakan Pendaftaran dan Pembatalan Haji Khusus (PIHK) - Kementerian Haji dan Umrah Kabupaten Takalar'. Judul tertebak karena gambar menunjukkan acara sosialisasi haji khusus/PIHK Kemenhaj Takalar yang diberitakan.",
+   "evidence": "thumbnail rilis sulsel.haji.go.id (uploads/general/956f7526-...-1796293714592.jpeg)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1204/0700/narasumber-paparan-haji-khusus-takalar.jpg",
+   "alt": "Narasumber memaparkan materi haji khusus di depan layar presentasi dalam sosialisasi di Kantor Kemenhaj Kabupaten Takalar",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Seorang narasumber berompi krem dan berpeci memegang mikrofon di depan layar presentasi bertema petugas haji khusus/PIHK, meja bertaplak bunga. Judul tertebak karena gambar menunjukkan pemaparan materi haji khusus dalam sosialisasi yang diberitakan.",
+   "evidence": "foto di badan rilis sulsel.haji.go.id (uploads/general/176f7021-...-1796293701769.jpeg), crop 4:5",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 0,
+ "sources": [
+  "https://sulsel.haji.go.id/berita/kemenhaj-sulsel-tegaskan-larangan-pinjam-siskopatuh-dan-travel-umrah-jual-paket-haji-khusus-1796293714604"
+ ],
+ "haji_go_id": "sulsel | referenceUrl kosong -> https://sulsel.haji.go.id/berita/kemenhaj-sulsel-tegaskan-larangan-pinjam-siskopatuh-dan-travel-umrah-jual-paket-haji-khusus-1796293714604 (HTTP 200)",
+ "notes": "Aturan/pembinaan tanpa kasus/korban/nama travel -> foto resmi rilis. Sengaja tidak memakai bagian pembatalan/pelimpahan porsi/pindah PIHK (dekat sudut S5 Binjai & post 19367) dan angka kuota 16.396/170 (beda dengan seri 17.680). Hotline 0811 888 5888 dari post 17851 (rilis Kemenhaj)."
+}

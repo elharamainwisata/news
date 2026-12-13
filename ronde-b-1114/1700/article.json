@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-14T17:00:00",
+ "category": 29,
+ "title": "Tiket Bus Kota Madinah Kini Bisa Dibeli lewat Tawakkalna, Rutenya Lewati Nabawi dan Quba",
+ "excerpt": "Madinah Bus membuka pembelian tiket lewat aplikasi Tawakkalna; jaringan 16 rute dan 476 halte menghubungkan Masjid Nabawi, Quba, bandara, dan stasiun.",
+ "tags": [
+  34,
+  240,
+  1321,
+  1212,
+  231
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/1700/bus-madinah-stasiun-haramain-spa.jpg",
+   "alt": "Bus kota Madinah berwarna putih bergaris hijau-biru bertuliskan Hafilat Al-Madinah terparkir di jalur halte di depan bangunan berkanopi melengkung",
+   "caption": "",
+   "seen": "Bus putih King Long bergaris hijau-biru bertuliskan Arab 'Hafilat Al-Madinah' dan logo Otoritas Pengembangan Wilayah Madinah terparkir di jalur halte; bus kedua di belakangnya; latar kanopi tiang melengkung putih (khas Stasiun Haramain Madinah). Logo SPA kiri atas sudah terpotong, kredit kecil 'Foto: SPA' kanan bawah.",
+   "evidence": "Foto resmi SPA rilis N2516703 'Madinah Bus Launches Eight Direct Shuttle Routes to Prophet's Mosque' (17/2/2026), file https://portalcdn.spa.gov.sa/backend/original/202602/1lKlLYemCX2KuO2YLVhvv5ClNw9wEjBcICW8Xzil.jpg; identitas: tulisan Madinah Bus/Hafilat Al-Madinah di badan bus + judul rilis. Rilis utama N2723766 tidak memuat foto.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/1700/bus-madinah-halte-penumpang-spa.jpg",
+   "alt": "Bus hijau bertuliskan Madinah Bus berhenti di halte, beberapa penumpang bersiap naik di trotoar dekat papan Bus Stop rute 400",
+   "caption": "",
+   "seen": "Bagian belakang bus hijau bertuliskan 'Madinah Bus' (nomor U53209) dengan pintu terbuka di halte; papan 'Bus Stop' bernomor 400; empat pria di trotoar (wajah kecil, tidak close-up). Tanpa logo SPA (area logo terpotong), kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "Foto resmi SPA rilis N2516703 (17/2/2026), file https://portalcdn.spa.gov.sa/backend/original/202602/UYNQS9WYAK4hTHPGD1m3m2WdlGvtLW4ZXs1yYZ2u.jpg; crop 16:9.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 478,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2723766",
+  "https://www.spa.gov.sa/en/N2339900",
+  "https://www.spa.gov.sa/en/N2516703"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "MEDIA ARAB. Sumber utama SPA N2723766 'Madinah Buses Enables Electronic Ticket Purchases Through Tawakkalna App' (datelined Madinah 11/11/2026, terbit 01:14 waktu Saudi = Rabu 11/11 05:14 WIB; ±3,5 hari, masih dalam batas 7 hari). Satu-satunya link keluar = SPA N2723766. Konteks rute Quba 390/109 dari SPA N2339900 (14/6/2025) dan shuttle Ramadan dari SPA N2516703 (17/2/2026), disebut tanpa link + paragraf kehati-hatian bahwa rute/jam bisa berubah. Artikel TIDAK mengklaim pemegang visa umrah pasti bisa beli tiket via Tawakkalna (SPA tidak merinci). Foto: rilis utama tanpa foto, jadi dipakai 2 foto resmi SPA dari rilis Madinah Bus Feb 2026 (subjek sama: armada Madinah Bus), logo SPA dipotong, kredit 'Foto: SPA' di gambar, caption kosong (preseden 17855 memakai foto SPA rilis lama). Kategori 29 (layanan transportasi jemaah). Topik beda dari 18312/18316/18306 dan dari Nusuk ronde ini. Calon digugurkan: Kemenhaj Saudi rampungkan perjanjian haji 1448 H (N2726145, 14 Nov; berimpitan 17763 '74 negara final' & 17580); SRCA pulihkan denyut lansia di Nabawi (N2725833, nada kesehatan/insiden -> wajib ilustrasi, bentrok aturan foto SPA); hujan Madinah (N2725839, cuaca sudah 17228); Taibah University pameran diabetes (N2726127, relevansi rendah); wisuda pelajar Indonesia Univ. Pangeran Muqrin (N2725780, 2 paragraf tanpa foto, sudah digugurkan A); relawan Nabawi (N2724857, untuk warga lokal); GEOSA-Kidana geospasial (N2725307, teknis); Houthi/rudal (politik-militer). Arab News Saudi 72 jam tidak memberi topik jemaah yang lebih baik."
+}

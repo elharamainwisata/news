@@ -1,0 +1,8 @@
+S4 Ronde B 23 Nov 2026, dicek 11:05-11:25 WIB
+HASIL: KOSONG (tidak ada kabar Nusuk baru setelah 23 Nov 05:50 WIB).
+- SPA portalapi locale=en hal. 1-30 (19 Nov s.d. 23 Nov 08:20 WIB) + isi lengkap 280 rilis 19-23 Nov digrep "Nusuk": hanya N2733917 (DGA, Nusuk 60 juta pengguna) yang sudah dipakai 19374.
+- SPA locale=ar: daftar API kosong (data []).
+- Arab News /saudi-arabia, /tag/nusuk, /tag/umrah, /tag/makkah, /tag/madinah: tidak ada artikel Nusuk baru.
+- WebSearch arabnews/saudigazette/spa "Nusuk app new service": terbaru kereta listrik tawaf (N2710068, 25 Okt, sudah ditulis 17907).
+- haj.gov.sa Ministry-News: halaman JS, daftar tidak terbaca.
+Paket 1620 TIDAK dibuat.

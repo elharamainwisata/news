@@ -1,0 +1,24 @@
+{
+ "post_id": 20410,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Imam An-Nawawi dalam syarah Shahih Muslim membolehkan perempuan bepergian tanpa mahram untuk haji atau umrah.",
+   "new": "Menurut kajian itu, Imam An-Nawawi dalam syarah Shahih Muslim memberi rincian: kelonggaran bepergian tanpa mahram berlaku untuk haji dan umrah yang wajib, serta untuk keluar dari daerah zalim yang mengancam keislaman seseorang."
+  },
+  {
+   "old": "sehingga perjalanan di tempat umum yang ramai dan tertib termasuk aman.",
+   "new": "sehingga perjalanan di tempat umum yang cukup ramai dan tidak berdesak-desakan termasuk aman."
+  },
+  {
+   "old": "jawabannya sudah jelas: halaman tanya jawab resmi Nusuk Umrah menyebut mahram tidak diwajibkan.",
+   "new": "jawabannya sudah jelas: per Desember 2026, halaman tanya jawab resmi Nusuk Umrah menyebut mahram tidak diwajibkan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama rombongan-jemaah-umrah-perempuan-depan-kabah.jpg (1280x720): foto grup rombongan Elharamain malam hari di pelataran Ka'bah, dua baris depan jemaah perempuan bermukena hitam berlanyard biru duduk, di belakang jemaah laki-laki berihram berdiri, Ka'bah & menara Masjidil Haram di latar; suasana umrah, tanpa caption (Drive Elharamain, ilustrasi) -> lolos. Catatan: wajah jemaah terlihat jelas (foto grup berpose) dan ada beberapa anak laki-laki di baris tengah (bukan fokus); karena artikel bertema 'tanpa mahram', bila Juragan khawatir foto terbaca seolah jemaah ini berangkat tanpa mahram, pertimbangkan foto jemaah perempuan dari belakang/tanpa wajah. Tidak ada sisipan. ID Drive tidak ditemukan di paket lain.",
+ "catatan": "Sumber dibuka: umrah.nusuk.sa/FAQ (curl ulang 1 Des, 200): 'Can a woman perform Umrah without a male guardian (A mahram)? Yes, the mahram is not mandatory.' dan usia 'five years and old[er]' -> cocok. NU Online kajian hadits (islam.nu.or.id rlADv, raw): hadits Ibnu Umar (Bukhari-Muslim, tiga hari), Abu Hurairah (Tirmidzi, sehari semalam), Abu Said/Ibnu Abbas konteks haji, Ibnu Hajar Fathul Bari (mutlak semua perjalanan), Al-Mubarakfuri Tuhfatul Ahwadzi makruh tahrim, Umar izinkan istri Nabi didampingi Utsman & Abdurrahman bin Auf (Muslim), Adiy bin Hatim/Hirah, keamanan & tiada fitnah, pengganti wanita tepercaya hanya perjalanan wajib -> cocok. FIQIH: kalimat An-Nawawi 'membolehkan ... untuk haji atau umrah' menghilangkan batasan 'wajib' di sumber ('Selain untuk urusan haji dan umrah wajib ...') -> diperbaiki (nuansa Syafi'i penting). NU Online 12/10/2022 (Rabu): Tawfiq Al-Rabiah, Ahmed Saleh Halabi, wanita tepercaya/'perusahaan yang aman', Maliki & Syafi'i -> cocok. NU Online 23/6/2023 (Jumat): Iffah Umniyati Ismail LBM PBNU, kutipan persis cocok; Ning Imaz Lirboyo, kutipan 'hutan, lembah, gunung' persis (dipotong sebelum 'supaya ...', tetap akurat); 'ramai dan tertib' tidak ada di sumber ('cukup ramai, tidak berdesak-desakan') -> diperbaiki. Tambah 'per Desember 2026' untuk aturan Nusuk (A3). Link keluar 1 (NU Online kajian hadits, halaman benar); catatan: link keluar bukan ke nusuk.sa karena artikel Tanya Jawab fikih, inti hukum dari NU; FAQ Nusuk disebut tanpa link. Link internal masker ihram (19728) hidup & relevan. Topik tidak dobel 14 hari (tak ada judul mahram umrah perempuan; 18918/18856 soal penggabungan mahram haji reguler) dan tidak tumpang tindih dengan 0800 (Nusuk AI) & 1040 (kiblat Nusuk). Judul 83 kar, excerpt 154 kar, 559 kata."
+}

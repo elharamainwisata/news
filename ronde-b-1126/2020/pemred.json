@@ -1,0 +1,19 @@
+{
+ "post_id": 19845,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kitab yang sama memuat ucapan sufi asal Daraa, Abdurrahman bin Ahmad bin Athiyyah ad-Darani (wafat 215 H), yang diriwayatkan sahabatnya, Ahmad bin Abi al-Hawari (wafat 230 H). “Siapa yang berbaik sangka kepada Allah, kemudian tidak takut kepada Allah, maka ia tertipu,” demikian ucapan itu sebagaimana diterjemahkan NU Online.",
+   "new": "Kitab yang sama memuat ucapan Abdurrahman bin Ahmad bin Athiyyah ad-Darani (wafat 215 H), yang dinisbatkan ke kota Daraa, selatan Damaskus. Ucapan itu disampaikan sahabatnya, sufi asal Baghdad Ahmad bin Abi al-Hawari (wafat 230 H). NU Online menerjemahkannya, “Seorang hamba yang berbaik sangka kepada Tuhannya, kemudian membuatnya berani (menabrak aturan Allah), sungguh ia tertipu dan teperdaya.”"
+  },
+  {
+   "old": "yang kehilangan suaminya, Abu Salamah, setelah Perang Uhud.",
+   "new": "yang kehilangan suaminya, Abu Salamah, yang gugur dalam Perang Uhud."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Utama (satu-satunya, tanpa sisipan): malam hari di pelataran Masjid Nabawi, jemaah pria bergamis putih & berpeci berdiri bersedekap dalam salat di atas karpet hijau, di sisi kanan saf wanita bermukena putih, tas/sandal di karpet, latar gedung & derek; tanpa atribut haji, tanpa anak, tanpa caption (Drive Elharamain, thumbnail video agak lembut) - LOLOS, cocok untuk Hikmah bertema umrah.",
+ "catatan": "Fakta dicek ke raw NU Online (25/10/2021, Ahmad Dirgahayu Hidayat, alumni Ma'had Aly Salafiyah Syafi'iyah Sukorejo Situbondo; hadits qudsi Abu Hurairah via Husnuzhzhan Billah; ad-Darani w. 215 H, al-Hawari w. 230 H; al-Khadimi w. 1156 H, Bariqah Mahmudiyah, dua sayap burung) dan Muhammadiyah (Niki Alma Febriana Fauzi, Majelis Tarjih & Tajdid PP Muhammadiyah, khutbah Masjid Islamic Center UAD Jumat 16/10/2026; doa musibah & kutipan Niki persis; Al-Baqarah 216). Diperbaiki: (1) kutipan ad-Darani diklaim 'sebagaimana diterjemahkan NU Online' padahal teksnya berbeda -> diganti terjemahan NU Online persis; label 'sufi asal Daraa' keliru (di sumber 'sufi asal Baghdad' adalah al-Hawari, ad-Darani dinisbatkan ke Daraa) -> diluruskan; (2) Abu Salamah 'gugur dalam Perang Uhud' sesuai sumber. Terjemahan hadits qudsi di paragraf 2 tidak sama kata per kata dengan NU Online tetapi setia pada teks Arab dan tidak diatribusikan ke NU, dibiarkan. 1 link keluar (NU Online, halaman yang dikutip), link internal 19119 renungan sabar. Gaya bersih."
+}

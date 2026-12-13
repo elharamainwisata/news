@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-13T07:40:00",
+ "category": 23,
+ "title": "Kanwil Kemenhaj DKI Visitasi KBIHU di Kalideres, Cek SK Pendirian hingga Masa Berlaku Akreditasi",
+ "excerpt": "Tim visitasi Kanwil Kemenhaj DKI Jakarta meninjau sejumlah KBIHU di Kalideres, Jakarta Barat, memeriksa SK pendirian, akreditasi, dan jumlah pegawai.",
+ "tags": [
+  34,
+  1649,
+  22,
+  265,
+  610
+ ],
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/0740/tim-visitasi-kanwil-kemenhaj-dki-kbihu-jakarta-barat.jpg",
+   "alt": "Tim visitasi Kanwil Kemenhaj DKI Jakarta berdialog dengan pengelola KBIHU di ruang tamu kantor lembaga di Jakarta Barat",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Ruang tamu kantor: delapan orang (pria berpeci hitam, jas, sarung batik; perempuan berjilbab) duduk di kursi kayu biru mengelilingi meja berisi buah, air mineral, dan map dokumen; tidak ada nama/logo lembaga yang terbaca.",
+   "evidence": "Foto sisipan di rilis dki.haji.go.id 12 Nov (uploads/general/523f679c-...-1794496561776.jpg, 1600x900, tanpa crop). Thumbnail rilis (c70dc578-...) DITOLAK karena memperlihatkan papan nama/logo KBIH dan yayasan yang dikunjungi.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "sources": [
+  "https://dki.haji.go.id/berita/tim-visitasi-kanwil-kemenhaj-dki-jakarta-lakukan-peninjauan-kbihu-di-jakarta-barat-1794496714240",
+  "https://dki.haji.go.id/berita/tim-visitasi-kanwil-kemenhaj-dki-jakarta-laksanakan-peninjauan-ke-sejumlah-penyelenggara-ibadah-haji-dan-umrah-1794496946044",
+  "https://bali.haji.go.id/berita/punggawa-haji-ditantang-bernyali-tertibkan-pelaksanaan-regulasi-haji-dan-umrah-1793874006654"
+ ],
+ "haji_go_id": "dki https://dki.haji.go.id/berita/tim-visitasi-kanwil-kemenhaj-dki-jakarta-lakukan-peninjauan-kbihu-di-jakarta-barat-1794496714240",
+ "notes": "Nama tiga KBIH (Jakbar) dan tiga PT (Bogor, rilis 11 Nov) sengaja tidak disebut. Rilis 11 Nov menulis 'Kamis, 11 November 2026' padahal 11 Nov = Rabu; di naskah hanya ditulis tanggal tanpa hari. Rilis 12 Nov menyebut KBIHU diperiksa 'SK pendirian PPIU dan PIHK' (ditulis sesuai rilis). Kutipan Dirjen Harun dari rilis Kemenhaj Bali (4/11) dipakai sebagai konteks. Rilis sangat pendek; tanpa sisipan karena foto lain memperlihatkan nama lembaga. Link internal: 16738, 17230, 17272. Langkah baca contoh Kompas/Detik tidak dilakukan (gaya mengacu post 17025).",
+ "content_file": "content.html",
+ "word_count": 465
+}

@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-13T19:00:00",
+ "category": 29,
+ "title": "Aplikasi Nusuk Kini Layani Pesan Kereta Listrik untuk Tawaf dan Sa’i di Masjidil Haram",
+ "excerpt": "Aplikasi Nusuk kini melayani pemesanan kereta listrik untuk tawaf dan sa’i di Masjidil Haram, terutama bagi jemaah lansia dan yang sulit berjalan jauh.",
+ "tags": [
+  34,
+  1133,
+  135,
+  218,
+  111,
+  582
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1900/nusuk-kereta-listrik-tawaf-masjidil-haram.jpg",
+   "alt": "Deretan kereta listrik putih bertuliskan Al-Masjid Al-Haram melaju di dalam kompleks Masjidil Haram",
+   "caption": "",
+   "seen": "Deretan kereta listrik putih beratap dengan tulisan Arab 'Al-Masjid Al-Haram' dan logo Ka'bah (nomor 215, 335) di lantai dalam gedung masjid; satu kereta di tengah membawa jemaah perempuan bermukena putih dan pengemudi berseragam oranye. Logo SPA kiri atas sudah terpotong, kredit 'Foto: SPA' di kanan bawah.",
+   "evidence": "Foto utama rilis SPA N2710068 'Nusuk App Enables Users to Book Electric Carts for Tawaf and Sa'i at Grand Mosque' (25 Okt 2026): https://portalcdn.spa.gov.sa/backend/original/202610/M11087480.jpeg ; tulisan Al-Masjid Al-Haram di kereta",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1900/jemaah-berihram-naik-kereta-listrik-masjidil-haram.jpg",
+   "alt": "Jemaah berpakaian ihram menaiki kereta listrik Masjidil Haram yang dikemudikan petugas berseragam oranye",
+   "caption": "",
+   "seen": "Kereta listrik putih nomor 102 bertuliskan 'Al-Masjid Al-Haram' membawa jemaah pria berihram yang mengangkat tangan berdoa, dikemudikan petugas bermasker berompi oranye; kereta lain berderet di belakang. Kredit 'Foto: SPA' kanan bawah, logo SPA terpotong.",
+   "evidence": "Foto utama rilis SPA N2705732 'Unified Mobility Platform Offers Accessible Transport Services to Pilgrims' (20 Okt 2026), caption SPA sama dengan judul: https://portalcdn.spa.gov.sa/backend/original/202610/M11050081.png",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 484,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2710068",
+  "https://www.spa.gov.sa/en/N2705732"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sumber: SPA (API portalapi.spa.gov.sa, isi rilis terbaca penuh). Rilis tidak menyebut tarif, jam operasional, syarat kereta gratis, maupun bahasa, sehingga tidak ditulis. Fakta foto paragraf 7 sesuai yang terlihat di foto SPA. Topik belum pernah ditulis (cek judul_14hari: tidak ada artikel kereta listrik/golf cart). Klaim di nusuk/klaim.txt. Foto SPA baru, beda dari foto artikel Nusuk 7 hari terakhir (yang memakai foto Drive)."
+}

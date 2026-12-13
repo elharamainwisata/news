@@ -1,0 +1,41 @@
+{
+ "slot": "2026-12-01T10:20:00",
+ "category": 23,
+ "title": "Gerakan Men of Fajr Viral, Anak-Anak dari Aljazair hingga Kuwait Ramaikan Salat Subuh di Masjid",
+ "excerpt": "Gerakan Men of Fajr dari Aljazair mengajak anak-anak salat Subuh berjamaah di masjid dan kini menyebar ke Kuwait, Maroko, Yordania, hingga Mesir.",
+ "tags": [
+  34,
+  2100,
+  53,
+  1377
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1201/1020/utama-anak-salat-berjamaah-masjid.jpg",
+   "alt": "Anak-anak duduk dalam satu saf bersama jemaah laki-laki dewasa di dalam masjid",
+   "caption": "",
+   "seen": "Dari belakang, empat anak laki-laki berpeci duduk bersimpuh dalam satu saf bersama lima pria dewasa di karpet merah masjid menghadap mihrab berkaligrafi; satu pria menoleh ke belakang. Judul tertebak karena gambar menunjukkan anak-anak ikut salat berjamaah bersama orang dewasa di saf masjid.",
+   "evidence": "Pexels 22897348 'Men and boys praying at mosque' https://www.pexels.com/photo/men-and-boys-praying-at-mosque-22897348/ (lisensi Pexels, tanpa kredit)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1201/1020/sisipan-ayah-anak-berdoa-masjid.jpg",
+   "alt": "Ayah dan anak berbaju putih berdoa bersama di masjid",
+   "caption": "",
+   "seen": "Seorang anak dan seorang pemuda berbaju koko putih dan peci duduk berhadapan menengadahkan tangan berdoa di depan rehal di selasar masjid berlengkung kaca patri; tampak samping, tidak close-up. Judul tertebak karena gambar menunjukkan anak beribadah di masjid didampingi orang tua (paragraf peran orang tua).",
+   "evidence": "Pexels 36612196 'Father and son praying inside Indonesian mosque' https://www.pexels.com/photo/father-and-son-praying-inside-indonesian-mosque-36612196/",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN (TOPIK VIRAL)",
+ "word_count": 0,
+ "sources": [
+  "https://www.detik.com/hikmah/khazanah/d-8776915/men-of-fajr-gerakan-kebiasaan-ajak-anak-salat-subuh-di-masjid",
+  "https://www.detik.com/hikmah/khazanah/d-8777303/fenomena-men-of-fajr-dan-keutamaan-2-rakaat-sebelum-subuh",
+  "https://news.republika.co.id/berita/tpatgi483/marak-rijal-alfajr-kala-anakanak-ksatria-fajar-ramaikan-masjid-untuk-sholat-subuh-berjamaah"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "BPKH: tidak ada siaran pers baru yang belum ditulis (ASRRAT 20154, ISO 19723, Raker/target 2027 18668, NMVA/BPKH Apps 19464/19116; bpkh.go.id & ppid 403). Digugurkan: dam MUI 2027 (Rapimtas, reguler), CPNS dosen PTKN (relevansi rendah), musyrif pesantren cegah kekerasan (dobel 19526, negatif), daging halal minim amis (dobel tema halal 0740), Kalsel 4 jemaah umrah tertunda (negatif/daerah). Viral lain lihat ../viral.txt."
+}

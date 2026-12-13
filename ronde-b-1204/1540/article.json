@@ -1,0 +1,17 @@
+{
+ "slot": "2026-12-04T15:40:00",
+ "category": 29,
+ "title": "Pembaruan Aplikasi Nusuk Hadirkan Pemesanan Kereta Listrik untuk Tawaf dan Sa’i di Masjidil Haram",
+ "excerpt": "Aplikasi Nusuk versi 11.19.4 memuat layanan pesan kereta listrik untuk tawaf dan sa’i di Masjidil Haram, terutama bagi jemaah lansia dan yang sulit berjalan.",
+ "tags": [34, 1133, 111, 582],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-b-1204/1540/utama-kereta-listrik-masjidil-haram-nusuk.jpg", "alt": "Deretan kereta listrik putih bertuliskan Al-Masjid Al-Haram membawa jemaah di dalam Masjidil Haram", "caption": "", "seen": "Deretan kereta listrik putih bertuliskan المسجد الحرام bernomor oranye (215, 335) di lantai dalam Masjidil Haram, kereta depan dikemudikan petugas berompi oranye dengan jemaah perempuan berjilbab putih di kursi penumpang; kredit kecil Foto: SPA di kanan bawah, logo SPA dipotong. Judul tertebak karena gambar menunjukkan kereta listrik Masjidil Haram yang dipesan lewat Nusuk.", "evidence": "SPA N2710068 (25 Okt 2026) foto https://portalcdn.spa.gov.sa/backend/original/202610/M11087480.jpeg; terakhir dipakai 17907 (13 Nov, >7 hari). App Store tidak punya layar fitur electric cart, jadi foto objek resmi SPA dipakai.", "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 0,
+ "sources": ["https://www.spa.gov.sa/en/N2710068", "https://apps.apple.com/sa/app/id6469515422 (release notes v11.19.4, 22 Nov 2026)", "https://www.spa.gov.sa/en/N2705732"],
+ "haji_go_id": "tidak",
+ "notes": "ULASAN FITUR NUSUK. Digugurkan: Haram Live (sumber nusuk.sa tak terbaca, 17592), Adahi (dobel dam 20875), Nusuk Card (haji, 20041), HIMPUH 5438/5370 (diambil B1/B5). Risiko: 19921 (27 Nov) menyebut kereta listrik dalam sistem mobilitas Haram; artikel ini fokus fitur Nusuk + rilis aplikasi."
+}

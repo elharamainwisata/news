@@ -1,0 +1,24 @@
+{
+ "post_id": 20413,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Tulisan pada lembar itu memiliki ciri khas yang mudah dikenali. SPA mencatat gerakan pena yang lentur,",
+   "new": "SPA mencatat tulisan pada lembar mushaf itu memperlihatkan gerakan pena yang lentur,"
+  },
+  {
+   "old": "Pameran naskah kuno Al-Qur’an juga berlangsung di Tanah Suci. Akhir November lalu, Museum Al-Qur’an di Distrik Budaya Hira, Makkah, memajang dua halaman mushaf bertulisan Kufi dari abad ke-3 Hijriah, seperti diulas dalam artikel <a href=\"https://news.elharamainwisata.com/museum-al-quran-makkah-pamerkan-dua-halaman-mushaf-kufi-abad-ke-3-hijriah-ada-surah-al-qadr/\">Museum Al-Qur’an Makkah pamerkan mushaf Kufi</a>.",
+   "new": "Naskah Al-Qur’an kuno juga bisa disaksikan di Tanah Suci. Museum Al-Qur’an di Distrik Budaya Hira, Makkah, misalnya, memajang <a href=\"https://news.elharamainwisata.com/museum-al-quran-makkah-pamerkan-dua-halaman-mushaf-kufi-abad-ke-3-hijriah-ada-surah-al-qadr/\">dua halaman mushaf bertulisan Kufi dari abad ke-3 Hijriah</a> yang memuat ayat-ayat dari Surah Al-Qadr dan Surah Al-Lail."
+  },
+  {
+   "old": "kunjungan ke Museum Al-Qur’an di Distrik Budaya Hira, Makkah, dapat dimasukkan",
+   "new": "kunjungan ke museum di Distrik Budaya Hira tersebut dapat dimasukkan"
+  }
+ ],
+ "title_new": "Mushaf Andalusia Abad Ke-4 Hijriah Berisi Surah Al-Furqan Ditampilkan Perpustakaan di Riyadh",
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama 20411: selembar perkamen gading bertulisan Arab tangan bergaya membulat bertinta cokelat, tepi sobek dan bernoda, di atas alas karton gelap di rak kayu, naskah lain di kiri; logo SPA terpotong, kredit kecil 'Foto: SPA' kanan bawah - LOLOS (foto resmi SPA N2738932 objek yang diberitakan). Sisipan 20412: lembar perkamen yang sama dari sudut samping, di belakangnya naskah terbuka di penyangga akrilik dan sampul kulit tua, kredit 'Foto: SPA' - LOLOS. Tanpa caption WP, bukan CC BY. CATATAN: teks yang terbaca di sisi perkamen yang difoto adalah akhir Al-Furqan ayat 15 s.d. ayat 18 ('...al-muttaqun kanat lahum jaza'an wa mashira ... ma kana yanbaghi lana an nattakhidza min dunika min auliya''), bukan ayat 11-15 seperti tertulis di rilis SPA (kemungkinan sisi lain lembar, atau SPA keliru) -> angka ayat dibuang dari judul; isi tetap menyebut 11-15 dengan atribusi SPA.",
+ "catatan": "Sumber dibuka: SPA EN N2738932 (link keluar satu-satunya, 200, judul cocok) dan SPA AR N2738865 (diambil ulang via portalapi): Perpustakaan Umum Raja Abdulaziz Riyadh, 29/11/2026 (Ahad, benar), fragmen mushaf Andalusia di atas rakk/perkamen, dinisbatkan ke tradisi Andalusia awal, diperkirakan abad ke-4 H/ke-10 M (tentatif), Al-Furqan 11-15 dengan pembuka ayat 11 'bal kadzdzabu bis-sa'ah', ciri khat (lentur, membulat, tinggi/panjang tak seragam, tarikan & lengkungan) terkait tradisi Andalusia & Maghrib abad awal H, warna gading/cokelat, terkikis, tulisan hilang, nilai tambah kajian bahan-khat-kondisi, tahap awal sebelum khat Andalusi & Maghribi, perbandingan Barat-Timur, kajian lanjutan (khat, rakk, rasm, nuqath & syakl, tinta, perbandingan mushaf bertanggal) - semua cocok. Perbaikan: kalimat pengisi 'memiliki ciri khas yang mudah dikenali' (tak bersumber) dihapus; paragraf rujukan 'seperti diulas dalam artikel' (pola TAMBAHAN 1 Des) ditulis ulang jadi kalimat fakta + link internal 19599 (200; isi: Kufi abad ke-3 H, Surah Al-Qadr & Al-Lail, dicek); pengulangan nama museum di penutup dirapikan. Judul diganti: 'Dipamerkan' -> 'Ditampilkan' (SPA: showcased/abrazat, tak menyebut pameran) dan angka ayat 11-15 dibuang karena sisi lembar di foto terbaca ayat 15-18 (lihat gambar). Judul baru 92 kar. Excerpt 147 kar satu kalimat, tetap. Kata setelah perbaikan ~451. Tema mirip 19599 (mushaf Kufi Makkah 25 Nov) tetapi objek & lembaga beda - tidak dobel. Tanpa travel lain."
+}

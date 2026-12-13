@@ -1,0 +1,23 @@
+{
+ "post_id": 18380,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Namun, pola tes kebugaran calon jemaah haji di daerah umumnya serupa. Dalam kegiatan di Barito Utara,",
+   "new": "Sebagai gambaran, dalam kegiatan serupa di Barito Utara,"
+  },
+  {
+   "old": "Sebelum tes dimulai, petugas memeriksa tekanan darah,",
+   "new": "Di Barito Utara, sebelum tes dimulai, petugas memeriksa tekanan darah,"
+  },
+  {
+   "old": "Kemenhaj Bengkulu Selatan juga menyatakan akan terus mendampingi calon jemaah dalam menyiapkan kesehatannya hingga tahapan penyelenggaraan haji 2027 berjalan.",
+   "new": "Kemenhaj Bengkulu Selatan juga menyatakan berkomitmen terus mendampingi dan melayani calon jemaah agar penyelenggaraan ibadah haji berjalan aman dan sehat."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Calon jemaah haji 2027 di Bengkulu Selatan menjalani cek kesehatan, senam, serta tes lari dan jalan untuk mengukur kebugaran sebelum tahapan haji dimulai.",
+ "gambar": "Foto utama (tes-kebugaran-calon-haji-bengkulu-selatan.jpg, 16:9): foto bersama di aula, barisan depan calon jemaah lansia duduk dengan nomor dada biru, di belakang petugas/ibu-ibu berjilbab berdiri mengepalkan tangan, spanduk 'Cek Kebugaran Jasmani Calon Jemaah Haji di Kabupaten Bengkulu Selatan Tahun 2026' terbaca; foto resmi = thumbnail rilis bengkulu.haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai aturan, tanpa close-up wajah/anak; tanpa sisipan -> LOLOS.",
+ "catatan": "Fakta dicek terhadap API bengkulu.haji.go.id (terbit 13/11/2026): Jumat (13/11/2026), Lapangan Sekundang & Pendopo Rumah Dinas Bupati, Dusiriah (Kabid Kesmas Dinkes) membuka, Kepala Kantor Kemenhaj Bengkulu Selatan Midi Saherman, isi kegiatan (pemeriksaan kesehatan, senam, lari, jalan), tujuan, harapan kerja sama - sesuai; rilis tidak memuat jumlah peserta/hasil (artikel menyebut terang). Antara Kalteng (Minggu 12/4/2026) dibuka langsung: Rockport 1,6 km <60 th, jalan 6 menit lansia/berisiko, kategori kurang-sangat baik, pemeriksaan awal tekanan darah/BB/lingkar perut, Pariadi AR (Kadinkes) olahraga min. 3x seminggu, pola makan bergizi, jujur sesuai kemampuan, kutipan 'Ibadah haji bukan hanya ibadah hati, tetapi juga ibadah fisik' persis (kalimat pertama kutipan) - sesuai. Perbaikan: hapus klaim tak bersumber 'pola tes ... di daerah umumnya serupa'; paragraf pemeriksaan awal & kategori diberi atribusi Barito Utara agar tidak terbaca sebagai fakta Bengkulu; kalimat komitmen pendampingan disesuaikan dengan rilis (semula ditambah 'menyiapkan kesehatannya hingga tahapan haji 2027 berjalan'); excerpt semula 2 kalimat ('Begini cara...') diganti satu kalimat 154 karakter. Judul 95 karakter OK. Link keluar 1 (rilis haji.go.id, HTTP 200, halaman yang dikutip); Antara disebut tanpa link. Link internal Tangsel hidup, acara Rabu (28/10/2026) -> 'Oktober lalu' benar. Tanpa travel lain, tanpa frasa AI terlarang."
+}

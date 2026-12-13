@@ -1,0 +1,27 @@
+{
+ "post_id": 18918,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Penjelasan Yunus kepada para jemaah menjawab pertanyaan yang kerap diajukan calon jemaah haji berikut ini.",
+   "new": "Penjelasan Yunus kepada para jemaah itu menjawab pertanyaan berikut."
+  },
+  {
+   "old": "Hal kedua yang perlu dipahami, penggabungan tidak membuat jemaah langsung mendapat kursi.",
+   "new": "Penggabungan juga tidak membuat jemaah langsung mendapat kursi."
+  },
+  {
+   "old": "Artinya, pengajuan baru bisa diproses bila masih ada sisa kuota dan jemaah yang akan digabung memenuhi seluruh persyaratan administrasi. Tidak ada jemaah yang bisa mendahului antrean hanya karena mengajukan penggabungan.",
+   "new": "Dengan kata lain, berkas penggabungan baru diproses jika kuota masih tersisa dan seluruh syarat administrasi jemaah terpenuhi. Mengajukan penggabungan tidak membuat seorang jemaah bisa menyalip urutan porsi."
+  },
+  {
+   "old": "Siapkan Kartu Keluarga, akta kelahiran, atau buku nikah yang datanya sama dengan KTP, lalu",
+   "new": "Siapkan dokumen yang menunjukkan hubungan keluarga, seperti Kartu Keluarga, akta kelahiran, atau buku nikah, lalu"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: poster resmi Kantor Kemenhaj Kab. Pohuwato (logo, tulisan Labbaik, sisipan foto berlabel 'Yunus Nuwa, S.Sos.I Kakan Kemenhaj'), perempuan berjilbab dan pria berkemeja putih memegang berkas, dipasang di tengah latar buram 16:9; identik dengan thumbnail rilis gorontalo.haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai -> LOLOS. Catatan: alt menyebut 'petugas menerima berkas jemaah' padahal identitas kedua orang tak disebut rilis; usul alt netral 'Poster Kantor Kemenhaj Kabupaten Pohuwato tentang layanan penggabungan mahram jemaah haji'. Tanpa gambar sisipan.",
+ "catatan": "Dicek ke API gorontalo.haji.go.id: Rabu 18/11/2026 (benar Rabu), Yunus M. Nuwa (Kakan), Kasubag TU Voni Tamu, 5 hubungan kandung, dua kutipan langsung persis, verifikasi berkas, harapan tak salah persepsi -> cocok. Rujukan aturan di rilis kacau ('PMHU 3/2025 ... menjadi PMHU 6/2026 pasal 34 ayat 4'); artikel menuliskannya dengan atribusi Yunus, wajar tapi tidak bisa diverifikasi ke teks peraturan. CNN Indonesia: tahap 1 10/11-10/12/2026, tahap 2 16-31/12/2026 bila ada sisa kuota, kelompok tahap 2 (terpisah mahram, pendamping lansia, disabilitas+pendamping, cadangan) -> cocok. Link keluar 1 (rilis yang dikutip, valid); 2 link internal HTTP 200. Perbaikan: kalimat hampir menyalin rilis ditulis ulang, klaim 'kerap diajukan' dan detail 'data sama dengan KTP' (tak bersumber) dinetralkan, frasa pengisi. Tanpa nama travel. Judul 97 kar., excerpt 146 kar. satu kalimat."
+}

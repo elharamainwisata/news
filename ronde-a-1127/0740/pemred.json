@@ -1,0 +1,36 @@
+{
+ "post_id": 19914,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "BWI) menuntaskan rangkaian pelatihan dan ujian sertifikasi bagi 400 nazir wakaf dari empat kota.",
+   "new": "BWI) sudah merampungkan pelatihan serta ujian sertifikasi bagi 400 nazir wakaf dari empat kota."
+  },
+  {
+   "old": "Kegiatan itu dimuat dalam <a href=\"https://www.bwi.go.id/12718/2026/11/26/bwi-dorong-profesionalisme-nazir-melalui-sertifikasi-perkuat-pengelolaan-wakaf-nasional/\">siaran pers BWI</a> bertanggal Rabu (25/11/2026) dan diberitakan Republika pada Kamis (26/11/2026). Program ini digarap BWI bersama Lembaga Sertifikasi Profesi (LSP) BWI dengan dukungan pendanaan LPDP.",
+   "new": "Dalam <a href=\"https://www.bwi.go.id/12718/2026/11/26/bwi-dorong-profesionalisme-nazir-melalui-sertifikasi-perkuat-pengelolaan-wakaf-nasional/\">siaran pers</a> bertanggal Rabu (25/11/2026), BWI menempatkan sertifikasi ini sebagai bagian dari penguatan kualitas sumber daya manusia perwakafan. Republika, Kamis (26/11/2026), melaporkan program tersebut digarap BWI dan Lembaga Sertifikasi Profesi (LSP) BWI dengan sokongan dana LPDP."
+  },
+  {
+   "old": "Hingga kini BWI telah mengasesmen sekitar 1.300 nazir, padahal jumlah nazir di Indonesia mencapai ratusan ribu orang. Lembaga itu sudah merumuskan Standar Kompetensi Kerja Nasional Indonesia (SKKNI) untuk nazir dan mengantongi izin Badan Nasional Sertifikasi Profesi (BNSP) untuk 13 skema sertifikasi. Skemanya antara lain pengelolaan dan pengembangan wakaf serta manajer pengelolaan wakaf tingkat dasar.",
+   "new": "Sejauh ini nazir yang sudah diasesmen BWI baru sekitar 1.300 orang, sedangkan total nazir di Tanah Air berjumlah ratusan ribu. Untuk keperluan sertifikasi, lembaga itu telah menyusun Standar Kompetensi Kerja Nasional Indonesia (SKKNI) dan diizinkan Badan Nasional Sertifikasi Profesi (BNSP) menjalankan 13 skema. Di antaranya skema pengembangan dan pengelolaan wakaf, ada pula skema bagi manajer pengelola wakaf level dasar."
+  },
+  {
+   "old": "Ketua BWI Kamaruddin Amin memperkirakan aset wakaf tumbuh 5 hingga 6 persen per tahun. Namun, menurut dia, sekitar 70 sampai 80 persen dari hampir 500 ribu bidang tanah wakaf di Indonesia belum dikelola secara produktif.",
+   "new": "Ketua BWI Kamaruddin Amin memperkirakan pertumbuhan aset wakaf mencapai 5 sampai 6 persen setiap tahun. Namun, Indonesia memiliki hampir 500 ribu bidang tanah wakaf, dan menurut perkiraannya sekitar 70 sampai 80 persen di antaranya belum digarap secara produktif."
+  },
+  {
+   "old": "Kamaruddin juga menyebut pengelolaan wakaf di Indonesia banyak bertumpu pada nazir dari masyarakat dan lembaga.",
+   "new": "Media itu juga menulis bahwa pengelolaan wakaf di Indonesia banyak bertumpu pada nazir dari masyarakat dan lembaga."
+  },
+  {
+   "old": "BWI sendiri mengelola beberapa aset wakaf produktif, salah satunya Rumah Sakit Mata Ahmad Wardi.",
+   "new": "Adapun BWI turut mengurus sejumlah wakaf produktif, di antaranya Rumah Sakit Mata Ahmad Wardi."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "ketua-bwi-kamaruddin-amin-sertifikasi-nazir.jpg (utama): pria berpeci hitam, berkacamata, berbatik berbicara di podium, bendera Merah Putih dan spanduk bergelombang di belakang; kredit 'Foto: BWI' di pojok kanan bawah. Identitas tertulis di figcaption rilis BWI ('Ketua BWI Prof. Kamarudidin Amin', ejaan sumber salah ketik), og:image rilis. LOLOS (caption WP kosong).",
+ "catatan": "Dibuka 27/11: siaran pers bwi.go.id/12718 (HTTP 200: Jakarta 25/11, sekitar 160 peserta, penutup setelah Surabaya/Medan/Makassar, Tatang Ketua LSP BWI, kutipan 'tiga hal' dan 'Cita-cita besar' cocok, madrasah/pesantren/masjid, harapan peserta lulus) dan Republika tp3m9m416 (26/11: 400 peserta 160+80+80+80, >500 pendaftar, 1.300 asesmen, SKKNI, 13 skema BNSP, 30 asesor, 5-6 persen, 70-80 persen dari hampir 500 ribu bidang, wakaf uang kisaran Rp5 T, RS Mata Ahmad Wardi, kutipan 'Sebagian besar aset' cocok). Perbaikan: atribusi 'Kamaruddin juga menyebut ... bertumpu pada nazir' tidak ada di Republika (narasi media) -> diatribusikan ke media; kalimat meta rilis dirapikan; beberapa kalimat dekat salinan ditulis ulang. Link internal Rakernas HTTP 200, relevan (Jakarta 27-29 Nov). Link keluar 1 (rilis BWI, halaman benar). Angka lulus peserta belum diumumkan di sumber (artikel tidak mengklaim lulus)."
+}

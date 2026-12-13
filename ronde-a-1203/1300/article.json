@@ -1,0 +1,36 @@
+{
+ "slot": "2026-12-03T13:00:00",
+ "category": 29,
+ "title": "NCM Prakirakan Hujan di Atas Rata-rata di Makkah dan Madinah hingga Februari 2027",
+ "excerpt": "NCM Arab Saudi memprakirakan peluang hujan di atas rata-rata di Makkah dan Madinah sepanjang musim dingin, bekal persiapan jemaah umrah Desember-Februari.",
+ "tags": [
+  34,
+  460,
+  316,
+  226,
+  687
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1203/1300/utama-jemaah-berdoa-depan-kabah-hujan-makkah.jpg",
+   "alt": "Dua jemaah perempuan menengadahkan tangan berdoa di depan Ka'bah saat gerimis turun di Masjidil Haram",
+   "caption": "",
+   "seen": "Dua jemaah perempuan (tampak belakang) menengadahkan tangan berdoa menghadap sudut Ka'bah, butiran hujan terlihat, jemaah pria berihram di latar; foto tegak di tengah dengan sisi kiri-kanan buram, kredit kecil 'Foto: SPA', logo SPA dipotong. Judul tertebak karena gambar menunjukkan jemaah umrah di depan Ka'bah saat hujan turun.",
+   "evidence": "SPA N2741431 'Rain Falls Across Makkah' (2/12/2026) M11365146.jpeg, caption 'Rain Falls Across Makkah'",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 452,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2739846",
+  "SPA N2740607 (red alert Al-Jumum)",
+  "SPA N2741431 (hujan Makkah)",
+  "SPA N2740162 (hujan Madinah)",
+  "detik 8778513 (konteks)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sumber Saudi (SPA/NCM). Digugurkan: HIMPUH 5433 cara daftar Raudhah (dobel 20341), HIMPUH 5432 bank garansi Rp1 M (dobel 20381), detik barang bawaan kabin/bagasi umrah (dobel 20315/19311/19159), detik pengaturan pergerakan Nabawi (dobel 20196), SPA 130,5 juta jemaah Q2 (dobel 20400). Foto SPA NCM N2739846 hanya logo -> pakai foto SPA hujan Makkah 2 Des."
+}

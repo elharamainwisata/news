@@ -1,0 +1,11 @@
+{
+ "post_id": 20319,
+ "verdict": "SUDAH TERBIT",
+ "alasan_tahan": "",
+ "replacements": [],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama (live, og:image Pasangan-calon-jemaah-memeriksa-dokumen-izin-travel-umrah-sebelum-membayar.jpg): ilustrasi fotorealistik pasangan Indonesia (perempuan berjilbab, lelaki berbatik) di meja kayu ruang keluarga memeriksa kertas dokumen, brosur, dan ponsel; tanpa teks terbaca, logo, Ka'bah, atau unsur Elharamain; caption 'Ilustrasi' - LOLOS (sesuai aturan berita sensitif). Tanpa sisipan.",
+ "catatan": "Tidak ada kesalahan fakta. Dicek ke API https://haji.go.id/api/news/menhaj-1499-ppiu-...-1795961002579 (Siaran Pers, publish 29/11/2026): 3.634 PPIU, 1.499 (41,25%) bercatatan, 2.135 (58,75%) tanpa catatan; Menhaj Mochamad Irfan Yusuf, Asrama Haji Kelas I Jakarta, Minggu (29/11/2026) - hari cocok; 18 variabel & 7 contoh; 149 blokir Kemenag, 9 blokir Kemenhaj; 131, 257, 269 (hanya jual SISKOPATUH), 39 penelantaran, 115 di bawah harga referensi; pengaduan 82/110; tidak serta-merta terbukti melanggar; blokir per kategori; akreditasi s.d. 31 Des 2026, SE No. 26/2026, blokir otomatis; temuan lain ke unit terkait; bukan untuk mempersulit pelaku usaha. Dua kutipan langsung ('Jangan sampai masyarakat ... tidak bertanggung jawab' dan 'Jangan mudah tergiur ... layanannya jelas') persis potongan kutipan rilis. Imbauan September: rilis haji.go.id 17/9/2026 (raw api_p4) memang meminta cek legalitas & status pendaftaran via SISKOPATUH dan tidak membayar sebelum jadwal/penerbangan/akomodasi/layanan jelas - nama dua travel di rilis itu tidak dipakai di artikel (aman, B lolos). Internal 19120 (Dahnil, Selasa 10/11/2026, '50 persennya tidak aktif', izin baru belum dibuka) cocok dan hidup (200); internal 'cara memastikan travel umrah berizin' hidup (200). Link keluar 1 (haji.go.id). Teks live = content.html (14 paragraf dicocokkan). Judul 91 kar, excerpt 159 kar. Masalah kecil (tidak mendesak, hanya laporan): (a) kalimat 'PPIU dengan masalah akreditasi, bank garansi kedaluwarsa, status blokir, dan ketidakaktifan sesuai kriteria akan diblokir.' nyaris menyalin rilis; (b) daftar 'Temuan lain ...' menghilangkan 'pengaduan masyarakat' yang juga diserahkan ke unit terkait (penyederhanaan, bukan salah); (c) excerpt memakai titik koma, tetap satu kalimat."
+}

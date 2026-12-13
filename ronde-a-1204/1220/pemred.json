@@ -1,0 +1,38 @@
+{
+ "post_id": 20880,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kanwil berharap sertifikasi itu memperkuat kesiapan peserta saat bertugas mendampingi jemaah umrah.",
+   "new": "Kepala Kanwil berharap pelatihan dan sertifikasi itu memperkuat kesiapan peserta saat bertugas mendampingi jemaah umrah. Menurut rilis tersebut, pelatihan ini ditargetkan menghasilkan pendamping yang cakap dan jujur serta mengutamakan pelindungan jemaah."
+  },
+  {
+   "old": "Di awal arahannya, Kepala Kanwil mengajak peserta",
+   "new": "Dalam arahannya, Kepala Kanwil mengajak peserta"
+  },
+  {
+   "old": "Ia menambahkan, seorang tour leader dituntut tampil tenang dan percaya diri di lapangan.",
+   "new": "Peserta juga diajak memiliki <em>self-love</em>, yaitu kemampuan menghargai, mencintai, dan memercayai diri sendiri. Dengan rasa percaya diri yang sehat, kata dia, pendamping akan lebih siap saat berhadapan dengan beragam situasi di lapangan."
+  },
+  {
+   "old": "Imbauan soal kejelasan promosi ini muncul ketika Kemenhaj tengah memperketat pengawasan PPIU. Sebelumnya, Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak menyebut pagu harga umrah termurah yang dinilai rasional Rp29,6 juta dan menyatakan daftar travel sehat segera diumumkan, sebagaimana diulas dalam artikel <a href=\"https://news.elharamainwisata.com/wamenhaj-patok-harga-umrah-termurah-rp296-juta-daftar-travel-sehat-segera-diumumkan/\">pagu umrah termurah dan daftar travel sehat</a>.",
+   "new": "Soal harga paket, Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak pada Selasa (1/12/2026) menyebut <a href=\"https://news.elharamainwisata.com/wamenhaj-patok-harga-umrah-termurah-rp296-juta-daftar-travel-sehat-segera-diumumkan/\">Rp29,6 juta sebagai pagu umrah termurah yang dinilai rasional</a>. Ia juga menyatakan kementerian segera mengumumkan daftar travel umrah yang sehat."
+  },
+  {
+   "old": "Pastikan pula penyelenggara memiliki izin PPIU yang masih berlaku, seperti diingatkan dalam artikel <a href=\"https://news.elharamainwisata.com/kemenhaj-temukan-catatan-pada-1-499-ppiu-calon-jemaah-umrah-diminta-cek-izin-sebelum-bayar/\">cek izin PPIU sebelum bayar</a>, dan tanyakan siapa pendamping yang akan menyertai rombongan.",
+   "new": "Pastikan pula penyelenggara memiliki izin PPIU yang masih berlaku, sejalan dengan <a href=\"https://news.elharamainwisata.com/kemenhaj-temukan-catatan-pada-1-499-ppiu-calon-jemaah-umrah-diminta-cek-izin-sebelum-bayar/\">imbauan Kemenhaj untuk mengecek izin sebelum membayar</a>, dan tanyakan siapa pendamping yang akan menyertai rombongan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Foto utama WP media 20877 (= cek-ai.jpg/cek_wp.jpg, ilustrasi, caption Ilustrasi): pemandu berpeci berkalung tanda pengenal memberi penjelasan kepada jemaah di lobi hotel -> GAGAL: pria berihram kedua dari kanan memakai penutup kepala krem (larangan ihram bagi laki-laki). Dua bendera kecil kabur di latar (dizoom): Merah Putih, bendera putih berlambang, bendera hijau berlambang emas mirip panji instansi; tanpa teks terbaca, bukan nama travel. Usul ganti_foto: unggah pemred-utama-crop.jpg (potongan 16:9 dari ilustrasi yang sama, 1280x720, sudah dilihat: pria berpenutup kepala dan deretan bendera berlambang terbuang, tersisa satu bendera merah putih terpotong), caption Ilustrasi, alt sama. PERINGATAN: berkas utama-pemandu-rombongan-jemaah.jpg di folder JANGAN dipakai (foto lain, tas berlogo travel 'AJWA TOURS & TRAVELS'); tidak sama dengan media di WP menurut cek_wp.jpg.",
+ "ganti_foto": {
+  "file": "/home/khaeruddien/elharamain-news/ronde-a-1204/1220/pemred-utama-crop.jpg",
+  "alt": "Pemandu perjalanan umrah memberi pengarahan kepada rombongan jemaah di lobi hotel",
+  "caption": "Ilustrasi",
+  "ganti_media_lama": 20877
+ },
+ "catatan": "Dibuka: API kepri.haji.go.id/api/news/<slug> (200; tautan /berita/ 200; rilis 3/12/2026, Kamis, Batam): penyelenggara PPI MMI DPD Kepri, sertifikasi BNSP, kutipan promosi/keselamatan/amanah/ikhlas/tenang cocok persis, self-love ada di rilis. Nama Kakanwil tidak ada di rilis. Artikel internal Wamenhaj (Rp29,6 juta, 1/12, daftar travel sehat) dan cek izin PPIU dibaca, 200. Link keluar 1. Perbaikan: kalimat penghubung 'Kemenhaj tengah memperketat pengawasan' dan pola 'Sebelumnya ... diulas dalam artikel' dirapikan; panjang dinaikkan ke minimal 450 kata dengan isi rilis. Thumbnail rilis memang berspanduk deretan logo sponsor (dilihat), jadi tidak dipakai sudah tepat."
+}

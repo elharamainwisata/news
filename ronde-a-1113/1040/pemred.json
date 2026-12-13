@@ -1,0 +1,19 @@
+{
+ "post_id": null,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Hingga berita ini disusun, redaksi belum dapat membaca ulang halaman layanan pemesanan hotel di situs Nusuk, sehingga langkah teknis, metode pembayaran, dan ketentuan pembatalannya belum bisa dirinci. Ketersediaan kamar dan harga juga berubah mengikuti musim.",
+   "new": "Hingga berita ini disusun, sumber resmi yang dikutip di atas belum merinci langkah teknis pemesanan hotel di Nusuk, metode pembayaran, maupun ketentuan pembatalannya."
+  },
+  {
+   "old": "Menurut <a href=\"https://www.detik.com/hikmah/haji-dan-umrah/d-7971643/saudi-wajibkan-pemesanan-hotel-umrah-diunggah-ke-nusuk-masar-agar-tak-kena-sanksi\">detikHikmah</a> yang mengutip",
+   "new": "Menurut <a href=\"https://www.detik.com/hikmah/haji-dan-umrah/d-7971643/saudi-wajibkan-pemesanan-hotel-umrah-diunggah-ke-nusuk-masar-agar-tak-kena-sanksi\">detikHikmah</a> pada Juni 2025 yang mengutip"
+  }
+ ],
+ "title_new": "Pesan Hotel di Makkah dan Madinah lewat Nusuk, Bukti Penginapan Kini Terkait Visa Umrah",
+ "excerpt_new": "Platform Nusuk mencatat lebih dari 1,15 juta kamar hotel di Makkah dan Madinah, sementara bukti pemesanan penginapan kini terkait dengan penerbitan visa umrah.",
+ "gambar": "Utama: dua menara hotel krem bergaya Hijazi berjendela kayu mengapit gedung ber-jam, dilihat dari bawah, langit biru, deretan lengkung pertokoan; tanpa nama/logo terbaca; Pexels 5659779 tanpa kredit, caption kosong -> LOLOS. Sisipan: kamar hotel dengan tiga ranjang putih, bangku, meja kerja, TV, galon air, rak koper, karpet biru; tanpa orang/logo; frame video Drive Elharamain (Fairmont Makkah), cukup tajam untuk 4:5, tanpa caption sesuai aturan ilustrasi Drive -> LOLOS.",
+ "catatan": "Dicek: SPA N2595546 (raw, 22/5/2026 Jumat: >51 juta pengguna, >190 negara, >130 layanan, reservasi hotel/transportasi) cocok; SPA N2189245 Okt 2024 dan detikHikmah 19/6/2025 (Nusuk Masar wajib untuk semua visa umrah sejak musim 1447 H, hotel berizin Kemenpar Saudi, sanksi) cocok per FAKTA_NUSUK; haj.gov.sa FAQ (Book a Service, mesin pemesanan Maqam, hotel/transportasi/layanan darat) dicek ulang, cocok; Kompas 18/8/2026 (tiga jalur UU 14/2025, pilih paket atau hotel/transportasi, bukti pembelian dari penyedia terdaftar) per FAKTA_NUSUK. Angka 1.156.750 kamar hanya dari catatan pembacaan panduan Nusuk 11 Nov; nusuk.sa memblokir akses otomatis sehingga tidak bisa diverifikasi ulang hari ini (tidak diakali). Perbaikan: judul berekor 'Ini yang Perlu Diketahui' dirapikan; excerpt dua kalimat jadi satu kalimat (159 karakter); paragraf kehati-hatian dibuang kalimat meta 'redaksi belum dapat membaca ulang' dan kalimat pengisi 'ketersediaan kamar dan harga berubah mengikuti musim' (tak bersumber); atribusi detik diberi waktu Juni 2025 agar tidak terbaca sebagai aturan baru. Tak ada nama travel lain. post_id tidak ada di post.json (featured_media 17838)."
+}

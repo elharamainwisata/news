@@ -1,0 +1,94 @@
+{
+  "key": "01-nabawi",
+  "title": "Masjid Nabawi Pisahkan Jalur Jemaah, Akses Tim Medis dan Petugas Dijaga Terbuka",
+  "excerpt": "Pengelola Masjid Nabawi memisahkan jalur jemaah dan area salat agar akses petugas tetap terbuka, dengan panduan praktis bagi pendamping lansia saat berkunjung.",
+  "category": 29,
+  "topic_type": "UMROH",
+  "main": "N2738292",
+  "slug": "masjid-nabawi-pisahkan-jalur-jemaah-akses-tim-medis-petugas",
+  "summary": "Pembagian ruang salat dan lintasan di Nabawi menjaga akses operasional serta medis; disertai bekal nomor pintu dan saran pendamping lansia.",
+  "status": "local_draft",
+  "wordpress_post_id": null,
+  "slot": null,
+  "ready_for_wordpress": false,
+  "tags": [
+    34,
+    231,
+    240,
+    1501
+  ],
+  "source_api": "https://portalapi.spa.gov.sa/api/v1/news/N2738292?locale=en",
+  "source_public": "https://www.spa.gov.sa/en/N2738292",
+  "sensitive": false,
+  "media_arab": true,
+  "seo": {
+    "title": "Masjid Nabawi Pisahkan Jalur Jemaah, Akses Tim Medis dan Petugas Dijaga Terbuka",
+    "description": "Pengelola Masjid Nabawi memisahkan jalur jemaah dan area salat agar akses petugas tetap terbuka, dengan panduan praktis bagi pendamping lansia saat berkunjung.",
+    "focus_keyphrase": "jalur jemaah Masjid Nabawi"
+  },
+  "asset_status": "local_files_complete_visual_audit_passed; WordPress upload and rendition audit not performed by instruction",
+  "publish_guard": "LOCAL ONLY: no permission to create/update/upload/schedule/publish anything on WordPress in this pilot.",
+  "word_count": 453,
+  "content_file": "/home/khaeruddien/elharamain-news/pilot-openai-2026-11-29/01-nabawi/content.html",
+  "images": {
+    "1": {
+      "file": "/home/khaeruddien/elharamain-news/pilot-openai-2026-11-29/01-nabawi/utama-pengaturan-jalur-jemaah-nabawi.jpg",
+      "role": "featured",
+      "spa_id": "M11337036",
+      "alt": "Petugas mengatur jemaah di antara pembatas hijau di pelataran Masjid Nabawi, Madinah",
+      "seen": "Petugas berompi berdiri di sisi pembatas hijau; jemaah berjalan dan duduk di pelataran beratap payung Masjid Nabawi.",
+      "crop": "(0,166,1600,1066) -> 1600x900",
+      "local_src": "utama-pengaturan-jalur-jemaah-nabawi.jpg",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "sha256": "a1e68f5e4c018d7ec609c328c30d8b71b08fa760afd4aa2f8e128d4ea1cc8d70",
+      "caption": "",
+      "credit_in_image": "Foto: SPA",
+      "source_photo_url": "https://portalcdn.spa.gov.sa/backend/original/202611/M11337036.jpg",
+      "identity_evidence": "Organizational Efforts Manage Crowds, Facilitate Worshipper Movement at Prophet's Mosque",
+      "source_public": "https://www.spa.gov.sa/en/N2738292",
+      "visual_audit": "LOLOS setelah revisi crop; final dilihat satu per satu",
+      "duplicate_check": "Tidak ditemukan gambar/adegan sama dalam 341 media unggahan WP 22-29 Nov yang ditinjau lewat 9 contact sheet; bukan jaminan seluruh gambar lama yang dipakai ulang",
+      "licensing_basis": "Foto resmi SPA dari rilis peristiwa yang sama, sesuai kebijakan redaksi; kredit kecil di dalam foto; tidak mengklaim CC0."
+    },
+    "2": {
+      "file": "/home/khaeruddien/elharamain-news/pilot-openai-2026-11-29/01-nabawi/sisipan-koridor-masjid-nabawi.jpg",
+      "role": "inline",
+      "spa_id": "M11337034",
+      "alt": "Jemaah berjalan melewati deretan tiang dan lampu di koridor dalam Masjid Nabawi",
+      "seen": "Jemaah berjalan di koridor berkarpet di antara tiang berwarna putih, lampu gantung, dan dinding berkaligrafi di dalam Masjid Nabawi.",
+      "crop": "(0,265,1066,1597), portrait near 4:5",
+      "local_src": "sisipan-koridor-masjid-nabawi.jpg",
+      "dimensions": [
+        1066,
+        1332
+      ],
+      "sha256": "21645f30eb7bf8fa177ce1c974fa928d3068af31d336ff4947a09d6b23a96729",
+      "caption": "",
+      "credit_in_image": "Foto: SPA",
+      "source_photo_url": "https://portalcdn.spa.gov.sa/backend/original/202611/M11337034.jpg",
+      "identity_evidence": "Organizational Efforts Manage Crowds, Facilitate Worshipper Movement at Prophet's Mosque",
+      "source_public": "https://www.spa.gov.sa/en/N2738292",
+      "visual_audit": "LOLOS setelah revisi crop; final dilihat satu per satu",
+      "duplicate_check": "Tidak ditemukan gambar/adegan sama dalam 341 media unggahan WP 22-29 Nov yang ditinjau lewat 9 contact sheet; bukan jaminan seluruh gambar lama yang dipakai ulang",
+      "licensing_basis": "Foto resmi SPA dari rilis peristiwa yang sama, sesuai kebijakan redaksi; kredit kecil di dalam foto; tidak mengklaim CC0."
+    }
+  },
+  "source_publication_utc": "2026-11-28T15:04:14+00:00",
+  "sources": [
+    "https://www.spa.gov.sa/en/N2738292",
+    "https://portalapi.spa.gov.sa/api/v1/news/N2738292?locale=en",
+    "https://haj.gov.sa/en/Al-Madinah-Al-Munawwarah/Information-About-the-Prophets-Mosque",
+    "https://www.spa.gov.sa/en/N2729661",
+    "https://www.spa.gov.sa/en/N2731571",
+    "https://www.spa.gov.sa/ar/N2738156"
+  ],
+  "written_by": "OpenAI/Codex in this delegated run only; no persistent config changed",
+  "meta": {
+    "jetpack_publicize_feature_enabled": false
+  },
+  "review_needed": "Bos/Pemred editorial review; upload explicitly not authorized, no WordPress image rendition audit",
+  "revision_note": "QC Bos ditindaklanjuti: paragraf bantahan/definisi angka dihapus, diganti konteks sumber primer relevan; versi final 453/455 kata termasuk CTA."
+}

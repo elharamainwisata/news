@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-16T21:40:00",
+ "category": 31,
+ "title": "Masjid Raya Sultan Riau di Pulau Penyengat, Wisata Religi Berperekat Putih Telur sejak 1832",
+ "excerpt": "Masjid Raya Sultan Riau di Pulau Penyengat, Tanjungpinang, diperbesar pada 1832 dengan campuran putih telur dan menyimpan Al-Qur’an tulisan tangan 1867.",
+ "tags": [
+  34,
+  724,
+  53,
+  196,
+  171
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/2140/masjid-raya-sultan-riau-pulau-penyengat.jpg",
+   "alt": "Tangga hijau menuju Masjid Raya Sultan Riau di Pulau Penyengat dengan gapura bertuliskan nama masjid, dua menara, dan kubah kuning",
+   "caption": "",
+   "seen": "Bangunan masjid kuning-hijau dengan tangga lebar hijau di tengah, dua menara berujung hijau, kubah kuning di belakang, gapura besi berhias kaligrafi Arab dan tulisan 'MASJID RAYA SULTAN RIAU PENYENGAT', papan 'PERHATIAN/ATTENTION' di kanan, menara pemancar merah-putih di kiri belakang; tanpa orang.",
+   "evidence": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Masjid_sultan_Riau_Penyengat.JPG (deskripsi 'Riau Grand Mosque', pengunggah id.wikipedia Masgatotkaca, lisensi CC0) -> tanpa kredit; asli 1600x1200 dicrop 1600x900 (y45-945) q82. Nama masjid juga terbaca di gapura dalam foto.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/2140/kompleks-masjid-raya-sultan-riau-penyengat.jpg",
+   "alt": "Kompleks Masjid Raya Sultan Riau di Pulau Penyengat dengan dua bangunan sotoh beratap hijau mengapit tangga menuju masjid",
+   "caption": "",
+   "seen": "Tampak depan kompleks masjid kuning: tangga hijau di tengah menuju pintu masjid, dua menara dan kubah putih, dua bangunan sotoh besar beratap limas hijau di kiri-kanan, papan kuning bertuliskan 'MASJID RAYA SULTAN RIAU PULAU PENYENGAT', tempat sampah warna-warni, jalan aspal dan zebra cross di depan; kredit kecil 'Foto: Liliaini/CC BY-SA' di kanan bawah.",
+   "evidence": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Masjid_Raya_Sultan_Riau.jpg (deskripsi 'Masjid Raya Sultan Riau Pulau Penyengat merupakan salah satu simbol kiblat bangsa Melayu peninggalan Kesultanan Lingga-R...', pemotret User:Liliaini, CC BY-SA 4.0) -> diizinkan aturan MASJID dengan kredit kecil di gambar (15 px, putih di kotak hitam transparan, kanan bawah); thumb 1920x1280 dicrop 1920x1080 (y200-1280) -> 1600x900 q82; caption WP kosong. Sisipan setelah paragraf putih telur, sebelum paragraf arsitektur/sotoh.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 535,
+ "sources": [
+  "https://kepri.antaranews.com/berita/13616/masjid-penyengat-peninggalan-kerajaan-melayu-abad-ke-19 (DITAUTKAN, satu-satunya link keluar; Antara Kepri 6/8/2010, wawancara Ketua Pengurus Raja H Abdurrahman)",
+  "https://travel.kompas.com/read/2019/12/01/155748027/kisah-telur-jadi-perekat-masjid-raya-sultan-riau-yang-berdiri-tahun-1832 (disebut nama tanpa link)",
+  "https://www.detik.com/sumut/detiksumut/d-7076840/sejarah-pembangunan-masjid-raya-sultan-riau-penyengat (disebut nama tanpa link; 7/12/2023)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Wisata Halal evergreen, destinasi belum pernah ditulis (search 'Penyengat' kosong). Beda dari Wisata Halal 14 hari (Sidoarjo, Suriansyah, Demak, Al-Mashun, Al Jabbar, Muhammad Ali Kairo, Baiturrahman, MAJT, Masjid Raya Sumbar, Menara Kudus, dll.). Sumber berbeda versi: tahun pendirian (Antara 1803 vs detik 1761-1812) -> keduanya disebut; jumlah kubah (Antara/detik 13 kubah + 4 menara = 17; Kompas 17 kubah termasuk menara) -> dipakai versi Antara dengan kutipan; jumlah pintu/jendela beda antar-sumber -> tidak ditulis. Antara 2010 menyebut 'belum pernah dipugar sejak 1832' dan ongkos pompong Rp5.000 -> tidak ditulis (data lama). Ritual injak tanah Makkah dan Ratib Saman (Kompas/Antara) sengaja tidak ditulis. Raja H Abdurrahman disebut 'Ketua Pengurus saat itu' karena wawancara 2010. Link internal: 18383 (Suriansyah). Calon digugurkan: Masjid Cheng Ho Surabaya (foto Wikimedia Surabaya hanya CC BY-SA & rawan salah identitas), Masjid Sultan Ternate (tidak dicek setelah Penyengat punya foto CC0)."
+}

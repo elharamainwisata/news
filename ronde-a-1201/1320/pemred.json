@@ -1,0 +1,32 @@
+{
+ "post_id": 20408,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Malam harinya, Pusat Meteorologi Nasional (NCM) mengeluarkan peringatan",
+   "new": "Pada hari yang sama, Pusat Meteorologi Nasional (NCM) mengeluarkan peringatan"
+  },
+  {
+   "old": "mengikuti petunjuk keselamatan yang disiarkan media dan kanal resmi.",
+   "new": "mengikuti petunjuk keselamatan yang disiarkan media massa dan media sosial."
+  },
+  {
+   "old": "Di Madinah, air hujan mengalir deras di Wadi Al-Aqiq, lembah terbesar di kota itu yang membentang di sisi barat daya. SPA mencatat aliran air menarik warga dan pengunjung datang ke lembah tersebut. Pengelola kawasan yang kini dilengkapi jalur pejalan kaki dan sepeda itu tetap mengingatkan pengunjung agar menjauhi alur air selama masih mengalir.",
+   "new": "Seusai hujan, air banjir mulai mengalir di alur-alur Wadi Al-Aqiq, lembah terbesar dan paling dikenal di Madinah yang terletak di sisi barat daya kota. SPA mencatat aliran air itu menarik warga dan pengunjung datang ke lembah tersebut. Penataan lembah, yang mencakup jalur pejalan kaki dan sepeda, disertai imbauan keselamatan agar pengunjung menjauhi alur air selama masih mengalir."
+  },
+  {
+   "old": "sedangkan pada Februari sebagian Makkah dan Madinah masih masuk daftar",
+   "new": "sedangkan pada Februari Makkah dan sebagian Madinah masih masuk daftar"
+  },
+  {
+   "old": "Gelombang hujan serupa sempat melanda Makkah pada pekan ketiga November, seperti diberitakan dalam artikel <a href=\"https://news.elharamainwisata.com/hujan-petir-dan-hujan-es-diprakirakan-di-makkah-hingga-selasa-jemaah-umrah-diminta-jauhi-lembah/\">hujan petir dan hujan es di Makkah</a>. Hingga berita ini disusun, peringatan cuaca NCM diperbarui setiap hari dengan jam berlaku yang bisa berbeda antardaerah, sehingga jadwal ziarah sebaiknya dicek ulang pada hari yang sama.",
+   "new": "Jam berlaku peringatan NCM bisa berbeda antardaerah, sehingga jemaah yang berada di Madinah sebaiknya memeriksa peringatan terbaru pada hari yang sama sebelum berangkat ziarah."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama 20404: pelataran marmer Masjid Nabawi basah memantulkan bayangan, payung raksasa, kubah hijau & menara, jemaah berjalan, langit mendung; logo SPA terpotong, kredit kecil 'Foto: SPA' kanan bawah, 1600x900 - LOLOS (foto resmi SPA N2739479, cocok berita hujan Madinah, nuansa umrah/ziarah). Sisipan 20406: air cokelat mengalir di alur berbatu Wadi Al-Aqiq, pepohonan, jembatan & pegunungan di latar, kredit 'Foto: SPA' - LOLOS (SPA N2739554). Tanpa caption WP, bukan foto haji, bukan CC BY.",
+ "catatan": "Sumber dibuka (raw SPA JSON + link keluar dicek 200): N2739479 (hujan ringan-sedang Madinah Senin 30/11, berawan, peluang hujan susulan) cocok; N2740000 (peringatan NCM: hujan lebat, angin kencang, jarak pandang nol, hujan es, banjir bandang, petir; Yanbu, Al-Hanakiyah, Al-Mahd, Khaybar, Al-Ais, Al-Rayis; 23.00 malam ini s.d. Selasa 13.00) cocok persis, konversi 03.00-17.00 WIB benar (UTC+3 -> UTC+7); 'Malam harinya' tidak tertulis di sumber (SPA hanya 'today') -> 'Pada hari yang sama'. N2738370 (Pertahanan Sipil Sabtu 28/11; Ahad-Kamis; Makkah sedang, Madinah sedang-lebat) cocok; 'kanal resmi' diganti 'media massa dan media sosial' sesuai sumber. N2739554 Wadi Al-Aqiq: 'deras' & 'pengelola' tidak di sumber -> paragraf ditulis ulang sesuai sumber (southwestern, best-known & largest, jalur pejalan kaki/sepeda, imbauan menjauhi alur). N2739846 (link keluar satu-satunya, judul halaman cocok): Des 55% Makkah/Riyadh/Al-Baha/Asir/Najran/Timur; Jan 40-55% termasuk sebagian Madinah & Makkah; Feb 40-75% - sumber menulis Makkah (utuh) dan 'parts of Madinah' -> dikoreksi; suhu 55-80%, hingga ~2 C di Najran/Asir timur/Riyadh selatan/Timur barat daya cocok. Hari/tanggal: 28/11 Sabtu, 30/11 Senin, 1/12 Selasa, 3/12 Kamis benar. Paragraf rujukan 'Gelombang hujan serupa ... seperti diberitakan' (pola 'sebelumnya memberitakan', TAMBAHAN 1 Des) + klaim 'peringatan NCM diperbarui setiap hari' (tak bersumber) diganti satu kalimat praktis; link internal Makkah ikut lepas, link internal busana musim dingin (200, relevan) tetap. Link keluar = 1. Judul 85 kar, excerpt 147 kar satu kalimat, ~495 kata setelah perbaikan. Tidak dobel 14 hari (19172 hujan Makkah 21 Nov beda wilayah/waktu). Tanpa travel lain."
+}

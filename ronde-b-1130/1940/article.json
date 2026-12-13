@@ -1,0 +1,44 @@
+{
+ "slot": "2026-11-30T19:40:00",
+ "category": 29,
+ "title": "1.964 Calon Petugas Haji 2027 Dilatih Hampir Sebulan, Penempatan di Armuzna Dipetakan sejak Awal",
+ "excerpt": "Kemenhaj melatih 1.964 calon PPIH Arab Saudi 2027 hingga 18 Desember dan mulai memetakan penempatan petugas di Armuzna agar tak ada titik layanan kosong.",
+ "tags": [
+  34,
+  538,
+  292,
+  212,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/1940/pembukaan-pelatihan-ppih-arab-saudi-2027-utama.jpg",
+   "alt": "Menteri Haji dan Umrah bersama pejabat TNI, Polri, dan Kemenhaj menekan tombol pembukaan pelatihan PPIH Arab Saudi 2027 di Asrama Haji Jakarta",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Tujuh pejabat (berompi Kemenhaj, seragam loreng TNI, seragam Polri, kemeja putih) di atas panggung bersama-sama menekan tombol di podium putih, latar bendera dan ornamen emas, kepala hadirin terlihat di bawah; tajam, 1280x720.",
+   "evidence": "thumbnail rilis haji.go.id 'Pelatihan PPIH Arab Saudi 2027 Resmi Dibuka, Menhaj Tegaskan Petugas adalah Pelayan Tamu Allah' (29/11) https://haji.go.id/uploads/general/7d26fad6-4a08-4d64-92b5-24b123b5aafa-1795936065356.jpg (asli 1280x854, crop 16:9)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/1940/wamenhaj-dahnil-arahan-pelatihan-ppih-2027.jpg",
+   "alt": "Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak memberi arahan kepada peserta pelatihan PPIH 2027",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berkacamata bulat, topi loreng, rompi krem bertuliskan DAHNIL ANZAR berbicara memegang mikrofon sambil mengacungkan telunjuk di depan latar panggung gelap; tajam, 1280x720.",
+   "evidence": "thumbnail rilis haji.go.id 'Wamenhaj: Pelatihan Bukan Jaminan Berangkat, Petugas Haji 2027 Harus Lulus Seleksi' (28/11 22:52 UTC) https://haji.go.id/uploads/general/8ea1e354-8b3f-4f07-abbf-81518828d6e5-1795934010761.jpeg; nama tertulis di rompi",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI REGULER",
+ "word_count": 510,
+ "sources": [
+  "https://haji.go.id/berita/kemenhaj-gembleng-1964-petugas-haji-selama-sebulan-perkuat-profesionalisme-dan-integritas-pelayanan-jemaah-1795927595699",
+  "https://haji.go.id/berita/kemenhaj-siapkan-penempatan-petugas-armuzna-sejak-awal-antisipasi-kekosongan-pelayanan-1795935828486",
+  "https://haji.go.id/berita/wamenhaj-pelatihan-bukan-jaminan-berangkat-petugas-haji-2027-harus-lulus-seleksi-1795934010767",
+  "https://haji.go.id/berita/pelatihan-ppih-arab-saudi-2027-resmi-dibuka-menhaj-tegaskan-petugas-adalah-pelayan-tamu-allah-1795930351138"
+ ],
+ "haji_go_id": "pusat https://haji.go.id/berita/kemenhaj-gembleng-1964-petugas-haji-selama-sebulan-perkuat-profesionalisme-dan-integritas-pelayanan-jemaah-1795927595699 (+3 rilis pusat peristiwa sama, tanpa link)",
+ "bpkh": "tidak",
+ "notes": "MEMAKAI JATAH HAJI REGULER 1/hari (hari ini belum terpakai: hanya 20173 Nusuk & 19033 edukasi haji khusus). Empat rilis pusat dari peristiwa yang sama (pembukaan pelatihan PPIH 29/11) digabung jadi SATU artikel; rilis-rilis ini jangan dipakai slot lain. Link keluar 1. GAMBAR: aturan gambar utama haji = rombongan Armuzna sudah dicoba: album HAJJ 1447 idx 247-258 (swafoto balkon), 334-401 (pose 2-4 orang), 303-333/406-418/1177-1182 (tenda: banyak spanduk 'Kafilah Jemaah Haji 1447H ... Iman Wisata' = travel lain -> dilarang; 326/328/330/331 satu sesi dengan featured 19529/19663/19033/19032 -> dobel; 1179 close-up wajah). Pexels 'mina hajj'/'arafat' tak ada Armuzna (38461907 = Jabal Nur, ada kaos bertulisan grup travel). Maka dipakai foto rilis (diizinkan brief: 'foto rilis'), topiknya memang pelatihan petugas. Bila Juragan/Pemred tetap mau Armuzna, perlu foto baru dari album lain. Calon digugurkan: Garuda Solo-Jeddah (Kompas 23/11, 7 hari, mitra operator bermerek), Malika pemenang umrah gratis Nusuk (topik undian sudah 19655), kasus Boyolali/Madina (kasus biro), daftar berhak lunas haji khusus (sudah 19463), petugas Armuzna versi terpisah (digabung di sini). Lihat ../viral.txt."
+}

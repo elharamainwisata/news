@@ -1,0 +1,19 @@
+{
+ "post_id": 21126,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [],
+ "title_new": null,
+ "excerpt_new": "Museum Al-Qur’an di Distrik Budaya Hira, Makkah, memamerkan contoh pelepah kurma, salah satu media pencatatan wahyu pada masa Rasulullah SAW.",
+ "topic_type": "LAIN",
+ "ganti_foto": {
+  "posisi": "utama",
+  "file": "/home/khaeruddien/elharamain-news/ronde-b-1206/1700/pelepah-kurma-museum-al-quran-makkah-crop-asli.jpg",
+  "alt": "Benda-benda contoh media tulis wahyu bertuliskan huruf Arab dalam rilis SPA tentang pelepah kurma di Museum Al-Qur’an Makkah",
+  "caption": "",
+  "asal": "SPA N2739578 foto M11349345 (raw/M11349345.jpg), crop asli kotak 0,140,1600,1040 + kredit kecil 'Foto: SPA'; tanpa tambalan/cermin",
+  "terlihat": "Lima benda panjang/pipih bertuliskan aksara Arab di atas latar abu gelap; logo SPA terbuang seluruhnya; ujung atas benda lengkung terpotong sekitar 37 px dan ujung bawahnya sekitar 17 px (tak terhindarkan pada 16:9)."
+ },
+ "gambar": "utama lama pelepah-kurma-pencatatan-wahyu-museum-al-quran-makkah.jpg (media 21121): objek sesuai subjek, tetapi logo SPA ditambal salinan cermin latar dan sisi kiri-kanan diperlebar dengan cermin (pad.py) = manipulasi, GAGAL, usul ganti_foto crop asli (sudah dilihat, pojok kiri atas bersih, LOLOS; judul tertebak karena menunjukkan benda alas tulis kuno bertuliskan Arab). sisipan pengunjung-etalase-mushaf-museum-al-quran-makkah.jpg (21122): pengunjung mengamati etalase mushaf dengan menara rak buku bundar, pojok kiri atas dizoom bersih dari logo SPA, kredit Foto: SPA, LOLOS.",
+ "catatan": "Induk: unggah ganti_foto sebagai featured_media baru (caption kosong) sebelum 17:00; excerpt diganti; isi tidak diubah. Astra (SEDANG, excerpt): benar & ditindak - SPA menulis 'displays examples of palm fronds', excerpt kini memakai 'contoh'. Astra (visual utama/sisipan): sesuai. Dibuka: SPA N2739578 (30/11/2026, API en), SPA N2275422 (peresmian, Wagub Pangeran Saud bin Mishaal, Maret 2025), Arab News 3014607 (usub/riqa/aktaf/likhaf, riwayat Zaid, Yamamah, museum pertama, samping Gunung Hira, Guinness, Mushaf Biru, kiswah, mosaik 77 m2 >1 juta keping) dan node/2650739 (13/07/2026, model replika), NU Online dua artikel (pencatat wahyu, belum ada kertas, Abu Bakar-Umar-Hafshah): cocok. Dua link internal 200; link keluar 1 (SPA). Topik berbeda dari 19599 (mushaf Kufi, 25/11). Bentuk benda di foto utama sebagian menyerupai tulang; identitas bersandar pada rilis SPA dan keterangan Arab News 'Examples of usub'."
+}

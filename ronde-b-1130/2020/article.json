@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-30T20:20:00",
+ "category": 28,
+ "title": "Imam Masjidil Haram: Jangan Pertaruhkan Agama, Modal Paling Berharga Seorang Mukmin",
+ "excerpt": "Khutbah Jumat Masjidil Haram 27 November mengingatkan mukmin agar tidak mempertaruhkan iman, salat, dan akal, serta berhati-hati memilih teman dekat.",
+ "tags": [34, 113, 147, 218, 71],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/2020/utama-imam-masjidil-haram-ghazzawi-khutbah.jpg",
+   "alt": "Imam Masjidil Haram Syekh Faisal Ghazzawi menyampaikan khutbah Jumat di mimbar dengan latar Ka'bah",
+   "caption": "",
+   "seen": "Imam bersorban dan berjubah putih bergaris emas berdiri di mimbar putih, membaca kertas di depan empat mikrofon emas; latar belakang kiswah Ka'bah hitam bersulam emas dan arkade Masjidil Haram. Logo SPA kiri atas sudah terpotong; kredit kecil 'Foto: SPA' di kanan bawah.",
+   "evidence": "SPA N2737619 (en) 'Grand Mosque Imam Warns Against Endangering One's Faith in Friday Sermon', foto utama M11331508 (is_main, caption = judul rilis) https://portalcdn.spa.gov.sa/backend/original/202611/M11331508.jpeg; isi rilis menyebut Sheikh Faisal Ghazzawi. Belum dipakai 7 hari (grep paket).",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/2020/sisipan-jemaah-salat-jumat-depan-kabah.jpg",
+   "alt": "Jemaah bersujud saat salat Jumat di pelataran Ka'bah, Masjidil Haram, 27 November 2026",
+   "caption": "",
+   "seen": "Ribuan jemaah berpakaian putih bersujud memenuhi pelataran di depan Ka'bah, dua petugas berseragam berdiri dekat Ka'bah, arkade lama Masjidil Haram di kiri atas. 4:5, kredit kecil 'Foto: SPA' kanan bawah, logo SPA terpotong.",
+   "evidence": "SPA N2737619 media_images M11331513 (caption rilis sama) https://portalcdn.spa.gov.sa/backend/original/202611/M11331513.jpeg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 478,
+ "sources": ["https://www.spa.gov.sa/ar/N2737577", "https://www.spa.gov.sa/en/N2737619"],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "Hikmah dari khutbah Jumat Masjidil Haram 27/11/2026 (Syekh Faisal bin Jamil Ghazzawi), teks Arab SPA N2737577 (lengkap) + ringkasan Inggris N2737619. Kutipan langsung diterjemahkan dari teks Arab SPA. Satu link keluar = SPA Arab. Link internal: 19236, 19312. Beda dari 20212 (khutbah Nabawi syukur, N2737620/N2737582). N2737619 pernah jadi fallback Ronde A 28/29 Nov (1420 Dunia islam) tapi tidak terbit (cek judul 14 hari). Foto tokoh = foto SPA dari acara yang diberitakan, kredit kecil di gambar, caption WP kosong. Cadangan digugurkan: tidak perlu NU Online."
+}

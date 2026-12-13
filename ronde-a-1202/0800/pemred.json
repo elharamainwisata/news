@@ -1,0 +1,20 @@
+{
+ "post_id": 20511,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Pendaftaran ini khusus bagi warga negara yang masuk <em>Direct Hajj Program</em> atau Program Haji Langsung, bukan untuk jemaah Indonesia.</p>",
+   "new": "Pendaftaran ini khusus bagi warga negara yang masuk <em>Direct Hajj Program</em> atau Program Haji Langsung. Indonesia tidak termasuk dalam daftar negara program tersebut.</p>"
+  },
+  {
+   "old": "<p>Daftar negara peserta untuk musim 1448 H bisa saja diperbarui. Hingga berita ini disusun, kementerian belum mengumumkan perubahan cakupan negara dalam rilis tersebut.</p>",
+   "new": "<p>Hingga berita ini disusun, daftar negara peserta untuk musim 1448 H belum diumumkan terpisah.</p>"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama: bingkai ponsel berisi tangkapan layar asli beranda hajj.nusuk.sa (logo Nusuk Hajj, 'Your Gateway to a Journey of a Lifetime', tombol Start Registration/Registration Assistance) di atas foto asli ribuan jemaah berihram berpayung di Jabal Rahmah, Arafah (Pexels 12765575, tanpa kredit); kredit kecil 'Tangkapan layar: Nusuk Hajj'. Sesuai aturan fitur Nusuk (layar resmi di atas foto asli) dan foto khas haji -> lolos. Tanpa sisipan. Catatan: foto Pexels lain dari bukit sama (12765598) dipakai di 20170 (30 Nov), sudut berbeda, tidak kembar.",
+ "catatan": "BUKAN haji reguler Indonesia: berita Direct Hajj Program Saudi untuk negara non-kuota; artikel justru menegaskan WNI tetap lewat Kemenhaj RI/PIHK. Haji reguler hari ini dari slot ini: 0. Sumber dibuka: portalapi.spa.gov.sa N2740945 (Makkah, 1 Des 2026 = Selasa, 22:21 waktu setempat -> 'Selasa malam' benar): 1448 AH (2027), Direct Hajj Program, daftar/pilih/pesan paket/bayar tanpa perantara; tahap saat ini buat akun & lengkapi pendaftaran; lihat-banding paket & dompet digital 15 Rajab 1448, booking 1 Syakban 1448; pilih negara tinggal, data pribadi, unggah dokumen, pantau status, hingga 7 anggota keluarga; layanan Tour Guide -> penyedia berizin; satu-satunya kanal resmi; hindari pihak ketiga/iklan/transfer di luar platform; live chat, email, call center +966 920031201 - semua cocok. hajj.nusuk.sa/ServicedCountries (diambil ulang live, masih '1447 H - 2026 G'): 128 entri (Asia 6: East Timor, Hong Kong, Japan, Mongolia, South Korea, Taiwan; Afrika 8; Eropa 45; Am. Utara 33; Am. Selatan 15; Oseania 21), Indonesia tidak ada - cocok. Perbaikan: lede penyangkal '..., bukan untuk jemaah Indonesia' diubah jadi kalimat fakta; paragraf pengisi 'bisa saja diperbarui' dipadatkan. Link keluar 1 (SPA N2740945, halaman yang dikutip); 2 link internal hidup (200) & relevan. 469 kata, judul 88, excerpt 160."
+}

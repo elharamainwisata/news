@@ -1,0 +1,31 @@
+{
+ "post_id": 17683,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Rombongan bermukena di dalam Masjid Nabawi, membentangkan spanduk di kebun kurma, berihram di depan Ka’bah, lalu berfoto di gerbang Bab Abdullah bin Abbas di Thaif. Kegiatan itu terekam dalam album dokumentasi grup yang memuat foto bertanggal 20 hingga 26 Juli 2026.",
+   "new": "Jemaah perempuan berfoto bermukena di dalam Masjid Nabawi, rombongan membentangkan spanduk di kebun kurma, berihram di depan Ka’bah, lalu berfoto di gerbang Bab Abdullah bin Abbas di Thaif. Rangkaian kegiatan itu berlangsung pada 20 hingga 25 Juli 2026."
+  },
+  {
+   "old": "Siang itu sebagian jemaah juga mencoba",
+   "new": "Pada hari yang sama, sebagian jemaah juga mencoba"
+  },
+  {
+   "old": "Malam harinya, rombongan duduk di dalam gerbong kereta cepat menuju Makkah, sebagian tersenyum ke arah kamera dengan tas tetap di pangkuan.",
+   "new": "Setelah itu, rombongan duduk di dalam gerbong kereta cepat menuju Makkah."
+  },
+  {
+   "old": "Foto bertanggal Jumat (24/7/2026) memperlihatkan jemaah laki-laki berdiri dalam saf",
+   "new": "Jumat (24/7/2026), jemaah laki-laki berdiri dalam saf"
+  },
+  {
+   "old": "Sore harinya, rombongan berfoto di depan gerbang",
+   "new": "Setelah itu, rombongan berfoto di depan gerbang"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (depan-kabah): puluhan jemaah berihram/bermukena hitam berpose malam hari di pelataran tawaf dengan Ka'bah di belakang, Drive album 19 JULI 2026 PLATINUM - LOLOS. Sisipan Nabawi (4:5): sekitar sebelas jemaah perempuan bermukena putih motif ungu di dalam Masjid Nabawi (tiang putih-emas, karpet hijau) - LOLOS. Sisipan kebun kurma: rombongan berseragam biru membentangkan spanduk Elharamain PLATINUM di bawah pohon kurma - LOLOS (spanduk memuat tanggal grup dalam gambar, tidak disalin ke teks). Sisipan Thaif: rombongan berpayung biru dengan spanduk di depan gerbang bertuliskan Arab 'Bab Abdullah bin Al-Abbas' - LOLOS. Semua dari Drive Elharamain, caption 'Foto: Dokumentasi Elharamain Wisata'.",
+ "catatan": "Dicek terhadap 84 foto album Drive (raw/samp.txt + contact sheet): Nabawi 20/7, Quba (masjid putih berkubah-menara) dan kebun kurma, unta & ATV 21/7, ihram + kereta cepat 22/7, depan Ka'bah 23/7 dini hari, saf salat berlatar menara jam 24/7, Jabal Rahmah (bukit batu + tugu) 24/7, kereta gantung & gerbang Bab Abdullah bin Abbas Thaif 25/7 - semua cocok, hari/tanggal benar. Tidak ada tanggal keberangkatan, nama jemaah, kutipan, maskapai, hotel. Perbaikan: kalimat meta 'terekam dalam album ... foto bertanggal' dan 'Foto bertanggal ... memperlihatkan' dihapus/ditulis lurus; keterangan jam 'Siang itu/Malam harinya/Sore harinya' dihapus karena timestamp WhatsApp tidak pasti zona waktunya (gerbang Thaif tampak terik siang, bukan sore); 'Rombongan bermukena' diluruskan menjadi jemaah perempuan. Tanggal kegiatan berasal dari timestamp file WhatsApp (bisa meleset bila foto dikirim belakangan) - tidak bisa diverifikasi lebih jauh. Identitas Quba tidak tertulis di foto, tapi bentuk masjid khas."
+}

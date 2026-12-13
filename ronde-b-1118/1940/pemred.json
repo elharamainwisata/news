@@ -1,0 +1,23 @@
+{
+ "post_id": 18860,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Mukomuko. Kita akan segera menyampaikan data dukung",
+   "new": "Mukomuko. Langkah Pemerintah Daerah Kabupaten Mukomuko tentu sangat tepat dalam rangka menghadirkan dan memberikan layanan kemudahan penerbitan paspor masyarakat, terutama jemaah haji dan umrah. Kita akan segera menyampaikan data dukung"
+  },
+  {
+   "old": "seperti ke Kerinci atau Padang di Sumatera Barat,",
+   "new": "seperti ke Kerinci di Jambi atau Padang di Sumatera Barat,"
+  },
+  {
+   "old": "Pemerintah Kabupaten Mukomuko juga menyiapkan gedung layanan serta jaringan komunikasi",
+   "new": "Pemerintah Kabupaten Mukomuko juga mendorong kesiapan gedung layanan serta jaringan komunikasi"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (thumbnail resmi rilis bengkulu.haji.go.id, 16:9): ruang tamu kantor, pria berbatik kuning, pejabat berseragam dinas cokelat dan dua orang lain duduk di sofa berdiskusi, standing banner 'Layanan Nol Rupiah' - cocok dengan subjek, caption 'Foto: Kementerian Haji dan Umrah RI' benar. LOLOS.",
+ "catatan": "Dicek via API bengkulu.haji.go.id: 270 km, Kanim Kelas I TPI Bengkulu, Kerinci/Padang, Bupati H. Chairul Huda, Kepala Kankemenhaj H. Darmanto, Kepala Kesbangpol M. Arpi, Timpora, Ditjen Imigrasi; terbit Rabu 18/11/2026 (03:12 UTC). Perbaikan: kutipan Darmanto di artikel menghapus satu kalimat tengah tanpa tanda -> dikembalikan utuh sesuai rilis; Kerinci bukan di Sumbar -> diberi Jambi; 'menyiapkan gedung' -> 'mendorong kesiapan gedung' sesuai rilis. Link keluar 1 (halaman rilis, HTTP 200). Judul 87, excerpt 149 karakter. Tanpa frasa terlarang/travel lain. Rilis tak menyebut tanggal pertemuan/target pembukaan, artikel sudah jujur soal itu."
+}

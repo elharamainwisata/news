@@ -1,0 +1,19 @@
+{
+ "post_id": 18919,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menurut rilis itu, pemeriksaan bertujuan memperoleh klarifikasi mengenai dugaan fasilitasi perjalanan ibadah umrah oleh pihak yang belum memiliki izin resmi.",
+   "new": "Menurut rilis itu, pemeriksaan dimaksudkan untuk meminta penjelasan PPIU tersebut atas dugaan membantu pihak tak berizin menyelenggarakan perjalanan umrah."
+  },
+  {
+   "old": "Pemeriksaan di Riau menambah daftar penertiban PPIU yang meminjamkan izin.",
+   "new": "Pemeriksaan di Riau menambah daftar penertiban terhadap PPIU yang diduga meminjamkan izin."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Kanwil Kemenhaj Riau memeriksa PPIU berizin yang diduga memfasilitasi travel umrah tanpa izin dan meminta calon jemaah mengecek izin lewat aplikasi Satu Haji.",
+ "gambar": "Foto utama: ilustrasi fotorealistik pasangan paruh baya Indonesia (istri berjilbab, suami berpeci dan batik) memeriksa brosur, kuitansi, dan ponsel di meja kantor, petugas berseragam khaki menunjuk berkas; tanpa teks terbaca, logo, bendera, atau masjid; bukan foto Elharamain; caption 'Ilustrasi' -> LOLOS. Tanpa gambar sisipan.",
+ "catatan": "Berita negatif dengan imbauan jelas, nada tenang -> layak. Nama travel/PPIU: tidak ada di judul/isi/excerpt/alt (rilis 2/11 menyebut dua nama perusahaan, tidak dikutip) -> aman; link internal ke artikel Siskopatuh dan cara cek travel berizin dicek tanpa nama PT. Fakta dicek ke API riau.haji.go.id: rilis 18/11 (Rabu, Tim Bina dan Pengendalian, BAPK, PMHU 2/2026 judul lengkap) cocok; rilis 2/11 (Senin): Defizon, Pasal 55 ayat (1) huruf b, denda 4x bank garansi Pasal 55 ayat (4), rekomendasi blokir Siskopatuh, Rahmad Indra, UU 14/2025 Pasal 122 jo 115 (6 tahun/kategori VI), kutipan Rahmad persis, Satu Haji, 5 Pasti Umrah cocok; imbauan Defizon Jumat 2/10/2026 cocok. Perbaikan: kalimat tujuan pemeriksaan hampir menyalin rilis ditulis ulang; 'PPIU yang meminjamkan izin' diberi 'diduga' (rilis 18/11 hanya dugaan); excerpt dua kalimat dijadikan satu (158 kar.). Link keluar 1 (rilis 18/11, valid). Judul 98 kar."
+}

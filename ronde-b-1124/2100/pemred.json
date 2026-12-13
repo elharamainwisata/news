@@ -1,0 +1,15 @@
+{
+ "post_id": 19531,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Muti menyebut produk rumahan semacam ini kerap dibuat untuk kebutuhan salon, diberi nama dan label sendiri, dan berpotensi belum mengantongi izin edar resmi.",
+   "new": "Menurut Muti, banyak produk rumahan itu dibuat untuk memasok salon. Produsennya memberi merek dan label sendiri, sementara izin edar resminya bisa jadi belum ada."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (lppom-kmi-2026-kosmetik-halal.jpg): panggung Konferensi Muslimah Indonesia 2026 (Komisi PRK MUI), perempuan berjilbab berdiri memegang mikrofon di samping dua pembicara duduk, dua layar LPPOM 'Apa itu ekosistem halal?', kredit kecil 'Foto: MUI' pojok kanan bawah; foto resmi MUI dengan caption sumber menyebut Muti Arintawati -> LOLOS (agak lembut karena upscale). Sisipan (kosmetik-lipstik-bedak-perona, id 19516): perona pipi, lipstik, bedak padat, kalung emas, dan tulip ungu di meja putih, tanpa merek/orang; Wikimedia CC0 tanpa caption -> LOLOS.",
+ "catatan": "Dicek ke mui.or.id (raw/lppom.html): nama/jabatan Muti Arintawati, Senin 23/11/2026 Novotel Pulomas, 'puluhan tahun', kutipan langsung persis, produk rumahan/salon/izin edar, obat 'darurat', barang gunaan kulit, logo halal, regulasi BPJPH ~2 bulan lalu, gambar babi/'nonhalal', implementasi/penegakan hukum - semua cocok. Tanggal 23-24 Nov & Komisi PRK MUI cocok dengan artikel MUI KMI kedua. Diperbaiki: kalimat produk rumahan nyaris menyalin sumber. 1 link keluar (MUI, halaman yang dikutip) + 2 internal. Excerpt 152 karakter. Topik LAIN (halal); penutup memberi saran praktis jemaah (tidak diatribusikan ke narasumber)."
+}

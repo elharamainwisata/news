@@ -1,0 +1,19 @@
+{
+ "post_id": 17906,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Lembaga nirlaba ini menjadi satu dari sekitar 520 lembaga yang ambil bagian dalam konferensi tersebut, menurut Menteri Haji dan Umrah Arab Saudi Tawfiq Al-Rabiah seperti dikutip ",
+   "new": "Lembaga nirlaba ini ikut membuka paviliun di konferensi yang menurut Menteri Haji dan Umrah Arab Saudi Tawfiq Al-Rabiah diikuti sekitar 520 lembaga, seperti dikutip "
+  },
+  {
+   "old": "Hingga berita ini disusun, belum ada pengumuman tentang cara jemaah mengakses layanan badal umrah atau tanya jawab keagamaan Hadiyah secara langsung.",
+   "new": "Rilis itu juga tidak menjelaskan cara jemaah mengakses layanan badal umrah atau tanya jawab keagamaan Hadiyah secara langsung."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (hadiyah-asosiasi-pelayan-jemaah-spa.jpg, 1600x900): dua pria bergamis putih (tanpa wajah) menenteng tas kain hijau berlogo dan bertulisan HADIYAH; foto resmi SPA rilis N2723764, logo SPA terpotong, kredit kecil 'Foto: SPA' kanan bawah, caption WP kosong - LOLOS. Sisipan (hadiyah-air-mineral-berfortifikasi-spa.jpg): petugas bersurban putih dan rompi toska menjelaskan kepada pengunjung di paviliun pameran, botol-botol minuman berwarna di meja; foto SPA rilis yang sama, logo terpotong, kredit 'Foto: SPA' - LOLOS (rasio 16:9, bukan 4:5, tidak dipersoalkan).",
+ "catatan": "Sortir: layanan jemaah (air minum, badal umrah), aman. Fakta dicek ke API SPA: N2723764 (Makkah, 11/11/2026 = Rabu; 300 juta penerima, 18 tahun, Makkah-Madinah-titik perjalanan; MoU dengan King Abdulaziz Endowment for Ain Al-Aziziyah; Pangeran Saud bin Mishaal, Dr. Hatem Al-Marzouki; layanan air, makanan, hadyu, kurban, kafarat, badal umrah, tanya jawab+terjemah, Al-Qur'an; unit bergerak air dingin, air diperkaya vitamin & mineral, heat exhaustion, pelatihan; berdiri 2009, berkantor pusat di Makkah, asosiasi Saudi pertama) - semua cocok. N2724584: Wali Kota Musad Aldaood, Dr. Majdi Hariri wakil ketua, inisiatif lingkungan/kualitas hidup/wajah kota - cocok. N2724504: sekitar 520 lembaga (Menteri Tawfiq/Tawfig Al-Rabiah) - cocok, tetapi menteri tidak menyebut Hadiyah, jadi kalimat diubah agar angka 520 diatribusikan ke konferensi, bukan klaim tentang Hadiyah. Kalimat 'belum ada pengumuman' (tak terverifikasi) diganti 'rilis itu juga tidak menjelaskan'. Gaya dan pembuka sesuai; tidak ada travel lain."
+}

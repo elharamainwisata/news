@@ -1,0 +1,19 @@
+{
+ "post_id": 18307,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Setelah beristirahat, jemaah melanjutkan dari putaran yang diyakini.",
+   "new": "Tawaf yang diselingi istirahat tetap sah."
+  },
+  {
+   "old": "Bila tetap ragu, ambil jumlah terkecil dan tambahkan satu putaran tanpa perlu cemas.",
+   "new": "Bila tetap ragu, ambil jumlah terkecil lalu genapkan hingga tujuh putaran tanpa perlu cemas."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama tawaf-mataf-kabah-malam.jpg: malam di mataf, Ka'bah, menara jam Makkah dan menara masjid, jemaah berihram/bergamis di pelataran tanpa close-up wajah; sesuai topik, tanpa caption - LOLOS. Sisipan jemaah-berihram-area-sai.jpg: koridor marmer beratap ornamen dipenuhi jemaah berihram berjalan membelakangi kamera, beberapa bertas biru bertuliskan Elharamain; sesuai konteks sa'i, tanpa caption, tanpa wajah menghadap kamera - LOLOS.",
+ "catatan": "Fakta dicek terhadap salinan raw/ dan ambil ulang app.nu.or.id FAQ (HTTP 200, halaman yang dikutip): tujuh putaran syarat, ambil bilangan terkecil (contoh dua/tiga), hitungan sa'i Shafa-Marwah berakhir di Marwah, kutipan 'Seperti dalam tawaf, prinsipnya lebih baik melebihkan putaran ketimbang mengurangi' persis. MUI: asy-Syathiri, Syarh al-Yaqut an-Nafis, kaidah serupa rakaat, Syadzarwan & kembali ke titik semula - cocok. NU sembilan syarat (ref. at-Tsimar al-Yani'ah, Nawawi al-Bantani): ragu setelah selesai tidak berpengaruh - cocok. Hanif Rahman (LBM NU Purworejo), Hasyiyah at-Tarmasi/Syekh Mahfudz Termas, orang adil, As-Subki, alasan rakaat vs tawaf - cocok. Istirahat: al-Umm, Asna al-Mathalib, muwalah sunnah - cocok; tetapi kalimat 'melanjutkan dari putaran yang diyakini' tidak ada di sumber -> diganti 'Tawaf yang diselingi istirahat tetap sah' (didukung Asna al-Mathalib). Tips penutup 'tambahkan satu putaran' tidak tepat secara fiqih (yang benar: genapkan hingga tujuh) -> diperbaiki. Link keluar 1 (NU FAQ), 2 link internal HTTP 200. Judul 85 kar, excerpt 149 kar. Tanpa em-dash/travel lain/frasa AI terlarang. Catatan: foto utama 0820 (IMG_4326) satu sesi dengan file tak terpakai suasana-mataf di folder 0800."
+}

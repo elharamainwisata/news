@@ -1,0 +1,50 @@
+{
+ "post_id": 18311,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Dokumentasi perjalanan rombongan juga merekam ziarah ke Thaif, mulai dari naik kereta gantung Al Hada hingga berfoto di gerbang Masjid Abdullah bin Abbas.",
+   "new": "Rombongan juga berziarah ke Thaif, mulai dari naik kereta gantung Al Hada hingga berfoto di gerbang Bab Abdullah bin Abbas."
+  },
+  {
+   "old": "Album foto grup ini dibuka dengan suasana Madinah. Pada foto bertanggal Selasa (21/7/2026), jemaah perempuan",
+   "new": "Perjalanan rombongan di Madinah berlangsung pada Selasa (21/7/2026). Jemaah perempuan"
+  },
+  {
+   "old": "Foto lain menunjukkan jemaah menunaikan salat di dalam masjid, lalu berfoto lagi",
+   "new": "Jemaah juga menunaikan salat di dalam masjid, lalu berfoto lagi"
+  },
+  {
+   "old": "Siang harinya rombongan bergeser ke kawasan Uhud. Latar bukit cokelat kemerahan tampak di banyak foto, dengan jemaah yang mencoba menunggang unta",
+   "new": "Hari itu rombongan juga mengunjungi kawasan Uhud. Dengan latar bukit cokelat kemerahan, jemaah mencoba menunggang unta"
+  },
+  {
+   "old": "Dokumentasi berikutnya memperlihatkan jemaah laki-laki sudah mengenakan kain ihram,",
+   "new": "Jemaah laki-laki kemudian mengenakan kain ihram,"
+  },
+  {
+   "old": "Foto malam hari menampilkan jemaah berihram berdiri di pelataran",
+   "new": "Pada malam hari, jemaah berihram berdiri di pelataran"
+  },
+  {
+   "old": "Ziarah ke Arafah terekam pada foto bertanggal Sabtu (25/7/2026). Jemaah berpakaian hitam",
+   "new": "Rombongan berziarah ke Arafah pada Sabtu (25/7/2026). Jemaah berpakaian hitam"
+  },
+  {
+   "old": "Lokasi ini menjadi salah satu tujuan ziarah yang hampir selalu ada dalam jadwal jemaah umrah, seperti juga terekam dalam liputan",
+   "new": "Ziarah ke Jabal Rahmah juga tercatat dalam liputan"
+  },
+  {
+   "old": "karena foto-foto rombongan memperlihatkan terik matahari di Arafah maupun Thaif.",
+   "new": "karena matahari terik di Arafah maupun Thaif."
+  }
+ ],
+ "hapus_blok_gambar": [
+  "jemaah-elharamain-kereta-gantung-al-hada-thaif.jpg"
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (spanduk-jabal-rahmah): sekitar 60 jemaah berbaju hitam bertopi biru, sebagian berpayung, membentangkan spanduk Elharamain Wisata di pelataran berbatu dengan bukit Jabal Rahmah bertugu putih di belakang - cocok, dari album Drive, caption 'Foto: Dokumentasi Elharamain Wisata' benar. LOLOS. Sisipan Quba: puluhan jemaah berseragam biru berbaris/berjongkok dengan spanduk di depan Masjid Quba putih empat menara - cocok, Drive, caption benar. LOLOS. Sisipan kereta gantung: tiga jemaah perempuan berkacamata hitam tersenyum di kabin kuning, wajah memenuhi bingkai (close-up), logo Al Hada tidak tampak di foto ini - GAGAL (aturan hindari close-up wajah jemaah); hapus bloknya (alternatif 0827 di album juga close-up pasangan, tidak dipakai). Sisipan gerbang: sekitar 50 jemaah dengan spanduk di depan gerbang batu berlengkung tiga bertuliskan 'باب عبدالله بن العباس' - cocok, Drive, caption benar. LOLOS. Catatan: spanduk di foto memuat rentang tanggal perjalanan dalam huruf kecil (tidak terbaca di ukuran tampilan); tidak dikutip di teks.",
+ "catatan": "Aturan G: tidak ada tanggal keberangkatan (album 20 Jul tidak disebut; tanggal di teks 21, 22, 25, 26 Juli adalah tanggal kegiatan, hari-harinya benar), tanpa maskapai, kota asal, hotel, nama jemaah/pembimbing, kutipan, atau angka; semua 4 gambar dari album Drive 20 JULI 2026 BRONZE. Diperbaiki: lead 'gerbang Masjid Abdullah bin Abbas' -> 'gerbang Bab Abdullah bin Abbas' (yang terlihat hanya gerbang bertuliskan Bab Abdullah bin al-Abbas, bukan masjid); kalimat meta tentang foto ('Album foto grup ini dibuka', 'foto bertanggal', 'Foto lain menunjukkan', 'Dokumentasi berikutnya memperlihatkan', 'tampak di banyak foto', 'foto-foto rombongan memperlihatkan') ditulis ulang sebagai berita biasa; 'Siang harinya' (jam tak terdokumentasi) -> 'Hari itu'; klaim tak terverifikasi 'hampir selalu ada dalam jadwal jemaah umrah' dihapus. Fakta detikHikmah (12/6/2026, halaman artikel yang benar, satu-satunya link keluar): 70-80 km dari Makkah, lintasan 4,2 km, Al Hada ke Al Kar Tourist Village, 15-20 menit, Rasulullah bersama Zaid bin Haritsah sekitar 619 M - cocok. 2 link internal HTTP 200. Judul 97 karakter, excerpt 150 karakter satu kalimat."
+}

@@ -1,0 +1,36 @@
+NUSUK RONDE A 16 Nov 2026 (slot 08:00, 10:40, 13:20): KOSONG, 0 artikel ditulis.
+Dicek oleh subagen Nusuk pada Senin 16/11/2026 pagi WIB.
+
+ALASAN
+Tidak ada kabar Nusuk baru setelah 13 Nov 2026 di sumber yang bisa dibaca. Layanan Nusuk yang tersisa hanya bahan lama
+(2024-2025) yang sudah tidak bernilai berita, sedangkan topik layanan lain sudah ditulis 11-14 Nov (lihat judul_14hari.txt).
+nusuk.sa sendiri memblokir akses otomatis sejak 13 Nov dan tidak diakali.
+
+YANG SUDAH DICEK
+1. SPA API berbahasa Inggris (portalapi.spa.gov.sa/api/v1/news?page=1..13&locale=en): 260 judul dari 12/11 09:40 UTC
+   sampai 16/11. Isi lengkap 199 berita sejak 12/11 18:00 UTC diambil lewat /api/v1/news/<uuid>, lalu dicari kata
+   "Nusuk": 0 hasil. Berita SPA soal jemaah dalam periode ini hanya:
+   - N2726815 (15/11) Gelang pengaman gratis bagi anak, lansia, dan difabel di Masjidil Haram (bukan Nusuk; juga dimuat
+     Arab News "grand-mosque-extends-safety-wristband-scheme-for-visitors-3012040"). Bisa dipakai slot lain, mis. MEDIA ARAB/Ronde B.
+   - N2726145 (13/11) Penandatanganan perjanjian pengaturan haji 1448 H rampung (tidak menyebut Nusuk).
+   - Khutbah Jumat 13/11, hujan Makkah/Madinah, festival kuda: bukan Nusuk / sudah ditulis.
+   Feed SPA berbahasa Arab (locale=ar) mengembalikan data kosong.
+2. Arab News /saudi-arabia (dibaca 16/11): tidak ada artikel Nusuk; berita teratas soal gelang pengaman Masjidil Haram, MWL, dll.
+3. WebSearch arabnews.com, saudigazette.com.sa, spa.gov.sa, haj.gov.sa, nusuk.sa ("Nusuk app November 2026",
+   "Nusuk pilgrims new service launched", "Nusuk Hajj Umrah ministry announcement this week"): hasil terbaru soal Nusuk adalah
+   kereta listrik tawaf (SPA N2710068, 25 Okt, SUDAH ditulis 13/11) dan kompetisi Nusuk (SUDAH ditulis 12/11). Tidak ada yang bertanggal setelah 13/11.
+4. haj.gov.sa: daftar Ministry News dirender JavaScript (kosong lewat curl). Halaman yang terbaca hanya berita lama:
+   - "Nusuk tanpa konsumsi internet" (kerja sama STC, Mobily, Zain; asal Agustus 2025, SPA N2374491).
+   - "Layanan keagamaan baru di Nusuk": survei doa, zikir, tasbih elektronik, Al-Qur'an elektronik (terbit 16/9/2024,
+     peluncuran dijanjikan kuartal I 2025; belum terkonfirmasi peluncurannya).
+   Keduanya BELUM pernah ditulis situs, tetapi bukan kabar baru; tidak ditulis supaya tidak menyajikan berita lama sebagai berita.
+   Induk boleh memutuskan memakai "Nusuk tanpa kuota internet" sebagai penjelas layanan (evergreen) bila mau.
+5. Media Indonesia allowlist (antaranews, republika, kompas, detik, cnnindonesia, haji.go.id, infopublik, kemenag) via WebSearch
+   "Nusuk aplikasi jemaah umrah terbaru", "Nusuk November 2026 jemaah": terbaru kompetisi Nusuk (Kompas 7/11, sudah ditulis);
+   lainnya artikel lama (kartu Nusuk haji 2026, umrah mandiri, Raudhah).
+6. Instagram @mynusuk: profil tanpa login tidak memuat daftar unggahan; tidak ada URL unggahan baru yang ditemukan lewat WebSearch.
+7. Topik yang sudah ditulis 11-14 Nov (tidak diulang): Nusuk AI, Raudhah (izin & jam), kepadatan Nabawi, salat/kiblat/khutbah,
+   zamzam, kompetisi, kereta Haramain, Mutawif Digital, izin umrah, eksplorasi, SIM/eSIM, sertifikat, Family & Friends,
+   kartu Nusuk, Wallet, hotel, Adahi, penerbangan, kereta listrik tawaf, penghitung tawaf.
+
+WordPress tidak disentuh. Folder 0800/1040/1320 tidak diisi.

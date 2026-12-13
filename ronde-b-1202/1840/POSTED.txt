@@ -1,0 +1,3 @@
+post 20610 | future 2026-12-02T18:40 | dibuat 11:14 WIB | media utama 20602 (Pexels 18996539, caption kosong) | sisipan 20603 (Pexels 16498673, tanpa caption) | meta jetpack_publicize_feature_enabled di-drop server
+11:27 WIB: 20610 DITAHAN -> status draft (dobel 20192, perintah induk). Media 20602/20603 tetap di library (tak dipakai post aktif).
+Pengganti slot 18:40 = paket 1840b (TIPS SPA Zamzam) SIAP DI DISK, BELUM DIUNGGAH: MCP wordpress-com menolak kredensial (Authorization header rejected) saat media-upload. Induk perlu unggah: 1840b/article.json + 1840b/final.html + 1840b/utama-petugas-isi-gelas-wadah-zamzam-masjidil-haram.jpg (caption kosong), future 2026-12-02T18:40:00, kat 29, tag [34,218,1043,687,1272].

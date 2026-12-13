@@ -1,0 +1,39 @@
+{
+ "slot": "2026-11-21T11:20:00",
+ "category": 23,
+ "title": "Kemenhaj Mukomuko Petakan Empat Titik Rawan Eksploitasi Umrah, Lansia Paling Sering Jadi Korban",
+ "excerpt": "Kemenhaj Mukomuko memetakan empat titik rawan eksploitasi umrah, dari travel ilegal hingga biaya tak transparan, dan membuka verifikasi travel gratis.",
+ "tags": [
+  34,
+  645,
+  688,
+  687,
+  22
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "",
+   "alt": "Tangan jemaah lansia memeriksa kuitansi pembayaran umrah dan paspor dengan kaca pembesar di meja rumah",
+   "caption": "Ilustrasi",
+   "seen": "(belum dibuat - induk membuat ilustrasi dan wajib Read hasilnya)",
+   "evidence": "Berita negatif (eksploitasi/penipuan umrah) -> wajib ilustrasi AI; foto resmi bengkulu.haji.go.id (thumbnail) hanya memperlihatkan pejabat berbatik duduk di meja bertaplak merah di bawah tenda acara seremoni, tidak terkait pemetaan titik rawan, dan berita sensitif -> tidak dipakai.",
+   "ai_prompt": "Ultra-realistic documentary news photograph, shot on full-frame DSLR with 50mm lens, natural available light from a window, realistic skin texture with pores and fine wrinkles, natural imperfect expressions, candid unposed moment, slight film grain, shallow depth of field, true-to-life colors. Inside a simple village house in rural Sumatra, Indonesia: an elderly Indonesian Southeast Asian woman with tan brown skin wearing a plain modest hijab sits at a worn wooden table with her adult son beside her; they carefully examine a payment receipt, a green Indonesian-style passport and a folded travel brochure using a magnifying glass, a cup of tea and a mobile phone on the table, calm and cautious mood. Not CGI, not 3D render, not painting, not illustration, not plastic or airbrushed skin. No readable text on any paper, no logos, no brand names, no flags, no weapons, no blood, no fire, all people fictional (not real public figures), modest Muslim clothing, no Kaaba, no Masjid al-Haram, no Masjid an-Nabawi, no Caucasian, no Western-looking people. Aspect ratio 16:9."
+  },
+  "2": {
+   "file": "",
+   "alt": "Petugas kantor kementerian menjelaskan dokumen kepada pasangan lansia di meja layanan konsultasi",
+   "caption": "Ilustrasi",
+   "seen": "(belum dibuat - induk membuat ilustrasi dan wajib Read hasilnya; opsional, boleh dihapus bila tidak sempat)",
+   "evidence": "Paragraf layanan konsultasi & verifikasi travel gratis Kemenhaj Mukomuko (rilis bengkulu.haji.go.id).",
+   "ai_prompt": "Ultra-realistic documentary news photograph, shot on full-frame DSLR with 35mm lens, natural available light, realistic skin texture with pores and fine wrinkles, natural imperfect expressions, candid unposed moment, slight film grain, shallow depth of field, true-to-life colors. A modest government service counter in a small district office in Sumatra, Indonesia: a young Indonesian Southeast Asian male civil servant with tan brown skin in a plain white long-sleeve shirt and black peci explains a document on the desk to an elderly Indonesian couple (the man in batik shirt and peci, the woman in a modest hijab) who listen attentively; a desktop computer, a stack of folders and a pen on the desk, calm and helpful atmosphere. Not CGI, not 3D render, not painting, not illustration, not plastic or airbrushed skin. No readable text, no logos, no brand names, no flags, no posters with writing, no weapons, all people fictional (not real public figures), modest Muslim clothing, no Kaaba, no Masjid al-Haram, no Masjid an-Nabawi, no Caucasian, no Western-looking people. Aspect ratio 16:9."
+  }
+ },
+ "sensitive": true,
+ "word_count": 484,
+ "sources": [
+  "https://bengkulu.haji.go.id/berita/selaras-amanat-wamenhaj-jemaah-bukan-komoditas-kemenhaj-mukomuko-petakan-titik-rawan-eksploitasi-umrah-1795222260712 (API https://bengkulu.haji.go.id/api/news/<slug>, HTTP 200)"
+ ],
+ "haji_go_id": "bengkulu - https://bengkulu.haji.go.id/berita/selaras-amanat-wamenhaj-jemaah-bukan-komoditas-kemenhaj-mukomuko-petakan-titik-rawan-eksploitasi-umrah-1795222260712 (referenceUrl kosong; link dicek 200)",
+ "notes": "UMROH (perlindungan jemaah/pengawasan). Tanpa nama travel. Berita negatif -> 2 ilustrasi (file kosong, ai_prompt diisi; IMG2 opsional - bila tidak dibuat, %%IMG2%% dibuang fin.py). Kutipan Darmanto bertanggal Sabtu (21/11/2026) sesuai rilis (publishDate API 20 Nov 10:50 UTC, createdAt 21 Nov). Pernyataan Dahnil soal 'rente dan kartel haji' sengaja tidak dikutip (rawan polemik). Link internal: 17548, 17851. Foto thumbnail rilis = pejabat di tenda acara (tidak relevan) -> tidak dipakai."
+}

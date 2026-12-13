@@ -1,0 +1,32 @@
+{
+ "post_id": 19917,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menurut sejarawan Hamad Al-Salimi yang dikutip Arab News, nama Qarnul Manazil merujuk pada bukit kecil yang memanjang ke utara dan selatan dengan aliran air di kedua sisinya. Dari situ muncul nama As-Sail Al-Kabir yang berarti banjir besar. Qadhi Iyadh, ulama mazhab Maliki, menyebut",
+   "new": "Arab News menulis, nama tempat itu merujuk pada sebuah gunung kecil yang membujur dari utara ke selatan dan dialiri air pada kedua sisinya. Karena itu pula tempat tersebut dikenal sebagai As-Sail Al-Kabir, artinya banjir besar. Media yang sama mencatat bahwa Qadhi Iyadh, ulama mazhab Maliki, menyebut"
+  },
+  {
+   "old": "ketika Malaikat Penjaga Gunung datang menawarkan untuk menimpakan dua gunung kepada penduduk Makkah.",
+   "new": "ketika Jibril datang mengabarkan kehadiran Malaikat Penjaga Gunung. Malaikat itu menawarkan untuk menimpakan dua gunung kepada kaum yang menolak beliau."
+  },
+  {
+   "old": "seperti dijelaskan pembimbing ibadah Ustaz Rafiq Jauhary kepada Republika, sehingga kain ihram sebaiknya sudah dikenakan sebelum pengumuman miqat di pesawat.",
+   "new": "seperti dijelaskan pembimbing ibadah Ustaz Rafiq Jauhary kepada Republika. Bagi penumpang rute tersebut, kain ihram sebaiknya sudah dikenakan sebelum pengumuman miqat di pesawat."
+  },
+  {
+   "old": "alt=\"Jemaah berkain ihram berjalan di depan deretan bangunan tempat mandi dan wudu di Miqat As-Sail Al-Kabir\"",
+   "new": "alt=\"Jemaah berkain ihram berjalan di depan deretan bangunan di Miqat As-Sail Al-Kabir\""
+  },
+  {
+   "old": "Ketika Basrah dan Kufah dibuka, penduduknya mengadu kepada Khalifah Umar bin Khattab bahwa Qarn menyimpang dari jalan mereka. Umar lalu meminta dicari tempat yang sejajar dengannya dan menetapkan Dzatu Irq sebagai miqat penduduk Irak, sebagaimana diriwayatkan Bukhari.",
+   "new": "Riwayat Bukhari menyebutkan, setelah Basrah dan Kufah dibuka, warga kedua kota itu melapor kepada Khalifah Umar bin Khattab bahwa letak Qarn menyimpang dari jalur mereka. Umar kemudian meminta mereka memperhatikan tempat di jalur itu yang sejajar dengan Qarn, lalu menetapkan Dzatu Irq sebagai miqat mereka."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "masjid-miqat-qarnul-manazil-as-sail-al-kabir.jpg (utama): masjid krem bermenara satu dengan pintu lengkung besar, pelataran dengan beberapa jemaah berihram, badan masjid utuh; kredit 'Foto: King Eliot/CC BY-SA'. LOLOS: Commons 'Meeqat Qarn al Manazil' (kategori Qarn Al-Manazil); deskripsi tak menyebut As-Sail, tetapi diambil pengunggah sama 1 menit sebelum foto 'Pilgrims at Megat al Sail' (20/2/2015). jemaah-ihram-miqat-as-sail-al-kabir.jpg (sisipan): pria berihram dan berpakaian biasa membawa kantong di depan deretan bangunan bata krem, bukit batu; kredit sama. LOLOS, alt diperbaiki (fungsi 'tempat mandi dan wudu' tidak tertulis di sumber foto). Induk: perbarui juga alt media 19897.",
+ "catatan": "Dibuka 27/11: SPA N2324642 (JSON API di raw/: 94 km kota As-Sail, Al-Harbi/Al-Hamdani/Ibn Khordadbeh, Aqabat Kara, masjid 80 km, renovasi 1402 H, 2.600 m2, 3.000 jemaah, wudu/penginapan/parkir bus) dan N2330016; Arab News 1710086 (HTTP 200: arti nama, Adnan Al-Sharif & pengepungan Thaif, Qadi Ayyad/Qarn Al-Thaalib); Muhammadiyah 4/2026 (hadis Ibnu Abbas HR Bukhari-Muslim, ijtihad Umar Dzatu Irq HR Bukhari); Republika pwy21n430 (tahun ke-10 kenabian, Jibril, Malaikat Penjaga Gunung, jawaban Nabi) dan qe64n1327 (Ustaz Rafiq, +-20 menit sebelum Jeddah, bus dari Thaif; nama maskapai tidak dikutip). Perbaikan: arti nama SALAH diatribusikan ke Hamad Al-Salimi (di Arab News itu narasi media) -> diatribusikan ke Arab News, nama Salimi dibuang; kisah malaikat disesuaikan sumber (Jibril; sumber tidak menyebut sasaran 'penduduk Makkah' secara tersurat dalam tawaran); saran ihram dipisah dari atribusi Rafiq. Identifikasi Qarnul Manazil dalam hadis Thaif mengikuti Republika (beratribusi; Qarn ats-Tsa'alib disebut Qadhi Iyadh). SPA tertaut = satu-satunya link keluar (halaman benar). Link internal Thaif & Bir Ali HTTP 200."
+}

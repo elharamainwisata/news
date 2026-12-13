@@ -1,0 +1,31 @@
+{
+ "post_id": 18520,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "– Banyak calon jemaah haji 2027 belum tahu apakah dirinya sudah dinyatakan <em>istithaah</em> dan berapa uang yang harus disetor saat pelunasan. Kementerian Haji dan Umrah (Kemenhaj) menyebut kedua informasi itu bisa dicek sendiri lewat aplikasi Satu Haji, cukup dengan nomor porsi.",
+   "new": "– Calon jemaah haji 2027 kini bisa memeriksa sendiri apakah dirinya sudah dinyatakan <em>istithaah</em> dan berapa uang yang harus disetor saat pelunasan. Kementerian Haji dan Umrah (Kemenhaj) menyebut kedua informasi itu tersedia di aplikasi Satu Haji, cukup dengan nomor porsi."
+  },
+  {
+   "old": "Kantor Wilayah Kemenhaj Provinsi Jambi, dalam <a href=\"https://jambi.haji.go.id/berita/cek-istithaah-dan-biaya-pelunasan-haji-jemaah-bisa-akses-lewat-aplikasi-satu-haji-1794755111146\">rilis resmi Kementerian Haji dan Umrah wilayah Jambi</a>, Minggu (15/11/2026), menjelaskan bahwa jemaah yang berhak melunasi Biaya Perjalanan Ibadah Haji (Bipih) dapat melihat status <em>istithaah</em> kesehatan dan jumlah pelunasan secara mandiri melalui aplikasi Satu Haji.",
+   "new": "Kantor Wilayah Kemenhaj Provinsi Jambi, dalam <a href=\"https://jambi.haji.go.id/berita/cek-istithaah-dan-biaya-pelunasan-haji-jemaah-bisa-akses-lewat-aplikasi-satu-haji-1794755111146\">rilis resminya</a>, Minggu (15/11/2026), menjelaskan bahwa jemaah yang berhak melunasi Biaya Perjalanan Ibadah Haji (Bipih) bisa membuka sendiri hasil penetapan <em>istithaah</em> kesehatan dan nominal pelunasannya di aplikasi Satu Haji."
+  },
+  {
+   "old": " Dengan begitu, keluarga tidak perlu menebak angka pelunasan atau menunggu kabar dari pihak lain.",
+   "new": ""
+  },
+  {
+   "old": "Menurut Kemenhaj Jambi, saat ini aplikasi tersebut baru tersedia untuk ponsel Android, sehingga pengguna iPhone dapat meminta bantuan anggota keluarga yang memakai Android atau bertanya ke kantor Kemenhaj.",
+   "new": "Menurut Kemenhaj Jambi, saat ini aplikasi tersebut baru tersedia untuk ponsel Android. Jemaah yang memakai iPhone bisa meminjam ponsel Android milik anggota keluarga."
+  },
+  {
+   "old": "Wahyudi menambahkan, layanan ini dibuat agar jemaah bisa mengetahui informasi pelunasan dengan mudah dan transparan tanpa harus datang ke kantor pelayanan.",
+   "new": "Menurut Wahyudi, lewat fasilitas ini jemaah tidak perlu lagi datang ke kantor pelayanan hanya untuk menanyakan informasi pelunasan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Status istithaah, embarkasi, dan jumlah pelunasan haji 2027 bisa dicek sendiri lewat aplikasi Satu Haji di ponsel Android, cukup bermodal nomor porsi.",
+ "gambar": "Foto utama (jemaah-cek-pelunasan-haji-lewat-ponsel.jpg, 1600x900, Pexels 13005384): perempuan berhijab hijau keabuan memegang dan mengetik di ponsel ungu, wajah terpotong di bawah hidung, latar dedaunan buram, tanpa teks/logo; cocok dengan topik cek aplikasi, nada netral, tanpa caption (stok Pexels tanpa kredit) - LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Fakta dicek ke API jambi.haji.go.id (rilis Cek Istithaah..., terbit 15/11/2026 22:05 WIB = Minggu): nama aplikasi, hanya Android, 5 langkah menu (Informasi Jemaah Haji > Informasi Pelunasan > nomor porsi > ikon cari), data yang tampil, nama/jabatan H. Wahyudi Abdul Wahab, kutipan langsung persis - cocok. Syarat pelunasan (Siskohat, JKN, 18 tahun) dan tahap I s.d. 10/12/2026 dicek ke dua rilis Jambi lain (5 syarat; dua tahap) - cocok, tanpa link (sesuai aturan 1 link). Link keluar 1, HTTP 200, menuju rilis yang dikutip. Perbaikan: lead generalisasi 'Banyak calon jemaah belum tahu' dinetralkan; kalimat atribusi rilis yang nyaris menyalin lead sumber ditulis ulang; tips iPhone dipisah agar tidak terbaca dari Kemenhaj (saran 'bertanya ke kantor Kemenhaj' dibuang); kalimat pengisi 'Dengan begitu...' dihapus; parafrase Wahyudi dibuat tidak menyalin; excerpt semula 2 kalimat -> 1 kalimat 150 karakter. Judul 100 karakter (batas atas, OK). Format Tanya Jawab dengan pertanyaan pembaca rekaan dibiarkan (format rubrik)."
+}

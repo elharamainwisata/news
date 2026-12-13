@@ -1,0 +1,16 @@
+{
+ "post_id": 21089,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Hingga berita ini disusun, laporan SPA pada 5 Desember tidak mencantumkan jumlah payung, kipas, maupun kapasitas pendinginan. Angka-angka tersebut berasal dari rilis bertanggal lebih awal dan dapat berubah mengikuti pembaruan otoritas.",
+   "new": "Laporan SPA pada 5 Desember tidak mencantumkan jumlah payung, kipas, ataupun kapasitas pendinginan, sehingga angka dalam berita ini merujuk pada rilis SPA yang terbit lebih awal."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama (SPA M11384083): payung terbuka dan lantai marmer pelataran Nabawi, LOLOS. 21084: kisi udara di dasar tiang dengan tumpukan mushaf, LOLOS. 21085: dua kipas pengembun pada tiang berpapan petunjuk, LOLOS. Pojok kiri atas ketiganya dizoom: tanpa logo SPA, tanpa tambalan; kredit 'Foto: SPA' di kanan bawah.",
+ "catatan": "Dicek ke raw API SPA: N2743705 (5/12/2026: air dingin pusat, Thassos, payung otomatis, kipas kabut waktu salat), N2596962 (24/5/2026: 70.000 m2, 6 unit x 3.400 TR, >19.000 TR, 244 payung 14 m, 428 kipas), N2524442 (28/2/2026: 250 payung 15 m 40 ton, >900 orang, >228.000), N2125798 (20/6/2024: AC menyesuaikan suhu luar, Thassos berpori, sterilisasi jaringan kabut). Hari/tanggal cocok. Link internal kubah geser HTTP 200; link keluar 1. Kalimat pengisi 'dapat berubah mengikuti pembaruan' dibuang. Tidak ada judul payung/pendingin serupa di daftar 14 hari. Astra: tidak ada temuan (BERSIH)."
+}

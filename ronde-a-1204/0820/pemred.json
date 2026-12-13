@@ -1,0 +1,24 @@
+{
+ "post_id": 20882,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Fitur yang dirinci dalam panduan ada tiga, yakni memilih kursi, melihat jadwal perjalanan, dan menuntaskan pemesanan secara daring.",
+   "new": "Fitur yang dicontohkan dalam panduan antara lain pemilihan kursi, penelusuran jadwal perjalanan, dan penyelesaian pemesanan secara daring."
+  },
+  {
+   "old": "Syarat yang dicantumkan hanya satu, yaitu sudah masuk dengan akun Nusuk.",
+   "new": "Syarat yang dicantumkan hanya satu, yaitu sudah masuk dengan akun Nusuk. Untuk pertanyaan yang sering diajukan, panduan mengarahkan pengguna ke halaman tanya jawab di situs Nusuk."
+  },
+  {
+   "old": "Data yang diminta berbeda menurut status pemesan. Bagi pemegang visa pengunjung, termasuk jemaah umrah dari Indonesia, panduan meminta jenis visa dan nomor paspor. Warga negara Teluk memakai nomor identitas, sedangkan warga dan penduduk Saudi memakai nomor identitas atau izin tinggal.",
+   "new": "Data yang diminta berbeda menurut status pemesan. Panduan mencantumkan jenis visa untuk pengunjung, kelompok yang mencakup jemaah umrah dari Indonesia, dan nomor paspor untuk warga negara Teluk. Adapun warga dan penduduk Saudi diminta nomor identitas atau izin tinggal."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Aplikasi Nusuk melayani pemesanan tiket Kereta Cepat Haramain secara daring dengan pilihan kursi dan jadwal, tanpa perlu mendatangi loket stasiun.",
+ "topic_type": "UMROH",
+ "gambar": "nusuk-pesan-tiket-kereta-haramain-layar-resmi.jpg (utama): potongan layar App Store Nusuk (The journey; ikon Flight, Hotels, Train, Dishes, Places) di atas foto aula stasiun Kereta Haramain dengan sepasang jemaah; lanyard dizoom terbaca '...HARAMAIN WISATA', tidak terlihat nama travel lain; spanduk berdiri '70%' di latar bukan travel; kredit 'Tangkapan layar: Aplikasi Nusuk'; caption kosong. LOLOS.",
+ "catatan": "Sumber dibuka: haj.gov.sa/en/E-Services/Services-Guide (200, diperbarui 15/11/2026) + PDF ServiceGuide-AREN v1.0 hlm 33 (dirender): layanan 10, deskripsi, 4 langkah, tanpa biaya (0), seketika, 1/4/2025, iOS/Android/Huawei, Arab-Inggris, warga/mukim/pengunjung, syarat login. KOREKSI FATAL: baris data diminta berbunyi 'تأشيرة: زائر – رقم الجواز: خليجي – رقم الهوية/الإقامة: مواطن/مقيم' (visa=pengunjung; nomor paspor=warga Teluk; identitas/iqama=warga/mukim); paket salah memasangkan; excerpt ikut diganti. 'Ada tiga fitur' -> 'antara lain' (sumber: such as). App Store lookup raw: seller Ministry of Hajj and Umrah, 11.19.4, 22/11/2026. Tautan internal 3 buah 200; artikel Madinah memuat kanal tiket kereta. PERHATIAN (di luar cakupan, tidak diubah): artikel terbit 'pesan-tiket-pesawat-ke-makkah-dan-madinah-lewat-nusuk-...' yang ditautkan memuat pasangan data yang sama kelirunya (PDF layanan berikutnya: paspor untuk GCC Citizen), termasuk judulnya; perlu dicek redaktur."
+}

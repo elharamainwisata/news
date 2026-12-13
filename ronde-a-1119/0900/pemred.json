@@ -1,0 +1,19 @@
+{
+ "post_id": 18913,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Jemaah dengan tekanan darah 160 mmHg dan penderita tuberkulosis wajib menjalani evaluasi sesuai KMHU Nomor 82 Tahun 2026.",
+   "new": "Forum itu juga mengingatkan bahwa jemaah dengan tekanan darah 160 mmHg dan penderita tuberkulosis wajib menjalani evaluasi sesuai KMHU Nomor 82 Tahun 2026."
+  },
+  {
+   "old": "RSUD juga tidak memegang akun entri Siskohatkes, sehingga input data akhir tetap menjadi kewenangan puskesmas sesuai domisili jemaah.",
+   "new": "Karena RSUD tidak punya akun Siskohatkes, hasil pemeriksaan tetap diinput oleh puskesmas tempat jemaah berdomisili."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (evaluasi-...-puskesmas-pekayon): foto bersama ±15 petugas berbatik biru/berhijab di ruang tunggu, papan 'UPTD PUSKESMAS PEKAYON JAYA LOKET PENDAFTARAN' terbaca, foto resmi rilis haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI' - LOLOS (catatan: diperbesar 1280->1600, sedikit lunak). Sisipan (koordinasi-...-rsud): foto bersama ±17 orang termasuk dokter berjas putih di lobi 'Poliklinik Eksekutif', jam dinding 'Selasa, 17/11/2026', foto resmi rilis, caption sama - LOLOS.",
+ "catatan": "Dicek ke dua rilis pusat haji.go.id (Dinkes Kota Bekasi & RSUD, kegiatan Selasa 17/11/2026): tarif Rp35.000 Perda, Kepwal acuan RS tipe D < Rp1 juta, mulai 17/10/2026, 2.073 diperiksa / 2.085 KBIHU + 256 mandiri, 724 istitaah / 41 evaluasi / 2 tidak, 53 puskesmas, 11 puskesmas 12 kecamatan, PIHK satu puskesmas, 18->15 faskes, BPJS 30 hari vs 40 hari, KMHU 82/2026, nama/jabatan dr. Vevie Herawati, dr. Edi Supriyatna, dr. Zulfa Khairunnisa, semua kutipan persis (dipotong di koma) - cocok. Perbaikan: (1) kalimat hipertensi/TB di rilis tidak diatribusikan ke dr. Edi ('koordinasi evaluasi ini juga menekankan') -> atribusi ke forum; (2) kalimat akun entri Siskohatkes RSUD hampir menyalin rilis -> ditulis ulang. Link keluar 1 (rilis Dinkes, HTTP 200); link internal 10582 (25/11/2025, 'sejak tahun lalu' benar) & Pematangsiantar hidup. Ejaan RSUD 'Abdulmadjid' (rilis Dinkes) vs 'Abdulmajid' (rilis RSUD) - dibiarkan. Judul 88, excerpt 152."
+}

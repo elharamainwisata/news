@@ -1,0 +1,20 @@
+{
+ "post_id": 20385,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "<p>Sebelumnya, panduan layanan Nusuk yang diulas dalam artikel <a href=\"https://news.elharamainwisata.com/nusuk-ai-asisten-cerdas-di-aplikasi-nusuk-untuk-bertanya-soal-manasik-dan-layanan-umrah/\">Nusuk AI, asisten cerdas di aplikasi Nusuk</a> hanya mencantumkan lima bahasa, yakni Arab, Inggris, Urdu, Turki, dan Prancis. Laporan Arab News tidak merinci daftar 180 bahasa yang kini didukung, termasuk apakah bahasa Indonesia sudah masuk di dalamnya.</p>",
+   "new": "<p>Laporan Arab News tidak merinci daftar 180 bahasa yang kini didukung, termasuk apakah bahasa Indonesia sudah masuk di dalamnya. Pada panduan layanan Nusuk yang dibahas dalam artikel <a href=\"https://news.elharamainwisata.com/nusuk-ai-asisten-cerdas-di-aplikasi-nusuk-untuk-bertanya-soal-manasik-dan-layanan-umrah/\">Nusuk AI, asisten cerdas di aplikasi Nusuk</a>, bahasa yang tercantum baru Arab, Inggris, Urdu, Turki, dan Prancis.</p>"
+  },
+  {
+   "old": " Tampilan dan daftar pertanyaan di aplikasi bisa berubah seiring pembaruan.",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama nusuk-ai-layar-resmi-masjidil-haram.jpg: Ka'bah siang hari dengan jemaah berihram di mataf (latar Pexels 33372679), di kanan ponsel berisi layar resmi 'Ask Nusuk AI' dengan 9 contoh pertanyaan dan kolom bermikrofon, kredit kecil 'Tangkapan layar: Aplikasi Nusuk' - layar cocok dengan screenshot App Store asli (raw/as/ss4, ss9), suasana umrah, tanpa caption, bukan CC BY. Lolos (memenuhi aturan fitur Nusuk = layar resmi di atas foto asli). Tanpa sisipan.",
+ "catatan": "Arab News dibuka ulang (26 September 2026, Sabtu): 'The Ministry of Hajj and Umrah has said its Nusuk AI assistant ... more than 180 languages, has benefited more than 2 million users' - cocok. SPA N2333983 (Makkah, June 04, 2025 = Rabu; Hajj Media Hub kedua 5-8 Zulhijah 1446; suara/tulisan, >100 bahasa) cocok. SPA N2597972 (Mina, May 25, 2026 = Senin; 30 layanan baru musim haji 1447, total >130, 'one of the most accurate AI tools in Islamic jurisprudence', >51 juta pengguna) cocok. App Store lookup id6469515422: seller Ministry of Hajj and Umrah, v11.19.4 22/11/2026 (Minggu), catatan rilis 4 poin cocok; ss9 'Shariah-Compliant AI ... certified Islamic sources', ss4 label Beta & 9 contoh pertanyaan cocok. Daftar 5 bahasa berasal dari artikel internal lama (tidak dicek ulang ke panduan asli). Perbaikan: paragraf 'Sebelumnya, ... diulas dalam artikel' dirapikan (pola TAMBAHAN 1 Des no.3), kalimat pengisi 'Tampilan ... bisa berubah seiring pembaruan' dihapus. 1 link keluar (Arab News, halaman benar), 2 link internal hidup. 467 kata (setelah hapus ±457, masih di atas 450), judul 91, excerpt 153. Tumpang tindih: 1040 = kiblat/waktu salat Nusuk, 1220 = perempuan tanpa mahram Nusuk Umrah - beda sudut dengan Nusuk AI; 14 hari: 17605 (11 Nov, Nusuk AI) sudut berbeda (180 bahasa/2 juta pengguna)."
+}

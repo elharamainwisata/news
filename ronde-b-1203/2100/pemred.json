@@ -1,0 +1,36 @@
+{
+ "post_id": 20796,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menurut dia, aset wakaf di Nurul Iman tidak berhenti pada fungsi sosial dan ibadah, tetapi dikembangkan menjadi aset ekonomi.",
+   "new": "Menurut dia, wakaf di Nurul Iman juga digarap sebagai modal ekonomi, di luar fungsi sosial dan ibadah."
+  },
+  {
+   "old": "Di sektor pangan, Nurul Iman mengelola sawah, pabrik penggilingan padi, kebun, peternakan, dan perikanan. Pesantren juga membuat sendiri tahu, tempe, susu kedelai, dan roti, serta memiliki instalasi air minum yang bisa diakses santri langsung dari keran.",
+   "new": "Urusan pangan dipasok dari sawah dan penggilingan padi milik pesantren, ditambah hasil kebun, ternak, dan ikan. Tahu, tempe, susu kedelai, serta roti diproduksi sendiri. Untuk minum, santri bisa mengambil air siap konsumsi langsung dari keran."
+  },
+  {
+   "old": "Untuk energi, kotoran ternak diolah dalam reaktor biogas menjadi bahan bakar. Residu sampah yang tidak bisa didaur ulang diproses dengan mesin pirolisis menjadi biodiesel.",
+   "new": "Kebutuhan energi antara lain dijawab dengan reaktor biogas yang mengubah kotoran ternak menjadi bahan bakar. Sisa sampah yang tak bisa lagi didaur ulang masuk ke mesin pirolisis untuk dijadikan biodiesel."
+  },
+  {
+   "old": "Pengelolaan sampah justru menjadi titik awal kemandirian pesantren ini. Sejak 1998, santri dibiasakan memilah sampah organik dan anorganik. Sampah organik dijadikan pupuk untuk lahan pertanian, sedangkan plastik dicacah lebih dulu sebelum dijual. Setelah dicacah, harga limbah plastik naik dari sekitar Rp3.000 menjadi Rp13.000 per kilogram.",
+   "new": "Kemandirian itu bermula dari urusan sampah. Pemilahan sampah organik dan anorganik sudah diterapkan sejak 1998. Yang organik menjadi pupuk bagi lahan pertanian, sementara plastik diolah agar bernilai lebih. Lewat pencacahan, harga jual limbah plastik terkerek dari sekitar Rp3.000 menjadi Rp13.000 per kilogram."
+  },
+  {
+   "old": "Praktik di Nurul Iman sejalan dengan program Ekopesantren yang dijalankan Direktorat Jenderal Pesantren Kementerian Agama. Program ini memuat sepuluh komponen pesantren ramah lingkungan, antara lain konservasi air, efisiensi energi, tata kelola lahan berkelanjutan, serta manajemen limbah dan sampah. Hingga Mei 2026, sedikitnya 50 pesantren hijau telah berkembang dan menjadi percontohan di Pulau Jawa dan Sumatra.",
+   "new": "Dalam rilis yang sama, Kementerian Agama mengaitkan praktik tersebut dengan program Ekopesantren garapan Direktorat Jenderal Pesantren. Program itu berisi sepuluh komponen pesantren ramah lingkungan, misalnya penghematan energi, konservasi air, pengelolaan limbah dan sampah, serta tata kelola lahan yang berkelanjutan. Per Mei 2026, kementerian mencatat paling sedikit 50 pesantren hijau di Jawa dan Sumatra sudah menjadi percontohan."
+  },
+  {
+   "old": "Bagi jemaah dan masyarakat yang berencana berwakaf, kisah Nurul Iman menunjukkan bahwa wakaf bisa diarahkan untuk usaha produktif, bukan hanya pembangunan masjid, madrasah, atau makam.",
+   "new": "Bagi jemaah dan masyarakat yang berencana berwakaf, peruntukan untuk usaha produktif bisa dipertimbangkan di samping pembangunan masjid, madrasah, atau makam."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "santri-greenhouse-pesantren-nurul-iman.jpg: kolase santri bersarung mencangkul di greenhouse dan menanam stek singkong di depan papan 'Green House Nurul Iman', kredit 'Foto: Kemenag'; cocok dengan keterangan foto rilis; tanpa nama travel; lolos. umi-waheeda-pimpinan-pesantren-nurul-iman.jpg: perempuan berhijab hitam di sofa hijau, kredit 'Foto: Kemenag'; identitas dari keterangan foto di badan rilis; lolos.",
+ "catatan": "Sumber dibuka: kemenag.go.id/api/articles/swWKq (15 ribu santri, 75 unit usaha dari 25 pada 2010, FEWW, pangan/biogas/pirolisis, sejak 1998, Rp3.000 ke Rp13.000/kg, sepuluh komponen Ekopesantren, 50 pesantren hijau per Mei 2026, empat kutipan cocok; wawancara Selasa 1/12). Muatan Asta Cita/MBG tidak dimuat (tepat). Diperbaiki: beberapa kalimat hampir menyalin rilis ditulis ulang. Link keluar 1 (Kemenag); dua link internal HTTP 200 dan judul cocok."
+}

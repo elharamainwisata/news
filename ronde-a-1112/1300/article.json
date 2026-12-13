@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-12T13:00:00",
+ "category": 29,
+ "title": "Kemenhaj Tabalong Datangi BPJS Kesehatan, JKN Aktif Jadi Syarat Pelunasan Haji 2027",
+ "excerpt": "Kemenhaj Tabalong berkoordinasi dengan BPJS Kesehatan soal jemaah yang terkendala verifikasi JKN, salah satu syarat pelunasan Bipih reguler 1448 H/2027 M.",
+ "tags": [
+  34,
+  324,
+  328,
+  43,
+  1711,
+  572
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1112/1300/kemenhaj-tabalong-bpjs-kesehatan-jkn-utama.jpg",
+   "alt": "Pejabat Kemenhaj Tabalong berbincang dengan petugas BPJS Kesehatan di meja layanan Kantor BPJS Kesehatan Tabalong",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Seorang pria berseragam krem duduk berhadapan dengan petugas berbatik di meja layanan berlatar papan BPJS Kesehatan; perempuan berjilbab duduk di kiri.",
+   "evidence": "thumbnail rilis kalsel.haji.go.id (uploads/general/b6d4cfe7-...-1794378655928.jpeg), rilis Tabalong-BPJS 11/11/2026",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1112/1300/kemenhaj-tabalong-verifikasi-jkn-bpjs-sisipan.jpg",
+   "alt": "Kepala Kantor dan Kasi Kemenhaj Tabalong berkoordinasi dengan petugas BPJS Kesehatan Tabalong soal verifikasi JKN jemaah haji",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Sudut lebar meja layanan BPJS Kesehatan: perempuan berjilbab (punggung) dan pria berseragam krem menghadap petugas berbatik yang memegang ponsel, papan BPJS Kesehatan di latar.",
+   "evidence": "foto di badan rilis kalsel.haji.go.id (uploads/general/143a77c0-...-1794378521033.jpeg)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 568,
+ "sources": [
+  "https://kalsel.haji.go.id/berita/kemenhaj-tabalong-koordinasi-dengan-bpjs-kesehatan-tindak-lanjuti-kendala-verifikasi-jkn-jemaah-haji-2027-1794378655935",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483"
+ ],
+ "haji_go_id": "kalsel (Kemenhaj Kab. Tabalong) https://kalsel.haji.go.id/berita/kemenhaj-tabalong-koordinasi-dengan-bpjs-kesehatan-tindak-lanjuti-kendala-verifikasi-jkn-jemaah-haji-2027-1794378655935; konteks pusat pelunasan (sudah dipakai 17378, hanya konteks)",
+ "notes": "Sumber utama DIGANTI ke rilis cadangan Tabalong BPJS JKN. Rilis DKI 'Rakor Pelunasan Jemaah Haji' (10/11) DIGUGURKAN: isinya seremonial (nama pimpinan rapat, moderator, peserta; tanpa angka/keputusan), dan sudah dikutip di post 17533 (Jambi, paragraf 'Langkah serupa ditempuh di Jakarta'). Sudut beda dari 17378 (jadwal & besaran Bipih) dan 17533 (data istitaah Jambi): kendala verifikasi JKN, dasar KMHU 103/2026 & Surat Dirjen S-102/PL/2026. Rilis tidak menyebut jumlah jemaah terkendala; ditulis demikian. Kutipan Nurchalis dari rilis pusat 9/11. Foto utama & sisipan tidak dicrop (asli 1280x720 = 16:9, di bawah 1600 tapi >=1200)."
+}

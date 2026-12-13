@@ -1,0 +1,31 @@
+{
+ "slot": "0820",
+ "category": 29,
+ "title": "Nusuk Punya Layanan Reservasi Tukang Cukur untuk Tahalul Umrah, Ini Langkah dan Syaratnya",
+ "excerpt": "Panduan layanan Kementerian Haji Saudi mencantumkan fitur Haircut & Shaving di Nusuk, dengan tiga langkah pemesanan dan syarat wajib masuk akun.",
+ "tags": [
+  34,
+  1133,
+  135,
+  136
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "nusuk-tahalul-layanan-layar-resmi.jpg",
+   "alt": "Menara Masjidil Haram pada malam hari dengan layar aplikasi Nusuk di tangan pengguna",
+   "caption": "",
+   "seen": "Dua menara Masjidil Haram malam hari (foto asli album Elharamain indeks 712) dan layar beranda aplikasi Nusuk (tangkapan App Store resmi Kemenhaj)",
+   "evidence": "Drive album HAJJ 1447 indeks 712 WhatsApp Image 2026-06-03 at 14.20.59.jpeg; App Store id 6469515422 screenshot 1"
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 465,
+ "sources": [
+  "https://haj.gov.sa/-/media/Project/HAJJ/PDF-and-FILES/E-Services-Guides/All-Services-Guide/ServiceGuide-AREN-compressed.pdf (layanan 20 Haircut & Shaving, hlm 43 PDF; Sept 2026 v1.0)",
+  "https://umrah.nusuk.sa/Journey (langkah 04, dibaca 7/12/2026, tanpa link)",
+  "internal 19593, 20529"
+ ],
+ "notes": "Digugurkan: Golf Cart Nusuk (sudah tercakup 21137), Haram Live (layanan 17, disisakan untuk slot lain). Layanan tahalul hanya bersumber satu entri panduan; tanggal peluncuran tidak dicantumkan (kolom Arab ambigu); tak ada konfirmasi media lain."
+}

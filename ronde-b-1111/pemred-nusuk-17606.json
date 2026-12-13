@@ -1,0 +1,16 @@
+{
+ "post_id": 17606,
+ "verdict": "PERBAIKI",
+ "versi_naskah": "nusuk-1111/f.b.html",
+ "alasan": "Sortir aman; tanpa travel lain; gaya bersih; versi f.b.html (11:04, terbaru; f.html hanya beda CTA). Fakta 163, IG 330 ml, pengantaran di dalam Kerajaan, Proyek Raja Abdullah, Souq Nusuk dalam/luar Kerajaan, hadiah kompetisi: sesuai FAKTA-RESMI; tidak ada klaim zamzam bisa dikirim ke Indonesia (sudah ditulis hati-hati). Perbaikan hanya excerpt (f.json dua kalimat) -> satu kalimat 153 karakter. Judul 87 karakter OK. Kata 463. Naskah disk masih memuat %%IMG2%%: pastikan tidak ada di WP.",
+ "gambar": [
+  {
+   "file": "ronde-b-1111/nusuk-img/zamzam-souq-nusuk-wadah-air-zamzam-masjidil-haram.jpg",
+   "terlihat": "Deretan wadah air zamzam krem bertutup di pelataran Masjidil Haram; petugas berseragam bertulisan SSCL membungkuk melayani, jemaah pria berbaju putih dan berkaos hitam mengambil gelas plastik.",
+   "hasil": "LOLOS dengan catatan: objek zamzam tampil jelas (sesuai aturan objek spesifik), Pexels tanpa kredit, tajam, tanpa watermark. Bukan kemasan 330 ml Souq Nusuk, jadi alt/caption jangan menyebutnya kemasan yang dijual Nusuk (alt saat ini sudah netral). Wajah beberapa jemaah terlihat (bukan Elharamain, bukan close-up ekstrem)."
+  }
+ ],
+ "replacements": [],
+ "title_new": null,
+ "excerpt_new": "Air zamzam kemasan bisa dipesan lewat Souq Nusuk di aplikasi Nusuk, lengkap dengan langkah pemesanan, ketentuan biaya, dan cakupan alamat pengantarannya."
+}

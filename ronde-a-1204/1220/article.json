@@ -1,0 +1,31 @@
+{
+ "slot": "2026-12-04T12:20:00",
+ "category": 23,
+ "title": "Kemenhaj Kepri Minta Promosi Umrah Jelas soal Hotel hingga Visa, Tour Leader Disertifikasi BNSP",
+ "excerpt": "Kanwil Kemenhaj Kepulauan Riau meminta PPIU menjelaskan hotel, program, dan visa secara jujur saat promosi umrah dalam pelatihan tour leader di Batam.",
+ "tags": [
+  34,
+  688,
+  2000,
+  998
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "",
+   "alt": "Pemandu perjalanan umrah memberi pengarahan kepada rombongan jemaah di lobi hotel",
+   "caption": "Ilustrasi",
+   "seen": "Pria Indonesia berpeci hitam dan berkalung tanda pengenal berdiri memberi penjelasan kepada rombongan jemaah berihram dan berjilbab yang duduk di sofa lobi hotel sambil memegang paspor dan map; koper berjajar di belakang, dua bendera kecil kabur di latar kanan atas. Judul tertebak karena gambar menunjukkan tour leader memberi pengarahan kepada jemaah umrah.",
+   "evidence": "media 20877 dibuat lewat wpcom-media-generate (ilustrasi). Alasan: foto rilis kepri.haji.go.id memuat spanduk logo sponsor termasuk logo travel lain; Drive (Ziarah Madinah/Uhud, 16 NOV PLATINUM) tak punya adegan pemandu memberi pengarahan dalam suasana umrah (foto Uhud berspanduk 'Jamaah Haji' = haji); Pexels 30636370 memuat tas/jilbab berlogo travel lain.",
+   "ai_prompt": "(sudah dibuat, lihat media 20877)"
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 0,
+ "sources": [
+  "https://kepri.haji.go.id/berita/kemenhaj-kepri-tekankan-energi-positif-keikhlasan-dan-profesionalisme-dalam-pelatihan-tour-leader-international-umrah-1796275987251"
+ ],
+ "haji_go_id": "kepri (referenceUrl kosong; link /berita/ HTTP 200)",
+ "notes": "Digugurkan: pusat 'Tata Kelola Keuangan Haji' (rapat internal LKOPIH, seremonial); topik viral (viral.txt). Nama Kakanwil Kepri tidak disebut di rilis sehingga ditulis jabatannya saja."
+}

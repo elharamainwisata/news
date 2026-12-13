@@ -1,0 +1,31 @@
+{
+ "slot": "2026-11-14T17:40:00",
+ "category": 23,
+ "title": "Kemenhaj Bengkalis Pantau Pelabuhan Bandar Sri Setia Raja, Nihil Jemaah Umrah Berangkat ke Malaysia",
+ "excerpt": "Kemenhaj Bengkalis memantau jalur laut umrah di Pelabuhan Bandar Sri Setia Raja; selama November belum ada jemaah yang berangkat lewat pelabuhan itu.",
+ "tags": [
+  34,
+  1840,
+  1902,
+  998,
+  22
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/1740/kemenhaj-bengkalis-pelabuhan-bandar-sri-setia-raja.jpg",
+   "alt": "Jajaran Kantor Kemenhaj Bengkalis berfoto di depan loket penumpang feri Pelabuhan Bandar Sri Setia Raja",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Empat orang berseragam kemeja merah muda pucat (tiga pria, satu wanita berjilbab) berpose di depan meja loket kayu; di atasnya terpasang papan operator feri berisi alamat terminal Bengkalis, Melaka, dan Muar serta imbauan bagi penumpang.",
+   "evidence": "Thumbnail resmi rilis riau.haji.go.id https://riau.haji.go.id/uploads/general/ad3fa796-52bb-41d5-b866-0e82c9a0a662-1794319405661.jpg (asli 1600x1200, crop 16:9 y280-1180). Rilis tidak menamai orang di foto satu per satu, jadi caption/alt tidak menyebut nama. Papan memuat nama perusahaan operator feri (bukan biro travel umrah).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 485,
+ "sources": [
+  "https://riau.haji.go.id/berita/kemenhaj-bengkalis-perkuat-pengawasan-keberangkatan-jamaah-umrah-melalui-pelabuhan-bandar-sri-setia-raja-bengkalis-1794319405669"
+ ],
+ "haji_go_id": "riau https://riau.haji.go.id/berita/kemenhaj-bengkalis-perkuat-pengawasan-keberangkatan-jamaah-umrah-melalui-pelabuhan-bandar-sri-setia-raja-bengkalis-1794319405669",
+ "notes": "Sudut: hasil pemantauan nihil keberangkatan umrah lewat laut di Bengkalis selama November + permintaan agar pelabuhan aktif melapor; beda dari 17299 (Kanwil Riau lima titik, dipakai sebagai link internal & konteks) dan 16668 (Meranti, disebut tanpa link karena slug & judul 16668 memuat nama travel). Rilis tidak menyebut nama travel; naskah juga tidak. Rilis tanpa kutipan langsung, sehingga pernyataan Rusli ditulis tak langsung. Gelar akademik pejabat dihilangkan. Rute Bengkalis-Muar/Melaka diambil dari papan loket yang terlihat di foto resmi rilis (versi utuh sebelum crop). Hanya 1 gambar: tidak ada foto sisipan layak (foto resmi hanya satu; Drive Elharamain tidak punya foto pelabuhan Bengkalis). Link keluar 1 (rilis riau); link internal 17299 & 17851. BPKH/slot lain tidak disentuh."
+}

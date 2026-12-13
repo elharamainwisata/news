@@ -1,0 +1,84 @@
+{
+  "media": {
+    "alt_text": "Jemaah mengenakan ihram di depan Ka’bah pada malam hari; foto dokumentasi Elharamain Wisata sebagai konteks pembahasan fikih",
+    "caption": "",
+    "date": "2026-11-29T13:30:54",
+    "edit_link": "https://news.elharamainwisata.com/wp-admin/post.php?post=20227&action=edit",
+    "id": 20227,
+    "media_details": {
+      "file": "2026/11/utama-kaabah-jemaah-malam-fiqih.jpg",
+      "filesize": 116546,
+      "height": 675,
+      "image_meta": {
+        "alt": "",
+        "aperture": "0",
+        "camera": "",
+        "caption": "",
+        "copyright": "",
+        "created_timestamp": "0",
+        "credit": "",
+        "focal_length": "0",
+        "iso": "0",
+        "keywords": [],
+        "orientation": "0",
+        "shutter_speed": "0",
+        "title": ""
+      },
+      "sizes": {
+        "full": {
+          "file": "utama-kaabah-jemaah-malam-fiqih.jpg",
+          "height": 675,
+          "mime_type": "image/jpeg",
+          "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-kaabah-jemaah-malam-fiqih.jpg",
+          "width": 1200
+        },
+        "large": {
+          "file": "utama-kaabah-jemaah-malam-fiqih-1024x576.jpg",
+          "height": 576,
+          "mime_type": "image/jpeg",
+          "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-kaabah-jemaah-malam-fiqih-1024x576.jpg",
+          "virtual": true,
+          "width": 1024
+        },
+        "medium": {
+          "file": "utama-kaabah-jemaah-malam-fiqih-300x169.jpg",
+          "height": 169,
+          "mime_type": "image/jpeg",
+          "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-kaabah-jemaah-malam-fiqih-300x169.jpg",
+          "virtual": true,
+          "width": 300
+        },
+        "medium_large": {
+          "file": "utama-kaabah-jemaah-malam-fiqih-768x432.jpg",
+          "height": 432,
+          "mime_type": "image/jpeg",
+          "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-kaabah-jemaah-malam-fiqih-768x432.jpg",
+          "virtual": true,
+          "width": 768
+        },
+        "thumbnail": {
+          "file": "utama-kaabah-jemaah-malam-fiqih-150x150.jpg",
+          "height": 150,
+          "mime_type": "image/jpeg",
+          "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-kaabah-jemaah-malam-fiqih-150x150.jpg?crop=1",
+          "virtual": true,
+          "width": 150
+        }
+      },
+      "width": 1200
+    },
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-kaabah-jemaah-malam-fiqih.jpg",
+    "title": "Utama Kaabah Jemaah Malam Fiqih"
+  },
+  "update": {
+    "data": {
+      "date": "2026-11-29T13:00:00",
+      "featured_media": 20227,
+      "id": 20188,
+      "link": "https://news.elharamainwisata.com/makmum-lebih-dekat-kabah-daripada-imam-sahkah-salat-berjamaah-di-masjidil-haram/",
+      "status": "publish"
+    }
+  }
+}

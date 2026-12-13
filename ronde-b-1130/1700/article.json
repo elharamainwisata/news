@@ -1,0 +1,44 @@
+{
+ "slot": "2026-11-30T17:00:00",
+ "category": 29,
+ "title": "Saudi Catat 4,09 Juta Jemaah Umrah pada Kuartal II 2026, Jemaah Internasional Memuncak di Juni",
+ "excerpt": "GASTAT mencatat 4.094.293 jemaah umrah pada kuartal II 2026, termasuk 861.748 dari luar negeri, dengan Juni sebagai bulan tersibuk bagi jemaah internasional.",
+ "tags": [
+  34,
+  687,
+  71,
+  218,
+  240
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/1700/tawaf-malam-masjidil-haram.jpg",
+   "alt": "Jemaah umrah bertawaf mengelilingi Ka'bah di Masjidil Haram pada malam hari",
+   "caption": "",
+   "seen": "Foto malam pelataran Masjidil Haram: Ka'bah di tengah, ribuan jemaah berpakaian putih bertawaf terekam blur (long exposure), menara dan hotel Makkah di latar; tanpa wajah jelas, tanpa teks/logo.",
+   "evidence": "Pexels 26436656 'long-exposure-photo-of-kaaba-surrounded-by-crowds-of-people' https://www.pexels.com/photo/26436656/ (lisensi Pexels, tanpa kredit); belum dipakai 7 hari (grep paket ronde-*-11*, produksi-openai-2026-11-29). Foto SPA rilis N2738818 hanya kartu logo GASTAT -> ditolak (teguran 29 Nov: grafis/kartu bukan foto subjek); foto SPA Masjidil Haram lain (N2737632, N2736841, N2734147) sudah dipakai atau tidak menggambarkan umrah.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/1700/pelataran-masjid-nabawi-sore.jpg",
+   "alt": "Peziarah berjalan di pelataran Masjid Nabawi Madinah saat senja dengan payung raksasa tertutup",
+   "caption": "",
+   "seen": "Pelataran Masjid Nabawi saat senja: tiang payung raksasa tertutup, menara dan gerbang masjid terlihat utuh, peziarah berjalan membelakangi kamera; tanpa close-up wajah/anak.",
+   "evidence": "Pexels 35385134 'sunset-gathering-at-masjid-nabawi-medina' https://www.pexels.com/photo/35385134/ ; crop 4:5 1080x1350; belum dipakai 7 hari. Dipasang setelah paragraf pengunjung Madinah.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 487,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2738818",
+  "https://portalapi.spa.gov.sa/api/v1/news/N2738818?locale=en",
+  "https://www.stats.gov.sa/documents/d/guest/umrah-statistics-q2-2026-en-pdf",
+  "https://www.stats.gov.sa/documents/d/guest/umrah-statistics-q2-2025-en-pdf"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "MEDIA ARAB. Sumber utama SPA N2738818 (29/11/2026, 14:46 waktu Saudi); rincian (wilayah, bulan, usia, Madinah, jemaah salat, perbandingan Q2 2025) dari buletin resmi GASTAT PDF (stats.gov.sa), disebut tanpa link (link keluar 1 = SPA). Tidak ada spekulasi penyebab penurunan (buletin tidak menjelaskan). Foto SPA rilis ini = kartu logo GASTAT, digugurkan sesuai teguran 29 Nov; dipakai foto asli Pexels tanpa kredit. Calon digugurkan: SPA N2738678 Bustan AlMustadal (cadangan, sejarah), N2738960 Darb Zubaydah (kuliah di Maroko, kurang relevan), N2739014 Ala Khotah (bukan jemaah), N2738292 Nabawi crowd (sudah dipakai 29 Nov), N2737885 hujan Madinah (sudah dipakai). Nusuk: tidak ada kabar baru (lihat ../nusuk.txt)."
+}

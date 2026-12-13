@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-18T11:40:00",
+ "category": 25,
+ "media_arab": true,
+ "title": "Taman Al-Misfalah di Selatan Masjidil Haram Dikembangkan dengan Investasi 900 Juta Riyal",
+ "excerpt": "Pemkot Makkah kembangkan Taman Al-Misfalah di selatan Masjidil Haram senilai 900 juta riyal, 76 persen lahannya untuk ruang hijau dan area terbuka.",
+ "tags": [
+  34,
+  176,
+  218,
+  71,
+  1162
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/1140/taman-al-misfalah-makkah-udara.jpg",
+   "alt": "Foto udara Taman Al-Misfalah di Makkah dengan jalur pejalan kaki berkelok, hamparan rumput, dan deretan pohon diapit jalan raya",
+   "caption": "",
+   "seen": "Foto udara taman kota berbentuk lengkung dengan petak rumput hijau, jalur pejalan kaki melingkar, pohon-pohon kecil, bangunan amfiteater bundar di kiri, diapit jalan raya ramai, gedung tinggi dan terminal/bus di kanan atas; logo SPA sudah terpotong, kredit 'Foto: SPA' kecil di kanan bawah.",
+   "evidence": "SPA N2728368 (17/11/2026) media_images M11251321 caption 'Makkah Municipality Develops Al-Misfalah Park with SAR900 Million Investment' https://portalcdn.spa.gov.sa/backend/original/202611/M11251321.jpeg; crop 0,140,1600,1040",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/1140/taman-al-misfalah-makkah-senja.jpg",
+   "alt": "Pepohonan hijau dan jalur taman Al-Misfalah dengan latar gedung-gedung tinggi dan bukit Makkah saat matahari terbenam",
+   "caption": "",
+   "seen": "Taman luas penuh pohon muda dan rumput, jalur pejalan kaki dan tiang lampu, di belakangnya deretan gedung tinggi dan bukit batu dengan matahari senja; logo SPA terpotong, kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "SPA N2728368 media_images M11251320 (caption sama) https://portalcdn.spa.gov.sa/backend/original/202611/M11251320.jpeg; crop 0,150,1600,1050",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 462,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2728368",
+  "SPA N2728477 (Guinness Menara Jam, disebut tanpa link)"
+ ],
+ "haji_go_id": "tidak (MEDIA ARAB, SPA)",
+ "notes": "MEDIA ARAB, kategori Dunia islam (25) karena kabar pembangunan kota, bukan aturan layanan jemaah. Link keluar hanya SPA N2728368 (isi dibaca via portalapi.spa.gov.sa/api/v1/news/N2728368). Paragraf rekor Guinness Menara Jam dari SPA N2728477 tanpa link. Angka riyal tidak dikonversi ke rupiah. Calon digugurkan: Nabawi siap sambut lonjakan libur tengah semester (N2729661, isi hanya 3 paragraf tanpa tanggal libur, terlalu tipis); Gubernur Taif rapat layanan umrah (N2729943, foto hanya rapat/tangkapan layar virtual, isi rencana umum); NCM siaga merah hujan Makkah (N2729927, negatif, perlu AI, mirip 17228/17276); Gubernur Madinah terima Konjen RI Jeddah (N2729645, isi satu kalimat 'membahas topik bersama'); Kompleks Percetakan Al-Qur'an Raja Fahd 60 kontrak (N2729514, kurang relevan jemaah); Guinness Menara Jam (N2728477, isi tipis, dipakai sebagai konteks)."
+}

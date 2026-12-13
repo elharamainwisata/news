@@ -1,0 +1,34 @@
+{
+ "slot": "2026-12-03T20:20:00",
+ "category": 29,
+ "title": "Rupiah Tembus Rp18.400, Menhaj Pastikan Biaya Haji 2027 Tak Berubah dan Saudia Dibayar Dolar",
+ "excerpt": "Menhaj memastikan BPIH 2027 tetap meski rupiah melemah ke Rp18.400 per dolar AS, sementara DPR mengizinkan pembayaran Saudi Airlines memakai dolar.",
+ "tags": [
+  34,
+  568,
+  1959,
+  1711,
+  471
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/2020/utama-jemaah-haji-mabit-muzdalifah-malam.jpg",
+   "alt": "Ribuan jemaah haji berihram bermalam di Muzdalifah pada malam hari",
+   "caption": "",
+   "seen": "Hamparan ribuan jemaah berkain ihram putih berbaring dan berdiri di tanah berbatu Muzdalifah pada malam hari, deretan bus dan lampu jalan di latar, bukit di kanan; judul tertebak (haji) karena gambar menunjukkan mabit Muzdalifah yang hanya ada saat haji",
+   "evidence": "Wikimedia Commons File:MuzdalifahPanorama.jpg (lisensi CC0, tanpa kredit), crop tengah panorama x2100-4838; belum pernah dipakai (grep ronde-*/perbaikan-*). Album HAJJ 1447 & haji.go.id Armuzna sudah terpakai 7 hari (465/466 gerbang maktab 113 = 20664, 461/462 bawah jembatan Jamarat = 20661, 4a6d67c1 dipakai 1-2 Des)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI REGULER",
+ "word_count": 496,
+ "sources": [
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8777068/ada-selisih-rp-218-m-kemenhaj-minta-pembayaran-saudi-airlines-pakai-dolar",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8780603/nilai-dolar-as-tembus-rp-18-400-menhaj-pastikan-biaya-haji-2027-tak-berubah",
+  "https://himpuh.or.id/blog/detail/5418/menhaj-pastikan-dana-uang-muka-haji-2027-rp66-6-miliar-sudah-tidak-diblokir-arab-saudi"
+ ],
+ "haji_go_id": "tidak (isi BPIH tetap/jadwal pelunasan sejalan rilis pusat 30/11 'Menhaj: Pelunasan Bipih Haji 2027 Hampir 50 Persen' yang sudah dirujuk 20407; tidak ditautkan)",
+ "notes": "JATAH HAJI REGULER hari ini (kebijakan nasional BPIH/pembayaran Saudia). Kutipan Perpres juga muncul di 20407 (pelunasan haji khusus 48,37%), sudut berbeda: kurs Rp18.400, Saudia dolar Rp218,4 M, uang muka Rp66,6 M. Digugurkan: durasi tinggal haji '25 hari' (topik prioritas; resmi 38-40 hari, sudah digugurkan Ronde A), Mudzakarah 9 isu (larangan brief), Daker Armuzna (mirip 20348), Satgas istitaah (19592), dana titipan haji RDPU (polemik akademisi, area B2), HIMPUH 5370 tersesat saat haji (mirip 19372/20041, foto haji habis), tips kabin/bagasi umrah detik 8778691 (tipis & mirip 20315/19468)."
+}

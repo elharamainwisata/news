@@ -1,0 +1,35 @@
+{
+ "slot": "2026-11-23T15:00:00",
+ "category": 29,
+ "title": "Dapat Visa Haji Furoda? Aturan Wajibkan Berangkat Lewat PIHK dan Lapor H-1",
+ "excerpt": "Pemegang visa haji nonkuota atau furoda wajib berangkat lewat PIHK dan dilaporkan ke Kemenhaj paling lambat sehari sebelum terbang. Ini rinciannya.",
+ "tags": [
+  34,
+  489,
+  281,
+  123,
+  36
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1123/1500/menhaj-irfan-yusuf-haji-nonkuota-pihk.jpg",
+   "alt": "Menteri Haji dan Umrah Mochammad Irfan Yusuf berbicara di podium Mukernas III SAPUHI di Malang",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berpeci hitam, berkacamata, dan berkemeja batik cokelat berbicara di podium berlogo SAPUHI, dengan layar presentasi berjudul Pesan Kunci Menteri di sebelah kanan.",
+   "evidence": "Thumbnail rilis haji.go.id 'Menhaj Tegaskan Haji Nonkuota Harus Punya Kepastian Visa' (12 Ags 2026): https://haji.go.id/uploads/general/4688a316-3824-41a4-8b89-66354bfb825c-1786506757595.jpg (raw/menhaj_sapuhi.jpg 1080x694, di-crop 16:9 & diperbesar ke 1600x900; mutu masih tajam). Tidak dipakai di paket 7 hari terakhir.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 548,
+ "sources": [
+  "https://haji.go.id/berita/menhaj-tegaskan-haji-nonkuota-harus-punya-kepastian-visa-1786506757605",
+  "PMHU 4/2025 Pasal 1 angka 12, 41, 42 (raw/pmhu4.txt, tanpa link)",
+  "https://pabar.haji.go.id/api/news/pertemukan-jemaah-haji-2026-dan-jemaah-calon-haji-2027-kakanwil-tegaskan-komitmen-berantas-mafia-haji-dan-travel-ilegal-1795325065314 (tanpa link)"
+ ],
+ "haji_go_id": "pusat + pabar | referenceUrl https://haji.go.id/berita/menhaj-tegaskan-haji-nonkuota-harus-punya-kepastian-visa-1786506757605",
+ "bpkh": "tidak",
+ "notes": "Explainer HAJI PLUS (nonkuota/furoda wajib via PIHK, PMHU 4/2025 Psl 41-42) dengan kait segar imbauan Kakanwil Pabar 22/11. PERHATIAN redaktur: rilis Menhaj SAPUHI (Ags 2026) sudah pernah ditulis di post 14964 & 14978 (12 Ags); artikel ini fokus pada pasal PMHU, kutipan Menhaj dipakai sebagai konteks. Link internal: waspada haji khusus tanpa antre, lima prioritas haji 1448 H, 12976 Saudi tak keluarkan visa furoda 2026. Link keluar 1 (haji.go.id, HTTP 200). Tanpa sisipan (tidak ada foto kedua yang layak). Calon digugurkan: lihat PILIHAN.txt."
+}

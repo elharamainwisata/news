@@ -1,0 +1,21 @@
+{
+ "post_id": 17605,
+ "verdict": "PERBAIKI",
+ "versi_naskah": "nusuk-1111/d.b.html",
+ "alasan": "Sortir aman; tanpa nama travel lain; gaya bersih (tanpa em-dash/frasa terlarang), pembuka dan CTA baku. Versi diperiksa: d.b.html (mtime 11:04, terbaru; d.html hanya beda CTA). Fakta sesuai FAKTA-RESMI (180/181, IG). Perbaikan: kalimat '... 13 juta izin Raudhah, gambaran banyaknya pengguna yang bisa memanfaatkan fitur ini' adalah inferensi tanpa dasar dan tidak relevan, diganti angka resmi 17 juta izin umrah. Excerpt (dari d.json) berisi dua kalimat, diganti satu kalimat 151 karakter. Judul 88 karakter OK. Kata 455 termasuk baris sumber+CTA (badan ~417). Naskah di disk masih memuat placeholder %%IMG2%%: pastikan konten WP tidak memuatnya. Judul/excerpt yang benar-benar terpasang di WP tidak diperiksa (tidak menyentuh WP).",
+ "gambar": [
+  {
+   "file": "ronde-b-1111/nusuk-img/nusuk-ai-jemaah-berihram-memegang-ponsel-di-tenda.jpg",
+   "terlihat": "Pria paruh baya berkacamata berkain ihram duduk di sofa tenda ber-AC, memandangi ponsel (layar tak terlihat) sambil memegang penghitung zikir kuning; wajah orang di kanan atas diburamkan.",
+   "hasil": "LOLOS dengan catatan: foto asli Drive (album Hajj 1447), cocok sebagai ilustrasi jemaah bertanya lewat ponsel, tajam, tanpa teks/merek. Satu wajah jemaah menjadi fokus (setengah badan, bukan close-up ekstrem). Karena tidak memperlihatkan Nusuk AI, sebaiknya caption media diubah ke 'Foto ilustrasi: Dokumentasi Elharamain Wisata'. Sumber asli memuat spanduk rombongan biro lain di luar crop, pastikan tidak ada versi tanpa crop yang terunggah."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "Halaman utama situs nusuk.sa menampilkan angka lebih dari 26 juta unduhan aplikasi dan lebih dari 13 juta izin Raudhah, gambaran banyaknya pengguna yang bisa memanfaatkan fitur ini.",
+   "new": "Halaman utama situs nusuk.sa menampilkan angka lebih dari 26 juta unduhan aplikasi dan lebih dari 17 juta izin umrah yang sudah diterbitkan melalui Nusuk."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Nusuk AI menjawab pertanyaan jemaah soal manasik dan layanan haji-umrah secara gratis, dibuka lewat tombol Tanya di halaman utama aplikasi resmi Nusuk."
+}

@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-14T13:00:00",
+ "category": 29,
+ "title": "Wamenhaj Dahnil di Palu Minta Kanwil Gelar Kajian Rutin Bulanan bagi Calon Jemaah Haji 2027",
+ "excerpt": "Di Masjid Agung Baiturrahim Palu, Wamenhaj Dahnil Anzar meminta kanwil menggelar kajian bulanan agar calon jemaah haji 2027 saling mengenal sebelum berangkat.",
+ "tags": [
+  34,
+  298,
+  46,
+  1711,
+  1284
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1300/kajian-akbar-calon-jemaah-haji-palu.jpg",
+   "alt": "Narasumber berpeci hitam berbicara dengan mikrofon dalam Pengajian Akbar calon jemaah haji Sulawesi Tengah di Masjid Agung Baiturrahim Palu",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berkacamata, berpeci hitam, baju koko putih dan selendang berbicara memegang mikrofon kuning di dalam masjid berkarpet merah dengan mimbar kayu; peserta berpeci duduk di lantai dan di sofa biru.",
+   "evidence": "Foto resmi rilis sulteng.haji.go.id (embed setelah paragraf 'Dalam kajiannya, Dahnil menyampaikan...'): https://sulteng.haji.go.id/uploads/general/e0cf8d09-6e86-42ea-b307-00f2f14dac8e-1794567473814.jpeg; orang yang sama duduk di tengah foto grup thumbnail rilis. Rilis tidak memuat caption nama per foto.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1300/calon-jemaah-haji-sulteng-masjid-agung-baiturrahim.jpg",
+   "alt": "Calon jemaah haji Sulawesi Tengah bersama jajaran Kemenhaj berfoto bersama dalam Pengajian Akbar di Masjid Agung Baiturrahim Palu",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Foto bersama puluhan jemaah pria berpeci/baju putih dan jemaah perempuan berjilbab putih di ruang utama masjid berpilar dengan kaligrafi di langit-langit; pria berkacamata berselendang duduk di tengah barisan depan.",
+   "evidence": "Thumbnail resmi rilis: https://sulteng.haji.go.id/uploads/general/11735beb-fa28-421b-8009-bdc54a3b050d-1794567816288.jpeg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 507,
+ "sources": [
+  "https://sulteng.haji.go.id/berita/wamenhaj-ajak-jemaah-haji-sulteng-perkuat-silaturahmi-dan-persiapan-menuju-2027-1794567816313",
+  "https://www.antaranews.com/berita/5852151/wamenhaj-minta-pembinaan-calon-haji-kesinambungan-lewat-kajian-rutin (konteks, tanpa link)",
+  "https://www.antaranews.com/berita/5852003/wamenhaj-pemerintah-perketat-istithaah-kesehatan-calon-haji-2027 (imbauan olahraga, tanpa link)"
+ ],
+ "haji_go_id": "sulteng - https://sulteng.haji.go.id/berita/wamenhaj-ajak-jemaah-haji-sulteng-perkuat-silaturahmi-dan-persiapan-menuju-2027-1794567816313",
+ "notes": "Link keluar 1 (rilis sulteng). Link internal: 17548 (aduan penipuan Wamenhaj), 16885 (Asrama Haji Palu embarkasi antara). Identitas tokoh di foto utama disimpulkan dari posisi foto dalam rilis + kecocokan dengan foto grup; rilis tidak memberi caption nama, mohon redaktur cek wajah Dahnil. Foto 3 rilis (close-up jemaah perempuan) tidak dipakai karena wajah jemaah dominan. Antara 5852003 soal pengetatan istitaah/komorbid tidak dijadikan sudut karena istitaah sudah banyak ditulis (17902, 17527); hanya imbauan olahraga dikutip. Cadangan gorontalo (pelunasan 21 persen) tidak dipakai. Rilis sulteng 12 Nov (tinjau Asrama Haji Palu) tidak dipakai, hanya fakta 422 tempat tidur dari rilis tsb sebagai konteks."
+}

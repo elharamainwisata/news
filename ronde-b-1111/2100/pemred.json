@@ -1,0 +1,33 @@
+{
+ "post_id": 17582,
+ "verdict": "PERBAIKI",
+ "alasan": "Sortir lolos (rekrutmen magang Kemenhaj, relevansi bagi jemaah rendah tapi aman). Tanpa travel lain. Fakta dicek vs API haji.go.id pusat, bengkulu, dki, jabar, kalteng, jambi + rilis pusat 8/11 (pernyataan Sekjen Teguh Dwi Nugroho soal dasar pengusulan & penetapan Kemnaker terverifikasi, termasuk penolakan suap). Selasa 10/11/2026 cocok. Kutipan Arif, Darmanto, Boy Hari Novian, Wahyudi, Nabil persis (sebagian dipotong, teks sama). Perbaikan: (1) 'peserta di Banten, Nabil' - rilis tidak menyebut lokasi Nabil; (2) dua kalimat hampir menyalin rilis Bengkulu dan Kalteng ditulis ulang; (3) excerpt dua kalimat, diubah jadi satu kalimat. Gaya: pembuka benar, tanpa frasa AI/em-dash/subjudul, 520 kata, penutup praktis + CTA baku. Judul 83 karakter.",
+ "gambar": [
+  {
+   "file": "2100/seleksi-cat-maganghub-kemenhaj.jpg",
+   "terlihat": "Tiga pria berbatik berdiri di panggung berkarpet merah-kuning, yang tengah berbicara memegang mikrofon dan kertas, berlatar layar 'Selamat Datang Peserta MagangHub Kementerian Haji dan Umrah'.",
+   "hasil": "LOLOS - thumbnail resmi rilis pusat haji.go.id, subjek cocok, kredit 'Foto: Kementerian Haji dan Umrah RI' sesuai; tokoh tidak dinamai di alt (aman)."
+  },
+  {
+   "file": "2100/seleksi-maganghub-palangka-raya.jpg",
+   "terlihat": "Tiga pejabat di meja panjang berbunga, perempuan berjilbab berbicara di mikrofon, spanduk 'Seleksi Program MagangHub Kementerian Haji dan Umrah Provinsi Kalimantan Tengah, Palangka Raya, 10 November 2026'.",
+   "hasil": "LOLOS - foto rilis kalteng.haji.go.id, identitas acara tertulis di spanduk, kredit sesuai."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "Salah seorang peserta di Banten, Nabil, menyebut materi ujian menarik.",
+   "new": "Salah seorang peserta, Nabil, menyebut materi ujian menarik."
+  },
+  {
+   "old": "Sebagian datang dari luar daerah, dan dua peserta mengajukan pindah titik lokasi ujian ke daerah domisilinya.",
+   "new": "Sebagian peserta berasal dari luar Mukomuko. Dua di antaranya meminta lokasi ujian dipindahkan ke dekat tempat tinggal mereka."
+  },
+  {
+   "old": "Panitia memfasilitasi peserta untuk mengikuti tes di daerah domisili masing-masing, menurut",
+   "new": "Peserta diperbolehkan mengikuti tes di lokasi terdekat dari tempat tinggalnya, menurut"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Seleksi CAT MagangHub Kemenhaj diikuti 9.281 peserta, dengan persaingan ketat di daerah seperti Mukomuko yang hanya menyediakan satu kursi magang."
+}

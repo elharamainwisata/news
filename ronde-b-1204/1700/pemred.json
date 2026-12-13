@@ -1,0 +1,21 @@
+{
+ "post_id": 20904,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Satu jenis pelanggaran lain yang disorot adalah kegiatan menyiapkan",
+   "new": "Daftar pelanggaran itu juga memuat kegiatan menyiapkan"
+  },
+  {
+   "old": "Rilis November tidak merinci sebaran pelanggaran per wilayah. Sebagai pembanding, laporan TGA",
+   "new": "Sebagai pembanding sebaran per wilayah, laporan TGA"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "utama media 20900 (disk: cek_20900.jpg, tanpa sisipan): petugas berseragam krem memegang tablet menerima kartu dari pengemudi sedan putih di jalan kota berpohon kurma, wajah Arab, tanpa logo/teks terbaca, foto realistis, caption Ilustrasi (menurut article.json) -> lolos. Mobil tidak bertanda taksi, sedangkan alt menyebut 'taksi'.",
+ "saran_alt_featured": "Petugas transportasi memeriksa kartu pengemudi mobil di tepi jalan kota di Arab Saudi",
+ "catatan": "SPA EN N2742328 (portalapi, dibuka): lebih dari 384.000 inspeksi, 89.926 pelanggaran, 11.738 teguran, 3.757 kendaraan ditahan, jenis pelanggaran, nomor 19929 dan akun X cocok; foto SPA hanya satu berkas TGA. Saudi Gazette 665309 (dibuka, 11/10/2026): 94.321/363.049, Makkah 23.303, Riyadh 22.266, Provinsi Timur 16.709, Madinah 6.423, 3.449 ditahan (249 di bandara) cocok; selisih sekitar 21.000 dan 4.400 benar. Dua link internal HTTP 200 dan relevan. Link keluar 1. Tidak ada nama travel. Tidak dobel 14 hari. Judul 93, excerpt 154 karakter; badan sekitar 425 kata tanpa CTA (sedikit di bawah 450, dibiarkan)."
+}

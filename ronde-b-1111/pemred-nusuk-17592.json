@@ -1,0 +1,42 @@
+{
+ "post_id": 17592,
+ "verdict": "PERBAIKI",
+ "versi_naskah": "ronde-b-1111/nusuk2/ibadah.final.html",
+ "alasan": "Sortir aman; tanpa travel lain; pembuka dan CTA baku. Versi ibadah.final.html (11:16). Temuan: (1) salah atribusi: nomor 920002814/1966 berasal dari halaman layanan kereta (153), bukan 157/159/167; halaman 167 mencantumkan surel care@haj.gov.sa -> diganti; (2) 'instan' hanya tercatat untuk 167, dihapus dari klaim 'ketiga layanan'; (3) frasa AI 'tidak hanya ...' di lead dan 'Perlu dicatat' dihapus; (4) panjang 428 kata (< 450) -> ditambah fakta resmi (130+ layanan, 26 juta unduhan) dan satu tips praktis, menjadi 457. Judul/excerpt tidak ada di disk, tidak bisa dicek.",
+ "gambar": [
+  {
+   "file": "ronde-b-1111/nusuk2/salat-berjamaah-pelataran-masjidil-haram-malam-elharamain.jpg",
+   "terlihat": "Imam berjubah putih dan saf jemaah pria lalu perempuan bersedekap di karpet hijau pelataran Masjidil Haram pada malam hari; dinding marmer masjid di kanan, kompleks Abraj Al-Bait di latar.",
+   "hasil": "LOLOS: foto asli Drive (Tahajjud Makkah), relevan dengan salat/waktu salat, tajam, wajah tidak close-up. Catatan kecil: alt menyebut 'menara marmer masjid', yang tampak lebih tepat dinding/pangkal bangunan marmer."
+  },
+  {
+   "file": "ronde-b-1111/nusuk2/salat-berjamaah-pelataran-masjid-nabawi-malam-elharamain.jpg",
+   "terlihat": "Saf jemaah pria di depan dan perempuan bermukena di belakang sedang sujud di karpet hijau pelataran Masjid Nabawi malam hari, menara-menara dan tiang payung di latar.",
+   "hasil": "LOLOS: subjek sesuai, tanpa wajah, 4:5; adegan berbeda dari foto pelataran Nabawi di 17570 (yang berpose, bukan salat)."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "Aplikasi Nusuk tidak hanya dipakai untuk mengurus izin umrah dan Raudhah. Di dalamnya ada tiga layanan gratis",
+   "new": "Selain untuk mengurus izin umrah dan izin Raudhah, aplikasi Nusuk menyediakan tiga layanan gratis"
+  },
+  {
+   "old": "Perlu dicatat, mendengarkan siaran tidak sama",
+   "new": "Mendengarkan siaran tidak sama"
+  },
+  {
+   "old": "Ketiga layanan ini bersifat instan, tidak dipungut biaya, dan tersedia",
+   "new": "Ketiga layanan ini tidak dipungut biaya dan tersedia"
+  },
+  {
+   "old": "Untuk pertanyaan, Nusuk mencantumkan nomor 920002814 bagi penelepon dari luar Arab Saudi dan 1966 dari dalam Arab Saudi.",
+   "new": "Untuk pertanyaan, halaman layanan Siaran Langsung Haramain mencantumkan alamat surel care@haj.gov.sa. Layanan tersebut termasuk dalam lebih dari 130 layanan yang tersedia di aplikasi Nusuk. Halaman utama nusuk.sa mencatat aplikasi ini sudah diunduh lebih dari 26 juta kali."
+  },
+  {
+   "old": "terutama ketika berpindah dari Madinah ke Makkah.",
+   "new": "terutama ketika berpindah dari Madinah ke Makkah atau sebaliknya. Periksa juga jadwal salat di aplikasi setiap hari karena waktunya bergeser mengikuti lokasi dan tanggal."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null
+}

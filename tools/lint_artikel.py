@@ -309,8 +309,11 @@ def cek(htmltext, meta, slotdir=None, raw_extra=None, seri_2115=False, salinan=T
 
     # L01 judul
     n = len(title)
-    if not 60 <= n <= 100:
-        add("L01-JUDUL", "FAIL", f"judul {n} karakter (aturan 60-100)", title)
+    lo, hi = (35, 65) if cat == 24 else (60, 100)  # Kegiatan: judul ringkas (Juragan 11 Des 2026)
+    if not lo <= n <= hi:
+        add("L01-JUDUL", "FAIL", f"judul {n} karakter (aturan {lo}-{hi})", title)
+    if ":" in title:
+        add("L01-JUDUL", "FAIL", "judul memakai titik dua (kentara buatan AI; perintah Juragan 11 Des 2026)", title)
     # L02 excerpt
     ne = len(excerpt)
     sent = [s for s in kalimat(excerpt) if s]
@@ -322,6 +325,8 @@ def cek(htmltext, meta, slotdir=None, raw_extra=None, seri_2115=False, salinan=T
         add("L02-EXCERPT", "FAIL", "excerpt berawalan ELHARAMAIN NEWS", excerpt)
     # L03 kata
     lo, hi = BATAS_KATA.get(cat, BATAS_KATA_DEFAULT)
+    if meta.get("batas_kata"):  # artikel sendiri / panduan SEO (Juragan 12 Des 2026): batas kata khusus per artikel
+        lo, hi = meta["batas_kata"]
     nk = len(re.findall(r"\S+", teks))
     if not lo <= nk <= hi:
         add("L03-KATA", "FAIL", f"{nk} kata (aturan {lo}-{hi}, tanpa paragraf CTA)")
@@ -330,8 +335,8 @@ def cek(htmltext, meta, slotdir=None, raw_extra=None, seri_2115=False, salinan=T
     if not re.search(r"<strong>\s*ELHARAMAIN NEWS\s*</strong>\s*(?:–|&#8211;|&ndash;)", htmltext.split("</p>", 1)[0]):
         add("L04-PEMBUKA", "FAIL", "paragraf pertama tidak diawali <strong>ELHARAMAIN NEWS</strong> – ", first)
     # L05 subjudul/bullet
-    if (P.heads or P.lists) and not seri_2115:
-        add("L05-SUBJUDUL", "FAIL", f"{len(P.heads)} subjudul / {P.lists} daftar (aturan: tanpa subjudul/bullet)", "; ".join(P.heads))
+    if P.lists and not seri_2115:  # subjudul H2 BOLEH sejak 11 Des 2026; daftar/bullet tetap dilarang (kecuali panduan SEO)
+        add("L05-SUBJUDUL", "FAIL", f"{P.lists} daftar (aturan: tanpa bullet)", "; ".join(P.heads))
     # L06 CTA
     if not cta_idx:
         add("L06-CTA", "FAIL", "paragraf CTA WhatsApp 6281287292422 tidak ada")
@@ -353,11 +358,15 @@ def cek(htmltext, meta, slotdir=None, raw_extra=None, seri_2115=False, salinan=T
         luar.append((h, host, path))
         if "utm_source=chatgpt" in h:
             add("L07-LINK", "FAIL", "link berisi utm_source=chatgpt", h)
-        if path in ("/", "") or re.search(r"/(tag|category|kategori)/", path):
-            add("L07-LINK", "FAIL", "link ke beranda/tag/kategori (harus halaman yang dikutip)", h)
+        if re.search(r"/(tag|category|kategori)/", path):
+            add("L07-LINK", "FAIL", "link ke tag/kategori", h)
     uniq = sorted({u[0] for u in luar})
-    if len(uniq) > 1:
-        add("L07-LINK", "FAIL", f"{len(uniq)} link keluar (maksimal 1)", " | ".join(uniq))
+    resmi = re.compile(r"(^|\.)(go\.id|gov\.sa|nusuk\.sa)$", re.I)
+    bukan_resmi = [u for u, host, _ in luar if not resmi.search(host)]
+    if bukan_resmi:
+        add("L07-LINK", "FAIL", "tautan ke situs non-resmi (hanya go.id, gov.sa, nusuk.sa yang boleh; aturan 11 Des 2026)", " | ".join(sorted(set(bukan_resmi))))
+    if len(uniq) > 3:
+        add("L07-LINK", "FAIL", f"{len(uniq)} link keluar (maksimal 3 tautan resmi)", " | ".join(uniq))
     # L08 allowlist
     al = muat_allowlist()
     hosts = {u[1] for u in luar}
@@ -408,7 +417,11 @@ def cek(htmltext, meta, slotdir=None, raw_extra=None, seri_2115=False, salinan=T
         for s in kal_all + [title, excerpt] + P.caps + [i.get("alt", "") for i in P.imgs]:
             if re.search(r"(?i)\bgroup\s+\d{1,2}\s+(%s)\b" % "|".join(BULAN), s) or \
                re.search(r"(?i)\b(berangkat|keberangkatan)\b[^.]{0,40}\b\d{1,2}\s+(%s)\b" % "|".join(BULAN), s):
-                add("L12-TGL-BERKAS", "FAIL", "tanggal keberangkatan di artikel Kegiatan (dilarang; cukup bulan+tahun)", s)
+                add("L12-TGL-BERKAS", "FAIL", "tanggal keberangkatan di artikel Kegiatan (dilarang)", s)
+        for s in kal_all + [title, excerpt] + P.caps + [i.get("alt", "") for i in P.imgs]:
+            m = re.search(r"(?i)\b(%s)\b" % "|".join(BULAN), s)
+            if m:
+                add("L12-TGL-BERKAS", "FAIL", f"nama bulan '{m.group(0)}' di artikel Kegiatan (dilarang: jangan menyebut bulan keberangkatan)", s)
         for s in kal_all:
             for pola in KEGIATAN_DILARANG:
                 if re.search(pola, s, flags=re.I if pola.islower() else 0):
@@ -477,13 +490,33 @@ def cek(htmltext, meta, slotdir=None, raw_extra=None, seri_2115=False, salinan=T
     if live and live.get("featured_media") and meta.get("posted_media"):
         if int(live["featured_media"]) != int(meta["posted_media"]):
             add("L17-POSTED", "FAIL", f"POSTED.txt media {meta['posted_media']} != featured_media WordPress {live['featured_media']} (perbarui POSTED.txt)")
+    # L21 rujukan media lain / tautan luar / rujukan sumber (perintah Juragan 11 Des 2026: pimpinan tidak mau
+    # ada tulisan sumber karena ketahuan copas). Pelaku pernyataan (pejabat/lembaga) tetap boleh.
+    for h in sorted({u[0] for u in luar}):
+        add("L21-MEDIA-LAIN", "FAIL", "tautan ke situs luar dilarang (sebut lembaga sebagai teks biasa)", h)
+    tb = bersih(teks)
+    m = RUJUKAN_MEDIA.search(tb) or RUJUKAN_SUMBER.search(tb) or DOMAIN_TEKS.search(tb)
+    if m:
+        add("L21-MEDIA-LAIN", "FAIL", f"menyebut media/rujukan sumber: '{m.group(0)}'", tb[max(0, m.start() - 60):m.end() + 60])
     ringkas = {"kata": nk, "gambar": nsis, "link_keluar": len(uniq), "korpus_berkas": jumlah_files}
     return T, ringkas
 
 
+RUJUKAN_MEDIA = re.compile(
+    r"\b(?:Tribun\w*|Republika|Kompas(?:\.com|\.id|iana)?|[Dd]etik(?:com|hikmah|\.com|Hikmah|Travel|News)|[Aa]ntaranews|ANTARA|"
+    r"HIMPUHnews|[Hh]impuhnews|NU Online|NU\.or\.id|Arab News|Saudi Gazette|Gulf News|Liputan6|Kumparan|Okezone|CNN Indonesia|BBC|"
+    r"Suara\.com|Jawa Pos|Bernama|Al Arabiya|Al Jazeera|Khaleej Times|The National(?! Center)|Sindonews|Merdeka\.com|Beritasatu|JPNN|"
+    r"iNews|Media Indonesia|Hidayatullah\.com|Muslim Obsession|Okezone|Gatra|Saudi Press Agency|SPA|Viva\.co\.id|Mediacenter)\b"
+    r"|\bRRI\b|(?<=[a-z,] )(?<!Embarkasi )(?<!Haji )(?<!Transit )Antara\b(?! \()|(?<=[a-z,] )Tempo\b")
+RUJUKAN_SUMBER = re.compile(
+    r"\b(?:[Dd]ilansir|[Dd]ikutip dari|[Ss]eperti dilaporkan|[Ss]ebagaimana (?:dilaporkan|dikutip|tertulis (?:di|pada) (?:laman|situs|portal|unggahan|akun))|[Mm]enurut laporan|"
+    r"[Bb]erdasarkan (?:rilis|siaran pers|laman|situs|unggahan|laporan media)|[Dd]ilaporkan (?:oleh )?(?:media|portal)|[Ss]ebagaimana disampaikan dalam|(?:dalam|lewat|melalui) (?:rilis|siaran pers|unggahan)|[Rr]ilis resmi)")
+DOMAIN_TEKS = re.compile(r"\b[\w-]+\.(?:com|co\.id|or\.id|go\.id|net|org)\b(?<!elharamainwisata\.com)", re.I)
+
+
 ATURAN = ["L01-JUDUL", "L02-EXCERPT", "L03-KATA", "L04-PEMBUKA", "L05-SUBJUDUL", "L06-CTA", "L07-LINK", "L08-ALLOWLIST",
           "L09-GAYA-AI", "L10-PENGISI", "L11-META", "L12-TGL-BERKAS", "L13-SALINAN", "L14-KUTIP-LURUS", "L15-TRAVEL-LAIN",
-          "L16-TOPIK", "L17-POSTED", "L18-GAMBAR", "L19-TAG-KATEGORI", "L20-TANGGAL"]
+          "L16-TOPIK", "L17-POSTED", "L18-GAMBAR", "L19-TAG-KATEGORI", "L20-TANGGAL", "L21-MEDIA-LAIN"]
 
 
 # ------------------------------------------------------------------ masukan

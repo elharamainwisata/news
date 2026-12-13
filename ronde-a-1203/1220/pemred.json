@@ -1,0 +1,40 @@
+{
+ "post_id": 20767,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Bila berhasil, model yang sama akan diterapkan di daerah lain seperti Jawa Tengah, Jawa Barat, dan Banten.",
+   "new": "Bila berhasil, integrasi di provinsi itu diharapkan menjadi model bagi daerah lain seperti Jawa Tengah, Jawa Barat, dan Banten."
+  },
+  {
+   "old": "Berdasarkan data EMIS per April 2026, Jawa Timur memiliki 82.610 lembaga pendidikan keagamaan. Pemprov Jatim sudah menyiapkan",
+   "new": "Data EMIS per April 2026 mencatat 82.610 lembaga pendidikan keagamaan di Jawa Timur. Menurut Widodo, Pemprov Jatim sudah menyiapkan"
+  },
+  {
+   "old": "Dalam praktiknya, sejumlah pesantren mengeluhkan harus mengisi data berulang di berbagai sistem.",
+   "new": "Namun di lapangan, ada pesantren yang mengeluh karena harus memasukkan data berkali-kali ke sistem yang berlainan."
+  },
+  {
+   "old": "Selama masa transisi, data dasar SIMTREN masih diambil dari EMIS dan bisa diakses operator pesantren dengan akun EMIS yang sudah dimiliki.",
+   "new": "Untuk sementara, SIMTREN masih mengambil data dasar dari EMIS, dan operator pesantren bisa masuk memakai akun EMIS yang sudah mereka punya."
+  },
+  {
+   "old": "Pusdatin bertindak sebagai wali data, sedangkan Ditjen Pesantren sebagai produsen data. Pertukaran data dengan pemerintah daerah akan memakai mekanisme yang memenuhi standar keamanan sistem informasi.",
+   "new": "Dalam skema itu, posisi wali data dipegang Pusdatin, sementara produsen datanya Ditjen Pesantren. Untuk berbagi data dengan pemerintah daerah, standar keamanan sistem informasi harus dipenuhi."
+  },
+  {
+   "old": "Sebagai tindak lanjut, Ditjen Pesantren, Pemprov Jatim, dan Pusdatin akan membentuk grup komunikasi teknis dan menggelar rapat lanjutan soal mekanisme integrasi.",
+   "new": "Langkah berikutnya adalah pembentukan grup komunikasi teknis oleh Ditjen Pesantren, Pemprov Jatim, dan Pusdatin, disusul rapat lanjutan untuk membahas cara menyatukan kedua sistem."
+  },
+  {
+   "old": "Pendataan ini berkaitan dengan sejumlah program pesantren yang sedang disiapkan Kemenag, termasuk pemanfaatan",
+   "new": "Kemenag juga tengah menyiapkan program lain untuk pesantren, termasuk pemanfaatan"
+  }
+ ],
+ "title_new": "Jawa Timur Diusulkan Jadi Percontohan Integrasi Data Pesantren agar Pondok Tak Isi Data Berulang",
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama (20762): dua pria di meja rapat, kotak tisu 'Ditjen Pendidikan Islam', huruf 'RI', kredit 'Foto: Kemenag'; thumbnail resmi rilis (caption API 'Pertemuan Ditjen Pesantren dan Pemprov Jatim'), orang tidak dinamai -> LOLOS (agak lembut karena upscale). Tidak ada sisipan.",
+ "catatan": "Dibuka ulang 06:33: kemenag.go.id/api/articles/Nb1xq (200) - tanggal Selasa 1/12, SIMTREN/SDIPD, kutipan Basnang & Deni persis, 82.610 lembaga EMIS April 2026, Pergub 43/2023, rancangan 2027-2029, Pusdatin wali data, tindak lanjut cocok. 'model akan diterapkan' dilunakkan jadi 'diharapkan'; judul disesuaikan karena statusnya usulan; beberapa kalimat nyaris salinan ditulis ulang; klaim 'pendataan berkaitan dengan program dana abadi' (tak bersumber) diganti. 1 link keluar (200), internal 200."
+}

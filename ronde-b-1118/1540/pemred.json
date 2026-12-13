@@ -1,0 +1,15 @@
+{
+ "post_id": 18856,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kuota jemaah haji Kalimantan Selatan disebut sebanyak 5.187 orang.",
+   "new": "Menurut data yang dipaparkan, kuota jemaah haji Kalimantan Selatan tahun 2026 berjumlah 5.187 orang."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (dirjen-harun-...jpg, 1600x900): dua pria berpeci duduk berlatar dinding kayu bergaris, pria berkemeja hijau keabuan berbicara memegang mikrofon, pria berbatik putih-merah mendengarkan; dari thumbnail rilis kalsel.haji.go.id yang posternya menyebut Harun Al Rasyid memberi pengarahan, teks poster sudah di-crop; agak lembut karena diperbesar dari 905 px tetapi layak. LOLOS. Sisipan (rakor-persiapan-...jpg, 1200x675): ruang rapat berdinding kayu, dua narasumber di depan, peserta berpeci/berbatik di meja panjang, layar 'Persiapan Penyelenggaraan Ibadah Haji ... 1448 H/2027 M'; gambar kedua rilis. LOLOS. Kedua caption 'Foto: Kementerian Haji dan Umrah RI' benar.",
+ "catatan": "API kalsel.haji.go.id dibaca: Harun Al Rasyid (Dirjen Pengendalian), Selasa 17/11/2026 Banjarbaru, peserta (Kankemenhaj kab/kota, Kesra Banjar, Bapelkes, RS Ratu Zaleha), dokumen porsi pengganti wafat/pendamping lansia/mahram, pemalsuan oleh oknum, 2 kutipan persis cocok, Eddy Khairani, 770 lunas, 3.376 paspor, pukul 16.00 WITA, seleksi petugas kloter/PHD selesai: semua cocok. Perbaikan: kuota 5.187 di rilis tertulis 'pada tahun 2026', naskah menghilangkan tahunnya sehingga terbaca kuota 2027 -> ditambahkan. Link keluar 1 (rilis, 200 OK); 2 link internal hidup. Judul 95 kar, excerpt 154 kar satu kalimat. Tanpa travel lain, tanpa frasa AI terlarang."
+}

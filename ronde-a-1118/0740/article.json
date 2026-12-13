@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-18T07:40:00",
+ "category": 23,
+ "title": "Kanwil Kemenhaj DKI Matangkan Diklat PPIH 2027, Jadwal hingga Materi Pelatihan Dibahas",
+ "excerpt": "Kanwil Kemenhaj DKI Jakarta rapat persiapan Diklat PPIH 1448 H/2027 M, membahas jadwal, sarana, hingga materi untuk membekali calon petugas pelayan jemaah.",
+ "tags": [
+  34,
+  528,
+  538,
+  292,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/0740/rapat-persiapan-diklat-ppih-kanwil-kemenhaj-dki.jpg",
+   "alt": "Suasana rapat persiapan Diklat PPIH 1448 H/2027 M di Kanwil Kemenhaj DKI Jakarta",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Sekitar sepuluh pegawai berbatik dan berhijab duduk mengelilingi meja rapat U di ruang kantor bertirai vertikal, beberapa membuka laptop; di depan seorang perempuan mengetik di laptop.",
+   "evidence": "thumbnail resmi rilis dki.haji.go.id https://dki.haji.go.id/uploads/general/150c363f-fd2a-4c31-aa7e-c10935d6d2e2-1794916310969.jpeg (rilis rapat persiapan Diklat PPIH 17/11/2026)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/0740/paparan-rapat-diklat-ppih-dki-jakarta.jpg",
+   "alt": "Paparan di layar dalam rapat persiapan Diklat PPIH Kanwil Kemenhaj DKI Jakarta",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Seorang pria berkemeja putih bermotif berdiri menunjuk layar sentuh besar berisi coretan angka 1-9, peserta rapat duduk di sekeliling meja dengan laptop.",
+   "evidence": "foto di badan rilis dki.haji.go.id https://dki.haji.go.id/uploads/general/bf9a437e-3b96-46ef-b35b-93021ecff310-1794915875182.jpeg (rilis yang sama)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 466,
+ "sources": [
+  "https://dki.haji.go.id/berita/matangkan-kesiapan-diklat-ppih-1448-h2027-m-kepala-kanwil-kemenhaj-dki-jakarta-tekankan-persiapan-menyeluruh-1794916310976",
+  "https://dki.haji.go.id/berita/kepala-kanwil-kemenhaj-dki-jakarta-hadiri-seleksi-cat-petugas-haji-daerah-tahun-1448-h2027-m-1794662881332 (konteks CAT PHD, tanpa link)",
+  "https://haji.go.id/berita/kemenhaj-rampungkan-tot-petugas-haji-2027-di-saudi-perkuat-kompetensi-11-bidang-layanan-1794611781430 (konteks ToT, tanpa link)"
+ ],
+ "haji_go_id": "dki https://dki.haji.go.id/berita/matangkan-kesiapan-diklat-ppih-1448-h2027-m-kepala-kanwil-kemenhaj-dki-jakarta-tekankan-persiapan-menyeluruh-1794916310976",
+ "notes": "Rilis sumber tipis (2 paragraf, tanpa kutipan langsung, tanpa tanggal/lokasi/jumlah peserta diklat) - dilengkapi konteks CAT PHD DKI 14/11 (47 peserta) dan ToT pusat; dinyatakan di naskah bahwa detail diklat belum disebut. Pria yang menunjuk layar di gambar 2 TIDAK dinamai (identitas tidak tertulis di sumber). Beda dari 18663 (ToT PPIH Saudi) & 18522 (CAT PHD Jateng). Link keluar 1; internal 17897 & 18663. Calon digugurkan: tidak ada calon lain (sumber ditetapkan BRIEF); sudut 'pelatihan PHD' tidak dipakai karena rilis tidak menyebut diklat khusus PHD."
+}

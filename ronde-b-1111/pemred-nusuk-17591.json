@@ -1,0 +1,30 @@
+{
+ "post_id": 17591,
+ "verdict": "PERBAIKI",
+ "versi_naskah": "ronde-b-1111/nusuk2/raudhah.final.html",
+ "alasan": "Sortir aman; tanpa travel lain; gaya bersih, pembuka dan CTA baku; versi raudhah.final.html (11:16). Fakta 151/161, telepon 920002814, 24 Mei 2026, 13 juta izin Raudhah: sesuai FAKTA.md/FAKTA-RESMI. Perbaikan: lead 'perlu memegang izin' dibuat sesuai bunyi resmi (memesan jadwal kunjungan melalui izin); tips 'slot ... bisa cepat terisi' tidak berdasar, dinetralkan. Kata 459 (badan ~415). Judul dan excerpt tidak ada di disk sehingga tidak bisa dicek panjang/kalimatnya.",
+ "gambar": [
+  {
+   "file": "ronde-b-1111/nusuk2/raudhah-masjid-nabawi-jemaah-perempuan-elharamain-sujud.jpg",
+   "terlihat": "Belasan jemaah perempuan bermukena motif bunga sujud dan berdiri di karpet hijau di antara tiang putih berpangkal emas, dua petugas perempuan bercadar di belakang, tas bertulisan Elharamain Wisata di kiri.",
+   "hasil": "LOLOS: subjek Raudhah sesuai, identitas dari folder Drive 'Ziarah Raudha', foto rombongan (wajah kecil, bukan close-up), tajam, caption benar."
+  },
+  {
+   "file": "ronde-b-1111/nusuk2/raudhah-tiang-putih-karpet-hijau-jemaah-sujud.jpg",
+   "terlihat": "Interior Raudhah bertiang putih-emas dengan lampu gantung dan kipas; jemaah perempuan bermukena sujud di depan, beberapa berdiri salat di belakang.",
+   "hasil": "LOLOS: subjek dan identitas sesuai (folder 'Ziarah Raudha'), 4:5, tajam, adegan berbeda dari foto utama."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "Jemaah yang ingin salat di Raudhah, Masjid Nabawi, Madinah, perlu memegang izin yang diterbitkan lewat Nusuk.",
+   "new": "Jemaah yang ingin salat di Raudhah, Masjid Nabawi, Madinah, memesan jadwal kunjungan melalui izin yang diterbitkan lewat Nusuk."
+  },
+  {
+   "old": "Pesan jadwal lebih awal karena slot yang tersedia bisa cepat terisi, dan catat",
+   "new": "Pesan jadwal lebih awal selagi masih ada tanggal dan jam yang tersedia, lalu catat"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null
+}

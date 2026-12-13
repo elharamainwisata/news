@@ -1,0 +1,35 @@
+{
+ "slot": "2026-11-13T13:00:00",
+ "category": 29,
+ "title": "Pendamping Lansia Haji 2027 Hanya Anak Kandung, Kemenhaj Jambi: Menantu Tak Lagi Diperkenankan",
+ "excerpt": "Kemenhaj Jambi: pendamping lansia haji 2027 hanya anak kandung, bukan menantu, dan bisa diajukan di tahap II bila lansia sudah lunas di tahap I.",
+ "tags": [
+  34,
+  22,
+  1711,
+  582,
+  324,
+  273
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1300/pelimpahan-porsi-haji-kerinci-jambi.jpg",
+   "alt": "Layanan pelimpahan nomor porsi jemaah haji Kabupaten Kerinci di meja petugas Kemenhaj",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Ruang layanan dengan layar besar bertuliskan 'Pelimpahan Nomor Porsi Jamaah Haji Kabupaten Kerinci' dan logo Kementerian Haji dan Umrah RI; di depannya beberapa warga duduk membelakangi kamera berhadapan dengan petugas yang memeriksa berkas di meja panjang, tumpukan map di kiri.",
+   "evidence": "Thumbnail resmi rilis jambi.haji.go.id https://jambi.haji.go.id/uploads/general/1097dcc7-dd84-4e94-bee9-653f9a52284d-1794380900625.jpeg (rilis 'Kemenhaj Jambi Perketat Pengawasan Pelimpahan Porsi Haji 2027'); tulisan di layar membuktikan kegiatan pelimpahan porsi (Kerinci, Jambi). Asli 1438x947, crop 16:9 lalu 1600x900 + unsharp. Wajah warga tidak terlihat (membelakangi).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 481,
+ "sources": [
+  "https://jambi.haji.go.id/berita/kemenhaj-jambi-perketat-pengawasan-pelimpahan-porsi-haji-2027-utamakan-keadilan-antrean-1794380900632",
+  "https://jatim.antaranews.com/berita/1118411/kemenhaj-tulungagung-matangkan-persiapan-musim-haji-2027",
+  "https://haji.go.id/uploads/general/53de0f4a-22cf-4710-adb1-01b89d9b9f49-1769065687583.pdf",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483"
+ ],
+ "haji_go_id": "jambi https://jambi.haji.go.id/berita/kemenhaj-jambi-perketat-pengawasan-pelimpahan-porsi-haji-2027-utamakan-keadilan-antrean-1794380900632",
+ "notes": "PENGGANTI rilis riau Bengkalis. Rilis 'Kemenhaj Bengkalis Perkuat Pengawasan Keberangkatan Jamaah Umrah melalui Pelabuhan Bandar Sri Setia Raja' DIGUGURKAN setelah dibaca: isinya hanya kunjungan koordinasi ke pelabuhan dengan temuan 'belum ada jemaah umrah berangkat lewat pelabuhan itu selama November', tanpa aturan/imbauan baru; topik sama sudah ditulis 17299 (9 Nov, Kemenhaj Riau awasi lima titik termasuk Bengkalis) dan 16668 (1 Nov, Meranti Selatpanjang) -> gagal syarat sortir 3 (informasi baru) dan 1 (manfaat). Pengganti: jambi 'Kemenhaj Jambi Perketat Pengawasan Pelimpahan Porsi Haji 2027, Utamakan Keadilan Antrean' (terbit 10/11 23:58 UTC = Rabu 11/11 WIB), belum ditulis dan tidak ada di daftar penugasan. Info baru: pendamping lansia 2027 hanya anak kandung (menantu/saudara kandung tidak). Dikonfirmasi silang dengan Antara Jatim 12/11 (Kemenhaj Tulungagung) dan dibandingkan dengan PMHU 3/2025 (dulu anak kandung atau menantu). PERLU CEK REDAKTUR: belum ada rilis/regulasi pusat 2027 yang terbaca memuat pembatasan ini; artikel memakai atribusi Kanwil Jambi + paragraf kehati-hatian. Syarat 'lansia lunas tahap I' sudah pernah disebut di 17533 (ditautkan), jadi bukan lead. Rilis jambi 'Kebut Pelunasan' TIDAK dipakai. Calon lain digugurkan: jambi 'DAM Haji/Adahi Nusuk Masar' (bentrok slot Nusuk Adahi 13:20 & dam VA sudah 17526); jambi 'Syarat pelunasan istitaah terhubung otomatis ke BPS' (sudah 17533); jambi 'Waspada Percaloan' (rilis tipis, imbauan negatif butuh AI, topik penipuan sudah 17662/17548); jambi 'Paspor jantungnya jemaah' (bertabrakan dengan topik dokumen/paspor slot 07:00); pusat 'Kawal Penerapan KMHU, Puskes Haji' (peristiwa NTB sudah 17663 & slot 09:00 Puskes); sulsel 'Rakor Satgas Istithaah Parepare' (topik satgas sudah 17730). Tanpa gambar sisipan."
+}

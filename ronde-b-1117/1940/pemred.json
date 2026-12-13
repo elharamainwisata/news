@@ -1,0 +1,23 @@
+{
+ "post_id": 18726,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "sebagaimana disampaikan dalam <a href=\"https://sulteng.haji.go.id/berita/buka-manasik-haji-kbihu-citra-buana-mandiri-di-sigi-kakanwil-tekankan-niat-mental-dan-kesiapan-fisik-1794882879740\">rilis resmi Kementerian Haji dan Umrah wilayah Sulawesi Tengah</a>.",
+   "new": "sebagaimana disampaikan dalam rilis resmi Kementerian Haji dan Umrah wilayah Sulawesi Tengah."
+  },
+  {
+   "old": "untuk membangun stamina menghadapi rangkaian ibadah haji yang banyak menuntut perjalanan kaki.",
+   "new": "untuk membangun stamina menghadapi rangkaian ibadah haji."
+  },
+  {
+   "old": "<!-- wp:paragraph --><p>Hingga berita ini disusun, rilis Kemenhaj Sulteng tidak merinci jumlah peserta yang hadir dalam bimbingan manasik di Sigi tersebut. Foto kegiatan memperlihatkan puluhan calon jemaah berbusana putih memenuhi aula.</p><!-- /wp:paragraph -->",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: foto bersama di aula, barisan depan tujuh pria berpeci (batik hijau, rompi hitam, baju koko putih) bergaya hormat, di belakang puluhan calon jemaah pria berbaju putih dan perempuan berjilbab/mukena putih; tidak ada spanduk/tulisan nama KBIHU - LOLOS (foto resmi rilis sulteng.haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI'). Sisipan: puluhan calon jemaah perempuan berjilbab putih dan pria berpeci hitam duduk di kursi biru di aula bergorden oranye; tanpa nama KBIHU - LOLOS (foto resmi rilis).",
+ "catatan": "Sumber dicek via API sulteng.haji.go.id: nama & jabatan (H. Muchlis Kakanwil Kemenhaj Sulteng; H. Abdul Haris Kepala Kantor Kemenhaj Sigi), lokasi Aula Kantor Kemenhaj Sigi Desa Maku Kec. Dolo, Selasa (17/11/2026) cocok; kuota 102 (41 L, 61 P) cocok; tiga kutipan langsung persis; tiga bekal, jalan kaki tiap pagi, harapan Asrama Haji Transit Palu jadi Embarkasi Antara cocok. Nama KBIHU (Citra Buana Mandiri) tidak ada di judul/isi/excerpt/alt/caption/tag; satu-satunya kemunculan ada di slug URL link sumber, jadi tag <a> dilepas (teks atribusi rilis tetap) agar nama tidak muncul di isi; artikel kini tanpa link keluar (selain CTA) dan 1 link internal. Juga dihapus: tambahan 'yang banyak menuntut perjalanan kaki' (tak ada di sumber) dan paragraf pengisi 'Hingga berita ini disusun... Foto kegiatan memperlihatkan puluhan...' (meta/pengisi; old = satu blok utuh, new kosong). Info subsidi Rp3 juta dari Presiden di rilis sengaja tidak dimuat penulis (wajar). Judul 97 karakter, excerpt 149 karakter satu kalimat. Tidak ada kalimat yang menyalin sumber secara berlebihan."
+}

@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-17T15:40:00",
+ "category": 23,
+ "title": "838 Peserta MagangHub Kemenhaj Mulai Bertugas, 740 Orang Ditempatkan di Daerah dan Asrama Haji",
+ "excerpt": "MagangHub Kemenhaj resmi dimulai 16 November 2026. Dari 15.332 pelamar, 838 terpilih dan bertugas enam bulan di pusat, daerah, serta asrama haji.",
+ "tags": [
+  34,
+  484,
+  22,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/1540/maganghub-pembukaan-auditorium-kemenhaj.jpg",
+   "alt": "Ratusan peserta MagangHub Kemenhaj berkemeja putih berdiri di aula saat pembukaan program di Jakarta",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Aula besar berlampu gantung kristal; ratusan peserta muda berkemeja putih (laki-laki kiri, perempuan berjilbab hitam kanan) berdiri berbaris menghadap deretan pejabat berkemeja putih di depan.",
+   "evidence": "Foto di badan rilis haji.go.id 838-peserta-terpilih... (http://haji.go.id/uploads/general/977e7ad5-bfc0-4099-baf1-3d67678bad4f-1794816052452.jpg), crop 16:9 1600x900",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/1540/maganghub-pengarahan-peserta.jpg",
+   "alt": "Pejabat Kemenhaj memberi pengarahan kepada peserta MagangHub di Auditorium Kantor Kemenhaj RI",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Seorang pejabat berkemeja putih berkacamata berbicara memakai mikrofon di depan peserta berkemeja putih (tampak dari belakang); dua pejabat lain duduk di sofa.",
+   "evidence": "Thumbnail rilis haji.go.id (https://haji.go.id/uploads/general/685c9cfa-865e-40ed-a70e-85ea73644246-1794816116374.jpeg), crop 16:9. Identitas pembicara tidak tertulis di sumber, sehingga tidak disebut namanya di caption/alt.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 510,
+ "sources": [
+  "https://haji.go.id/berita/838-peserta-terpilih-dari-15332-pelamar-maganghub-kemenhaj-resmi-dimulai-1794816116395",
+  "https://dki.haji.go.id/api/news/kanwil-kemenhaj-dki-jakarta-umumkan-peserta-terpilih-program-maganghub-batch-3-tahun-2026-1794746685176 (tanpa link)",
+  "https://bengkulu.haji.go.id/api/news/peserta-maganghub-kemenhaj-mukomuko-mulai-bertugas-diharapkan-segera-beradaptasi-1794885471636 (tanpa link)",
+  "judul rilis prov Sibolga/Tapteng/Dairi (sumut), Pulang Pisau/Seruyan/Palangka Raya (kalteng) di rilis.txt (tanpa link)"
+ ],
+ "haji_go_id": "pusat + https://haji.go.id/berita/838-peserta-terpilih-dari-15332-pelamar-maganghub-kemenhaj-resmi-dimulai-1794816116395 (referenceUrl API null; URL disusun dari slug)",
+ "notes": "Sudut: pembukaan program & penempatan 740 daerah/98 pusat (beda dari 17582/17321 tahap CAT). Angka peserta CAT di rilis ini 9.243, berbeda dari 9.281 di rilis 11 Nov; perbedaan disebut terbuka di naskah. Nama dua peserta magang DKI sengaja tidak disebut (warga biasa). Pelunasan tahap I hingga 10 Des dari rilis Ende/post 17378. Tag 'magang' tidak ada; dipakai Kemenhaj RI(484), kemenhaj(22), Haji 2027(1711). Link internal: 17582, 18520. Gambar 2 sisipan di %%IMG2%% setelah paragraf 4."
+}

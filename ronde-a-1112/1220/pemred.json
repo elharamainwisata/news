@@ -1,0 +1,35 @@
+{
+ "post_id": 17686,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Pelaksanaannya kini diawasi langsung oleh Pusat Kesehatan (Puskes) Haji Kemenhaj di daerah, antara lain di Mataram, Nusa Tenggara Barat, dan Samarinda, Kalimantan Timur, pada Selasa (10/11/2026). Dari dua kegiatan itu, redaksi mengangkat satu pertanyaan yang kerap muncul dari keluarga calon jemaah lansia.",
+   "new": "Pada Selasa (10/11/2026), Pusat Kesehatan (Puskes) Haji Kemenhaj mengawasi penerapannya di Mataram, Nusa Tenggara Barat, dan menyosialisasikannya di Samarinda, Kalimantan Timur. Berikut satu pertanyaan seputar penilaian tersebut bagi keluarga calon jemaah lansia."
+  },
+  {
+   "old": "<strong>Pertanyaan:</strong> Ayah saya calon jemaah haji 2027. Badannya masih kuat berjalan, tetapi belakangan sering lupa dan perlu dibantu untuk beberapa urusan sehari-hari. Apakah hal seperti ini ikut dinilai dalam pemeriksaan istitaah, dan bagaimana hukum hajinya bila ia dinyatakan belum memenuhi syarat?",
+   "new": "<strong>Pertanyaan:</strong> Bila calon jemaah haji lansia masih kuat berjalan, tetapi belakangan sering lupa dan perlu dibantu untuk beberapa urusan sehari-hari, apakah hal itu ikut dinilai dalam pemeriksaan istitaah? Bagaimana hukum hajinya bila ia dinyatakan belum memenuhi syarat?"
+  },
+  {
+   "old": "Dalam sosialisasi KMHU 82 Tahun 2026 di Kantor Wilayah Kemenhaj Kalimantan Timur, Administrator Kesehatan Ahli Madya Puskes Haji Abdul Hafiz menjelaskan bahwa penilaian istitaah mencakup",
+   "new": "Dalam sosialisasi KMHU 82 Tahun 2026 di Kantor Wilayah Kemenhaj Kalimantan Timur dijelaskan bahwa penilaian istitaah mencakup"
+  },
+  {
+   "old": "Ia meminta pemeriksaan dilakukan lebih ketat dan tidak menjadi formalitas administrasi.",
+   "new": "Administrator Kesehatan Ahli Madya Puskes Haji Abdul Hafiz dalam acara itu meminta pemeriksaan dilakukan lebih ketat dan tidak menjadi formalitas administrasi."
+  },
+  {
+   "old": "Pikun yang total dan permanen disamakan hukumnya",
+   "new": "Pikun total, hingga tidak lagi menyadari waktu dan kewajiban, disamakan hukumnya"
+  },
+  {
+   "old": "alt=\"Narasumber Pusat Kesehatan Haji memaparkan penerapan",
+   "new": "alt=\"Narasumber memaparkan penerapan"
+  }
+ ],
+ "title_new": "Orang Tua Mulai Sering Lupa, Apakah Dinilai dalam Pemeriksaan Istitaah Haji?",
+ "excerpt_new": "KMHU 82/2026 menilai aspek kognitif, mental, dan kemandirian calon jemaah haji, sedangkan fiqih memandang pikun total menggugurkan kewajiban ibadah.",
+ "gambar": "Foto utama (thumbnail resmi haji.go.id rilis Kawal Penerapan KMHU): rombongan pejabat, perempuan berjilbab merah dan pria berseragam dinas cokelat, berjalan di ruang layanan kesehatan dengan perawat bermasker, kursi lipat, tirai biru, ranjang periksa - LOLOS, caption 'Foto: Kementerian Haji dan Umrah RI'. Sisipan (thumbnail resmi kaltim.haji.go.id): dua pria berpeci duduk di sofa kayu, pria berjas hitam bicara memegang mikrofon, pria berbatik hijau mendengarkan, latar spanduk - LOLOS; alt dinetralkan karena rilis tidak menyebut pembicara di foto berasal dari Puskes Haji.",
+ "catatan": "Dicek via API: rilis pusat (Mataram, Selasa 10/11/2026: tim Puskes Haji+Kanwil NTB+Dinkes di Puskesmas Selaparang & RSUD NTB, puskesmas gerbang pertama, kutipan dr. Enny Nuryanti persis, penundaan keberangkatan) dan rilis Kaltim (sosialisasi 10/11/2026, Abdul Hafiz Administrator Kesehatan Ahli Madya, kutipan 'Pemeriksaan ini bukan sekadar...' persis, aspek medis/kognitif/mental/ADL). NU Online: Permenkes 15/2016 demensia berat, kutipan KH Miftah Faqih persis; pikun/al-kharaf, manath at-taklif, pikun total = al-majnun, pikun parsial; Al-Kiya al-Harasi soal istitaah. Perbaikan: pernyataan aspek medis/kognitif/ADL di rilis Kaltim adalah narasi rilis, bukan ucapan Abdul Hafiz (salah atribusi) - diperbaiki; Samarinda adalah sosialisasi, bukan pengawasan; 'kerap muncul' tak berdasar dihapus; pertanyaan orang pertama 'Ayah saya...' (rekaan) diubah jadi pertanyaan umum agar tidak terbaca testimoni; 'permanen' tidak ada di sumber NU; judul berekor 'Ini Jawaban Kemenhaj dan Ulama' dirapikan; excerpt dua kalimat dijadikan satu (148 karakter). Tidak bisa dicek: kemungkinan foto utama sama dengan foto slot 09:00 (kunjungan NTB yang sama) - induk perlu cek di WP. Artikel internal tertaut (17532, Kesehatan Termasuk Istithaah, Haji bagi Orang Sakit) tidak dibuka ulang."
+}

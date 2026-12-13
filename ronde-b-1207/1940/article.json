@@ -1,0 +1,39 @@
+{
+ "slot": "1940",
+ "category": 27,
+ "title": "Masjid Al-Raya di Jabal Dhubab Madinah, Dikaitkan dengan Panji Nabi SAW dan Penggalian Parit",
+ "excerpt": "Masjid Al-Raya di Jabal Dhubab, Madinah, dikaitkan dengan panji Rasulullah SAW dan penggalian parit, kini dipugar dengan satu kubah tanpa menara.",
+ "tags": [
+  34,
+  240,
+  171,
+  1289
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "utama-masjid-al-raya-madinah.jpg",
+   "alt": "Bagian luar Masjid Al-Raya di Jabal Dhubab, Madinah, dari batu hitam dan bata dengan pintu lengkung serta tangga berpagar",
+   "caption": "",
+   "seen": "Bangunan batu hitam dan bata merah berpintu lengkung, tangga berpagar, langit sore, tanpa orang; kredit Foto: SPA di gambar",
+   "evidence": "SPA N2065131 caption 'Al-Raya Mosque -- A Witness to Madinah's History', foto utama rilis (6009927.jpg)"
+  },
+  "2": {
+   "file": "sisip-masjid-al-raya-dalam.jpg",
+   "alt": "Ruang salat Masjid Al-Raya, Madinah, berdinding batu dengan atap kayu dan lampu gantung",
+   "caption": "",
+   "seen": "Interior dinding batu, balok kayu dan atap anyaman, lampu gantung emas, pintu lengkung; kredit Foto: SPA di gambar",
+   "evidence": "SPA N2065131 galeri rilis yang sama (6009931.jpg), caption 'Al-Raya Mosque -- A Witness to Madinah's History'"
+  }
+ },
+ "sensitive": "tidak",
+ "topic_type": "LAIN",
+ "word_count": 0,
+ "sources": [
+  "https://spa.gov.sa/en/N2065131",
+  "https://umrah.nusuk.sa/MakkahAndMadinah",
+  "https://saudigazette.com.sa/article/626153",
+  "Arab News node 2184371"
+ ],
+ "notes": "cadangan: Souq Okaz Thaif. Foto SPA berkredit, logo dipotong."
+}

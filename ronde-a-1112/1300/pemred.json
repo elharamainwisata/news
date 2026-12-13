@@ -1,0 +1,19 @@
+{
+ "post_id": 17687,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": " Karena waktunya terbatas, kendala data JKN yang tidak segera diurus bisa membuat jemaah kehilangan kesempatan melunasi di tahap pertama.",
+   "new": ""
+  },
+  {
+   "old": "sudah mengingatkan hal yang sama saat membuka pelunasan.",
+   "new": "sudah mengingatkan hal yang sama sehari sebelum pelunasan dibuka."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (thumbnail resmi kalsel.haji.go.id): pria berseragam krem duduk berhadapan dengan petugas berbatik di meja layanan berlatar papan BPJS Kesehatan, perempuan berjilbab di kiri - LOLOS. Sisipan (foto di badan rilis): sudut lebar meja layanan BPJS Kesehatan, perempuan berjilbab (punggung) dan pria berseragam krem menghadap petugas berbatik yang memegang ponsel - LOLOS. Caption 'Foto: Kementerian Haji dan Umrah RI' sesuai.",
+ "catatan": "Dicek via API kalsel.haji.go.id: Rabu (11/11/2026) benar, H. Nabhan Fansuri (Kakan) dan Hj. Lindawati (Kasi Bina Haji dan Umrah dan Pelayanan Haji) mendatangi BPJS Kesehatan Tabalong, KMHU 103/2026, syarat JKN aktif + istithaah, Surat Dirjen S-102/PL/2026 tgl 9/11/2026, tahap I 10/11-10/12/2026, imbauan Kemenhaj Tabalong - cocok; rilis memang tidak menyebut jumlah jemaah terkendala. Rilis pusat: kutipan Nurchalis persis (Senin 9/11/2026), syarat Siskohat/16 tahun per 10 April 2027/18 tahun, jam 08.00-15.00 WIB hari kerja, tahap II 16-31/12 termasuk gagal karena gangguan sistem - cocok. Artikel internal Jambi: Wahyudi menyebut BPJS isu nasional - cocok. Perbaikan: kalimat spekulatif 'bisa membuat jemaah kehilangan kesempatan melunasi' tidak ada di sumber, dihapus; Nurchalis berbicara 9/11, sehari sebelum pelunasan dibuka, bukan 'saat membuka'. Tanpa travel lain, tanpa frasa AI terlarang."
+}

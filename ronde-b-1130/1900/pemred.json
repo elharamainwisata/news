@@ -1,0 +1,24 @@
+{
+ "post_id": null,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Pengunjung masuk lewat gerbang kayu berpapan nama kebun dalam huruf Arab dan Latin, lalu menyusuri jalan setapak di antara deretan pohon kurma dan saluran air kecil.",
+   "new": "Gerbang kebun dipasangi papan nama dalam huruf Arab dan Latin. Di dalamnya, jalan setapak dan saluran air kecil membelah hamparan rumput hijau di antara deretan pohon kurma."
+  },
+  {
+   "old": "Al-Dawood berharap proyek itu menjadikan Madinah tujuan utama bagi pengunjung yang ingin mengenal warisan kenabian dan mendalami sirah di lokasi peristiwanya.",
+   "new": "Al-Dawood menambahkan, proyek itu akan menjadikan Madinah tujuan utama untuk mengenal warisan kenabian sekaligus mendekatkan pengunjung dengan sirah Nabi Muhammad SAW."
+  },
+  {
+   "old": "Zona-zona lain di Alsirah Gardens juga masih dalam tahap pengembangan, sehingga isi dan layanannya dapat bertambah.",
+   "new": "Zona-zona lain di Alsirah Gardens juga masih dalam tahap pengembangan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Kebun kurma bersejarah Bustan AlMustadal di samping Masjid Quba, Madinah, menjadi bagian proyek Alsirah Gardens seluas 70.000 meter persegi bertema sirah Nabi.",
+ "topic_type": "LAIN",
+ "gambar": "FEATURED bustan-almustadal-gerbang-quba.jpg: gerbang dengan papan 'بستان المستظل / BUSTAN ALMUSTADAL', pohon kurma dan beberapa pengunjung berpakaian Saudi dari belakang/samping; foto resmi SPA N2738678 (M11341252), logo SPA di kiri atas sudah terbuang oleh crop (dibandingkan dengan raw/spa_52.jpg), kredit kecil 'Foto: SPA' kanan bawah, 1600x900, identitas tertulis di papan -> LOLOS. SISIPAN IMG2 bustan-almustadal-kebun-kurma-kanal.jpg: saluran air berbatu, pagar kayu, rumput, deretan pohon kurma, perempuan bercadar di kejauhan tanpa wajah jelas; foto resmi rilis SPA yang sama (M11341254), logo terpotong, kredit 'Foto: SPA' -> LOLOS. Caption WP kosong (benar). Tidak kembar dengan post lain hari ini.",
+ "catatan": "Fakta dicek: SPA N2738678 (dibuka ulang 17:1x WIB, HTTP 200; API raw/N2738678.json: published_at 29/11/2026 11:43 waktu Saudi = Minggu) -> lokasi di samping Masjid Quba, terkait tibanya Nabi di Quba saat hijrah, Sumur Ethiq dikelilingi pohon kurma, bagian Alsirah Gardens oleh QSAS (perusahaan PIF), 70.000 m2, tujuh zona pengayaan masih dikembangkan, upaya Otoritas Pengembangan Wilayah Madinah: semua cocok. Arab News node/2626465 (16/12/2025, Selasa, raw/an2626465.html): Pangeran Salman bin Sultan meresmikan, membuka Orchard of Al-Mustazill dekat Quba sebagai area pertama, hadir Tawfiq Al-Rabiah dan Fahad Albulihshi, Ketua QSAS Yasser Al-Dawood, fitur sirah/area anak/belanja/rural lodge, SR500 juta (133 juta dolar AS), target ~10 juta pengunjung per tahun: cocok. Perbaikan: (1) 'gerbang kayu' tidak sesuai foto (tiang gerbang berplester) dan alur 'pengunjung masuk lalu menyusuri' tak ada di sumber -> dinetralkan jadi deskripsi lokasi dari foto resmi SPA; (2) kalimat Al-Dawood 'berharap ... di lokasi peristiwanya' menambah makna -> disesuaikan dengan Arab News ('position Madinah as a leading destination ... deepens visitors' connection to the Sirah'); (3) klausa pengisi 'sehingga isi dan layanannya dapat bertambah' dihapus. Excerpt diganti: 'untuk kisah hijrah' tidak tepat (proyek bertema sirah Nabi), menjadi 159 karakter. Kebaruan: rilis SPA 29/11/2026 (sehari sebelum terbit); peresmian proyek Des 2025 sudah dinyatakan jujur di teks. Link keluar 1 (SPA, halaman yang dikutip). Link internal 19920 hidup (200), teks tanpa tanggal keberangkatan. Judul 90 karakter, tidak dobel 14 hari (tak ada Bustan/Alsirah; 18466 Sumur Aris beda topik). Kata ±450 setelah perbaikan. Tanpa travel lain, tanpa kutip lurus/em-dash."
+}

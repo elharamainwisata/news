@@ -1,0 +1,32 @@
+{
+ "slot": "2026-11-12T22:20:00",
+ "category": 32,
+ "title": "Satgas Istitaah Banjar Siapkan Jemaah Haji 2027, Kemenkes: Nyeri Otot Keluhan Ketiga Terbanyak",
+ "excerpt": "Satgas Istitaah Kesehatan Banjar perkuat koordinasi lintas sektor. Kemenkes catat nyeri otot keluhan ketiga terbanyak jemaah, ini cara mencegahnya.",
+ "tags": [
+  34,
+  43,
+  583,
+  42,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/2220/rakor-satgas-istitaah-kesehatan-banjar.jpg",
+   "alt": "Rapat koordinasi Satgas Istitaah Kesehatan Jemaah Haji Kabupaten Banjar bersama Dinas Kesehatan, Polres, dan unsur terkait",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Rapat di meja panjang ruang rapat: beberapa perempuan berjilbab (seragam cokelat/kuning ASN) dan laki-laki berpeci hitam berkemeja putih serta seorang polisi berseragam cokelat, kotak snack kuning dan botol air di meja, layar TV dan rak piala di belakang. Crop 16:9, diperbesar ringan dari 1084 ke 1280x720 (sumber hanya 1084 px), masih tajam.",
+   "evidence": "thumbnail resmi rilis kalsel.haji.go.id https://kalsel.haji.go.id/uploads/general/6654e3d4-8c1a-420b-a1d6-e6a054e89cc5-1794275636967.png; rilis menyebut kehadiran Polres Banjar (polisi di foto)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 469,
+ "sources": [
+  "https://kalsel.haji.go.id/berita/satgas-istitaah-kesehatan-kabupaten-banjar-perkuat-sinergi-lintas-sektor-siapkan-kesehatan-jamaah-haji-2027-1794275636978",
+  "https://kemkes.go.id/id/myalgia-jadi-keluhan-ketiga-terbanyak-jemaah-haji-ini-penyebab-dan-cara-mengatasinya"
+ ],
+ "haji_go_id": "kalsel https://kalsel.haji.go.id/berita/satgas-istitaah-kesehatan-kabupaten-banjar-perkuat-sinergi-lintas-sektor-siapkan-kesehatan-jamaah-haji-2027-1794275636978",
+ "notes": "Sudut: pencegahan nyeri otot (myalgia) lewat persiapan fisik, data rilis Kemenkes 7 Jul 2025 (11.921 jemaah s.d. 5/7/2025, terbanyak ke-3 setelah ISPA & hipertensi; jabatan dr. Mohammad Imran ditulis 'saat itu'). Beda dari Nias MCU (11 Nov), Bantaeng gizi (10 Nov), Pangkep jalan kaki/BKPK (6 Nov), TJ kognitif. Sudut lain digugurkan: Germas/BKPK 33,65 km (sudah dipakai Pangkep & 1940), rilis pusat Tri Atmaja/KMHU 82 (sudah dipakai post 17323 & 17663). Foto utama resmi lebar asli hanya 1084 px (di bawah min 1200) -> diperbesar 1280x720; bila induk keberatan, ganti foto. Sisipan ditolak: Drive 'Footage pemeriksaan kesehatan' IMG_1217 (tensi jemaah perempuan, wajah jelas & ekspresi serius -> close-up satu orang/kesan sakit), Drive 'Jalan pagi' hanya foto grup depan hotel (bukan aktivitas jalan) & video vlog 84 MB tidak bisa ditonton; Pexels hanya stok umum tak relevan. Tidak sempat membaca berita Kompas/Detik pembanding gaya."
+}

@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-19T15:00:00",
+ "category": 29,
+ "title": "Kemenhaj Papua Barat Input Paspor dan Endorsement Jemaah Haji 2027 ke Siskohat untuk Pemvisaan",
+ "excerpt": "Kakanwil Kemenhaj Papua Barat memantau pemindaian paspor, foto, dan lembar endorsement calon jemaah haji 2027 dari Papua Barat dan Papua Barat Daya.",
+ "tags": [
+  34,
+  1711,
+  182,
+  1037,
+  614
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/1500/kakanwil-papua-barat-pantau-entry-paspor-haji-2027.jpg",
+   "alt": "Petugas Kanwil Kemenhaj Papua Barat memindai paspor calon jemaah haji 2027 di ruang Siskohat",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Ruang kerja berpartisi kayu: seorang petugas perempuan berjilbab hitam meletakkan paspor hijau di mesin pemindai, pria berkopiah di depan laptop memegang mouse, pria berjas dan kopiah duduk di sisi kiri mengamati.",
+   "evidence": "thumbnail rilis pabar.haji.go.id (uploads/general/7a40d4cf-...-1795053355674.jpg), rilis tentang entry data paspor di Ruang Siskohat Kanwil Papua Barat 19/11/2026",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/1500/siskohat-entry-data-paspor-kemenhaj-papua-barat.jpg",
+   "alt": "Pria berjas dan kopiah memantau petugas yang menginput data paspor jemaah haji ke aplikasi Siskohat",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berjas hitam, dasi kupu-kupu dan kopiah berdiri mengamati petugas perempuan berjilbab yang memegang mouse; layar laptop menampilkan 'SISKOHAT Gen.2', beberapa paspor hijau tergeletak di meja dan satu paspor terbuka di depan petugas.",
+   "evidence": "foto kedua di isi rilis pabar.haji.go.id (uploads/general/0f8ca03a-...-1795053242515.jpg)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 486,
+ "sources": [
+  "https://pabar.haji.go.id/berita/pastikan-kesiapan-dokumen-jemaah-kakanwil-kemenhaj-papua-barat-pantau-entry-data-paspor-dan-pemvisaan-haji-2027-1795053355682",
+  "konteks (tanpa link keluar): rilis Kemenhaj pusat 2/11/2026 tenaga pendukung dokumen & Kemenhaj Sumsel (via artikel internal 16798); SPA 8/11/2026 Al-Rabiah visa ditutup 1 Syawal (via artikel internal 17549)"
+ ],
+ "haji_go_id": "pabar - https://pabar.haji.go.id/berita/pastikan-kesiapan-dokumen-jemaah-kakanwil-kemenhaj-papua-barat-pantau-entry-data-paspor-dan-pemvisaan-haji-2027-1795053355682 (referenceUrl kosong; link dicek 200)",
+ "notes": "Rilis utama pabar dipakai; cadangan Lampung pelunasan 21,37% TIDAK dipakai (tetap bebas). Rilis tidak menyebut jumlah jemaah/target waktu, ditulis apa adanya. Sudut beda dari 18860 (UKK paspor Mukomuko) dan 16798 (tenaga pendukung). Foto: rilis tidak menyebut siapa yang Kakanwil di foto, jadi alt/caption tidak menyebut nama. Di foto 2 ada pas foto kecil di sampul paspor (tidak terbaca). Link keluar 1 (rilis pabar); link internal 16798 dan 17841."
+}

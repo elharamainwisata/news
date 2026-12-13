@@ -1,0 +1,39 @@
+{
+ "slot": "2026-12-03T21:00:00",
+ "category": 23,
+ "title": "Pesantren Nurul Iman Bogor Kelola Wakaf Produktif, 15 Ribu Santri Sekolah Gratis dari 75 Unit Usaha",
+ "excerpt": "Pesantren Al-Ashriyyah Nurul Iman di Bogor memenuhi pangan, energi, air, dan pengelolaan sampah secara mandiri lewat aset wakaf dan 75 unit usaha.",
+ "tags": [
+  34,
+  2082,
+  736,
+  21
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/2100/santri-greenhouse-pesantren-nurul-iman.jpg",
+   "alt": "Santri Pondok Pesantren Al-Ashriyyah Nurul Iman mencangkul di greenhouse dan menanam batang singkong di depan papan Green House Nurul Iman",
+   "caption": "",
+   "seen": "Kolase dua foto: santri bersarung mencangkul tanah di dalam greenhouse, dan santri menanam stek singkong di depan papan bertuliskan 'Green House Nurul Iman'; kredit kecil Foto: Kemenag. Judul tertebak karena gambar menunjukkan santri Nurul Iman bertani di greenhouse pesantren.",
+   "evidence": "Thumbnail rilis Kemenag swWKq, caption: 'Potret santri mengelola greenhouse dan menanam benih singkong di Pondok Pesantren Al-Ashriyyah Nurul Iman, Selasa (1/12/2026).' https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8TZA62JZ4CT8EXSSTKP7H1R.jpeg",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/2100/umi-waheeda-pimpinan-pesantren-nurul-iman.jpg",
+   "alt": "Umi Waheeda binti Abdul Rahman, Pimpinan Pondok Pesantren Al-Ashriyyah Nurul Iman",
+   "caption": "",
+   "seen": "Perempuan berhijab hitam tersenyum duduk di sofa hijau dengan latar dinding putih; kredit kecil Foto: Kemenag. Judul tertebak karena gambar menunjukkan pimpinan pesantren yang diwawancarai.",
+   "evidence": "Foto di badan rilis Kemenag swWKq berketerangan 'Pimpinan & Pengasuh Yayasan Al-Ashriyyah Nurul Iman Islamic Boarding School, Umi Waheeda binti Abdul Rahman' https://cms2025.kemenag.go.id/storage/ckeditor/1796200899_6b0fd9c317691.png",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN (pesantren & wakaf produktif)",
+ "word_count": 490,
+ "sources": [
+  "https://kemenag.go.id/nasional/topang-swasembada-pangan-dan-energi-praktik-baik-ekopesantren-di-pondok-al-ashriyyah-nurul-iman-swWKq (API /api/articles/swWKq, terbit 2/12/2026 15:33 WIB)"
+ ],
+ "haji_go_id": "tidak (Kemenag)",
+ "notes": "Bagian rilis tentang Asta Cita, Sekolah Rakyat, MBG/SPPG sengaja tidak dimuat (muatan program politik pemerintah). Digugurkan: zakat produktif berbasis KUA 5V8Dt (30/11, >72 jam & dekat 20439), Pembibitan 100 Dai Muda PsAUv (tak terkait jemaah), EWS SI-Rukun JVFj3 (konflik keagamaan), CPNS dosen PTKN (sudah digugurkan Ronde A), ICONZ ke-10 (bahan tipis), Baznas-Komisi VIII pinjol (muatan tragedi/kritik), masjid ramah pemudik Nataru (fakta tipis)."
+}

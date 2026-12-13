@@ -1,0 +1,24 @@
+{
+ "post_id": 21118,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Untuk musim haji 1448 H/2027 M, Kementerian Haji dan Umrah dalam rilis Senin (23/11/2026) menyebut pelunasan tahap pertama berlangsung 6 November hingga 5 Desember 2026. Apabila kuota masih tersisa, ",
+   "new": "Untuk musim haji 1448 H/2027 M, Kementerian Haji dan Umrah menjadwalkan pelunasan Biaya Perjalanan Ibadah Haji Khusus tahap pertama pada 6 November hingga Sabtu (05/12/2026). Apabila kuota masih tersisa, "
+  },
+  {
+   "old": " dibuka pada 10 hingga 16 Desember 2026, lalu dilanjutkan",
+   "new": " dijadwalkan pada 10 hingga 16 Desember 2026, lalu dilanjutkan"
+  },
+  {
+   "old": "Hingga berita ini disusun, jadwal pelunasan di atas mengacu pada rilis 23 November 2026 dan dapat berubah mengikuti keputusan kementerian.",
+   "new": "Jadwal kedua tahap itu juga disampaikan Menteri Haji dan Umrah Mochamad Irfan Yusuf dalam pemaparan persiapan haji di Jakarta, Kamis (03/12/2026). Hingga berita ini disusun, belum ada pengumuman perpanjangan tahap pertama di kanal berita kementerian."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "HAJI PLUS",
+ "gambar": "utama rombongan-jemaah-haji-berihram-dalam-tenda-armuzna.jpg: rombongan besar pria berihram dan perempuan berpakaian putih/hitam berfoto di tenda Armuzna, tanpa spanduk, LOLOS. sisipan jemaah-haji-duduk-melingkar-di-tenda-armuzna.jpg: jemaah duduk melingkar di tenda dengan deretan sofa bed, LOLOS; dizoom: tali kerudung bertuliskan Elharamain Wisata; label kertas kecil 'PT ...' pada sofa bed tidak terbaca pada ukuran terbit (tidak bisa dipastikan nama PT-nya). Caption kosong sesuai aturan.",
+ "catatan": "Cek perpanjangan (6 Des ±06:35): API haji.go.id (daftar berita terbaru dan pencarian 'haji khusus','pelunasan','diperpanjang') serta halaman cari Antara tidak memuat pengumuman perpanjangan tahap 1; rilis 03/12 'Kemenhaj Matangkan Persiapan Haji 2027' dan rilis 06/11 & 23/11 menyebut tahap 1 6 Nov-5 Des, tahap 2 10-16 Des, kuota cadangan paling lambat 7 Jan 2027. Web search tidak tersedia; bila perpanjangan diumumkan sebelum 15:00, paragraf pelunasan harus diperbarui. Teks diubah agar tidak basi. PMHU 4/2025 PDF resmi dibuka (pdftotext): Pasal 20 ayat 1-13, 31-35, 40, ditetapkan 20 Nov 2025: cocok. Dua link internal 200; link keluar 1 (PDF). Astra: tidak ada temuan (BERSIH)."
+}

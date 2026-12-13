@@ -1,0 +1,23 @@
+{
+ "post_id": 18721,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Materi yang dibahas cukup lengkap. Rilis menyebut forum itu mengupas mekanisme pemeriksaan kesehatan, peta kuota, komponen jemaah, jadwal dan besaran pelunasan Biaya Perjalanan Ibadah Haji (Bipih), hingga peluang keberangkatan jemaah cadangan.",
+   "new": "Menurut rilis tersebut, bahasan forum meliputi tata cara pemeriksaan kesehatan, sebaran kuota dan komposisi jemaah, jadwal serta nilai pelunasan Biaya Perjalanan Ibadah Haji (Bipih), sampai peluang jemaah cadangan untuk ikut berangkat."
+  },
+  {
+   "old": "Pelunasan itu hanya bisa dilakukan bila jemaah sudah memegang hasil pemeriksaan kesehatan dan dinyatakan memenuhi syarat <em>istitha’ah</em>.",
+   "new": "Pelunasan hanya terbuka bagi jemaah yang hasil pemeriksaan kesehatannya sudah keluar dan dinyatakan <em>istitha’ah</em>."
+  },
+  {
+   "old": " Jadwal tersebut juga dapat berubah mengikuti ketetapan Kemenhaj.",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (cadangan-mukomuko-tanya-jawab.jpg): aula terang berjendela kisi, belasan jemaah lansia duduk di kursi lipat, bapak berpeci dan batik ungu bertanya dengan mikrofon, petugas perempuan berdiri di kanan; foto resmi rilis bengkulu.haji.go.id (thumbnail), cocok dengan subjek dan nada netral, caption 'Foto: Kementerian Haji dan Umrah RI' - LOLOS. Sisipan (cadangan-mukomuko-paparan-tahap-kedua.jpg): pria berpeci kemeja putih bermikrofon di depan spanduk 'Kantor Kementerian Haji ... Kabupaten Mukomuko', layar proyektor slide 'Lanjutan... Tahap Kedua diperuntukkan bagi' (gagal pelunasan, pendamping lansia, pendamping disabilitas, terpisah mahram/keluarga, urutan berikutnya/cadangan); foto dari badan rilis, alt tidak menyebut nama pembicara - LOLOS.",
+ "catatan": "Fakta dicek ke API bengkulu.haji.go.id (rilis terbit Senin 16/11/2026, link keluar valid HTTP 200, satu-satunya link keluar): 29 jemaah cadangan, Aula Istitha'ah, H. Darmanto Kepala Kankemenhaj Mukomuko, kutipan 2028/2027 persis, pelunasan Bipih tahap II 16-31 Desember 2026, syarat istitha'ah, pengawasan Dinkes - semua cocok. Daftar kelompok tahap II diverifikasi dari slide di foto (cocok). Rilis tidak menyebut tanggal acara; tanggal dipakai sebagai tanggal rilis (penempatan di kalimat sudah merujuk rilis). '1448 H/2027 M' tidak tertulis di rilis tapi konsisten. Perbaikan: 2 kalimat yang hampir menyalin rilis ditulis ulang (+ hapus pengisi 'Materi yang dibahas cukup lengkap'), kalimat pengisi 'Jadwal tersebut juga dapat berubah...' dihapus. Tanpa nama travel/KBIHU, tanpa tanda pisah panjang. Judul 94 karakter, excerpt 155 karakter satu kalimat - OK. 2 link internal HTTP 200."
+}

@@ -1,0 +1,34 @@
+{
+ "slot": "2026-11-18T13:40:00",
+ "category": 23,
+ "title": "BPKH dan Lazismu Serahkan 12 Mobil Dakwah dan Smartboard untuk Pesantren di Jawa Tengah",
+ "excerpt": "BPKH dan Lazismu menyerahkan 12 mobil operasional dakwah dan smartboard kepada yayasan dan pesantren di Jawa Tengah dari nilai manfaat Dana Abadi Umat.",
+ "tags": [
+  34,
+  151,
+  350,
+  2082,
+  1019
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/1340/ilustrasi-serah-terima-mobil-dakwah-pesantren-klaten.jpg",
+   "alt": "Ilustrasi serah terima mobil operasional dakwah di halaman pondok pesantren",
+   "caption": "Ilustrasi",
+   "seen": "Sejumlah pria berpeci dan berbatik serta perempuan berjilbab di halaman pesantren; satu pria menyerahkan kunci mobil, deretan minibus putih berpita merah di belakang (ilustrasi, tanpa tulisan/logo).",
+   "evidence": "Tidak ada foto bebas pakai dari peristiwa: bpkh.go.id 403, foto Republika berkredit 'Istimewa' (media swasta, dilarang). Pexels 'smart board classroom' hanya kelas Barat/anak-anak sebagai fokus (gagal gerbang 2 & 4). Drive Elharamain tidak relevan (bukan kegiatan Elharamain). Preseden: post 16839 (BPKH-Rumah Zakat mobil jenazah) dan 17306 memakai ilustrasi.",
+   "ai_prompt": "Ultra-realistic documentary news photograph, shot on full-frame DSLR with 35mm lens, natural available daylight, in the courtyard of a simple Indonesian Islamic boarding school (pesantren) in rural Central Java: a row of several identical plain white minivans parked neatly side by side, each with a small red ribbon bow on the hood, while a small group of Indonesian Southeast Asian people with tan brown skin in modest Muslim clothing (men in batik shirts and black peci caps, women in hijab) stand in front of the vehicles during a calm handover ceremony, one man handing a car key to another; low school buildings with green-painted walls and a few trees in the background. Realistic skin texture with pores and fine wrinkles, natural imperfect expressions, candid unposed moment, slight film grain, shallow depth of field, true-to-life colors, not CGI, not 3D render, not painting, not illustration, not plastic or airbrushed skin. No readable text, no logos, no brand names, no banners with writing, no license plates readable, no flags, all people fictional (not real public figures), no children as focus, no Caucasian, no Western-looking people, no Kaaba, no Masjid al-Haram, no Masjid an-Nabawi, no mosque dome in frame. 16:9 aspect ratio."
+  }
+ },
+ "sensitive": false,
+ "word_count": 462,
+ "sources": [
+  "https://halalhub.republika.co.id/berita/tomxl3451/bpkh-dan-lazismu-salurkan-12-mobil-dakwah-dan-smartboard (sumber utama, satu-satunya link keluar; Republika 17/11/2026, acara 13/11/2026)",
+  "https://khazanah.republika.co.id/berita/to8eh4430/bpkh-optimalkan-pengelolaan-dana-kemaslahatan-rp-4-triliun (konteks Rp4 T & Rp270 M, Indra Gunawan, 9/11/2026; disebut nama tanpa link)",
+  "https://news.elharamainwisata.com/apa-beda-dana-setoran-awal-jemaah-dan-dana-abadi-umat-ini-penjelasan-bpkh/ (internal; penjelasan Fadlul Imansyah via ANTARA 21/10/2026)",
+  "https://news.elharamainwisata.com/bpkh-salurkan-dana-kemaslahatan-rp270-miliar-per-tahun-dari-marbot-mart-hingga-penggemukan-sapi-kurban/ (internal)"
+ ],
+ "haji_go_id": "tidak (BPKH via Republika)",
+ "notes": "Artikel BPKH. Tidak ditemukan siaran pers bpkh.go.id untuk acara ini (bpkh.go.id 403 untuk curl/WebFetch, WebSearch domain bpkh.go.id tidak memunculkan rilisnya), jadi link sumber = Republika (satu sumber media). Jumlah smartboard tidak disebut sumber, ditulis apa adanya. Kutipan langsung hanya Ninik Anisa (persis dari Republika); pernyataan Adityo & Singgih ditulis tidak langsung. Gambar: perlu ilustrasi (induk membuat dari ai_prompt), caption 'Ilustrasi'. Calon digugurkan: (1) Antara 'BPKH targetkan pengelola dana haji berkelas dunia 2027' & 'dana kelolaan Rp195,29 T' - sudah dipakai 18668; (2) aset BPKH Rp195,7 T per Oktober/likuiditas 2,21 kali - bagian rilis yang sama dengan 18668; (3) Kompas 16-17 Nov revisi UU Pengelolaan Keuangan Haji di Komisi VIII - bukan rilis BPKH, pembahasan legislasi/politik DPR, rawan polemik; (4) rilis GCG BPKH 'Good Corporate Governance sebagai Fondasi...' - isi tidak terbaca (403) dan tanggal tak jelas; (5) cadangan DIY YIA (bebas menurut 1020/PILIHAN.txt) tidak dipakai karena 10:20 sudah menulis embarkasi Sulteng (topik embarkasi kembar di kategori Berita hari yang sama) dan BPKH diprioritaskan BRIEF; (6) sumut Binjai PMHU 5/2026 KBIHU - isi rilis tipis (tanpa substansi aturan), mirip 18414."
+}

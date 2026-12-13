@@ -1,0 +1,32 @@
+{
+ "slot": "2026-11-13T15:00:00",
+ "category": 29,
+ "title": "Data Istitaah dari Puskesmas Langsung Tersambung ke Bank, Kunci Pelunasan Haji 2027 di Jambi",
+ "excerpt": "Kemenhaj Jambi menyebut status istitaah calon jemaah haji 2027 kini langsung terbaca bank, sehingga pelunasan Bipih baru diproses setelah dinyatakan layak.",
+ "tags": [
+  34,
+  324,
+  825,
+  1882,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1500/kakanwil-kemenhaj-jambi-wahyudi-pelunasan-istitaah.jpg",
+   "alt": "Kepala Kanwil Kemenhaj Provinsi Jambi H. Wahyudi Abdul Wahab berbicara di podium",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berpeci hitam dan rompi krem bertuliskan WAHYUDI berbicara di podium kayu berukir dengan mikrofon, latar layar besar bergambar Ka'bah, beberapa petugas berseragam duduk di kanan bawah.",
+   "evidence": "thumbnail rilis jambi.haji.go.id (https://jambi.haji.go.id/uploads/general/6507a18f-6584-43df-a610-22deca4b52d3-1794463932752.JPG); nama WAHYUDI di rompi cocok dengan Kakanwil yang dikutip rilis. Berbeda dari foto utama 17533 & 17124.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 496,
+ "sources": [
+  "https://jambi.haji.go.id/berita/syarat-pelunasan-haji-status-istitaah-terhubung-otomatis-ke-bank-penerima-setoran-1794463932760",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483"
+ ],
+ "haji_go_id": "jambi + https://jambi.haji.go.id/berita/syarat-pelunasan-haji-status-istitaah-terhubung-otomatis-ke-bank-penerima-setoran-1794463932760",
+ "notes": "PERHATIAN redaktur: topik bersinggungan dengan 17533 (11/11, rilis Jambi 10/11 'Kebut Pelunasan', sudut rapat internal/telusuri puskesmas/PIC per jam/lansia). Rilis 12/11 ini berbeda (alur integrasi puskesmas-dinkes -> aplikasi kesehatan -> BPS, bank tak bisa memproses), jadi naskah difokuskan pada mekanisme integrasi + syarat & kanal pelunasan nasional, menautkan 17533 dan tidak mengulang isi lansia/rapat. Satu-satunya pengulangan: PIC TI pantau tiap jam (ada di kedua rilis). Bila dinilai terlalu mirip, cadangan U&H dari BRIEF bisa dipakai. Tanggal 'Kamis (12/11/2026)' = tanggal terbit rilis (rilis tidak menyebut hari pernyataan). Tanpa gambar sisipan (rilis hanya punya 1 foto). Foto utama berbeda dari 17533/17124."
+}

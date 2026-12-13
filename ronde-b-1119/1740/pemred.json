@@ -1,0 +1,19 @@
+{
+ "post_id": 18965,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Pemerintah sebelumnya menerima bantuan dari Uni Emirat Arab untuk jemaah haji kurang mampu yang memiliki tanggungan utang demi keberangkatan. Menurut rilis, bantuan itu disalurkan kepada hampir 5.000 jemaah yang memenuhi kriteria, dengan besaran disesuaikan kebutuhan dan ketersediaan dana.",
+   "new": "Sebelumnya, pemerintah mendapat bantuan dari Uni Emirat Arab yang ditujukan bagi jemaah haji kurang mampu yang berutang untuk bisa berangkat. Menurut rilis, hampir 5.000 jemaah yang memenuhi kriteria menerima bantuan itu, dengan nilai yang berbeda sesuai kebutuhan masing-masing dan dana yang tersedia."
+  },
+  {
+   "old": "melainkan orang yang menabung bertahun-tahun agar bisa berangkat.",
+   "new": "melainkan orang yang berjuang bertahun-tahun agar bisa berangkat."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (wamenhaj-dahnil-pengajian-gorontalo.jpg, 1600x900): Dahnil berkemeja putih, peci hitam, berkacamata memegang mikrofon di tengah jemaah pria berpeci yang duduk lesehan di dalam masjid; spanduk 'Sosialisasi Regulasi Pendaftaran dan Pembatalan Haji Reguler, Masjid Al-Muqarrabin, 01 Novem...'. Foto resmi thumbnail rilis gorontalo.haji.go.id, cocok subjek/tempat/tanggal, nada positif, kredit 'Foto: Kementerian Haji dan Umrah RI' sesuai. LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Fakta dicek ke API gorontalo.haji.go.id: Minggu (1/11/2026) Masjid Al-Muqarrabin, terbit Rabu (18/11/2026) (publishDate 17/11 22:16 UTC), 70 persen, 203 ribu, 20 persen berutang, Aceh Tamiang kampung ibu & tempat lahir, relaksasi pelunasan, janda tinggal bersama menantu, gadai Rp25 juta untuk kekurangan Rp23 juta, kedua kutipan persis, hampir 5.000 penerima, antrean 5,7 juta, pembahasan hampir sebulan dengan DPR, Prabowo, subsidi Rp3,2 juta - semua cocok. Pelunasan tahap I 10/11-10/12/2026 cocok rilis pusat (pusat.json). Link keluar 1 (rilis yang dikutip, 200); 2 link internal 200 (post Zayed terbit 30/6/2026 dan memuat Dahnil menyerahkan bantuan, cocok 'akhir Juni'). Perbaikan: kalimat bantuan UEA hampir menyalin rilis -> ditulis ulang; 'menabung bertahun-tahun' tidak ada di sumber -> 'berjuang'. Judul 92, excerpt 152 karakter OK. 'Sosialisasi regulasi' tidak ada di teks rilis tetapi tertulis di spanduk foto resmi."
+}

@@ -1,0 +1,28 @@
+{
+ "post_id": 20437,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Empat jemaah umrah asal Kalimantan Selatan batal terbang dari Bandara Internasional Soekarno-Hatta pada 27 November 2026 karena visa umrah mereka belum diterbitkan.",
+   "new": "Empat jemaah umrah asal Kalimantan Selatan belum dapat terbang dari Bandara Internasional Soekarno-Hatta sesuai jadwal 27 November 2026 karena visa umrah mereka belum diterbitkan."
+  },
+  {
+   "old": "Setelah visa keluar, jemaah dapat mengeceknya sendiri lewat layanan Visa MOFA milik Kementerian Luar Negeri Arab Saudi.",
+   "new": "Setelah visa keluar, jemaah dapat mengecek keabsahannya lewat layanan pengecekan visa daring."
+  },
+  {
+   "old": "Dua hari setelah kejadian itu, Minggu (29/11/2026), Kemenhaj pusat mengumumkan <a href=\"https://news.elharamainwisata.com/kemenhaj-temukan-catatan-pada-1-499-ppiu-calon-jemaah-umrah-diminta-cek-izin-sebelum-bayar/\">temuan catatan verifikasi pada 1.499 PPIU</a>. Hingga rilis",
+   "new": "Hingga rilis"
+  },
+  {
+   "old": "untuk menanyakan status visa beberapa hari sebelum jadwal terbang, bukan saat sudah tiba di bandara.",
+   "new": "untuk menanyakan status visa beberapa hari sebelum jadwal terbang."
+  }
+ ],
+ "title_new": "Visa Belum Terbit, Empat Jemaah Umrah Kalsel Tertunda di Soekarno-Hatta, Kemenhaj Minta Cek PPIU",
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama (wpcom-media-generate, caption 'Ilustrasi'): empat jemaah Indonesia lansia (dua pria berpeci & baju koko putih, dua perempuan berkerudung) duduk di bangku terminal bandara dengan koper; wajah Indonesia, realistis, tanpa logo/teks/unsur Elharamain -> LOLOS. Sisipan 20436 (ilustrasi, caption 'Ilustrasi'): tangan perempuan berkerudung memegang paspor hijau polos di atas formulir dokumen dan ponsel, wajah terpotong di atas -> LOLOS (catatan kecil: rasio lanskap, bukan 4:5). Berita negatif tanpa foto Elharamain/stok orang sungguhan, sesuai aturan.",
+ "catatan": "BERITA NEGATIF, dicek kata per kata ke rilis kalsel.haji.go.id (API, createdAt 30/11/2026 07:40 UTC = Senin 14:40 WIB; halaman berita 200 = link keluar satu-satunya): 4 jemaah asal Kalsel, Soekarno-Hatta, jadwal 27/11/2026 (rilis menulis 'Kamis', padahal Jumat; naskah benar tanpa nama hari), visa belum terbit, H. Rasyid Luthfiyana Kabid Pembinaan dan Pengendalian Haji dan Umrah Kanwil Kemenhaj Kalsel menemui langsung, PPIU berkantor pusat di Jawa Tengah (tanpa nama travel), kutipan 'Keempat jemaah...' & 'Kami selalu mengimbau...' persis, 7 imbauan (izin, tiket PP, harga minimal Rp33 juta, hotel, visa, transaksi di kantor resmi, perwakilan Banua) - cocok. Diperbaiki: 'batal terbang' -> 'belum dapat terbang sesuai jadwal' (rilis: penundaan, bukan pembatalan); 'Visa MOFA milik Kemenlu Arab Saudi' tidak ada di rilis (rilis: 'Visa Mova') -> dinetralkan; kalimat Elharamain-sebelumnya-memberitakan 1.499 PPIU (fakta luar sumber, terkesan mengaitkan kasus) dihapus; penyangkal ', bukan saat sudah tiba di bandara' dihapus (masih ada 1 'bukan melalui perantara' sesuai rilis). Judul berekor 'Ini Imbauan Kemenhaj' dirapikan (judul baru 96 karakter). Internal link status visa Nusuk hidup (200). ±462 kata setelah perbaikan. Nama hotel transit hanya di dalam kutipan langsung (tidak diubah)."
+}

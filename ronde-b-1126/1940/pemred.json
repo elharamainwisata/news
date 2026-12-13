@@ -1,0 +1,19 @@
+{
+ "post_id": 19854,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "dilaporkan Saudi Press Agency (SPA)</a> pada 14 Agustus 2025.",
+   "new": "dilaporkan Saudi Press Agency (SPA)</a> pada Kamis (14/8/2025)."
+  },
+  {
+   "old": "dalam ajang LEAP25 di Riyadh pada 12 Februari 2025.",
+   "new": "dalam ajang LEAP25 di Riyadh pada Rabu (12/2/2025)."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Utama: beberapa lembar obat blister (tablet putih/merah muda, kapsul kuning & merah) di meja kayu, tanpa orang/teks (Pexels 5452239) - LOLOS, objek sesuai topik obat. Sisipan: tas obat perjalanan merah muda terbuka berisi botol obat oranye, plester, obat blister (Pexels 11894049) - LOLOS, tanpa caption.",
+ "catatan": "Fakta dicek ke raw SPA N2378719 (14/8/2025: CDS cds.sfda.gov.sa, akun pribadi, data pasien & perjalanan, resep/laporan medis/identitas, nama dagang/zat aktif/kadar/jumlah, 4 status Submitted/Completed/Rejected/Incomplete, kapan saja dari mana saja, user manual) - cocok. SPA N2261076 (Hisham Aljadhey, LEAP25, 'yesterday' dari 13/2/2025 = 12/2/2025, jenis & jumlah obat & lama tinggal, izin ditunjukkan di pintu masuk & selama tinggal, transport terbatas pada pihak berwenang/perwakilan) - cocok. detikHikmah d-8323440 (Kadaker Bandara 2025 Abdul Basir, daftar 'obat-obatan dalam jumlah berlebihan (tanpa resep dokter)', kutipan 'Kalau yang terlarang memang disita...' persis) - cocok. Link internal 17589 (RASID AI musim haji lalu) sesuai; 19669 aktif (200). Link keluar tepat 1 (SPA N2378719). Perbaikan hanya format tanggal Hari (dd/mm/yyyy). Tak ada frasa AI terlarang; tips penutup (tanya dokter, bawa secukupnya sesuai resep) bertumpu pada sumber."
+}

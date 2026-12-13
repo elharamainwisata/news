@@ -1,0 +1,39 @@
+{
+ "slot": "2026-11-17T19:40:00",
+ "category": 29,
+ "title": "Kakanwil Kemenhaj Sulteng di Manasik Sigi: Luruskan Niat, Siapkan Mental, dan Biasakan Jalan Pagi",
+ "excerpt": "Kakanwil Kemenhaj Sulteng H. Muchlis minta calon jemaah haji Sigi luruskan niat, matangkan mental, pahami manasik, dan biasakan jalan kaki tiap pagi.",
+ "tags": [
+  34,
+  1284,
+  37,
+  22,
+  880
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/1940/manasik-haji-sigi-kakanwil-sulteng.jpg",
+   "alt": "Kakanwil Kemenhaj Sulawesi Tengah bersama pejabat dan calon jemaah haji Kabupaten Sigi berfoto bersama di aula manasik",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Foto bersama di aula: barisan depan tujuh pria berpeci (batik hijau, rompi, baju koko putih) bergaya salam hormat, di belakangnya puluhan calon jemaah pria berbaju putih dan perempuan bermukena/jilbab putih; tidak ada spanduk nama KBIHU yang terbaca.",
+   "evidence": "foto dalam isi rilis sulteng.haji.go.id (uploads/general/a7d9e11a-...-1794882785724.jpeg), 4080x2296 diresize 1600x900",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/1940/calon-jemaah-haji-sigi-manasik.jpg",
+   "alt": "Calon jemaah haji Kabupaten Sigi berbusana putih mengikuti bimbingan manasik haji di aula Kemenhaj Sigi",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Puluhan calon jemaah perempuan berjilbab putih dan pria berpeci hitam duduk di kursi biru mendengarkan di aula bergorden oranye.",
+   "evidence": "foto dalam isi rilis sulteng.haji.go.id (uploads/general/f6628ae3-...-1794882770198.jpeg), resize 1600x900",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 461,
+ "sources": [
+  "https://sulteng.haji.go.id/berita/buka-manasik-haji-kbihu-citra-buana-mandiri-di-sigi-kakanwil-tekankan-niat-mental-dan-kesiapan-fisik-1794882879740"
+ ],
+ "haji_go_id": "sulteng https://sulteng.haji.go.id/berita/buka-manasik-haji-kbihu-citra-buana-mandiri-di-sigi-kakanwil-tekankan-niat-mental-dan-kesiapan-fisik-1794882879740",
+ "notes": "Nama KBIHU tidak ditulis di teks/alt (ditulis 'sebuah kelompok bimbingan ibadah haji dan umrah (KBIHU) di Sigi'); slug referenceUrl masih memuat nama KBIHU (tidak bisa dihindari karena link sumber wajib). Thumbnail rilis & foto t3 tidak dipakai karena spanduk/slide nama KBIHU terbaca jelas. Info subsidi Rp3 juta dari Presiden di rilis TIDAK dimuat: rincian tidak jelas (subsidi apa, untuk siapa) dan bernuansa politis. Embarkasi Antara Palu hanya disinggung 1 paragraf + link internal 16885 (sudah diberitakan 4 Nov). Cadangan sumut Dairi PB3S tidak dipakai. Rilis tidak menyebut jumlah peserta; ditulis 'puluhan' berdasarkan foto. Link keluar 1."
+}

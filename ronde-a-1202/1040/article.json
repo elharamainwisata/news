@@ -1,0 +1,49 @@
+{
+ "slot": "2026-12-02T10:40:00",
+ "category": 29,
+ "title": "Tiba di Madinah, Ini Layanan Bandara, Bus Kota, dan Kereta Haramain bagi Jemaah Umrah",
+ "excerpt": "Kemenhaj Saudi merinci layanan Bandara Madinah, bus kota berbayar elektronik, dan Kereta Cepat Haramain yang bisa dipakai jemaah umrah selama di Madinah.",
+ "tags": [
+  34,
+  1326,
+  1321,
+  1320,
+  240
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1202/1040/bandara-madinah-pangeran-mohammed-bin-abdulaziz.jpg",
+   "alt": "Gedung terminal Bandara Internasional Pangeran Mohammed bin Abdulaziz Madinah dengan papan nama bandara dan pilar putih bercabang",
+   "caption": "",
+   "seen": "Tampak depan terminal bandara berpilar putih bercabang dengan papan nama 'Prince Mohammed Bin Abdulaziz Int. Airport' dan tulisan Arab, pintu Departure 2 dan 3, mobil di jalur depan, langit biru; kredit kecil 'Foto: Kemenhaj Saudi' kanan bawah. Judul tertebak karena gambar menunjukkan Bandara Madinah dengan papan namanya terbaca jelas.",
+   "evidence": "Foto resmi laman haj.gov.sa The Access to Madinah, tab Madinah Airport: https://www.haj.gov.sa/-/media/Project/HAJJ/IMAGES/Makkah-and-Madinah/Madinah-Page/Access-To-Madinah/Madinah-Airport.jpg (1440x1080), crop 16:9 + kredit kecil di gambar (aturan foto resmi lembaga).",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1202/1040/bus-kota-madinah.jpg",
+   "alt": "Deretan bus kota Madinah berwarna putih terparkir di bawah atap depo",
+   "caption": "",
+   "seen": "Belasan bus kota putih bermerek MAN berderet di bawah kanopi depo, nomor lambung MS1114 dan MS1127, ikon disabilitas di depan bus; kredit 'Foto: Kemenhaj Saudi'. Cocok dengan paragraf bus kota Madinah (ikon ramah disabilitas sesuai teks).",
+   "evidence": "https://www.haj.gov.sa/-/media/Project/HAJJ/IMAGES/Makkah-and-Madinah/Madinah-Page/Access-To-Madinah/Madinah-Buses.jpg (tab City Buses laman yang sama)",
+   "ai_prompt": ""
+  },
+  "3": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1202/1040/kereta-haramain-jemaah-umrah-peron.jpg",
+   "alt": "Jemaah berjalan membawa koper di peron stasiun Kereta Cepat Haramain dengan rangkaian kereta putih",
+   "caption": "",
+   "seen": "Peron stasiun beratap putih melengkung, kereta cepat putih bergaris hijau berhenti, jemaah perempuan berabaya hitam dan pria berihram berjalan membawa koper merah; tanpa close-up wajah; kredit 'Foto: Kemenhaj Saudi'. Cocok dengan paragraf Kereta Cepat Haramain dan aturan bagasi. Catatan: foto resmi agak lembut/halus (kualitas sumber), tidak menyebut stasiun tertentu di teks.",
+   "evidence": "https://www.haj.gov.sa/-/media/Project/HAJJ/IMAGES/Hajj-and-Umrah/Hajj-Page/Harmain-Train.jpg (dipakai haj.gov.sa pada tab Haramain Train laman The Access to Madinah), crop 16:9",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH (TIPS haj.gov.sa)",
+ "word_count": 0,
+ "sources": [
+  "https://www.haj.gov.sa/en/Al-Madinah-Al-Munawwarah/The-Access-to-Madinah (Last updated 15/11/2026; dibaca curl 2/12/2026 ±05:15 WIB; raw/The-Access-to-Madinah.html) - SATU-SATUNYA link keluar",
+  "https://www.haj.gov.sa/en/Makkah-Al-Mukarramah/Transportation-Options-to-Mecca (Last updated 15/11/2026; layanan kereta Wi-Fi/troli makanan/bagasi 1+1) - disebut tanpa link"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "TIPS (slot tengah Nusuk, cadangan (1)). Kabar Nusuk baru hanya 1 (dipakai 0800). Digugurkan: ULASAN Nusuk Tahleel/Haircut & Shaving & Museum Booking (Services Guide: ada, tapi tanpa layar resmi App Store -> melanggar SOP layar resmi), Companion Management/Family&Friends (sudah 17744, isi identik), Electric/Golf Cart (tanpa layar resmi), umrah.nusuk.sa/nusuk/guidelines (hanya tautan ke pha.gov.sa di luar allowlist), haj.gov.sa Things-To-Remember (dipakai S8 1320 & 20045/20047), SPA 29 Nov-2 Des (tanpa imbauan Haramain baru), Nusuk Hajj guidelines (haji, sudah ada 0800). Overlap kecil dengan 19603 (kereta Haramain/tukar uang disebut umum) - sudut kali ini Madinah: layanan bandara, bus kota, rincian layanan & cara pesan kereta."
+}

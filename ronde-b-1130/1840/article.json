@@ -1,0 +1,37 @@
+{
+ "slot": "2026-11-30T18:40:00",
+ "category": 29,
+ "title": "Izin Raudhah lewat Nusuk Sekali per 365 Hari, Jemaah Bisa Pakai Jalur Instan dan Daftar Tunggu",
+ "excerpt": "Izin Raudhah yang dipesan lewat Nusuk berlaku sekali dalam 365 hari, tetapi jemaah di dekat Masjid Nabawi masih bisa memakai jalur instan dan daftar tunggu.",
+ "tags": [
+  34,
+  135,
+  1133,
+  191,
+  231
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/1840/nusuk-izin-raudhah-layar-resmi-masjid-nabawi.jpg",
+   "alt": "Tangkapan layar resmi aplikasi Nusuk halaman pemesanan Al-Rawdah Al-Sharifah dengan pilihan laki-laki dan perempuan, berlatar Kubah Hijau Masjid Nabawi",
+   "caption": "",
+   "seen": "Ponsel utuh di kiri menampilkan layar 'Al-Rawdah Al-Sharifah' - 'A Step Toward Rawdah, One of the gardens of Paradise' - 'Who would you like to book for?' dengan tombol Males dan Females (ilustrasi orang bersujud bawaan aplikasi); di kanan Kubah Hijau Masjid Nabawi, menara-menara, dinding atap dan deretan jendela masjid di bawah langit biru; kredit kecil 'Tangkapan layar: Aplikasi Nusuk' pojok kanan bawah.",
+   "evidence": "Layar: App Store lookup id 6469515422 country=sa (seller Ministry of Hajj and Umrah, v11.19.4, 22 Nov 2026), screenshot ke-5 Status_U003d05 https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/22/6a/fb226a21-245e-2920-836b-2f065bda8f31/Status_U003d05_U002c_RTL_U003dOff.png/1290x2796bb.png (raw/appstore-nusuk-ss5.png), hanya ponsel dipotong mask, isi layar tidak diubah; identitas fitur tertulis di layar ('Al-Rawdah Al-Sharifah', 'A Step Toward Rawdah'). Latar: Pexels 33840568 'Al-Masjid an-Nabawi mosque in Madinah, Saudi Arabia' (green dome) (raw/pexels-33840568.jpg, Pexels License, tanpa kredit; tidak ada di paket 7 hari). Skrip: ronde-b-1130/tools-s8/compose_s8.py",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 460,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2459265",
+  "https://www.spa.gov.sa/en/N2250889",
+  "https://www.spa.gov.sa/en/w2705557",
+  "https://saudigazette.com.sa/article/657160 (konfirmasi 365 hari, Gerbang 37, kursi roda manual)",
+  "https://apps.apple.com/sa/app/id6469515422 (screenshot ke-5)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "ULASAN NUSUK (layanan izin Raudhah). Sudut beda dari 17905 (13 Nov, jam kunjungan): aturan 365 hari, jalur instan, daftar tunggu, pintu Gerbang Makkah 37, layar pemesanan resmi. Catatan redaktur: aturan 365 hari bersumber SPA 5/12/2025 (dikonfirmasi Saudi Gazette hari yang sama); jalur instan & daftar tunggu dari SPA 27/1/2025; rilis terbaru SPA 20/10/2026 tidak menyebut perubahan - ditulis dengan paragraf kehati-hatian. FAQ haj.gov.sa (era COVID, sudah dipakai) tidak dipakai. Jam kunjungan sengaja tidak diulang (link internal 17905). 1 link keluar: SPA N2459265. Calon digugurkan: kereta listrik Nusuk (17907 sudah), pesan hotel/pesawat (17848/17904), Explore (17762), Companions 14 orang di layar App Store (tak ada teks resmi pendukung)."
+}

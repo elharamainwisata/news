@@ -1,0 +1,39 @@
+{
+ "post_id": 20047,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kementerian menyebut tiga titik yang paling sering terkena, yakni sela paha, ketiak, dan bagian bawah payudara.",
+   "new": "Lipatan yang disebut kementerian meliputi sela paha, ketiak, dan bagian bawah payudara."
+  },
+  {
+   "old": "Bila kulit sudah telanjur meradang, pakai salep obat dan cuci area itu lebih dulu sebelum dioles.",
+   "new": "Bila area itu sudah terinfeksi, kementerian menyarankan pemakaian salep obat, dengan bagian tersebut dicuci bersih lebih dulu sebelum dioles."
+  },
+  {
+   "old": "Karena itu, kementerian meminta penderita diabetes membawa alat pengukur gula darah selama perjalanan.",
+   "new": "Secara terpisah, kementerian meminta penderita diabetes memastikan alat pengukur gula darah ikut terbawa."
+  },
+  {
+   "old": "Kebersihan di penginapan dan tempat ramai ikut disorot.",
+   "new": "Kebersihan selama berada di Tanah Suci ikut disorot."
+  },
+  {
+   "old": "sementara pemakai obat rutin perlu memeriksa aturan ",
+   "new": "sementara pemakai obat rutin perlu memastikan apakah obatnya tergolong terkontrol dan mengecek aturan "
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Kemenhaj Saudi menyebut lecet di lipatan kulit umum dialami jemaah, terutama penderita diabetes dan obesitas, dan menyarankan salep sebelum mulai berjalan.",
+ "topic_type": "UMROH",
+ "gambar": "Utama (rombongan-umrah-berihram-pelataran-kabah-siang-utama.jpg): rombongan sekitar 20 jemaah Elharamain berpose di depan Ka'bah, wajah laki-laki, perempuan, dan seorang remaja jelas dikenali. GAGAL. Suasananya umrah, tetapi artikel membahas penyakit kulit di sela paha, ketiak, dan bawah payudara pada penderita obesitas/diabetes, sehingga jemaah yang dikenali terasosiasi dengan keluhan itu (pola terlarang: foto rombongan Elharamain untuk berita kesehatan/penyakit). WAJIB ganti sebelum terbit. Tanpa sisipan.",
+ "ganti_foto": {
+  "utama": true,
+  "usul": "Ilustrasi fotorealistik tanpa orang (16:9), caption 'Ilustrasi', tanpa unsur Elharamain. Alternatif: foto stok CC0 benda sejenis tanpa merek.",
+  "ai_prompt": "Photorealistic documentary photo, 16:9, of Umrah travel health preparation on a bed in a simple modern room: an open carry-on suitcase with folded clean white cotton clothes, folded plain white ihram cloth, a plain unbranded ointment tube, a small blood glucose meter with a blank screen, a folded umbrella, sunglasses, a water bottle and a closed plain document folder. Soft natural daylight, realistic textures, shallow depth of field. No people, no text, no labels, no logos, no flags, no mosque, no Kaaba.",
+  "alt_baru": "Koper terbuka berisi pakaian bersih dan kain ihram, di sampingnya salep, alat cek gula darah, payung, dan kacamata hitam",
+  "caption": "Ilustrasi"
+ },
+ "catatan": "Dibuka 27/11: haj.gov.sa/en/Umrah/Things-To-Remember (HTTP 200, 'Last updated 15/11/2026'): lecet umum pada jemaah haji dan umrah terutama obesitas/diabetes, 3 lipatan, pencegahan, ruam pada diabetes, bekal kesehatan (dokter, obat, laporan medis, jalan tiap 1-2 jam, glukometer), titik rawan sengatan panas tawaf/sai, pertolongan pertama, kebersihan dan masker: cocok. Diperbaiki: 'paling sering terkena' (tak ada di sumber), 'meradang' padahal sumber 'when infected', hubungan 'Karena itu' glukometer-ruam (di sumber bagian terpisah), 'penginapan dan tempat ramai', excerpt 'berjalan jauh', saran obat terkontrol yang menyamaratakan semua obat rutin. 1 link keluar resmi; 2 link internal HTTP 200. Tidak ada topik lecet/sengatan panas di judul_14hari. Berkas raw/ yang disebut article.json tidak ada di disk; sumber diambil ulang."
+}

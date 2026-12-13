@@ -1,0 +1,28 @@
+{
+ "post_id": 21117,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": ", program tersebut merupakan sinergi BAZNAS RI, pemerintah daerah, BAZNAS Kabupaten Gresik, pengurus masjid, dan pemangku kepentingan setempat untuk menjawab tantangan akses layanan zakat.",
+   "new": ", penanganan kendala masyarakat dalam menjangkau layanan zakat lewat program ini melibatkan BAZNAS RI bersama pemerintah daerah, BAZNAS Kabupaten Gresik, para pengurus masjid, dan pemangku kepentingan di Bawean."
+  },
+  {
+   "old": "BAZNAS memilih Bawean sebagai wilayah pelaksanaan pada 2026 karena kondisi kepulauannya menghadapi kendala aksesibilitas, distribusi layanan, dan jangkauan pendampingan. Di sisi lain, masjid berperan kuat dalam kehidupan warga setempat. Potensi itu dinilai dapat memperluas akses modal dan pendampingan bagi pelaku usaha ultra mikro di pulau tersebut.",
+   "new": "Menurut Syarifuddin, Bawean dipilih untuk pelaksanaan pada 2026 karena kondisi geografis kepulauan menyulitkan akses warga, penyaluran layanan, dan jangkauan pendampingan. Pada saat yang sama, masjid memegang peran penting dalam kehidupan sosial dan keagamaan setempat sehingga dipandang berpotensi menjadi jalan bagi usaha ultra mikro untuk memperoleh modal dan bimbingan."
+  },
+  {
+   "old": "Papan simbolis yang diserahkan pada acara peluncuran mencantumkan nilai Rp300 juta untuk program ini.",
+   "new": "Pada acara peluncuran, papan simbolis BUMi Masjid mencantumkan angka Rp300 juta, sedangkan teks keterangan resmi BAZNAS tidak menyebut nilai tersebut maupun pembagiannya."
+  },
+  {
+   "old": "BUMi Masjid sebelumnya telah berjalan di daerah lain.",
+   "new": "BUMi Masjid sudah dijalankan sebelum peluncuran di Bawean."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama (peluncuran-baznas-ultra-mikro-masjid-bawean.jpg): enam orang berdiri di depan spanduk Peluncuran Program BAZNAS Ultra Mikro Masjid (Kabupaten Gresik, 04 Des), empat memegang/mendampingi papan simbolis BUMi Masjid Rp300.000.000; foto rilis BAZNAS, kredit kecil 'Foto: BAZNAS' pojok kanan bawah, tanpa nama travel -> LOLOS. Tidak ada sisipan.",
+ "catatan": "Dicek 6/12: rilis baznas.go.id news-show 4569 dibuka ulang HTTP 200 (4/12/2026: peresmian, Pulau Bawean, nama & jabatan Syarifuddin dan hadirin, dua kutipan persis, komponen program). Antara Jatim 1088752 (9/8/2026) dibuka ulang: 213 masjid, 35 provinsi, 10.641 penerima, Rp500 juta untuk 5 masjid, kutipan Sodik persis. Rp300 juta: tidak ada di teks rilis maupun Antara, terbaca jelas di papan pada foto rilis; menyebut angka 'tercantum di papan' jujur, kalimat dipertegas bahwa teks rilis tidak menyebut nilai/pembagiannya (kata 'diserahkan' dibuang). Judul/excerpt tidak memakai angka itu; alt menyebut papan simbolis Rp300 juta, sesuai gambar. Ubah lain: dua bagian yang terlalu dekat dengan kalimat rilis ditulis ulang; 'telah berjalan di daerah lain' diganti karena peluncuran Agustus juga di Gresik. Link internal koperasi masjid HTTP 200; 1 link keluar. Tidak ditemukan topik Bawean/BUMi di judul 14 hari. Astra: tidak ada temuan (BERSIH; konfirmasi Rp300 juta di foto sejalan)."
+}

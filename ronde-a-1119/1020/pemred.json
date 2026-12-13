@@ -1,0 +1,15 @@
+{
+ "post_id": 18915,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kanwil Kemenhaj Bali menyatakan akan melakukan pengawasan yang ketat, terukur, dan hadir sepanjang waktu.",
+   "new": "Kanwil Kemenhaj Bali menyatakan akan memperketat pengawasan dan hadir sepanjang waktu, serta berharap Angkasa Pura I menjadi mitra dalam pemantauan itu."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: tujuh orang (dua pria berpeci dan seorang perempuan berhijab berompi krem Kemenhaj, sisanya kemeja putih) berpose di depan tulisan 'I Gusti Ngurah Rai International Airport', 16:9 rapi -> lolos. Sisipan: rapat di ruang dengan meja panjang, pria berpeci & perempuan berhijab berompi krem berhadapan dengan pria berkemeja putih, foto Presiden/Wapres di dinding -> lolos. Keduanya dari thumbnail rilis bali.haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai.",
+ "catatan": "Rilis bali.haji.go.id diambil ulang via API: tanggal Senin (16/11/2026), Gedung Wisti Sabha, Plt Kakanwil H. Muhammad Nasihuddin, jabatan DGM Airport Operation & Security Service, ribuan jemaah/bulan, asal jemaah Jawa/Kalimantan/Sulawesi/Sumatera, opsi perluasan musala, usulan MoU nasional, kedua kutipan langsung persis (kutipan AP dipotong di akhir kalimat, tidak diubah) -> cocok. Satu-satunya perbaikan: frasa triplet 'ketat, terukur, dan hadir sepanjang waktu' salinan rilis ditulis ulang. Link keluar 1 (rilis yang benar, HTTP 200), link internal 1. Tanpa nama travel; judul 88, excerpt 147 karakter."
+}

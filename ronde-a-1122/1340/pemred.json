@@ -1,0 +1,31 @@
+{
+ "post_id": 19239,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "<a href=\"https://news.detik.com/berita/d-8762951/ditipu-biro-umrah-53-jemaah-asal-boyolali-terdampar-di-bangkok\">detikJateng</a> yang terbit Sabtu (21/11/2026)",
+   "new": "<a href=\"https://news.detik.com/berita/d-8762951/ditipu-biro-umrah-53-jemaah-asal-boyolali-terdampar-di-bangkok\">detikcom</a> yang mengutip detikJateng, Sabtu (21/11/2026)"
+  },
+  {
+   "old": "Karena tidak terdaftar dalam sistem resmi, Kemenhaj kesulitan menjatuhkan sanksi administratif.",
+   "new": "Biro itu tidak tercatat sebagai penyelenggara umrah resmi sehingga Kemenhaj sulit memberi sanksi."
+  },
+  {
+   "old": "Keluarga jemaah menuturkan",
+   "new": "Keluarga salah satu jemaah menuturkan"
+  },
+  {
+   "old": "Pada 12 November malam, keluarga baru diberi kabar agar jemaah bersiap berangkat keesokan paginya.",
+   "new": "Kamis (12/11/2026) pagi biro mengabarkan keberangkatan belum bisa dilakukan, lalu sekitar pukul 21.00 WIB keluarga diminta menyiapkan jemaah berangkat dini hari."
+  },
+  {
+   "old": "Dalam pemantauan PPIU di Tanjungpinang, Kamis (19/11/2026), Kanwil",
+   "new": "Dalam rilis pemantauan PPIU di Tanjungpinang yang terbit Kamis (19/11/2026), Kanwil"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (jemaah-umrah-periksa-tiket-paspor-kuitansi.jpg, 1600x900): ilustrasi fotorealistik pasangan paruh baya berwajah Indonesia (ibu berjilbab merah muda, bapak berpeci) memeriksa lembar itinerary dengan kaca pembesar, dua paspor dan kuitansi di meja; tanpa teks terbaca, logo, masjid, atau unsur Elharamain; caption media 'Ilustrasi'. Tanpa sisipan. LOLOS.",
+ "catatan": "Sortir: berita negatif layak, ada imbauan jelas (5 Pasti Umrah + cek izin/tiket/hotel/visa), ditulis tenang; nama/inisial biro (EG) tidak ditulis di judul/isi/excerpt/alt. Fakta dicek ke detik (news.detik.com d-8762951) dan CNN Indonesia: 53 jemaah, Rp25,5 juta, 9 hari, Jumat 13/11 malam ke Surabaya, Juanda 14/11, 3 hari di Bangkok, pulang Senin 16/11 malam, 1 jemaah di ICU didampingi TL & agen, Plt Kakan Kemenhaj Boyolali Bilal Faris Al Muhtari, tak berizin pusat & cabang, janji refund 60 hari, Rp28 juta wajar, penundaan Oktober -> 10 -> 13 Nov, alasan geopolitik lalu dokumen: semua cocok. Konteks 5 Pasti Umrah & larangan paket talangan cocok dengan rilis kepri.haji.go.id (terbit 19/11; tanggal kegiatan tak disebut di rilis -> diubah jadi 'rilis yang terbit'). Perbaikan: teks link detikJateng -> detikcom (halaman yang ditautkan news.detik.com), kalimat sanksi yang hampir menyalin CNN ditulis ulang, 'Keluarga jemaah' -> keterangan satu keluarga (Latifah), kronologi 12/11 dirapikan sesuai CNN (pagi ditunda, 21.00 diminta berangkat dini hari). Link keluar 1 (detik, 200); 2 link internal (keduanya 200). Tanpa frasa AI terlarang/tanda pisah panjang; kalimat pengganti sudah dilint. Tanggal keberangkatan rombongan di sini fakta berita (bukan artikel Kegiatan)."
+}

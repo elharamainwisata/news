@@ -1,0 +1,42 @@
+{
+ "slot": "2026-11-17T17:00:00",
+ "category": 25,
+ "title": "Presiden Mauritania Ziarah ke Masjid Nabawi, Salat dan Sampaikan Salam kepada Rasulullah SAW",
+ "excerpt": "Presiden Mauritania Mohamed Ould Cheikh El Ghazouani salat di Masjid Nabawi dan menyampaikan salam kepada Rasulullah SAW, Abu Bakar, serta Umar.",
+ "tags": [
+  34,
+  231,
+  240,
+  71,
+  1289
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/1700/presiden-mauritania-berdoa-masjid-nabawi.jpg",
+   "alt": "Presiden Mauritania Mohamed Ould Cheikh El Ghazouani berdoa di Masjid Nabawi, Madinah",
+   "caption": "",
+   "seen": "Pria berkacamata berjubah putih kebiruan bersulam emas menengadahkan tangan berdoa di depan pagar hijau berukir dengan pembatas keemasan; tangan orang lain di kiri dan pria bergamis di belakang; kredit kecil 'Foto: SPA' di pojok kanan bawah, logo SPA terpotong.",
+   "evidence": "SPA N2728186 'Mauritanian President Visits Prophet's Mosque' (16/11/2026), file https://portalcdn.spa.gov.sa/backend/original/202611/M11248788.jpeg (caption SPA = judul rilis); crop (0,150,1600,1050) + kredit via tools/spa_credit.py",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/1700/presiden-mauritania-masjid-nabawi-rombongan.jpg",
+   "alt": "Presiden Mauritania berjalan di dalam Masjid Nabawi bersama pejabat Saudi dan delegasi",
+   "caption": "",
+   "seen": "Pria berjubah putih kebiruan bersulam emas berjalan tanpa alas kaki di karpet hijau masjid, diiringi pria bergamis cokelat berkafiyeh merah, anggota delegasi berjas, perwira berseragam, dan petugas keamanan; tiang marmer berornamen emas di kiri; kredit 'Foto: SPA'. Format 4:5 (960x1200).",
+   "evidence": "SPA N2728186, file https://portalcdn.spa.gov.sa/backend/original/202611/M11248791.jpeg; crop 4:5 (420,0,1423,1254) memotong logo SPA kiri atas + kredit",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 476,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2728186",
+  "https://www.spa.gov.sa/en/N2728137",
+  "https://www.arabnews.com/saudi-arabia/mauritania-president-arrives-in-madinah-to-visit-prophets-mosque-3012322",
+  "https://www.spa.gov.sa/en/N2727381 (konteks musabaqah, via artikel 18535)"
+ ],
+ "haji_go_id": "tidak (MEDIA ARAB)",
+ "notes": "MEDIA ARAB, kategori 25 (kabar dunia Islam dari Saudi, bukan aturan layanan jemaah). Satu link keluar (SPA N2728186); internal: 18535 Musabaqah Mauritania, 17767 adab merendahkan suara (fakta adab/Umar diambil dari artikel itu, sumber NU Online). Jam Raudhah dari 17905 (SPA 20/10/2026), tanpa link. Pejabat Saudi di foto sisipan TIDAK diidentifikasi (SPA hanya menyebut 'sejumlah pejabat'). Catatan redaktur: artikel Media Arab 16 Nov (18535) juga tentang Mauritania; peristiwa beda tetapi negaranya sama dua hari berturut-turut. Calon digugurkan: Quba 266 kajian (sudah 18312); Miqat Bir Ali penghargaan (sudah 17855); khutbah Jumat 13 Nov (sudah 18316); penandatanganan kesepakatan haji 1448 H (tumpang tindih 17763/17580); penumpang bus Q3 25,5 juta (foto SPA hanya logo TGA, data umum, sudut bus Madinah sudah 18381); relawan Masjid Nabawi (untuk warga Saudi, tanpa foto); SESRIC halal & Dewan Kurma-UNECE (rapat teknis, minim manfaat jemaah); Houthi/drone (militer/negatif); KSrelief Flores & Yayasan Sultan-UNESCO (draft 16 Nov). Arab News RSS 16-17 Nov tidak memuat berita haji/umrah lain."
+}

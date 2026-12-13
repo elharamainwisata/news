@@ -1,0 +1,14 @@
+{
+ "post_id": 20774,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {"old": "dan dokumen panduannya memuat 30 layanan,", "new": "dan bagian panduan aplikasi Nusuk dalam dokumen itu memuat 30 layanan,"},
+  {"old": " Susunan menu bisa berubah mengikuti pembaruan aplikasi, sehingga nama kategori di ponsel jemaah mungkin sedikit berbeda dari tangkapan layar.", "new": ""}
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama: kartu tangkapan layar resmi App Store halaman Explore Nusuk (sembilan kategori, tak diubah) di atas foto asli Menara Jam malam hari, kredit 'Tangkapan layar: Aplikasi Nusuk', tanpa nama travel -> LOLOS. Tidak ada sisipan.",
+ "catatan": "Dicek 3 Des: laman haj.gov.sa/en/E-Services/Services-Guide (HTTP 200, tanggal 15/11/2026, memuat tautan ServiceGuide-AREN-compressed.pdf); PDF raw/guide-now.pdf hlm 30 (layanan 07: >100 program, langkah halaman Journey, gratis, iOS/Android/Huawei, Arab-Inggris, 1/4/2025, warga/penduduk/pengunjung) dan hlm 44 (layanan 21: Museum Menara Jam, halaman Explore, gratis, 5 bahasa, ID/visa/paspor, 'belum diluncurkan'); PDF memuat dua panduan (situs web hlm 1-21, Nusuk hlm 22-53) sehingga '30 layanan' dipersempit ke bagian Nusuk; iTunes lookup: v11.19.4, 22/11/2026, penjual Ministry of Hajj and Umrah. Dua link internal HTTP 200 dan relevan, 1 link keluar. 480 kata sebelum edit (±461 sesudah). Kalimat pengisi soal pembaruan aplikasi dihapus. Tidak dobel judul 14 hari."
+}

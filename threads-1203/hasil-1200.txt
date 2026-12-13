@@ -1,0 +1,5 @@
+Selesai: 4 artikel seri (20653,20654,20661,20642) dan 1 reguler (20749), total 10 posting baru pada dua akun. Semua published, media berbeda terpasang, topic_tag haji/umrah.
+Seri haji 5/11 sudah terwakili pada kedua akun termasuk 20664 yang sudah tayang sebagai video sebelum sesi; video lama tidak diubah/tidak diulang meskipun tidak memiliki topic_tag.
+Sisa seri untuk sesi berikutnya: 20644,20646,20662,20663,20643,20645. Maksimum 4 artikel seri sesi ini dipatuhi.
+Jatah reguler hari ini dihitung konservatif 3/7 artikel: 2 sebelum sesi dan 1 baru. Sesi 12:00 memakai 1 dari maksimum 3.
+Gambar 20642 versi pertama kurang terbaca; dibuat ulang dan versi kedua lolos. Tidak ada kegagalan publikasi. Artikel lewat dan alasan ada di seleksi-1200.txt.

@@ -1,0 +1,30 @@
+{
+ "slot": "2026-12-03T12:20:00",
+ "category": 23,
+ "title": "Jawa Timur Jadi Percontohan Integrasi Data Pesantren agar Pondok Tak Lagi Isi Data Berulang",
+ "excerpt": "Kemenag dan Pemprov Jawa Timur menyiapkan integrasi SIMTREN dan SDIPD agar data pesantren dan santri terpadu tanpa pengisian berulang di banyak sistem.",
+ "tags": [
+  34,
+  21,
+  2082
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1203/1220/rapat-ditjen-pesantren-pemprov-jatim-integrasi-data.jpg",
+   "alt": "Pertemuan Ditjen Pesantren Kemenag dengan Pemprov Jawa Timur membahas integrasi data pesantren di Kantor Kemenag Jakarta",
+   "caption": "",
+   "seen": "Dua pria di meja rapat berkursi hitam: kiri berpeci hitam dan berkemeja putih sedang berbicara di depan mikrofon, kanan berkacamata dan berbatik; kotak tisu bertuliskan 'Ditjen Pendidikan Islam', huruf 'RI' di dinding; kredit kecil 'Foto: Kemenag'. Judul tertebak karena gambar menunjukkan rapat di Kemenag yang menurut caption resmi adalah pertemuan Ditjen Pesantren dan Pemprov Jatim.",
+   "evidence": "Thumbnail resmi rilis Kemenag Nb1xq (https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8SWPSZMRHWN2Q0PFC5PWWQZ.jpg), caption API: 'Pertemuan Ditjen Pesantren dan Pemprov Jatim'. Asli 984 px, di-upscale ke 1600 (agak lembut).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 478,
+ "sources": [
+  "https://kemenag.go.id/nasional/jawa-timur-jadi-percontohan-integrasi-data-pesantren-Nb1xq (API /api/articles/Nb1xq, terbit 2/12/2026 06:01 WIB)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Orang di foto tidak dinamai (caption rilis tidak menyebut nama). Digugurkan: Gemini Academy guru pesantren (xJ8US, fakta tipis, mirip tema teknologi robotika 20390); Lembaga Hadis Raja Salman Ditjen AI (FcTp0, cadangan S5 1340); CPNS dosen PTKN (tak terkait jemaah); Kampung Haji Makkah (belum ada kabar baru, sudah 17038/16703); BPKH ISEO (dobel 18668)."
+}

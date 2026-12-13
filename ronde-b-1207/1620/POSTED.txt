@@ -1,0 +1,4 @@
+SLOT 1620 | post 21237 | future 2026-12-07T16:20:00 | kategori 23 | media utama 21236 (ilustrasi AI bazar halal UMKM, tanpa caption) | tag 34,197,777,259,1842
+Judul: Jogja Halal Fest #3 Dibuka di Bantul, 178 Stan UMKM dan 40 Agenda Bisnis Perluas Pasar Produk Halal
+Sumber: https://www.antaranews.com/berita/5899535/jogja-halal-fest-3-bantu-perluas-akses-umkm-ke-pasar-internasional
+Catatan: _content_warnings: meta jetpack_publicize_feature_enabled dibuang (tidak diterima rute) - induk cek publicize Jetpack. Audit gambar -768x dilihat: bazar stan makanan, pedagang berhijab, LOLOS.

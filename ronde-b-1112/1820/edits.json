@@ -1,0 +1,102 @@
+{
+ "content_hash": "e64bf81bbf9441c3b9c760d11cada5cb35ea2b37",
+ "blocks": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "hash": "e505e0498bb071c7d5c230c965301af8d4149017"
+  },
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "hash": "1ed3208cf514b81b92bf52a6679744a3c550005a"
+  },
+  {
+   "index": 2,
+   "type": "core/image",
+   "hash": "01d1e6e8dbe65e0a88fe3a01e2beb9c21b9f95c7"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "hash": "5e264232e9cb7b3aff2541540e743cee73e4b551"
+  },
+  {
+   "index": 4,
+   "type": "core/paragraph",
+   "hash": "24a413130e5ac20ba1dac424248232032c666dba"
+  },
+  {
+   "index": 5,
+   "type": "core/image",
+   "hash": "50a7d2c05ca384062c2012ead7b60e28b39ff34e"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "hash": "429ecd1913d4fc3c17c5d68ce482d2b54635ff61"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "hash": "860ff26303afe2f1a42e376169332ba3cb203839"
+  },
+  {
+   "index": 8,
+   "type": "core/image",
+   "hash": "1ddb162d6215e25b03f59c8d60f43fef96511024"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "hash": "ee6d28648375d4a7eb064e0a7b2ede7945fca1fe"
+  },
+  {
+   "index": 10,
+   "type": "core/paragraph",
+   "hash": "04e53dcf2f5b7fcd3d64339386db61ad4c3a4885"
+  },
+  {
+   "index": 11,
+   "type": "core/paragraph",
+   "hash": "c688cb1ba5c35b40f4d0441b0aa4e0baf42df927"
+  },
+  {
+   "index": 12,
+   "type": "core/paragraph",
+   "hash": "aaabb479c517fa4830847fe2c236395174b3e936"
+  },
+  {
+   "index": 13,
+   "type": "core/paragraph",
+   "hash": "21d2f810f0551ce3481ccafe48355a3d77ae6f21"
+  }
+ ],
+ "edits": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "old_hash": "e505e0498bb071c7d5c230c965301af8d4149017",
+   "new_markup": "<!-- wp:paragraph --><p><strong>ELHARAMAIN NEWS</strong> – Jemaah umrah Elharamain Wisata Group Agustus 2026 Bronze menjalani rangkaian ibadah dan ziarah di Madinah dan Makkah. Selama perjalanan, rombongan duduk melingkar menyimak penjelasan di pelataran Masjid Nabawi, berihram di depan Ka’bah, hingga membentangkan spanduk di Hira Cultural District, kawasan budaya di kaki Jabal Nur.</p><!-- /wp:paragraph -->"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "old_hash": "5e264232e9cb7b3aff2541540e743cee73e4b551",
+   "new_markup": "<!-- wp:paragraph --><p>Di pelataran Masjid Nabawi, rombongan duduk bersila di atas karpet hijau di bawah payung-payung raksasa yang menaungi halaman masjid. Jemaah laki-laki duduk berbaris di satu sisi dan jemaah perempuan bermukena di sisi lain. Seorang pria berpeci putih yang duduk di tengah rombongan tampak berbicara sambil menggerakkan tangan, sementara jemaah lain menyimak dengan tenang.</p><!-- /wp:paragraph -->"
+  },
+  {
+   "index": 4,
+   "type": "core/paragraph",
+   "old_hash": "24a413130e5ac20ba1dac424248232032c666dba",
+   "new_markup": "<!-- wp:paragraph --><p>Menjelang malam, lampu-lampu di tiang payung menyala, dan jemaah laki-laki tetap duduk di karpet dengan tas di sisi mereka. Sandal-sandal tersusun di tepi karpet, di lantai marmer pelataran.</p><!-- /wp:paragraph -->"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "old_hash": "860ff26303afe2f1a42e376169332ba3cb203839",
+   "new_markup": "<!-- wp:paragraph --><p>Di Masjidil Haram, rombongan berfoto di pelataran tawaf dengan Ka’bah tepat di belakang mereka. Jemaah laki-laki mengenakan kain ihram putih, sedangkan jemaah perempuan berabaya hitam bermotif bunga. Menara jam Makkah menjulang di latar, diapit dua menara masjid dan gedung-gedung tinggi di sekelilingnya. Siang itu matahari bersinar terik di atas lantai marmer putih pelataran tawaf.</p><!-- /wp:paragraph -->"
+  }
+ ],
+ "missing": []
+}

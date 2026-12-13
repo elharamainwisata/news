@@ -1,0 +1,43 @@
+{
+ "slot": "2026-11-27T11:40:00",
+ "category": 29,
+ "title": "Masjidil Haram Atur Arus Jemaah lewat Kereta Listrik, Papan Petunjuk, dan Jalur Pejalan Kaki",
+ "excerpt": "Otoritas Masjidil Haram memadukan kereta listrik bagi lansia, papan petunjuk, jalur pejalan kaki, dan lift agar pergerakan jemaah lancar saat jam padat.",
+ "tags": [
+  34,
+  218,
+  582,
+  1670,
+  1162
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/1140/kereta-listrik-masjidil-haram.jpg",
+   "alt": "Kereta listrik bertuliskan Al-Masjid Al-Haram membawa jemaah lansia melintasi lorong di kompleks Masjidil Haram",
+   "caption": "",
+   "seen": "Kereta listrik putih berlogo 'Al-Masjid Al-Haram' membawa beberapa jemaah pria lanjut usia melintasi lorong beratap lengkung; kereta kedua di belakang; kredit kecil 'Foto: SPA' kanan bawah, logo SPA sudah terpotong.",
+   "evidence": "SPA N2736841/N2736738 (26 Nov 2026) media_images F11322747 (= M11323060 versi en), caption rilis 'Sustainable Mobility, Integrated Services Ensure Smooth Movement at Grand Mosque'",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/1140/papan-petunjuk-masjidil-haram.jpg",
+   "alt": "Papan petunjuk arah Saha Western menuju King Fahad Gate, Pilgrims Entry, dan Grand Mosque Library di pelataran Masjidil Haram",
+   "caption": "",
+   "seen": "Papan petunjuk merah-putih 'W Saha Western' dengan arah King Fahad Gate, Pilgrims Entry, Grand Mosque Library; latar layar bergambar Ka'bah dan jemaah berihram berjalan di pelataran; kredit 'Foto: SPA'.",
+   "evidence": "SPA N2736841/N2736738 media_images F11322746 (= M11323061)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 470,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2736841",
+  "SPA Arab N2736738 (portalapi.spa.gov.sa/api/v1/news/N2736738?locale=ar)",
+  "internal 17907 (SPA 20 & 25 Okt 2026)",
+  "internal 18533"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "MEDIA ARAB, foto SPA (logo dipotong, kredit di gambar, caption WP kosong). Beda dari 17907 (fitur pesan kereta via Nusuk, 13 Nov): fokus sistem mobilitas menyeluruh (papan petunjuk, jalur pejalan kaki, jembatan/tangga/lift, kereta). Digugurkan: Makkah Winter edisi 2 (N2737165, mirip 19732 Atareek/musim dingin Makkah, hiburan), Hira Cultural District musim gugur (N2736786, pariwisata, tema Hira sudah sering), serangan Houthi/Jazan (militer), belasungkawa kebakaran Giza (negatif/tak relevan)."
+}

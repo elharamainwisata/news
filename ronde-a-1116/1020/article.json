@@ -1,0 +1,39 @@
+{
+ "slot": "2026-11-16T10:20:00",
+ "category": 23,
+ "title": "Kemenhaj Goes to School di MAN Ambon: Kuota Maluku 587 Kursi, 16.476 Warga Masih Antre",
+ "excerpt": "Lewat Kemenhaj Goes to School di MAN Ambon, Kakanwil Maluku mengenalkan alur daftar haji, setoran awal Rp25 juta, dan cek estimasi berangkat di Satu Haji.",
+ "tags": [
+  34,
+  1953,
+  590,
+  1948,
+  605
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/1020/kakanwil-kemenhaj-maluku-goes-to-school-man-ambon.jpg",
+   "alt": "Kakanwil Kemenhaj Maluku memberi materi haji di depan siswi MAN Ambon dengan latar spanduk Kemenhaj Goes to School",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berjas hitam dan peci berbicara dengan mikrofon di depan aula; di kiri spanduk 'Kemenhaj Goes to School - Mengenal Ibadah Haji & Umrah Sejak Dini - Kamis, 12 November 2026 - MAN Ambon', di kanan layar slide 'Tri Sukses Haji'; siswi berjilbab putih duduk membelakangi kamera di latar depan.",
+   "evidence": "Thumbnail resmi rilis maluku.haji.go.id (uploads/general/79e353ae-...-1794491534044.JPG); teks spanduk terbaca",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/1020/kakanwil-maluku-djumadi-wali-paparan-man-ambon.jpg",
+   "alt": "Kakanwil Kemenhaj Maluku H. Djumadi Wali berbicara memegang mikrofon saat paparan di MAN Ambon",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Potret setengah badan pria berpeci hitam, jas dan dasi kupu-kupu, memegang mikrofon; papan nama di dada bertuliskan 'DJUMADI WALI'.",
+   "evidence": "Foto badan rilis maluku.haji.go.id (kakanwil-paparan-keterangan.jpg), keterangan asli: Kakanwil Kemenhaj Maluku H. Djumadi Wali memberikan materi di MAN Ambon 12/11/2026; dipotong 4:5 untuk membuang teks keterangan bawaan (472x590 px, sumber hanya 1200x675)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 493,
+ "sources": [
+  "https://maluku.haji.go.id/berita/edukasi-haji-sejak-dini-kemenhaj-maluku-sapa-siswa-man-ambon-1794491534055"
+ ],
+ "haji_go_id": "maluku https://maluku.haji.go.id/berita/edukasi-haji-sejak-dini-kemenhaj-maluku-sapa-siswa-man-ambon-1794491534055",
+ "notes": "Sudut berbeda dari Fiqih 15/11 (hukum haji anak belum baligh, ditautkan internal) dan Berita 14/11 Kemenhaj Maluku (Moluccas Financial Days/tabungan haji). Angka kuota 587 dan antrean 16.476 serta masa antrean ~26 tahun persis dari rilis. Nama siswi juara kuis (Auralita Rifaya Mowine, kelas XI) disebut karena tercantum di rilis; redaktur boleh menghapus nama bila keberatan menyebut anak. Sisipan berukuran kecil (472 px) karena foto sumber 1200x675 dengan teks keterangan tertanam; boleh dibuang bila dirasa kurang tajam. referenceUrl API kosong; link dari pola /berita/<slug>. Tidak ada rilis yang digugurkan."
+}

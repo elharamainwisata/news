@@ -1,0 +1,31 @@
+{
+ "post_id": 18377,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Dokumentasi rombongan juga merekam jemaah memilih kurma Ajwa di sebuah toko kurma, lalu berkumpul",
+   "new": "Jemaah juga memilih kurma Ajwa di sebuah toko kurma, lalu berkumpul"
+  },
+  {
+   "old": "Di tiang gerbangnya terpasang kode QR dengan tulisan ajakan memesan tiket. Foto berikutnya dalam kiriman yang sama memperlihatkan jemaah berfoto di pelataran Masjid Quba yang bermenara putih.",
+   "new": "Di tiang gerbangnya terpasang papan berkode QR. Rombongan juga berfoto di pelataran Masjid Quba yang bermenara putih."
+  },
+  {
+   "old": "Dalam foto bertanggal 19 Juli 2026, rombongan singgah di sebuah toko kurma.",
+   "new": "Rombongan juga singgah di sebuah toko kurma."
+  },
+  {
+   "old": "Foto lain memperlihatkan jemaah berdiri di peron",
+   "new": "Jemaah kemudian berdiri di peron"
+  },
+  {
+   "old": "Dokumentasi berikutnya merekam rombongan berfoto bersama",
+   "new": "Setiba di Makkah, rombongan berfoto bersama"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "(1) Foto utama: puluhan jemaah berkartu identitas bertali biru berfoto dua lapis di bawah papan gerbang 'Bustan Almustadal' (Arab-Latin), beberapa berpayung, latar pohon kurma - cocok dengan raw/full/170.jpg dari album Drive 16 JULI 2026 12HARI, LOLOS. (2) Sisipan: rombongan duduk melingkar di area cekung berdinding batu hitam dengan pagar kayu bertali tambang di taman - Drive no.168, LOLOS. (3) Sisipan 4:5: jemaah berseragam biru Elharamain dan jemaah perempuan berhijab di depan tumpukan kurma hitam, pramuniaga bersarung tangan plastik, papan 'Ajwa' di rak - Drive no.280, kepala/tangan utuh, LOLOS. (4) Sisipan: rombongan berihram putih (termasuk anak-anak) dan perempuan berbusana hitam membentangkan spanduk Elharamain Wisata 12 Hari di bawah atap stasiun berkisi geometris - Drive no.430; foto peron dengan kereta Haramain (no.432-440) dilihat dan memastikan lokasi, LOLOS (rentang tanggal kecil pada spanduk tidak terbaca di ukuran tayang dan tidak disalin ke teks). Semua caption 'Foto: Dokumentasi Elharamain Wisata' sah karena foto peristiwa yang diberitakan; tidak ada caption 'Foto ilustrasi'.",
+ "catatan": "Bukti Drive: raw/list.tsv (707 file album 16 JULI 2026 12HARI) dan raw/full berisi file yang sama dengan gambar artikel; foto Quba (171-175) dan peron Haramain (432-440) dicek. Perbaikan: hapus 5 kalimat/frasa meta tentang foto ('Dokumentasi rombongan juga merekam', 'Foto berikutnya dalam kiriman yang sama', 'Dalam foto bertanggal 19 Juli 2026', 'Foto lain memperlihatkan', 'Dokumentasi berikutnya merekam'), sekaligus membuang tanggal 19 Juli yang (bersama '12 Hari') bisa menunjukkan tanggal keberangkatan; klaim 'tulisan ajakan memesan tiket' pada QR tidak terbaca di foto, dilunakkan jadi 'papan berkode QR'. Teks tanpa tanggal keberangkatan, maskapai, kota asal, nama jemaah/pembimbing, kutipan, atau angka jumlah jemaah. Link keluar 1: arabnews.com/node/2634909 -> redirect 308 ke 'A month of festivities from Diriyah to Jazan', memuat kalimat Bustan Al-Mustadal sebagai pengalaman terjangkau bernuansa sejarah Islam - cocok. Hadis Ajwa (Bukhari-Muslim, tujuh butir pagi hari, racun dan sihir) sesuai. Link internal 2. Judul 100 karakter (batas atas), excerpt 152 karakter satu kalimat. Tidak dicek ulang: foto Nabawi, papan Sayyid Syuhada, Masjidil Haram, dan keranjang biru di toko kurma (mengandalkan catatan penulis yang membuka 44 foto penuh)."
+}

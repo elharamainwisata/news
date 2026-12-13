@@ -1,0 +1,7 @@
+RONDE A 21 Nov 2026 (run terlambat mulai 09:22, slot 11:00-14:40 tiap 20 menit). Ronde B: JANGAN pakai topik/rilis berikut.
+- pusat haji.go.id "Wamenhaj Kawal Perbaikan Bagasi Umrah di Terminal 2F Soetta" (20 Nov) -> 11:00 U&H
+- bengkulu "Kemenhaj Mukomuko Petakan Titik Rawan Eksploitasi Umrah" (20 Nov) -> 11:20 Berita
+- rilis BPKH terbaru yang belum ditulis (bila ada) -> 12:40 Berita
+- Kegiatan: 14 JUNI 2026 SILVER (lihat kegiatan-1121/klaim.txt)
+- MEDIA ARAB & Dunia islam: lihat ronde-a-1121/1320 dan 1440 article.json (sumber dicatat begitu dipilih)
+- S4: 12:00 Tasheel Card Nabawi Jumat; 13:40 TJ sakit saat umrah & dam/fidyah

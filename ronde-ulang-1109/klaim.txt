@@ -1,0 +1,8 @@
+KLAIM TOPIK - RONDE A ULANG (agen News, 9 Nov 2026 ~22:20 WIB), untuk menutup pagi 9 Nov yang bolong.
+Ronde A otomatis 10 Nov 05:00 & Pemred 06:30: JANGAN ambil topik/rilis di bawah ini (sudah/akan jadi post future).
+Slot jadwal ulang: 9 Nov 23:00; 10 Nov 06:00, 06:40, 07:20, 08:00, 08:40, 09:20, 10:00, 10:40, 11:20, 12:00 (offset 20 menit dari grid Ronde A, tidak bentrok).
+Kegiatan: TIDAK dibuat ulang (9 Nov sudah ada 5 artikel Kegiatan: 17340,17341,17311,17343,17344).
+--- klaim (tambahkan baris: slot | kategori | topik | sumber/slug) ---
+23:00 | 29 U&H | Pelunasan Bipih haji reguler 1448 H dibuka 10 Nov | haji.go.id kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-
+06:00 | 29 U&H | Sidak pengawasan keberangkatan umrah Bandara Soetta 9/11 (Dir. Ahmad Abdullah) | haji.go.id kemenhaj-tingkatkan-pengawasan-keberangkatan-umrah-keamanan-dan-kenyamanan-jemaah-jadi-prioritas
+06:40 | 23 Berita | IKL Asrama Haji Embarkasi Lombok 82,24% | haji.go.id kemenhaj-pastikan-asrama-haji-lombok-sehat-dan-aman-sambut-jemaah-1448-h

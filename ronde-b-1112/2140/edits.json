@@ -1,0 +1,92 @@
+{
+ "content_hash": "a36b67e9641f29f90b371ce22361c947ca4fdf6a",
+ "blocks": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "hash": "8bd88270ef6a5906f39a36abb5b4051d893b1bed"
+  },
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "hash": "1e0854cfdda7955604d6540468f73b18b2aeff93"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "hash": "cbe29acdb99d9c974d94901f4e907f58a899fdd3"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "hash": "dce0102c3c22b4c8d485032989dd158fdf1187f7"
+  },
+  {
+   "index": 4,
+   "type": "core/image",
+   "hash": "537e820d19dd337d577660e51449afe1f5b8ca27"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "hash": "1c1945e2b9194c605d2165866312c0319fc8682b"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "hash": "401371b00f2f41a77ff629bfdde924b16fa8ccd2"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "hash": "89911da953d862c0e6faf7a7c505246f96e3d130"
+  },
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "hash": "a8461305d410f34d9a9808e1c41faca2e0476a39"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "hash": "751366c9d047d543752f8b5b22f67f9014446bd4"
+  },
+  {
+   "index": 10,
+   "type": "core/paragraph",
+   "hash": "f8d395db95917d3c25fcc1da05a4996fc834e917"
+  },
+  {
+   "index": 11,
+   "type": "core/paragraph",
+   "hash": "a0243dbb3f5c95682e8b5506f50dd109a319b903"
+  }
+ ],
+ "edits": [
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "old_hash": "a8461305d410f34d9a9808e1c41faca2e0476a39",
+   "new_markup": "<!-- wp:paragraph -->\n<p>“Ini coba kita lestarikan terus, Insha Allah bisa kita pertahankan agar juga generasi muda ke depan mereka tahu tradisi yang ada di kesultanan Deli,” kata pengurus Masjid Raya Medan, Hamdan, kepada <a href=\"https://www.detik.com/sumut/budaya/d-6637638/keistimewaan-masjid-raya-al-mashun-tradisi-sultan-yang-masih-dipegang-teguh\">detikSumut</a>.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "old_hash": "401371b00f2f41a77ff629bfdde924b16fa8ccd2",
+   "new_markup": "<!-- wp:paragraph -->\n<p>Interiornya memakai banyak material impor. Marmer Italia dipakai untuk pilar-pilarnya, sementara lampu gantung dan kaca patrinya juga barang impor. Dinding, plafon, dan tiang dihiasi lukisan cat minyak bermotif bunga dan tumbuhan. Di dekat pintu masuk jemaah laki-laki, tersimpan mushaf Al-Qur’an tulisan tangan berusia ratusan tahun yang tulisannya masih terbaca jelas.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "old_hash": "dce0102c3c22b4c8d485032989dd158fdf1187f7",
+   "new_markup": "<!-- wp:paragraph -->\n<p>Biaya pembangunannya mencapai satu juta gulden, sebagaimana ditulis <a href=\"https://regional.kompas.com/read/2022/04/10/170150278/sejarah-masjid-raya-al-mashun-medan-pendiri-dan-usia\">Kompas.com</a>. Bangunannya berdenah segi delapan, dengan sayap yang menjorok ke empat arah mata angin. Gaya arsitekturnya memadukan unsur Timur Tengah, India, dan Spanyol, terlihat dari kubah pipih berhias bulan sabit di puncaknya yang lazim pada arsitektur Moor.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "old_hash": "1c1945e2b9194c605d2165866312c0319fc8682b",
+   "new_markup": "<!-- wp:paragraph -->\n<p>Lahan tempat bangunan utama berdiri luasnya sekitar satu hektare. Warna putih mendominasi dinding, hijau menghiasi bagian sekitar pintu, dan hitam menutup kubah-kubahnya. Republika menggambarkan kubah hitam di empat sudut bangunan dengan satu kubah utama berwarna serupa di tengahnya. Pilar-pilarnya bercorak Kordoba dengan lengkung setengah lingkaran di bagian atas.</p>\n<!-- /wp:paragraph -->"
+  }
+ ],
+ "missing": []
+}

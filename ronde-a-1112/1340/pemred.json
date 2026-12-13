@@ -1,0 +1,19 @@
+{
+ "post_id": 17685,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Setelah transaksi berhasil, jemaah wajib melapor dan menyerahkan bukti lunas ke kantor Kemenhaj kabupaten/kota sesuai domisili.",
+   "new": "Bukti lunas dari bank lalu wajib diserahkan jemaah sebagai laporan ke kantor Kemenhaj kabupaten/kota tempat ia berdomisili."
+  },
+  {
+   "old": "Hingga berita ini disusun, jadwal dan besaran biaya tersebut mengacu pada rilis resmi Kemenhaj dan dapat berubah sesuai keputusan pemerintah.",
+   "new": "Hingga berita ini disusun, rilis Kemenhaj Mandailing Natal belum menyebut jumlah calon jemaah di kabupaten itu yang berhak melunasi tahun ini."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama kemenhaj-mandailing-natal-bank-penerima-setoran-pelunasan-haji.jpg: kolase tiga panel, jajaran Kemenhaj berseragam krem berpeci hitam berfoto dengan pegawai bank berbatik di depan logo Bank Syariah Indonesia, berbincang di sofa, dan berfoto dengan pegawai bank perempuan. Sesuai thumbnail resmi rilis sumut.haji.go.id dan subjek berita; caption 'Foto: Kementerian Haji dan Umrah RI' tepat; mutu cukup (diperbesar dari 1200x630). LOLOS. Tidak ada sisipan.",
+ "catatan": "Dicek via API sumut.haji.go.id (rilis Humas Kemenhaj Madina, 11 November 2026): nama dan jabatan H. Ahmad Zainul Khobir (Kepala Kantor), Dr. Fakrizal (Ka. Subbag TU), Marhani (Kasi Bina Haji) benar; tiga BPS (BSI, Bank Muamalat Indonesia, Bank Sumut Syariah) benar; tahap I 10 November-10 Desember 2026 benar; isi pertemuan (mekanisme pelayanan, administrasi, fasilitas pendukung) benar; parafrase pernyataan Kakan sesuai. Rilis pusat haji.go.id 9/11/2026: jam layanan 08.00-15.00 WIB hari kerja, saluran nonteller dan kas keliling, rumus pelunasan, Bipih Embarkasi Medan Rp44.020.279, nilai manfaat Rp43.817.526,35, dukungan pemerintah Rp3.200.000, syarat Siskohat/16 tahun per 10 April 2027/JKN/istitaah, tahap II 16-31 Desember 2026 - semua cocok. Perbaikan: satu kalimat yang hampir menyalin rilis pusat (lapor bukti lunas) ditulis ulang; klausul pengisi 'dapat berubah sesuai keputusan pemerintah' di paragraf kehati-hatian diganti keterangan faktual. Tiga tautan internal/paket aktif (HTTP 200). Judul 86, excerpt 151 karakter. Tidak ada travel lain. Catatan jadwal: post kini terbit 10:20 (slot ditukar), article.json masih mencantumkan slot 13:40."
+}

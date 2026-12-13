@@ -1,0 +1,12 @@
+Slot NUSUK 16:20 dan 19:00 (Ronde B 17 Nov 2026): KOSONG, tidak ada paket ditulis. Folder 1620/ dan 1900/ sengaja dibiarkan kosong.
+
+Alasan: tidak ada kabar Nusuk baru (setelah 13 Nov) yang terbaca dari sumber resmi/kredibel, dan topik Nusuk lama sudah habis ditulis.
+
+Yang dicek (17 Nov, 11:00-11:30 WIB):
+1. SPA portalapi (locale=en) halaman 1-40 = 800 berita, 9 Nov 02:49 s.d. 17 Nov 10:50 WIB. Kata "Nusuk" hanya muncul di judul 11 Nov (N2723628 Nusuk Masar untuk penyedia layanan, N2724263 lokakarya Nusuk Card); keduanya sebelum 13 Nov dan topiknya sudah tercakup (Nusuk Card 17744, Konferensi Haji 17304/17763, penghitung tawaf 18306). Sejak 13 Nov tidak ada satu pun judul SPA tentang Nusuk. (locale=ar di API mengembalikan data kosong.)
+2. Arab News RSS (50 item, 16 Nov 15:18 s.d. 17 Nov 00:39 UTC): tidak ada berita Nusuk/umrah; satu-satunya kabar Madinah = kunjungan Presiden Mauritania (dipakai untuk slot 17:00 MEDIA ARAB).
+3. WebSearch (arabnews, saudigazette, spa.gov.sa, haj.gov.sa, nusuk.sa) "Nusuk November 2026" dan "umrah new rule": hanya hasil lama (Nusuk Hajj, Nusuk Masar, kalender umrah 1448 H Mei 2026, Hajj 1447H booking) atau topik yang sudah ditulis. haj.gov.sa daftar berita dirender JS (kosong lewat curl).
+4. nusuk.sa tidak dicoba (memblokir bot sejak 13 Nov, sesuai BRIEF: jangan diakali).
+5. Sisa layanan dari peta panduan Nusuk (memori): semua sudah ditulis s.d. 13 Nov (AI, Raudhah, kepadatan, salat/kiblat/khutbah, zamzam, kompetisi, kereta, Mutawif, izin umrah, eksplorasi, SIM, sertifikat, Family&Friends, Card, Wallet, hotel, Adahi, penerbangan, kereta listrik tawaf, jam Raudhah).
+
+Saran untuk induk: slot 16:20 dan 19:00 bisa diisi kategori lain sesuai komposisi asli (Sejarah Islam/Dunia Islam) atau dibiarkan kosong; jangan menulis ulang topik Nusuk lama dengan sudut tipis.

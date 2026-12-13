@@ -1,0 +1,35 @@
+{
+ "slot": "2026-12-02T11:40:00",
+ "category": 25,
+ "title": "Rumah Sakit Rujukan di Makkah Raih Akreditasi Bedah Robotik AS, Pernah Operasi Jantung Jemaah Haji",
+ "excerpt": "King Abdullah Medical City di Makkah diakui sebagai pusat unggulan bedah robotik setelah 300 lebih operasi, termasuk bypass jantung bagi dua jemaah haji.",
+ "tags": [
+  34,
+  71,
+  583,
+  1845,
+  753
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1202/1140/utama-robot-bedah-da-vinci-xi.jpg",
+   "alt": "Robot bedah Da Vinci Xi dengan empat lengan bernomor di ruang operasi rumah sakit",
+   "caption": "",
+   "seen": "Judul tertebak karena gambar menunjukkan robot bedah Da Vinci Xi (tulisan 'da Vinci Xi' di alas) dengan empat lengan bernomor 1-4 di ruang operasi berdinding keramik, monitor di kiri, lemari perlengkapan di kanan; tanpa orang, tanpa logo lembaga/militer.",
+   "evidence": "Wikimedia Commons File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg, Public domain (foto Marcy Sanchez, pemerintah AS), deskripsi 'daVinci Xi surgical system'. Ilustrasi objek (bukan foto KAMC), tanpa kredit/caption. Foto SPA rilis N2740654 hanya kartu logo SPA (M11358784) -> ditolak; rilis KAMC Juni 2026 (N2605437) juga kartu logo; foto N2601706 = evakuasi helikopter pasien (sensitif) -> tidak dipakai. Crop 16:9 1600x900 q82.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 512,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2740654",
+  "https://www.spa.gov.sa/en/N2605437",
+  "https://www.spa.gov.sa/en/N2601706",
+  "https://spa.gov.sa/en/N2334505"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "MEDIA ARAB (SPA). Link keluar 1: SPA N2740654. Konteks jemaah dari rilis SPA KAMC 2/6/2026 (bypass robotik 2 jemaah haji Nigeria & Uzbekistan) dan 28/5/2026 (jemaah Indonesia stroke di Arafah), operasi katup Da Vinci 4/6/2025 (N2334505). Digugurkan: Nusuk Hajj registrasi 1448 H N2740945 (milik S7 0800; juga bukan jalur WNI), pelepah kurma Museum Al-Qur'an Hira N2739578 (museum sama dgn 19599 & sudah gugur 3x 1 Des, foto objek tampak olahan), Nabtaker/Nabteker (perlu Nafath, sudah digugurkan), kurma Madinah 402.500 ton (sudah 20185), pengaturan arus Nabawi N2738292 (sudah 20186), hujan Jeddah/Al-Jumum (topik hujan sudah 20408), Musim Dingin Makkah UQU N2739515 (hiburan, mirip 19732), lomba hafalan Qur'an Afrika Selatan N2739653 & kursus imam Jepang N2740134 (rilis tipis, kurang relevan jemaah)."
+}

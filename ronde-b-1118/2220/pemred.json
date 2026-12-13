@@ -1,0 +1,23 @@
+{
+ "post_id": 18864,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Pemantauan serupa berlangsung di daerah lain di Sumatera Utara. Kemenhaj Binjai, misalnya, bersama dinas kesehatan memantau <a",
+   "new": "Di Sumatera Utara, Kemenhaj Binjai sebelumnya juga bersama dinas kesehatan setempat memantau <a"
+  },
+  {
+   "old": "menyambut baik koordinasi itu. Ia menyatakan komitmen kantornya untuk terus bersinergi dengan dinas kesehatan demi pelayanan bagi masyarakat, khususnya calon jemaah haji.",
+   "new": "menyambut baik pertemuan tersebut. Menurut dia, kantornya akan terus bekerja sama dengan dinas kesehatan untuk melayani warga, terutama calon jemaah haji."
+  },
+  {
+   "old": "Kemenhaj sebelumnya menegaskan bahwa pemeriksaan kesehatan haji 1448 H/2027 M mengacu",
+   "new": "Dalam rilis terpisah, Kemenhaj menyebut pemeriksaan kesehatan haji 1448 H/2027 M mengacu"
+  }
+ ],
+ "title_new": "Salah Entri Data Kesehatan Haji di Pematangsiantar, Calon Jemaah Perlu Siapkan Dokumen Pemeriksaan",
+ "excerpt_new": "Dinkes dan Kemenhaj Pematangsiantar membahas salah entri hasil periksa kesehatan haji di Siskohatkes, pengingat bagi jemaah untuk menyiapkan dokumen kesehatan.",
+ "gambar": "Foto utama (siantar-koordinasi-dinkes-kemenhaj.jpg): ruang kantor berlantai hijau, tiga ASN perempuan berseragam cokelat di sofa kiri, pria berseragam cokelat di sofa tengah, pria berpeci dan bersarung di kursi kanan, meja dengan map/botol air/tisu, bendera Merah Putih dan panji Kementerian Haji; identik dengan thumbnail rilis sumut.haji.go.id (bingkai template sudah dipotong, sisa gradasi kuning samar di tepi). Berita administratif (salah entri), nada netral dan foto resmi Kemenhaj, bukan foto Elharamain; caption \"Foto: Kementerian Haji dan Umrah RI\" sesuai -> LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Rilis sumut.haji.go.id (API) dicocokkan: pertemuan Dinkes-Kemenhaj Kota Pematangsiantar di ruang kerja kantor, agenda istitaah & berita acara entri Siskohatkes, Kepala Kantor Luhut M.A., temuan 16 Nopember 2026 beberapa kesalahan entri; publishDate 17/11/2026 09:02 UTC = Selasa 16:02 WIB -> sesuai. Rilis Puskes Haji (haji.go.id, 10/11/2026): KMHU 82/2026 & 55/2026, Siskohatkes tepat waktu, istitaah dinamis sampai embarkasi -> sesuai; atribusi samar \"Kemenhaj sebelumnya menegaskan\" diganti \"Dalam rilis terpisah\". Diperbaiki: judul berekor \"Ini yang Perlu...\" (pola umpan klik) dirapikan; excerpt semula dua kalimat -> satu kalimat 159 kar; kalimat tambahan \"Pemantauan serupa berlangsung di daerah lain\" (pola kesalahan) dinetralkan; kalimat Luhut terlalu dekat dengan rilis ditulis ulang. Link keluar 1 (rilis sumut, HTTP 200, halaman yang dikutip); 2 link internal hidup 200. 466 kata, tanpa frasa terlarang. Tips praktis = saran umum redaksi, tidak diatribusikan ke rilis (oke). Tidak terverifikasi: tanggal pasti pertemuan (rilis hanya \"pada hari ini\"; naskah tidak menyebut tanggal pertemuan, hanya tanggal rilis) -> aman."
+}

@@ -1,0 +1,15 @@
+{
+ "post_id": 19526,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Hingga berita ini disusun, jadwal pendaftaran mengikuti pengumuman Kemenag dan bisa berubah bila ada perpanjangan.",
+   "new": "Hingga berita ini disusun, pendaftaran tercatat ditutup pada 25 November 2026."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Kemenag membuka empat pelatihan pesantren di MOOC Pintar, dari E-Ijazah, UAN PKPPS, dana BOS, hingga pencegahan kekerasan, dengan pendaftaran sampai 25/11.",
+ "gambar": "Foto utama (ustaz-santri-mengaji-kitab-masjid.jpg, Pexels 36463780): pria berpeci hitam dan sorban merah-putih menunjukkan kitab terbuka kepada dua remaja berpeci dan gamis putih di pelataran masjid berpintu lengkung; tanpa teks/logo, tanpa caption; cocok sebagai ilustrasi pesantren, nada positif. LOLOS. Tidak ada gambar sisipan di final.html (santri-pengurus-pondok-pesantren.jpg di folder tidak dipakai).",
+ "catatan": "Fakta dicek ke detikHikmah 23/11/2026 19:15 WIB (diambil ulang) dan flyer rilis Kemenag (raw/v_kmg.jpg): 4 program, Pusbangkom SDM-PK + Ditjen Pesantren, daftar 23-25 Nov, belajar 26-30 Nov, pintar.kemenag.go.id, materi E-Ijazah/UAN/BOS/musyrif, jabatan Basnang Said & Yusi Damayanti, kedua kutipan persis (kutipan Basnang dipotong di awal, isi sama). Hari Senin 23/11 & Rabu 25/11 benar. 1 link keluar (rilis Kemenag, judul halaman cocok). Perbaikan: kalimat pengisi 'bisa berubah bila ada perpanjangan' diganti fakta tanggal tutup; excerpt 2 kalimat dijadikan 1 kalimat. Topik LAIN, bukan haji reguler. Badan rilis Kemenag dirender JS, tidak terbaca langsung."
+}

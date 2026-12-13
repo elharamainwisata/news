@@ -1,0 +1,3 @@
+S4 1700 MEDIA ARAB (klaim 11:07): SPA N2738818 "GASTAT Issues Umrah Statistics for Q2 2026" (29 Nov) | UMROH | kategori 29 | foto SPA (crop logo, kredit Foto: SPA). Cadangan: SPA N2738678 Bustan AlMustadal Madinah (hijrah) / N2738960 Darb Zubaydah.
+-> FINAL: paket siap (article.json, content.html, 2 foto Pexels: tawaf malam Masjidil Haram 26436656 + pelataran Nabawi 35385134). Foto SPA = kartu logo GASTAT, digugurkan.
+R1 1 Des: foto utama diganti Pexels 11934382 (jemaah-umrah-berihram-mataf-kabah.jpg); sisipan Pexels 35385134

@@ -1,0 +1,18 @@
+GANTI FOTO UTAMA POST 20194 (Virtual Motawef Nusuk) - 29 Nov 2026 16:38 WIB
+Perintah Juragan: "Ya rubah harus sesuai sop" - foto jemaah generik ditolak untuk fitur Nusuk.
+Media lama 20234 (jemaah-umrah-ihram-mataf-masjidil-haram.jpg, sepasang jemaah di mataf) -> media baru 20259.
+Berkas: nusuk-virtual-motawef-layar-tawaf-resmi.jpg 1920x1080, sha256 lokal 3b93c7e0...bb9ee; rendisi WP diunduh ulang: wp-final-full.jpg, wp-final-1024x576.jpg.
+
+Komponen:
+1) Layar aplikasi (ASLI, tidak diubah): tangkapan layar resmi App Store aplikasi "Nusuk | نسك" (id 6469515422, penjual Ministry of Hajj and Umrah, versi 11.19.4, 22 Nov 2026),
+   gambar ke-6 (Status=06): https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/34/65/2f346546-3511-0096-2fa3-4483ec3a9845/Status_U003d06_U002c_RTL_U003dOff.png/1290x2796bb.png
+   Hanya ponsel berlayar gelap yang dipotong (mask sudut membulat); isi layar: "The pilgrim", "2/7 - 30 minutes to complete Tawaf", "You are aligned with the Black Stone. Raise your right hand and say Allahu Akbar".
+   Bukti identitas fitur: pep.gov.sa/en/news/984 (Program Pelayanan Tamu Allah, 24 Mei 2026): layanan "digital Mutawwif" Nusuk "accurately track Tawaf and Sa'i rounds and distances";
+   artikel (Services Guide Kemenhaj Saudi): Virtual Motawef = posisi di Haram + doa + panduan umrah. Layar = penghitung putaran tawaf + posisi Hajar Aswad + bacaan.
+2) Latar: foto asli Pexels 17228238 (pelataran & menara Masjidil Haram, Pexels License, tanpa kredit), dipotong 16:9, digelapkan bertahap ke kanan.
+3) Kredit kecil pojok kanan bawah: "Tangkapan layar: Aplikasi Nusuk" (aturan foto resmi lembaga = kredit kecil).
+Tidak ada UI karangan, tidak ada teks tambahan selain kredit.
+Alt: Tangkapan layar resmi aplikasi Nusuk saat memandu putaran tawaf kedua dan bacaan Allahu Akbar ketika sejajar Hajar Aswad, berlatar Masjidil Haram. Caption: kosong.
+Verifikasi: hanya featured_media diubah; konten sebelum/sesudah identik byte (raw/before-content.html = after-content.html), status publish, tanggal 2026-11-29T14:00, judul/slug/excerpt/kategori [29]/tag [34,218,135,1272] tetap; modified 15:08:10 -> 16:38:10.
+Halaman publik: og:image = berkas baru, rendisi 300/768/1024/1536 tersedia, berkas lama tidak muncul lagi.
+Jalur tulis: OpenClaw sesi News tidak punya tool MCP wordpress-com -> nested `claude -p` dengan konektor claude.ai WordPress.com (--add-dir /tmp/..., berkas disalin ke /tmp dulu).

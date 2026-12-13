@@ -1,0 +1,41 @@
+{
+ "post_id": 19924,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Paparan itu ditujukan kepada petugas dan jemaah haji, tetapi aturan yang ia sebut berlaku di ruang publik Arab Saudi, termasuk Masjidil Haram dan Masjid Nabawi yang didatangi jemaah umrah sepanjang tahun.",
+   "new": "Pembekalan itu berkaitan dengan haji, tetapi sebagian adab yang dipaparkan menyangkut tempat umum, termasuk Masjidil Haram dan Masjid Nabawi, sehingga patut pula diperhatikan jemaah umrah."
+  },
+  {
+   "old": "Ia menjelaskan, masyarakat Arab Saudi menjunjung nilai-nilai Islam, menghormati keluarga, dan menjaga batas privasi di ruang publik. Itu sebabnya urusan memotret dan merekam diatur ketat. Jemaah yang ingin mengabadikan momen ibadah perlu memastikan tidak ada orang lain, khususnya perempuan, yang ikut terekam tanpa persetujuan.",
+   "new": "Dalam paparannya, Ilham menggambarkan warga Saudi sebagai masyarakat yang memegang kuat nilai Islam. Mereka juga menghormati keluarga serta menjaga privasi di tempat umum. Soal kamera, larangannya tegas. Orang lain, terutama perempuan dan keluarga, serta aktivitas aparat keamanan tidak boleh dipotret atau direkam tanpa persetujuan."
+  },
+  {
+   "old": "Untuk pergaulan sehari-hari, ia menyebut kebiasaan setempat yang mudah diikuti.",
+   "new": "Ia juga memaparkan kebiasaan setempat dalam pergaulan sehari-hari."
+  },
+  {
+   "old": "Bila terjadi kendala atau salah paham dengan aparat di lapangan, petugas diminta bersikap kooperatif, tidak berdebat, dan segera berkoordinasi dengan koordinator lapangan maupun KJRI Jeddah.",
+   "new": "Ada pula pesan khusus bagi petugas yang menghadapi kendala atau salah paham dengan aparat setempat. Mereka diminta mau bekerja sama tanpa mendebat, lalu secepatnya menghubungi koordinator lapangan atau KJRI Jeddah."
+  },
+  {
+   "old": "Arahkan kamera hanya ke diri sendiri atau anggota rombongan yang sudah setuju, dan jangan merekam petugas keamanan. Simpan atribut rombongan di tas selama berada di area masjid, ikuti arahan petugas saat antrean padat, dan bila ada masalah dengan aparat, tetap tenang lalu hubungi pembimbing ibadah.",
+   "new": "Sebelum memotret, pastikan orang yang masuk bidikan sudah setuju, dan jangan merekam aktivitas aparat keamanan. Jangan membentangkan spanduk atau atribut rombongan tanpa izin serta tetaplah tertib saat mengantre. Bila ada masalah dengan aparat, bersikap tenang lalu hubungi pembimbing rombongan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "ganti_foto": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/1320/utama-pelataran-nabawi-crop.jpg",
+   "sha256": "0f5d76705e3bfc98d1d9ed9efd788052b9361fa34d69d38cd24892374939508f",
+   "alt": "Jemaah berlalu lalang di pelataran Masjid Nabawi di bawah payung raksasa",
+   "caption": "",
+   "alasan": "Foto utama terunggah (media 19906) memperlihatkan rompi dan selendang dua orang di sisi kiri berlogo tulisan yang tampak seperti atribut kelompok/biro perjalanan (tidak terbaca pasti). Versi crop 1200x675 dari foto yang sama membuang keduanya. Unggah versi crop lalu jadikan featured_media."
+  }
+ },
+ "gambar": "Utama (utama-pelataran-nabawi.jpg, media 19906): pria berbagai bangsa berjalan di pelataran Masjid Nabawi, payung raksasa, papan 'Entry point for visiting the Rawdah'; subjek cocok dan tanpa atribut haji, tetapi GAGAL aturan travel lain karena logo di rompi/selendang dua orang di kiri -> ganti dengan utama-pelataran-nabawi-crop.jpg (sudah dilihat: logo hilang, LOLOS, tanpa caption). Sisipan (sisipan-kubah-hijau-nabawi.jpg, 19907): fasad Masjid Nabawi dengan Kubah Hijau dan menara, orang di bawah, beberapa memegang ponsel; LOLOS.",
+ "catatan": "Republika 26/11/2026 14:51 (HTTP 200, satu-satunya link keluar) dibuka: nama/jabatan Ilham Effendy, Diklat Online PPIH 1448 H/2027 M Rabu 25/11, dua kutipan langsung persis (hanya ejaan jamaah->jemaah), larangan memotret/merekam tanpa persetujuan, spanduk/atribut tanpa izin, antre, salam, tangan kanan, instruksi petugas. Dua link internal HTTP 200 dan relevan. Diperbaiki: klaim 'paparan untuk petugas dan jemaah haji, aturan berlaku ...' (kalimat pembenaran), sebab-akibat 'diatur ketat' + perluasan aturan 'tidak ada orang lain ikut terekam', saran tanpa sumber 'simpan atribut di tas selama di area masjid', 'arahkan kamera hanya ke diri sendiri'; dua bagian nyaris salinan Republika ditulis ulang. Catatan untuk Pemred: sumber bukan Nusuk/HIMPUH dan bukan rilis resmi (media yang melansir paparan pejabat KJRI); paparan aslinya konteks pembekalan haji, dikemas untuk jemaah umrah. Bukan haji reguler daerah."
+}

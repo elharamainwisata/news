@@ -1,0 +1,3 @@
+post 20380 | future 2026-12-01T07:40:00 | kategori 23
+media: 1=20377 (utama halal-daging-pasar-utama.jpg), 2=20378 (sisipan halal-tukang-daging-sisipan.jpg)
+QC R1 1 Des: 'bulan ini' -> Rabu (11/11/2026); kalimat pengait Ombudsman diringkas.

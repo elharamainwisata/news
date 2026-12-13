@@ -1,0 +1,4 @@
+20869, elharamainnews, 2da703d8-5ce1-4a9b-a147-ae899d453707, https://www.threads.com/@elharamainnews/post/Dgg6cFCiA1l, published, topic_tag=haji
+20869, newselharamainwisata, c56a7f6f-5003-43d3-af6e-7b9471046231, https://www.threads.com/@newselharamainwisata/post/Dgg6cFriCpg, published, topic_tag=haji
+Cek gambar: dua infografis berbeda; semua teks, angka, tanggal sesuai artikel. get_post: published, media image terpasang dan tidak missing, topic_tag sesuai, permalink tersedia.
+Aset: /home/khaeruddien/.openclaw/workspace-threads/media/20869-news.png dan 20869-wisata.png. Dibuat melalui image_generate openai/gpt-image-2.

@@ -1,0 +1,43 @@
+{
+ "slot": "2026-11-14T08:20:00",
+ "category": 26,
+ "title": "Ragu Sudah Berapa Putaran Tawaf atau Sa’i? Ini Penjelasan Fiqihnya Menurut NU dan MUI",
+ "excerpt": "Jemaah yang lupa hitungan putaran tawaf atau sa’i berpegang pada jumlah terkecil lalu menggenapkan tujuh, kecuali ragu muncul setelah ibadah selesai.",
+ "tags": [
+  34,
+  111,
+  499,
+  510,
+  406
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/0820/tawaf-mataf-kabah-malam.jpg",
+   "alt": "Jemaah di pelataran tawaf Masjidil Haram pada malam hari dengan Ka’bah dan menara jam Makkah di latar belakang",
+   "caption": "",
+   "seen": "Malam hari di mataf Masjidil Haram: Ka’bah berkiswah hitam di tengah, menara jam Makkah dan dua menara masjid di belakangnya, jemaah berpakaian putih dan perempuan bergamis hitam berdiri serta duduk di pelataran, sebagian memotret dengan ponsel; tidak ada close-up wajah.",
+   "evidence": "Drive Elharamain perpustakaan 1cg353egFOuGmZVuvhLQ3KhUdHNiv-3x9 > subfolder 'THAWAF WADA' (11ahHoqUuDRslG0d4BnjXHHH5GT6-5geN), IMG_4326.JPG, file ID 1HvTk-2yO6Ku5NhUWDbnHusM3CooxWiJZ (EXIF 6 Jun 2026 22:53); asli 4284x5712 tegak, crop 16:9 y1542-3951, 1600x900 q82. Belum dipakai di paket 7 hari terakhir (grep ID di semua article.json). Ilustrasi Elharamain, bukan peristiwa yang diberitakan -> tanpa caption.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/0820/jemaah-berihram-area-sai.jpg",
+   "alt": "Rombongan jemaah berihram berjalan di koridor area sa’i Masjidil Haram",
+   "caption": "",
+   "seen": "Koridor panjang beratap putih berornamen dengan lantai marmer; ratusan jemaah berkain ihram putih dan perempuan berjilbab berjalan menjauhi kamera, di ujung koridor tampak cahaya hijau; beberapa jemaah di depan membawa tas punggung biru-hitam bertuliskan Elharamain; wajah tidak menghadap kamera.",
+   "evidence": "Drive Elharamain perpustakaan > subfolder 'Thawaf ifadhah' (1k8OpVjtUTGSXxVi6pfK8etUDi0nCcye6), video IMG_2239.MOV (file 1RSCkdW31V2-auteZkQsZuVr8749AgnTA), frame detik 4 (ffmpeg, 2160x3840), crop 4:5 y1000-3700 lalu 1080x1350 q82. Identitas area sa'i: video sebelumnya di urutan yang sama, IMG_2231.MOV, memperlihatkan papan 'To SA'I AREA'. Ilustrasi tanpa caption.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 576,
+ "sources": [
+  "https://app.nu.or.id/faq/haji-umrah/bagaimana-saat-ragu-ragu-dalam-hitungan-tawaf-atau-sa-i (link keluar satu-satunya)",
+  "https://mui.or.id/baca/bimbingan/10-kewajiban-thawaf-dalam-ibadah-haji-dan-umroh-yang-harus-diketahui-69fbf6a0d5fd8 (disebut tanpa link)",
+  "https://nu.or.id/syariah/sembilan-syarat-tawaf-yang-harus-dipenuhi-59Gg3 (disebut tanpa link)",
+  "https://islam.nu.or.id/syariah/yakin-shalat-secara-genap-tapi-diperingatkan-kurang-rakaat-vdJS3 (disebut tanpa link; Hasyiyah at-Tarmasi, As-Subki)",
+  "https://nu.or.id/syariah/istirahat-saat-tawaf-belum-selesai-7-putaran-bolehkah-WEu2l (disebut tanpa link; al-Umm, Asna al-Mathalib)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Fiqih evergreen; topik ragu hitungan putaran tawaf/sa'i belum pernah ditulis (cek search 'ragu'/'putaran' dan seluruh daftar kategori 26). Perbedaan pendapat yang diangkat: beda perlakuan kabar orang lain pada shalat (tidak diikuti) vs tawaf (disunahkan diikuti bila orang adil mengabarkan kekurangan) menurut Hasyiyah at-Tarmasi. Link internal: 10755 (syarat sah tawaf), 16527 (batal wudhu tawaf). Calon digugurkan: (1) sabun/sampo/deodoran wangi saat ihram — sudah ditulis 16492 (29 Okt); (2) larangan ihram umum — sudah ada 10893 & 16322; (3) raml/lari kecil saat tawaf — sumber NU ada, tetapi topik idhtiba' sudah ditulis 11517 dan nilai praktisnya lebih kecil dibanding ragu hitungan. Tip alat penghitung tasbih digital adalah saran praktis redaksi, bukan kutipan sumber."
+}

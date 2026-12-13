@@ -1,0 +1,23 @@
+{
+ "post_id": 18963,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "digelar di Hotel Novotel-Ibis YIA, Kulon Progo, sebagaimana disampaikan dalam <a href=\"https://diy.haji.go.id/berita/perkuat-sinergi-lintas-sektoral-kemenhaj-diy-gelar-evaluasi-dan-matangkan-kesiapan-embarkasi-yia-1448-h2027-m-1794923341013\">rilis resmi Kementerian Haji dan Umrah DIY</a> yang terbit Senin (16/11/2026) malam.",
+   "new": "digelar di Hotel Novotel-Ibis YIA, Kulon Progo, Selasa (17/11/2026), sebagaimana disampaikan dalam <a href=\"https://diy.haji.go.id/berita/perkuat-sinergi-lintas-sektoral-kemenhaj-diy-gelar-evaluasi-dan-matangkan-kesiapan-embarkasi-yia-1448-h2027-m-1794923341013\">rilis resmi Kementerian Haji dan Umrah DIY</a>."
+  },
+  {
+   "old": "jemaah menginap di hotel sebelum terbang, sementara pemeriksaan penumpang, pemeriksaan bagasi, dan <em>check-in</em> dilakukan di hotel sehari sebelum keberangkatan.",
+   "new": "jemaah menginap di hotel sebelum terbang. Pemeriksaan penumpang dan bagasi serta <em>check-in</em> diselesaikan di hotel pada H-1 keberangkatan."
+  },
+  {
+   "old": "Evaluasi serupa juga dilakukan di embarkasi lain. Sebelumnya, Embarkasi Lombok tercatat meraih",
+   "new": "Pada musim haji yang sama, Embarkasi Lombok tercatat meraih"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: ruang rapat hotel dengan spanduk 'Rapat Evaluasi Penyelenggaraan Haji Tahun 1447 H/2026 M & Koordinasi Kebijakan Penyelenggaraan Haji di Embarkasi YIA Tahun 1448 H/2027 M - Kanwil Kemenhaj DIY', pejabat perempuan berhijab di podium, tiga pria berbatik di kursi panggung, peserta berbatik dan berompi KEMENHAJ dari belakang; thumbnail resmi rilis diy.haji.go.id, identitas acara tertulis di spanduk, caption 'Foto: Kementerian Haji dan Umrah RI' benar. LOLOS. Catatan: alt menyebut nama Silvia Rosetti untuk pembicara di podium; rilis tidak memberi keterangan foto (wajar karena Kakanwil perempuan dan pembicara utama, tapi bila ingin aman alt cukup 'Kepala Kanwil Kemenhaj DIY berbicara...' - alt ada di media library, bukan di final.html).",
+ "catatan": "Dicek ke API diy.haji.go.id: lokasi Hotel Novotel-Ibis YIA Kulon Progo, peserta (Angkasa Pura Indonesia, Imigrasi, Bea Cukai, BKK, maskapai, manajemen hotel), KMA Nomor 92 Tahun 2026, Hj. Silvia Rosetti Kakanwil, predikat terbaik kedua nasional embarkasi perdana berbasis hotel, aspek evaluasi, full-board catering; dua kutipan persis (kutipan kedua dipotong di batas kalimat sebelum 'Hal ini menunjukkan', sah). Tanggal: isi rilis menyebut rapat Selasa (17/11/2026) (17/11/2026 memang Selasa); field publishDate 16/11 23:46 WIB tapi createdAt 17/11 20:49 WIB, jadi klaim 'rilis terbit Senin (16/11) malam' keliru/ragu -> diganti tanggal kegiatan sesuai isi rilis. Republika 25/4/2026 (dibuka): 9.320 jemaah, 26 kloter, menginap di hotel, pemeriksaan & check-in di hotel sehari sebelum berangkat - cocok; kalimatnya hampir menyalin -> ditulis ulang. Kalimat penghubung 'Evaluasi serupa juga dilakukan di embarkasi lain' tidak didukung (artikel Lombok 12/11 soal survei SKLHI, bukan evaluasi serupa) -> dihapus. Link internal Lombok (12/11/2026) & Yogyakarta embarkasi (18/11/2025, cocok 'akhir 2025') 200. 1 link keluar (rilis DIY, 200, halaman benar). Judul 91, excerpt 149 karakter, 499 kata, tanpa travel lain."
+}

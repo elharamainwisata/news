@@ -1,0 +1,32 @@
+{
+ "slot": "2026-12-04T10:20:00",
+ "category": 29,
+ "title": "Mau Pakai Nusuk Wallet saat Umrah? Siapkan Akun Aktif, Foto Diri, dan Data Kartu Bank",
+ "excerpt": "Panduan resmi Kementerian Haji dan Umrah Saudi merinci syarat Nusuk Wallet, dari akun aktif dan identitas hingga kartu atau rekening bank untuk isi saldo.",
+ "tags": [
+  34,
+  135,
+  1133,
+  1272
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1204/1020/nusuk-wallet-layar-resmi-menara-jam-makkah.jpg",
+   "alt": "Tangkapan layar resmi beranda aplikasi Nusuk dengan menu Nusuk Wallet di pojok kanan atas, berlatar menara Masjidil Haram dan Menara Jam Makkah",
+   "caption": "",
+   "seen": "Kiri: kartu tangkapan layar resmi App Store Nusuk (ponsel beranda): avatar pengguna, jam 2:22, tulisan 'Nusuk Wallet' dengan ikon dompet di kanan atas, ikon lonceng notifikasi, kartu 'Rawdah Visit Today, 08:00 PM Confirmed', '28th Rabi' al-Awwal 1447', 'Fajr 4:25 am'. Kanan: foto asli menara Masjidil Haram dan Menara Jam Makkah (Abraj Al Bait) di langit biru berawan. Kredit kecil 'Tangkapan layar: Aplikasi Nusuk'. Judul tertebak karena gambar menunjukkan tulisan 'Nusuk Wallet' di aplikasi Nusuk dengan latar Makkah.",
+   "evidence": "Layar: App Store Nusuk id 6469515422 (penjual Ministry of Hajj and Umrah, v11.19.4, 22 Nov 2026) screenshot Status=01 + Status=02 (panorama disambung), potongan bagian atas ponsel beranda (x250-1330, y110-1420), isi tidak diubah. Catatan: Status=01 pernah dipakai utuh pada 20757 Kompetisi Nusuk (3 Des, latar Ka'bah); di sini potongan atas yang menonjolkan menu Nusuk Wallet + latar berbeda. Latar: Pexels 36571280 (berkas dari ronde-a-1203/1020/raw, menara Masjidil Haram & Menara Jam; Pexels License, tanpa kredit), belum dipakai 7 hari (grep paket kosong).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 0,
+ "sources": [
+  "https://www.haj.gov.sa/en/E-Services/Services-Guide (PDF ServiceGuide-AREN-compressed.pdf v1.0 hlm 29 layanan 06 Nusuk Wallet; laman diperbarui 15/11/2026)",
+  "https://apps.apple.com/sa/app/nusuk/id6469515422 (screenshot Status=01, v11.19.4)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "ULASAN FITUR Nusuk (nusuk.txt S4 kosong). Nusuk Wallet pernah ditulis 17843 (13 Nov, >14 hari) soal peluncuran 2024/SNB/QRIS; artikel ini sudut baru dari panduan: langkah, 6 syarat, 5 data, tanpa biaya layanan. Tanggal peluncuran di tabel panduan (1/4/2025) TIDAK dipakai karena berbeda dengan peluncuran Juni 2024 versi SPA. Digugurkan: Nusuk Card (dobel 20041), Golf/Electric Cart (19921), Haircut/Tahalul (tanpa layar resmi), Al-Adahi (dam = S3), Live Masjidil Haram (17592), HIMPUH (tidak perlu, ulasan fitur tersedia)."
+}

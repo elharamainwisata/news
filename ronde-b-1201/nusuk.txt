@@ -1,0 +1,6 @@
+NUSUK BARU setelah 29 Nov 2026: KOSONG (dicek S4, 1 Des ±11:10 WIB)
+Sumber dicek:
+- SPA portalapi /api/v1/news?locale=en halaman 1-14 (27 Nov 12:10 UTC s.d. 1 Des 03:51 UTC): tidak ada judul memuat Nusuk.
+  Satu-satunya rilis Kemenhaj Saudi: N2740025 (30 Nov) "Ministry of Hajj and Umrah Launches Nabteker Platform" = platform ide inovasi layanan jemaah (innovation.haj.gov.sa, login Nafath), BUKAN fitur Nusuk; sudah digugurkan Ronde A (perlu Nafath, tak relevan WNI).
+- Arab News RSS (https://www.arabnews.com/rss.xml, 1 Des pagi): tidak ada item Nusuk.
+Kesimpulan: S7/S8 pakai ULASAN fitur Nusuk yang belum ditulis 14 hari (layar resmi App Store) atau cadangan TIPS.

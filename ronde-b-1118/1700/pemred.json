@@ -1,0 +1,19 @@
+{
+ "post_id": 18857,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Guinness mengukur ketinggian museum dari permukaan tanah hingga hitungan milimeter. Untuk keperluan rekor, museum didefinisikan sebagai tempat yang memamerkan dan merawat benda serta koleksi untuk pendidikan publik dan pengayaan budaya.",
+   "new": "Ketinggian museum dihitung Guinness dari permukaan tanah dengan ketelitian sampai milimeter. Lembaga itu menggolongkan sebuah ruang sebagai museum bila koleksi di dalamnya dipamerkan dan dirawat untuk edukasi publik serta pengayaan budaya."
+  },
+  {
+   "old": "Puncak menara setinggi 71 meter di atas jam membuat bangunan ini mencapai tinggi penuhnya.",
+   "new": "Angka itu sudah termasuk puncak runcing setinggi 71 meter yang berdiri di atas jam."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (menara-jam-makkah-rekor-guinness.jpg, 1600x900): foto udara malam Menara Jam Makkah bermuka jam hijau berlafaz Allah dan puncak bulan sabit, di sampingnya Masjidil Haram terang dengan Ka'bah di pelataran, kota dan perbukitan Makkah di latar. Foto resmi SPA rilis N2728477 (M11252687, dicocokkan dengan raw/spa_M11252687.jpg); logo SPA kiri atas sudah terpotong, kredit kecil 'Foto: SPA' di pojok kanan bawah terbaca, caption WP kosong. Cocok dengan subjek. LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Sortir: kabar landmark, layak (bukan militer/politik). Fakta dari API SPA N2728477 (Makkah, Selasa 17/11/2026; Komisi Kerajaan Makkah; museum 426,875 m; dek pandang 560,875 m; kutipan tujuan komisi) dan Arab News Nada Hameed 17/11 (5 Jan, Mei 2019, empat lantai teratas, 601 m, 2012, tujuh menara Abraj Al-Bait, puncak 71 m, 43 m ~6x Elizabeth Tower, 28 Nov 2011, sedikitnya lima gelar): semua cocok. Perbaikan: 2 kalimat terjemahan terlalu harfiah dari Arab News ditulis ulang. Link keluar 1 (SPA, 200, halaman rilis yang dikutip); Arab News hanya disebut nama; 2 link internal hidup. Judul 84 kar, excerpt 156 kar satu kalimat. Tanpa travel lain/frasa AI."
+}

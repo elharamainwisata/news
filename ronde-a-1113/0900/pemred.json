@@ -1,0 +1,19 @@
+{
+ "post_id": 17845,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "termasuk meninjau <a href=\"https://news.elharamainwisata.com/puskes-haji-tinjau-klinik-asrama-haji-lombok-dan-rsud-ntb-gerbang-terakhir-penentu-laik-terbang/\">klinik Asrama Haji Lombok dan RSUD Provinsi NTB</a>. Dalam pedoman itu, puskesmas menjadi gerbang pertama pemeriksaan, sedangkan klinik embarkasi menjadi penentu terakhir kelaikan terbang.",
+   "new": "termasuk meninjau Puskesmas Selaparang dan <a href=\"https://news.elharamainwisata.com/puskes-haji-tinjau-klinik-asrama-haji-lombok-dan-rsud-ntb-gerbang-terakhir-penentu-laik-terbang/\">RSUD Provinsi NTB</a>. Dalam struktur pemeriksaan kesehatan haji, puskesmas menjadi gerbang pertama, sedangkan pemeriksaan di embarkasi menjadi penentu terakhir kelaikan terbang."
+  },
+  {
+   "old": "pesan Puskes Haji bisa dijalankan dari sekarang: kontrol rutin",
+   "new": "persiapan kesehatan bisa dimulai dari sekarang, antara lain kontrol rutin"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (puskes-haji-monitoring-rsud-sleman.jpg): pintu masuk lobi bertuliskan besar RSUD SLEMAN berlogo RSUD Sleman, tiga perempuan berjilbab berseragam krem dan seorang petugas bertopi di depan meja Informasi, tampak dari belakang/samping; foto sisipan rilis haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI' benar -> LOLOS. Sisipan (puskes-haji-forum-asrama-haji-sleman.jpg): tiga perempuan berjilbab di meja rapat berkaca dengan kotak tisu, yang berkacamata di kanan berbicara lewat mikrofon; thumbnail resmi rilis, caption Kemenhaj benar -> LOLOS.",
+ "catatan": "Dicek via API haji.go.id: rilis Sleman (Rabu 11/11/2026, Asrama Haji Sleman, monitoring RSUD Sleman, dr. Lily Banonah Rivai M.Epid Tim Kerja Pembinaan dan Pelindungan, dua kutipan Lily persis/potongan persis, Kakanwil DIY Silvia Rosetti, kutipan kewenangan Puskes Haji persis, daftar peserta) - cocok. Rilis Mataram (Selasa 10/11/2026, KMHU 82/2026): sehari sebelumnya benar, tetapi yang ditinjau Puskesmas Selaparang dan RSUD Provinsi NTB, bukan klinik Asrama Haji Lombok -> diperbaiki (tautan internal dipertahankan); 'gerbang pertama/terakhir' adalah struktur pemeriksaan (pemeriksaan embarkasi), bukan 'klinik embarkasi' dalam pedoman -> diperbaiki. Rilis pelunasan Bipih 1448 H (9/11/2026): imbauan pemeriksaan kesehatan untuk istitaah dan tahap I s.d. 10 Desember 2026 - cocok. Paragraf tips ditulis seolah 'pesan Puskes Haji' padahal hipertensi/diabetes/resep tidak ada di rilis -> atribusi dinetralkan. Gaya lain bersih, tanpa travel lain."
+}

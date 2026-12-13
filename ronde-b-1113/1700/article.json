@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-13T17:00:00",
+ "category": 29,
+ "title": "Asosiasi Hadiyah Makkah Catat 300 Juta Penerima Layanan, dari Air Dingin hingga Badal Umrah",
+ "excerpt": "Asosiasi Hadiyah di Makkah mencatat 300 juta penerima layanan dalam 18 tahun dan meneken kerja sama unit bergerak pembagian air dingin bagi jemaah.",
+ "tags": [
+  34,
+  71,
+  714,
+  2083,
+  687
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1700/hadiyah-asosiasi-pelayan-jemaah-spa.jpg",
+   "alt": "Pengunjung berbaju thobe putih menenteng tas kain hijau berlogo Hadiyah di Konferensi dan Pameran Haji 2026 Jeddah",
+   "caption": "",
+   "seen": "Dua pria bergamis putih (tanpa wajah, hanya badan dan tangan) menenteng tas kain hijau bertuliskan HADIYAH dan logo asosiasi; logo SPA kiri atas sudah terpotong, kredit 'Foto: SPA' kecil di kanan bawah.",
+   "evidence": "Foto resmi SPA rilis N2723764 (https://portalcdn.spa.gov.sa/backend/original/202611/M11206499.jpeg), EXIF description 'Hadiyah Association Celebrates Serving Over 300 Million Pilgrims and Visitors', copyright SPA",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1700/hadiyah-air-mineral-berfortifikasi-spa.jpg",
+   "alt": "Petugas Hadiyah berompi hijau toska menjelaskan layanan kepada pengunjung di paviliun Hadiyah, dengan botol-botol minuman di meja",
+   "caption": "",
+   "seen": "Petugas muda bersurban putih dan rompi toska berbicara kepada pengunjung (terlihat dari belakang) di paviliun pameran; di meja ada empat botol minuman berwarna, di layar belakang terbaca angka 300,000,000; kredit 'Foto: SPA' kanan bawah, logo SPA terpotong.",
+   "evidence": "Foto ketiga rilis SPA N2723764 (https://portalcdn.spa.gov.sa/backend/original/202611/M11206501.jpeg)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 479,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2723764",
+  "https://www.spa.gov.sa/en/N2724584",
+  "https://www.spa.gov.sa/en/N2724504"
+ ],
+ "haji_go_id": "tidak (MEDIA ARAB, sumber SPA)",
+ "notes": "MEDIA ARAB. Kategori 29 (layanan bagi jemaah: air minum, hadyu/kurban/kafarat, badal umrah, tanya jawab keagamaan). Sumber SPA via portalapi (N2723764 rilis utama 11/11/2026; N2724584 kunjungan Wali Kota Makkah; N2724504 angka ~520 lembaga peserta). Foto: 2 foto resmi SPA dari rilis yang sama, logo SPA kiri atas dipotong, kredit 'Foto: SPA' di gambar, caption WP kosong. Calon digugurkan: Madinah Buses beli tiket via Tawakkalna (N2723766, relevan tapi rilis tanpa foto SPA, dan belum jelas apakah Tawakkalna bisa dipakai pengunjung asing); Two Holy Mosques Authority buka relawan Nabawi (N2724857, tanpa foto, peluang relawan untuk warga lokal); Prince Mugrin University wisuda pelajar Indonesia program bahasa Arab (N2725780, tanpa foto, informasinya tipis); Makkah at Night (N2725570, mirip MEDIA ARAB pagi lampu jalan Makkah); Madinah Authority raih penghargaan CX (N2725587, kemungkinan sama dengan 17855 Miqat Bir Ali); konferensi haji ditutup 200.000 pengunjung (N2724846, sudah banyak diliput sejak 17304); berita serangan Houthi/rudal (politik/keamanan, sensitif); Hajj Conference Workshops Nusuk Card (topik Nusuk, milik slot lain)."
+}

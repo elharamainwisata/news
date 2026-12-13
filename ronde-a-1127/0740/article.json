@@ -1,0 +1,31 @@
+{
+ "slot": "2026-11-27T07:40:00",
+ "category": 23,
+ "title": "BWI Rampungkan Sertifikasi 400 Nazir Wakaf, 70-80 Persen Tanah Wakaf Belum Dikelola Produktif",
+ "excerpt": "Badan Wakaf Indonesia menuntaskan sertifikasi 400 nazir di empat kota, sementara sebagian besar dari hampir 500 ribu bidang tanah wakaf belum produktif.",
+ "tags": [
+  34,
+  736,
+  259
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/0740/ketua-bwi-kamaruddin-amin-sertifikasi-nazir.jpg",
+   "alt": "Ketua Badan Wakaf Indonesia Kamaruddin Amin berpidato di podium pada ujian sertifikasi nazir wakaf di Jakarta",
+   "caption": "",
+   "seen": "Pria berpeci hitam, berkacamata, berbatik cokelat-emas berbicara di depan mikrofon di podium kayu merah; di kiri bendera Merah Putih, di belakang spanduk bergelombang biru-kuning-putih (teks terpotong). Foto asli 960x891 ditaruh di tengah 1600x900 dengan latar kiri-kanan versi buram foto yang sama; kredit kecil 'Foto: BWI' di pojok kanan bawah.",
+   "evidence": "Foto resmi siaran pers BWI 'BWI Dorong Profesionalisme Nazir melalui Sertifikasi, Perkuat Pengelolaan Wakaf Nasional' (bwi.go.id/12718, 25/11/2026), og:image WhatsApp-Image-2026-11-26-at-10.10.03-AM.webp, figcaption sumber: 'Ketua BWI Prof. Kamarudidin Amin'. Foto lembaga resmi -> kredit kecil di gambar (aturan TOKOH PENTING (2)), caption WP kosong.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 461,
+ "sources": [
+  "https://www.bwi.go.id/12718/2026/11/26/bwi-dorong-profesionalisme-nazir-melalui-sertifikasi-perkuat-pengelolaan-wakaf-nasional/",
+  "https://halalhub.republika.co.id/berita/tp3m9m416/sertifikasi-nazir-tuntas-ketua-bwi-optimistis-wakaf-jadi-game-changer"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sumber utama Republika 26/11/2026 (angka 400 peserta, 1.300 nazir, 13 skema, 70-80% tanah wakaf, Rp5 T wakaf uang, RS Mata Ahmad Wardi, kutipan 'Sebagian besar aset...') + siaran pers BWI 25/11/2026 (kutipan Tatang 'tiga hal' dan Kamaruddin 'Cita-cita besar'). Link keluar 1 = siaran pers BWI (bwi.go.id, situs resmi lembaga; domain di luar allowlist tapi terbaca HTTP 200). Link internal 19656. Digugurkan: MUI DKI Mudzakarah dam tamattu di Tanah Air (Republika 26/11; polemik MUI vs Muhammadiyah vs Kemenhaj, sortir 3a-4), Mukernas MUI soal LDII & Wamenag kurikulum LGBTQ (polemik), revisi UU Zakat/fraud ZIS (sudah 19666/19307), Kemenag HGN tunjangan guru non-ASN (tumpang tindih 19731), 'Halal bukan sekadar logo' (acara award swasta, tipis), LPDB koperasi syariah (dipakai 1020)."
+}

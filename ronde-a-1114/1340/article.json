@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-14T13:40:00",
+ "category": 23,
+ "title": "Kemenhaj Maluku Ingatkan Calon Jemaah: Tabungan Haji di Rekening Sendiri, Pilih Travel Berizin",
+ "excerpt": "Di Moluccas Financial Days Ambon, Kakanwil Kemenhaj Maluku minta calon jemaah menabung di rekening atas nama sendiri dan tak tergoda janji berangkat cepat.",
+ "tags": [
+  34,
+  324,
+  2052,
+  675,
+  342
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1340/kakanwil-kemenhaj-maluku-moluccas-financial-days.jpg",
+   "alt": "Kepala Kanwil Kemenhaj Maluku Djumadi Wali bersama tamu undangan mengikuti pembukaan Moluccas Financial Days 2026 di Ambon",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Deretan tamu undangan berkemeja putih duduk menyimak acara di area terbuka; pria berkemeja putih dengan pin lambang Garuda di dada (kanan) dan pria berkacamata (kiri) di barisan depan, perempuan berjilbab merah muda di sampingnya.",
+   "evidence": "Foto resmi rilis maluku.haji.go.id, caption tertanam di foto asli: 'Kakanwil Kemenhaj Maluku H. Djumadi Wali mengikuti Pembukaan Moluccas Financial Days 2026 bersama Kabag TU Kanwil Kemenag Maluku M. Rusydi Latuconsina, Jumat (13/11/2026)'. Caption tertanam dipotong saat crop 16:9 (1200x675, sumber hanya 1200 px). URL: https://maluku.haji.go.id/uploads/general/1f074129-0411-4473-942f-4467167761b5-1794564343998.jpg",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1340/kakanwil-maluku-stan-bsi-ambon.jpg",
+   "alt": "Kakanwil Kemenhaj Maluku Djumadi Wali berfoto bersama staf BSI Cabang Ambon di stan Moluccas Financial Days 2026",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Tujuh orang berfoto di depan stan bertuliskan 'PT BANK SYARIAH INDONESIA TBK CABANG AMBON' dengan logo Moluccas Financial Days 2026 dan banner BSI; pria berkemeja putih berpin Garuda di tengah-kanan.",
+   "evidence": "Foto resmi rilis, caption tertanam: 'Kakanwil Kemenhaj Maluku H. Djumadi Wali menyambangi Stan Bank Syariah Indonesia (BSI) dan bertemu Kepala Cabang BSI Ambon Fauzi Umar beserta staf, Jumat (13/11/2026)'. URL: https://maluku.haji.go.id/uploads/general/52177903-ef08-485b-9276-9f64b7cde3aa-1794564388676.jpg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 498,
+ "sources": [
+  "https://maluku.haji.go.id/berita/moluccas-financial-days-kakanwil-ingatkan-jemaah-1794564586993",
+  "https://haji.go.id (pusat, rilis 9 Nov: pelunasan tahap I 10 Nov-10 Des 2026; tanpa link)"
+ ],
+ "haji_go_id": "maluku - https://maluku.haji.go.id/berita/moluccas-financial-days-kakanwil-ingatkan-jemaah-1794564586993",
+ "notes": "CEK BPKH: rilis terbaru yang belum ditulis = 'BPKH Perluas Akses Informasi, 5,7 Juta Jemaah Mudah Pantau Pengelolaan Dana Haji' (10 Nov 2026, https://bpkh.go.id/publikasi/siaran-pers/bpkh-perluas-akses-informasi-57-juta-jemaah-mudah-pantau-pengelolaan-dana-haji). Isi tidak terbaca: curl dan WebFetch 403 (versi id & /en), tidak diakali; WebSearch di antaranews/republika/infopublik/kompas/detik/kontan/cnnindonesia tidak menemukan liputan rilis ini, hanya cuplikan lead. Sesuai aturan dilewati. Rilis BPKH 6 Nov (perpanjangan Anugerah Jurnalistik) digugurkan: tidak relevan bagi jemaah. Cadangan kepri (evaluasi pemeriksaan kesehatan 10 Nov) digugurkan: sudah ditulis sebagai 17527 (576 calon jemaah Kepri). Dipakai cadangan maluku. Link keluar 1 (rilis maluku). Link internal 17851, 17685. Foto utama hanya lebar 1200 px (resolusi asli rilis). Orang di foto tidak disebut satu per satu di caption sumber; alt menyebut Djumadi 'bersama tamu undangan'. Logo BSI di foto sisipan adalah bank (BPS-BPIH), bukan travel."
+}

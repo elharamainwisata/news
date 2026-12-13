@@ -1,0 +1,40 @@
+{
+ "post_id": 20912,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "imbauan itu ditujukan pada tawaran yang tidak jelas dan tidak dapat dipertanggungjawabkan. Untuk mengantisipasi praktik penyelenggaraan haji yang melanggar ketentuan, pemerintah telah membentuk Satuan Tugas Pencegahan Haji Ilegal.",
+   "new": "badal haji yang dimaksud adalah jasa yang tidak jelas dan tidak dapat dipertanggungjawabkan. Pemerintah juga sudah memiliki Satuan Tugas Pencegahan Haji Ilegal untuk menangkal penyelenggaraan haji di luar aturan."
+  },
+  {
+   "old": "Kemenhaj juga akan mengoptimalkan layanan hotline sebagai sarana pengaduan dan klarifikasi informasi. Saluran ini disiapkan pula untuk meredam penyebaran hoaks selama penyelenggaraan ibadah haji dan direncanakan beroperasi 7x24 jam. Selain itu, edukasi lewat media massa dan media sosial serta mekanisme pemeriksaan silang informasi akan diperkuat.",
+   "new": "Layanan hotline Kemenhaj akan dimaksimalkan untuk menerima aduan sekaligus menjadi tempat masyarakat memastikan kebenaran informasi, termasuk menangkal hoaks pada musim haji. Layanan itu direncanakan aktif 24 jam setiap hari. Kementerian juga akan memperkuat edukasi di media massa dan media sosial serta mekanisme pemeriksaan silang informasi."
+  },
+  {
+   "old": "Kanal pengaduan Kemenhaj sebelumnya sudah dibuka di nomor 08118885888. Menurut Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak, seperti diberitakan Antara,",
+   "new": "Kemenhaj sebelumnya sudah membuka kanal pengaduan masyarakat di nomor 08118885888. Pada Senin (14/9/2026), Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak mengatakan, seperti diberitakan Antara,"
+  },
+  {
+   "old": "Dahnil menyebut sekitar 13 ribu pengaduan masuk sejak hotline itu diumumkan,",
+   "new": "Saat itu Dahnil menyebut sekitar 13 ribu pengaduan telah masuk sejak hotline diumumkan,"
+  },
+  {
+   "old": "Peringatan soal haji nonkuota relevan bagi calon jemaah yang mendapat tawaran visa di luar kuota pemerintah. Aturan yang berlaku",
+   "new": "Haji nonkuota memakai visa di luar kuota haji Indonesia. Aturan yang berlaku"
+  },
+  {
+   "old": "Menhaj turut mengimbau jemaah menjaga kesehatan dan mengikuti seluruh tahapan pemeriksaan istitaah sebelum keberangkatan. Menurut dia, persiapan fisik dan pemahaman terhadap ketentuan penyelenggaraan haji ikut menentukan kelancaran ibadah.",
+   "new": "Kepada jemaah, Menhaj berpesan agar kesehatan dijaga dan setiap tahap pemeriksaan istitaah diikuti sebelum berangkat. Rilis tersebut menilai kesiapan fisik serta pemahaman atas aturan haji turut menunjang kelancaran ibadah."
+  },
+  {
+   "old": "Bagi calon jemaah haji plus maupun jemaah yang berniat mewakilkan haji untuk keluarga, pastikan setiap tawaran disampaikan oleh PIHK berizin dan terdaftar di Kemenhaj. Minta perjanjian tertulis, jangan menyetor dana sebelum status pendaftaran atau visa bisa diverifikasi, dan laporkan tawaran yang meragukan ke kanal pengaduan resmi Kemenhaj.",
+   "new": "Bagi calon jemaah haji plus, pastikan tawaran datang dari PIHK berizin dan terdaftar di Kemenhaj. Minta perjanjian tertulis, dan untuk haji nonkuota jangan menyerahkan dana besar sebelum kepastian visa bisa diverifikasi. Keluarga yang hendak membadalkan haji perlu memastikan siapa pelaksananya dan bagaimana pertanggungjawabannya sebelum membayar. Laporkan tawaran yang meragukan ke kanal pengaduan resmi Kemenhaj."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "HAJI REGULER",
+ "gambar": "utama-menhaj-media-briefing-haji-2027.jpg (media 20908): Menhaj (papan nama Mochamad Irfan Yusuf) memimpin media briefing diapit pejabat, dinding bertulisan Kementerian Haji dan Umrah RI; tanpa nama travel/spanduk. LOLOS: artikel bermuatan tawaran haji ilegal sehingga foto resmi lembaga tepat, tanpa foto Elharamain; bukan momen Armuzna, diterima sebagai foto resmi peristiwa. Tidak ada sisipan.",
+ "catatan": "Dibuka 4 Des: API haji.go.id rilis 'Menhaj: Kemenhaj Perkuat Layanan dan Pengawasan Haji 2027' (media briefing Kamis 3/12, nonkuota/percepatan/badal, Satgas Pencegahan Haji Ilegal, hotline direncanakan 7x24, fullboard, Daker Armuzna, Satgas Istitaah); Antara 5739759 (14/9/2026: 08118885888, Kanwil, 13 ribuan aduan mayoritas umrah); PDF PMHU 4/2025 Pasal 41-42 (nonkuota wajib via PIHK dan lapor); dua artikel internal hidup dan relevan (Malang 11/8, lunas tunda ganti 10/9, kursi batal). Link keluar 1. Diperbaiki: kalimat hampir menyalin rilis, qualifier 'tidak jelas' yang salah sasaran, tanggal data Antara (September) yang hilang, saran 'jangan setor sebelum status pendaftaran terverifikasi' yang keliru untuk haji khusus (nomor porsi baru ada setelah setoran awal) serta syarat PIHK untuk badal yang tak bersumber. topic_type HAJI REGULER = pemakai jatah 1/hari: kebijakan/imbauan nasional (hotline, Satgas, syarikah, Daker Armuzna) yang juga berdampak ke haji plus (nonkuota/PIHK). Post 20885 (13:00) menurut penilaian ini bukan haji reguler spesifik (sumber tidak membedakan reguler/khusus); bila Pemred induk tetap menghitung keduanya reguler, yang paling lemah adalah 20885 (13:00: inti dari satu sumber HIMPUH, foto utama gagal), sedangkan 20912 paling akhir tetapi lebih kuat (rilis resmi pusat) -> tahan 20885, pertahankan 20912."
+}

@@ -1,0 +1,43 @@
+{
+ "slot": "2026-12-05T13:40:00",
+ "category": 25,
+ "title": "Khutbah Jumat Haramain: As-Sudais Ajak Jujur Sampaikan Berita, Imam Nabawi Ingatkan Islam Moderat",
+ "excerpt": "Khutbah Jumat 4 Desember di Masjidil Haram menyoroti kejujuran dan rasa aman, sedangkan di Masjid Nabawi mengingatkan Islam sebagai agama mudah dan moderat.",
+ "tags": [
+  34,
+  218,
+  231,
+  71
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1205/1340/utama-khutbah-jumat-assudais-masjidil-haram.jpg",
+   "alt": "Syekh Abdurrahman As-Sudais membaca naskah khutbah Jumat di mimbar Masjidil Haram",
+   "caption": "",
+   "seen": "Syekh As-Sudais bersorban putih berkacamata membaca kertas khutbah di depan mikrofon emas mimbar, latar lengkung Masjidil Haram; kredit kecil Foto: SPA. Judul tertebak karena gambar menunjukkan imam Masjidil Haram berkhutbah di mimbar.",
+   "evidence": "SPA N2743004 (foto M11378031, Grand Mosque Imam Friday sermon 4 Des 2026); logo SPA dipotong",
+   "ai_prompt": "",
+   "media_id": 20968
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1205/1340/sisipan-khutbah-jumat-almuhanna-masjid-nabawi.jpg",
+   "alt": "Syekh Khalid Al-Muhanna menyampaikan khutbah Jumat di mimbar Masjid Nabawi",
+   "caption": "",
+   "seen": "Imam bersorban merah-putih berdiri di mimbar emas Masjid Nabawi memegang tongkat dan kertas khutbah, latar dinding hijau berkaligrafi; kredit Foto: SPA. Judul tertebak karena gambar menunjukkan imam Nabawi berkhutbah.",
+   "evidence": "SPA N2743005 (foto M11378051, Prophet's Mosque Imam Friday sermon 4 Des 2026)",
+   "ai_prompt": "",
+   "media_id": 20969
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 455,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2743004",
+  "SPA N2742974 (ar, khutbah Masjidil Haram lengkap)",
+  "SPA N2743005 (khutbah Masjid Nabawi)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Doa untuk aparat keamanan/penjaga perbatasan di akhir khutbah As-Sudais sengaja tidak ditulis (nuansa militer). Terjemahan An-Nahl 90 diparafrasakan, bukan kutipan terjemahan resmi."
+}

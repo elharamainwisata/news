@@ -1,0 +1,18 @@
+{
+ "slot": "2026-12-04T13:00:00",
+ "category": 29,
+ "title": "Biaya Perawatan Jemaah Haji di Rumah Sakit Saudi Dibatasi 200.000 Riyal, Kelebihannya Ditanggung RI",
+ "excerpt": "Kemenhaj menjelaskan biaya perawatan jemaah haji di rumah sakit Arab Saudi kini dibatasi 200.000 riyal, kelebihannya ditanggung Pemerintah Indonesia.",
+ "tags": [34, 36, 43, 42, 1478],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1204/1300/rombongan-jemaah-haji-lansia-berihram-makkah-pasca-armuzna.jpg", "alt": "Rombongan jemaah haji lansia Indonesia berihram dengan selendang dan kartu identitas haji berdiri berjajar di Makkah", "caption": "Foto: Kementerian Haji dan Umrah RI", "seen": "Barisan belasan jemaah haji Indonesia, mayoritas lansia laki-laki, berkain ihram dengan selendang hijau-merah dan kartu identitas haji tergantung di leher, berdiri di jalan depan hotel Makkah, langit cerah. Judul tertebak karena gambar menunjukkan rombongan jemaah haji lansia, kelompok yang paling terkait pembiayaan perawatan & istithaah.", "evidence": "thumbnail haji.go.id rilis 31/5/2026 'Menutup Armuzna, Kemenhaj Pastikan Mina Clear dan Siapkan Fase Kepulangan Jemaah' (uploads/general/e6c84930-...-1780236079947.jpg); crop 16:9; belum dipakai 7 hari (grep paket 27 Nov-3 Des)", "ai_prompt": ""},
+  "2": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1204/1300/kapuskeshaj-dani-pramudya-kkhi-makkah.jpg", "alt": "Kepala Pusat Kesehatan Haji Kemenhaj Dani Pramudya di depan papan Klinik Kesehatan Haji Indonesia (KKHI) Makkah", "caption": "Foto: Kementerian Haji dan Umrah RI", "seen": "dr. Dani Pramudya berseragam krem berbicara di depan huruf emas 'Klinik Kesehatan Haji Indonesia KKHI Makkah'. Judul tertebak karena gambar menunjukkan pejabat kesehatan haji di klinik kesehatan haji Indonesia di Makkah.", "evidence": "thumbnail haji.go.id rilis 4/6/2026 'Pengetatan Istithaah Kesehatan Jadi Kunci Turunnya Angka Jemaah Haji Sakit Pasca-Armuzna' (isi menyebut dr. Dani Pramudya; name tag 'dr-DAN...'), uploads/general/9382b421-...-1780685508616.jpg; crop 16:9", "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 0,
+ "sources": ["https://himpuh.or.id/blog/detail/5439/saudi-batasi-maksimal-coverage-biaya-perawatan-jemaah-haji-sebesar-200-000-riyal", "https://khazanah.republika.co.id/berita/tpgu5i502/perketat-istithaah-dan-tekan-kasus-kritis-kemenhaj-siapkan-kebijakan-kesehatan-haji-1448-h"],
+ "haji_go_id": "tidak (foto saja dari haji.go.id)",
+ "notes": "TIPS/INFO REGULASI HIMPUH id 5439 (baru). Slot direncanakan UMROH, tapi tidak ada sumber umrah baru yang lolos: HIMPUH 5433 Raudhah (dobel 20341), 5415 tawaf (dobel 20791), 5363 umrah 124 menit (dobel 19470), 5404 IndiGo (maskapai India, konteks keamanan), 5352/5309 layanan Nabawi (berita lama, mirip 19730/19068); SPA 72 jam tak ada imbauan umrah selain MoU (milik S4), Madinah Bus diskon 50% (tipis, belum jelas berlaku bagi pengunjung, tanpa foto); haj.gov.sa Ministry News kosong/JS; Arab News Direct Hajj (tak berlaku RI, sudah 20511). Angka 200.000 riyal hanya dari HIMPUH (mengutip Puskes Haji Kemenhaj); 675 jemaah/14 juta riyal & kutipan ring dari Republika 3/12."
+}

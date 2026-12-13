@@ -1,0 +1,32 @@
+{
+ "post_id": 19927,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Secara bahasa, Multazam berasal dari kata <em>iltazama</em> yang berarti melekat atau menempel. Nama itu berkaitan dengan cara jemaah berdoa sambil merapatkan tubuh ke dinding Ka’bah.",
+   "new": "Nama <em>Multazam</em> diambil dari kata <em>iltazama</em>, artinya melekat atau menempel, sejalan dengan kebiasaan jemaah merapatkan tubuh ke dinding Ka’bah saat berdoa."
+  },
+  {
+   "old": "NU Online mencatat tidak ada riwayat doa tertentu dari Nabi SAW untuk Multazam, sehingga jemaah boleh berdoa dengan bahasa Arab maupun bahasa yang dipahami.",
+   "new": "NU Online mencatat tidak ada riwayat tentang doa khusus di Multazam. Menurut HIMPUH, permohonan boleh disampaikan dalam bahasa Arab ataupun bahasa lain yang dimengerti jemaah."
+  },
+  {
+   "old": "Persoalannya, area di sekitar pintu Ka’bah dan Hajar Aswad termasuk titik terpadat di <em>mataf</em>. HIMPUH meminta jemaah tidak memaksakan diri, tidak menerobos kerumunan, tidak mendorong orang lain, dan tidak menghalangi arus tawaf. Bila padat, berdoa dari tempat yang memungkinkan tetap bisa dilakukan karena doa tidak terbatas pada satu lokasi.",
+   "new": "Soal adab, HIMPUH meminta jemaah tidak memaksakan diri menembus kerumunan atau mendorong orang lain. Pergerakan jemaah yang sedang bertawaf juga jangan sampai terhalang. Saat sekitar Ka’bah penuh, doa tetap dapat dipanjatkan dari posisi lain yang memungkinkan, sebab doa kepada Allah tidak terikat pada satu titik."
+  },
+  {
+   "old": "Jemaah juga perlu tahu bahwa akses ke dinding Ka’bah tidak bisa dipesan. Per November 2026, halaman tanya jawab Kementerian Haji dan Umrah Arab Saudi menyebut aplikasi Nusuk tidak menyediakan layanan janji temu untuk mencium Hajar Aswad. Kesempatan itu mengikuti aturan Otoritas Urusan Dua Masjid Suci yang berlaku di lapangan.",
+   "new": "Ada pula catatan tentang Hajar Aswad, yang membatasi salah satu sisi Multazam. Per November 2026, halaman tanya jawab Kementerian Haji dan Umrah Arab Saudi menyebut aplikasi Nusuk tidak menyediakan layanan pemesanan jadwal untuk mencium batu tersebut. Peluang menciumnya tunduk pada aturan Presidensi Urusan Dua Masjid Suci."
+  },
+  {
+   "old": "Pilih waktu tawaf saat <em>mataf</em> lebih lengang bila ingin mendekat ke Multazam, dan jaga jarak dari arus jemaah lansia. Bila tidak bisa menyentuh dinding, berdoa dari barisan tawaf tetap bisa dilakukan, sama halnya Hajar Aswad yang cukup diisyarati dari jauh, sebagaimana penjelasan tentang <a href=\"https://news.elharamainwisata.com/tak-bisa-mencium-hajar-aswad-karena-padat-cukup-berisyarat-dari-jauh-ini-penjelasan-fiqihnya/\">Hajar Aswad saat padat</a>.",
+   "new": "Bila ingin mendekat ke Multazam, perhatikan kepadatan <em>mataf</em> dan tunda niat tersebut jika harus berdesakan. Untuk Hajar Aswad, tersedia penjelasan tentang <a href=\"https://news.elharamainwisata.com/tak-bisa-mencium-hajar-aswad-karena-padat-cukup-berisyarat-dari-jauh-ini-penjelasan-fiqihnya/\">cara berisyarat dari jauh saat area padat</a>."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama (jemaah-menyentuh-dinding-bawah-pintu-kabah.jpg, media 19911): pintu emas Ka'bah dengan tirai berkaligrafi, deretan tangan jemaah memegang dasar dinding, tampak dari belakang; LOLOS (umrah, tanpa atribut haji, tanpa caption). Sisipan (jemaah-berihram-menjangkau-dinding-kabah.jpg, 19912): pintu Ka'bah dan banyak jemaah (sebagian berkepala plontos, berkain putih) menjangkau dinding di bawahnya; LOLOS.",
+ "catatan": "Folder 1300 terkonfirmasi berisi paket Multazam (KLAIM_TOPIK.txt 'SWAP 13:00', posts.txt 19927 media 19911, article.json & final.html Multazam; paket Jalan Lingkar lama ada di 1300/_batal/, tidak dipakai). Dibuka 27/11 (HTTP 200): himpuh.or.id/blog/detail/5157 (4/11/2026: arti iltazama, letak sisi timur, riwayat Ibnu Abbas-Baihaqi, Abdullah bin Amr-Abu Dawud, anjuran MUI, Al-Umm, Al-Adzkar, tak ada bacaan wajib, bahasa, adab saat padat); mui.or.id bimbingan Multazam 12/5/2026 (riwayat, hadis Abdullah bin Amr, kutipan Al-Umm tawaf wada, Al-Adzkar); nu.or.id/doa/doa-di-multazam-I6FHD (tak ada riwayat doa khusus, doa An-Nawawi); haj.gov.sa/en/FAQ (update 15/11/2026: Nusuk tak menyediakan janji temu MENCIUM HAJAR ASWAD, tunduk aturan Presidency of the Two Holy Mosques Affairs). Diperbaiki: klaim 'akses ke dinding Ka'bah tidak bisa dipesan' (FAQ hanya soal Hajar Aswad), tambahan tanpa sumber 'titik terpadat di mataf', 'yang berlaku di lapangan', 'jaga jarak dari jemaah lansia', analogi doa dari barisan tawaf = isyarat Hajar Aswad; dua kalimat nyaris salinan HIMPUH ditulis ulang. 1 link keluar (HIMPUH, aktif). 2 link internal HTTP 200. Topik tidak dobel (judul 14 hari hanya 19063 Hajar Aswad, beda topik); beda dari tips HIMPUH 1200 (judul: Umrah Ramadan). Halaman MUI memuat judul-judul sampah 'probe' di sidebar (tampaknya situs sedang diuji pihak lain); tidak memengaruhi isi artikel MUI."
+}

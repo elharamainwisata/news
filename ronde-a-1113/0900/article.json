@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-13T09:00:00",
+ "category": 29,
+ "title": "Puskes Haji Serap Masukan Daerah di Sleman, Pembinaan Kesehatan Jemaah Dimulai sejak Masa Tunggu",
+ "excerpt": "Puskes Haji menghimpun kendala pemeriksaan dan penetapan istitaah kesehatan di DIY, sekaligus meminta pembinaan kesehatan jemaah dimulai sejak masa tunggu.",
+ "tags": [
+  34,
+  43,
+  42,
+  1711,
+  22
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/0900/puskes-haji-monitoring-rsud-sleman.jpg",
+   "alt": "Tim Puskes Haji dan peserta monitoring di pintu masuk RSUD Sleman saat meninjau pemeriksaan kesehatan jemaah haji",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pintu masuk lobi bertuliskan besar RSUD SLEMAN dengan logo RSUD Sleman; tiga perempuan berjilbab berseragam krem dan seorang petugas bertopi berdiri di depan meja Informasi, tampak dari belakang/samping.",
+   "evidence": "Foto sisipan dalam rilis haji.go.id (http://haji.go.id/uploads/general/ccececbd-974a-4c5c-a0c2-7eb401a2d5d3-1794456557907.jpeg); rilis menyebut tim memonitor langsung ke RSUD Sleman; nama RSUD Sleman terbaca di papan. Crop 1280x720 dari 1280x960.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/0900/puskes-haji-forum-asrama-haji-sleman.jpg",
+   "alt": "Peserta forum sosialisasi dan monitoring evaluasi pemeriksaan kesehatan haji di Asrama Haji Sleman menyampaikan pendapat",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Tiga perempuan berjilbab duduk di meja rapat berlapis kaca dengan kotak tisu; perempuan berkacamata di kanan berbicara memakai mikrofon, dua lainnya mendengarkan.",
+   "evidence": "Thumbnail resmi rilis haji.go.id (https://haji.go.id/uploads/general/9ff6eba6-0a04-4044-97b5-f05b0a0965e9-1794456575676.jpeg); rilis tentang forum di Asrama Haji Sleman. Nama pembicara tidak disebut di sumber, jadi tidak ditulis. Asli 852 px, crop 16:9 lalu diperbesar ke 1200x675.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 527,
+ "sources": [
+  "https://haji.go.id/berita/puskes-haji-serap-masukan-daerah-untuk-perbaikan-layanan-kesehatan-haji-1794456575692",
+  "https://haji.go.id/berita/kawal-penerapan-kmhu-terbaru-puskes-haji-pastikan-implementasi-istitaah-kesehatan-berjalan-optimal-1794382319589"
+ ],
+ "haji_go_id": "pusat https://haji.go.id/berita/puskes-haji-serap-masukan-daerah-untuk-perbaikan-layanan-kesehatan-haji-1794456575692",
+ "notes": "Sudut: forum serap masukan daerah (DIY) + pembinaan sejak masa tunggu + istitaah kewenangan Puskes Haji; beda dari 17663 (klinik Asrama Haji Lombok/laik terbang) dan 17079 (Gorontalo). Konteks KMHU 82/2026 dari rilis pusat 'Kawal Penerapan KMHU Terbaru' (10 Nov, Mataram) yang hanya dikutip satu kalimat, bukan bahan utama. Link internal: 17663, 17533. Fakta jadwal pelunasan (s.d. 10 Des) dari rilis pusat yang dipakai post 17378. Tips penutup bersifat umum (kontrol penyakit kronis, vaksin, jujur riwayat penyakit). Calon gugur: rilis pusat 'Kawal Penerapan KMHU Terbaru' sebagai topik utama (terlalu mirip 17663, peristiwa Mataram yang sama)."
+}

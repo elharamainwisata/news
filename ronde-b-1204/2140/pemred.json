@@ -1,0 +1,44 @@
+{
+ "post_id": 20891,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kawasan TTI semula berupa hamparan hutan nipah tak berpenghuni sebelum pemerintah setempat mengubahnya menjadi kawasan wisata melalui proyek Pembangunan Wilayah Ekonomi Pantai Timur.",
+   "new": "Sebelum digarap pemerintah setempat sebagai tujuan wisata lewat proyek Pembangunan Wilayah Ekonomi Pantai Timur, lokasi TTI hanyalah hutan nipah yang tak dihuni orang."
+  },
+  {
+   "old": "Pekerjaan proyek senilai 77,2 juta dolar AS itu rampung pada 3 Februari 2008, dan TTI resmi dibuka untuk umum.",
+   "new": "TTI diresmikan bagi pengunjung setelah pengerjaan bernilai 77,2 juta dolar AS tersebut selesai pada 3 Februari 2008."
+  },
+  {
+   "old": "mampu menampung sekitar 1.000 jemaah lebih.",
+   "new": "mampu menampung lebih kurang 1.000 jemaah."
+  },
+  {
+   "old": "Hampir seluruh sudut masjid dipasangi infrastruktur teknologi informasi dan terhubung jaringan wifi, sehingga jemaah bisa mengakses internet dari gawai masing-masing. Pengurus masjid menyediakan Al-Qur’an digital yang dapat dibaca di tempat.",
+   "new": "Julukan itu merujuk pada perangkat teknologi informasi yang tersebar di hampir semua bagian bangunan. Jemaah dapat tersambung ke internet lewat <em>wifi</em> dengan ponsel atau gawai lain, dan takmir menyiapkan Al-Qur’an elektronik untuk dibaca di masjid."
+  },
+  {
+   "old": "Setiap replika dilengkapi papan keterangan singkat tentang bangunan aslinya.",
+   "new": "Pengunjung juga mendapat keterangan singkat mengenai bangunan asli yang ditiru."
+  },
+  {
+   "old": "Ketua Komite Pariwisata, Budaya, dan Teknologi Digital Terengganu Ariffin Deraman, seperti dikutip Ihram dari Bernama pada September 2021, menyebut atraksi TTI meliputi Taman Tugu, TTI River Cruise, restoran, dan Masjid Kristal. Saat itu ia menyebut ada 21 monumen sejarah Islam di taman tersebut, di antaranya Masjid Nasional Malaysia, Kubah Batu Palestina, dan Benteng Alhambra Spanyol, serta rencana menambah dua monumen lagi.",
+   "new": "Laporan Ihram pada September 2021 yang mengutip Bernama memasukkan Taman Tugu, TTI River Cruise, restoran, dan Masjid Kristal dalam daftar atraksi TTI. Ketua Komite Pariwisata, Budaya, dan Teknologi Digital Terengganu Ariffin Deraman kala itu menyebut ada 21 monumen terkait sejarah Islam di sana, di antaranya Masjid Nasional Malaysia, Kubah Batu Palestina, dan Benteng Alhambra Spanyol. Menurut laporan yang sama, dua monumen tambahan juga direncanakan."
+  },
+  {
+   "old": "Karena letaknya menjorok ke bibir sungai, Masjid Kristal paling sering dinikmati dari kejauhan.",
+   "new": "Masjid Kristal dibangun menjorok ke bibir sungai dan tampak memikat bila dipandang dari jauh, terutama pada malam hari."
+  },
+  {
+   "old": "Hingga berita ini disusun, jam buka, harga tiket TTI, dan aturan kunjungan ke ruang salat dapat berubah sewaktu-waktu. Wisatawan disarankan memeriksa informasi terbaru dari pengelola sebelum berangkat.",
+   "new": "Sebelum berangkat, wisatawan perlu menanyakan jam buka, harga tiket TTI, dan aturan masuk ruang salat yang sedang berlaku kepada pengelola."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "utama-masjid-kristal-terengganu-pulau-wan-man.jpg: foto udara masjid berkubah kaca gelap dengan empat menara di pelataran tepi sungai, jembatan dan kota di belakang; badan masjid utuh; identitas dari judul Pexels 7500930 (menurut article.json) dan cocok dengan gerbang bernama -> lolos, tanpa kredit. sisipan-gerbang-masjid-kristal.jpg: gerbang bertuliskan 'Selamat Datang Welcome to Masjid Kristal Crystal Mosque' dengan kubah keemasan dan empat menara -> lolos.",
+ "catatan": "Dibuka (semua 200): Republika khazanah tck29y458 (reklamasi, hutan nipah, 77,2 juta dolar AS, 3/2/2008, masjid cerdas pertama, wifi, e-Quran; sumber menulis 'Pulau Wan Wan'), detikTravel d-2623049 (2014: 2.146 m2, +/-1.000 jemaah, 1 kubah besar + >5 kecil, 4 menara, kaca-baja, sore hari), Republika q0wi6u313 (22 replika, 22 ha, skala 1:4-1:22, menjorok ke sungai, Pulau Wan Man), Ihram qzvkph366 (Ariffin, 21 monumen, dua tambahan, 2021). 2 link internal 200; link keluar 1. Perbaikan: kalimat salinan (proyek, wifi/e-Quran) ditulis ulang, klaim tak ada di sumber 'paling sering dinikmati dari kejauhan' dikoreksi, daftar atraksi tidak lagi diatribusikan ke Ariffin, kalimat pengisi 'dapat berubah sewaktu-waktu' diganti."
+}

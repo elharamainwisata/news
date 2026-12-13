@@ -1,0 +1,7 @@
+Koreksi post 20471 selesai 4 Des 2026 16:28 WIB (izin Juragan 16:26 lewat Bos). modified 2026-12-04T16:28:42
+Judul: Pesan Tiket Pesawat ke Makkah dan Madinah lewat Nusuk, Siapkan Jenis Visa dan Data Penumpang
+Ringkasan: ... dengan data visa dan penumpang.
+Paragraf 5: Ada data yang perlu disiapkan sebelum memesan. Panduan meminta jenis visa dari pengunjung, nomor paspor dari warga negara Teluk, serta nomor identitas atau izin tinggal dari warga dan penduduk Saudi. Selain itu, pemesan harus melengkapi data penumpang dan informasi penerbangan.
+Tidak diubah: slug (...-siapkan-jenis-visa-dan-nomor-paspor), status publish, tanggal 2026-12-01 18:40, featured 20470, kategori 29, tag, 11 paragraf lain.
+Media 20470 alt/caption tidak mengulang klaim keliru -> tidak disentuh. Post tanpa subjudul; meta SEO kustom kosong (meta description publik = ringkasan, sudah ikut berubah).
+Threads (Tebar, 150 post s.d. 1 Des 17:01 WIB): tidak ada yang mengutip post ini. WA: laporan 2 Des 07:05 (laporan_wa.py, post terbit 1 Des) kemungkinan memuat judul lama.

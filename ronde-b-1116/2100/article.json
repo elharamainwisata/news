@@ -1,0 +1,35 @@
+{
+ "slot": "2026-11-16T21:00:00",
+ "category": 23,
+ "title": "Kemenhaj Papua Barat Bidik Pelunasan Haji 2027 Tuntas 100 Persen, 447 Calon Jemaah Jadi Sasaran",
+ "excerpt": "Kanwil Kemenhaj Papua Barat minta kantor kabupaten/kota terus mengingatkan 447 calon jemaah melunasi Bipih 2027 agar kuota terserap penuh tahun ini.",
+ "tags": [34, 324, 1711, 22, 573],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/2100/kakanwil-papua-barat-apel-pelunasan-haji-2027.jpg",
+   "alt": "Kepala Kanwil Kemenhaj Papua Barat memberi arahan di depan mikrofon saat apel pagi di halaman kantor Kemenhaj di Manokwari",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Seorang pejabat berkemeja putih dan berpeci hitam berbicara di depan mikrofon berdiri di halaman berpaving, di belakangnya pintu kaca berlogo Kementerian Haji dan Umrah Republik Indonesia; dua pegawai perempuan berjilbab berdiri di kanan.",
+   "evidence": "Foto sisipan rilis pabar.haji.go.id (20261116_080445.jpg) dalam berita 'Kemenhaj Papua Barat Dorong Seluruh Calon Jemaah Tuntaskan Pelunasan Haji 2027' yang memberitakan apel pagi dipimpin Kakanwil; https://pabar.haji.go.id/uploads/general/87e28c52-2345-4019-9f67-f072e8bd493b-1794789757136.jpg",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/2100/apel-pegawai-kanwil-kemenhaj-papua-barat.jpg",
+   "alt": "Pegawai Kanwil Kemenhaj Papua Barat berbaris mengikuti apel pagi di depan spanduk Bongkar Mafia Haji dan Umrah",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Sekitar sepuluh pegawai berkemeja putih berbaris di halaman kantor menghadap seorang pejabat berpeci di depan mikrofon (kanan); di latar ada papan 'Bongkar Mafia Haji dan Umrah' dengan hotline 0811 8885 888 dan deretan sepeda motor.",
+   "evidence": "Thumbnail resmi rilis pabar.haji.go.id yang sama (EXIF 2026-11-16 08:04); https://pabar.haji.go.id/uploads/general/1e3a4763-fc6f-4e20-83c8-118c8c31d030-1794789841794.jpg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 483,
+ "sources": [
+  "https://pabar.haji.go.id/berita/kemenhaj-papua-barat-dorong-seluruh-calon-jemaah-tuntaskan-pelunasan-haji-2027-1794789841805",
+  "https://www.antaranews.com/berita/5842491/pemerintah-umumkan-besaran-pelunasan-biaya-haji-per-embarkasi (disebut nama, tanpa link)",
+  "https://www.antaranews.com/berita/5540336/calon-haji-papua-barat-papua-barat-daya-berangkat-ke-tanah-suci-9-mei (konteks embarkasi Makassar, tanpa link)"
+ ],
+ "haji_go_id": "pabar + https://pabar.haji.go.id/berita/kemenhaj-papua-barat-dorong-seluruh-calon-jemaah-tuntaskan-pelunasan-haji-2027-1794789841805 (referenceUrl kosong di API; URL dibentuk dari slug)",
+ "notes": "BPKH DIGUGURKAN: rilis terbaru yang ditemukan 'BPKH Perluas Akses Informasi, 5,7 Juta Jemaah Mudah Pantau Pengelolaan Dana Haji' (10 Nov 2026) - bpkh.go.id 403 dan tidak ada media allowlist yang memuat isinya (hanya cuplikan judul), jadi dilewati sesuai aturan. Rilis BPKH lain (Anugerah Jurnalistik diperpanjang 23 Nov, rekrutmen, Balik Kerja Bareng) tidak relevan/bukan baru; berita BPKH di media (Rp8,83 T nilai manfaat 2027, risiko Rp6,87 T) sudah lama (Agt-Okt). Dipakai cadangan pabar. Sudut beda dari 18516 (lima syarat lunas), 18517 (layanan BSI Balangan), 18520 (cek istithaah): target pelunasan 100% Papua Barat dan kuota tahun lalu tak terserap. Apel tertulis Senin (16/11/2026) sesuai rilis. Pabar jangan dipakai slot 15:00 (cadangannya) karena sudah dipakai di sini."
+}

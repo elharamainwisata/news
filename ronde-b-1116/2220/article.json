@@ -1,0 +1,27 @@
+{
+ "slot": "2026-11-16T22:20:00",
+ "category": 32,
+ "title": "Jemaah Haji Cadangan Ende Jalani Pemeriksaan Kesehatan Tahap I, Ini Bekal sebelum ke Puskesmas",
+ "excerpt": "Sebanyak 14 jemaah haji cadangan 2027 di Ende jalani pemeriksaan kesehatan tahap I. Siapkan riwayat penyakit, daftar obat, dan latihan jalan kaki sejak dini.",
+ "tags": [34, 43, 42, 2098, 1711],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/2220/pemeriksaan-kesehatan-jemaah-haji-cadangan-puskesmas-kotaratu-ende.jpg",
+   "alt": "Petugas mencatat data jemaah haji cadangan lansia saat pemeriksaan kesehatan tahap I di Puskesmas Kota Ratu, Ende",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Di aula bergorden oranye, dua petugas berjilbab duduk di meja dengan laptop dan formulir melayani dua jemaah perempuan lansia berjilbab, satu petugas berdiri di kiri, beberapa jemaah laki-laki berpeci menunggu di kursi belakang; papan di dinding bertuliskan 'Pemerintah Kabupaten Ende, Dinas Kesehatan, Puskesmas Kotaratu, Komitmen Bersama'.",
+   "evidence": "Thumbnail resmi rilis ntt.haji.go.id 'Kemenhaj Ende Laksanakan Pemeriksaan Kesehatan Tahap I Bagi Jemaah Haji Cadangan Tahun 1448 H/2027 M' (12 Nov 2026, lokasi Puskesmas Kota Ratu); https://ntt.haji.go.id/uploads/general/fc0f8776-e6c0-4767-b13c-b539f012f29d-1794464155927.jpeg; lebar asli 1280 px sehingga final 1280x720 (tidak di-upscale)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 513,
+ "sources": [
+  "https://ntt.haji.go.id/berita/kemenhaj-ende-laksanakan-pemeriksaan-kesehatan-tahap-i-bagi-jemaah-haji-cadangan-tahun-1448-h2027-m-1794464155931",
+  "https://haji.go.id/berita/sosialisasikan-implementasi-kmhu-kemenhaj-perjelas-standar-istitaah-kesehatan-jemaah-1794799555886 (konteks kutipan dr. Muhammad Imran, disebut tanpa link)",
+  "Internal: 17278 (pembekalan cadangan Ende), 18369 (Bandung, wajib puasa & surat istithaah syarat pelunasan)"
+ ],
+ "haji_go_id": "ntt + https://ntt.haji.go.id/berita/kemenhaj-ende-laksanakan-pemeriksaan-kesehatan-tahap-i-bagi-jemaah-haji-cadangan-tahun-1448-h2027-m-1794464155931 (referenceUrl kosong di API; URL dari slug). Konteks tambahan: pusat KMHU 82/2026 (peristiwa Palembang 12/11 yang juga jadi dasar 17902 dari rilis sumsel; dipakai hanya sebagai konteks kutipan, bukan sumber utama).",
+ "notes": "Rilis Ende berbeda dari 17278 (pembekalan 5 Nov). Satu jemaah cadangan yang tidak hadir karena meninggal dunia sengaja tidak disebut agar nada tetap netral (ditulis 'antara lain menunda keberangkatan dan berada di luar kota'). Tanpa sisipan: Drive 'Footage pemeriksaan kesehatan' hampir semua video + IMG_1217 (close-up tensi, sudah ditolak paket lama); Drive 'Jalan pagi' hanya foto grup depan hotel (bukan aktivitas jalan). Calon digugurkan: pusat 'Sosialisasikan Implementasi KMHU' (peristiwa sama dengan 17902), Yapen jalan santai & senam (mirip Lifestyle 18477 Sikka jalan santai 15 Nov), Maluku 'Moluccas Financial Days' (sudah 18315), Soppeng outbound (17729), Malut fisik & mental (3 Nov, lama), Dairi/Tabalong olahraga pegawai (internal kantor, bukan jemaah). Tips praktis (tanya perlu puasa, bawa riwayat penyakit & daftar obat, jalan kaki bertahap, konsultasi dokter) berupa saran umum yang diturunkan dari sumber, tanpa angka karangan."
+}

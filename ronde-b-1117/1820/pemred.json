@@ -1,0 +1,31 @@
+{
+ "post_id": 18725,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Dokumentasi grup memperlihatkan jemaah singgah di kawasan perbukitan berbatu",
+   "new": "Selama di Tanah Suci, jemaah singgah di kawasan perbukitan berbatu"
+  },
+  {
+   "old": "Foto bertanggal Selasa (25/8/2026) menunjukkan puluhan jemaah berfoto bersama",
+   "new": "Pada Selasa (25/8/2026), puluhan jemaah berfoto bersama"
+  },
+  {
+   "old": "Dokumentasi bertanggal sama juga memperlihatkan rombongan duduk lesehan",
+   "new": "Rombongan juga sempat duduk lesehan"
+  },
+  {
+   "old": "Dokumentasi bertanggal Jumat (28/8/2026) memperlihatkan jemaah laki-laki sudah mengenakan",
+   "new": "Pada Jumat (28/8/2026), jemaah laki-laki sudah mengenakan"
+  },
+  {
+   "old": "Foto bertanggal Sabtu (29/8/2026) menunjukkan rombongan berkumpul di pelataran Ka’bah pada malam hari.",
+   "new": "Setibanya di Makkah, rombongan berkumpul di pelataran Ka’bah pada malam hari."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (Quba): ~40 jemaah berseragam biru tua membentangkan spanduk Elharamain Wisata Silver di halaman kerikil merah, empat menara dan kubah putih Masjid Quba di belakang - LOLOS (Drive; spanduk memuat rentang tanggal grup hanya di dalam gambar, tidak di teks/alt/caption). Sisipan Zadal Jabal: satu jemaah perempuan bergamis krem bertopi berdiri seluruh badan di depan kedai batu bertuliskan ZADAL JABAL dengan gapura bunga merah muda dan papan Madinah Rose Ice Cream - LOLOS (Drive, bukan close-up). Sisipan Ka'bah: jemaah laki-laki berihram berdiri dan perempuan bermukena hitam duduk di pelataran Ka'bah malam hari - LOLOS (Drive). Sisipan Jabal Rahmah: rombongan berseragam hitam dengan payung dan bendera biru membentangkan spanduk, bukit batu bertugu putih di belakang - LOLOS (Drive). Tidak ada foto bandara/keberangkatan.",
+ "catatan": "Semua 4 gambar dari album Drive 24 AGUSTUS 2026 SILVER (id file tercatat di article.json); alt/caption tanpa tanggal keberangkatan, caption 'Foto: Dokumentasi Elharamain Wisata' (foto dari peristiwa yang diberitakan). Teks tanpa tanggal keberangkatan, tanpa nama jemaah/kutipan jemaah/maskapai/hotel; tanggal yang tersisa adalah tanggal kegiatan (hari-tanggal 25-31/8/2026 cocok dengan kalender). Perbaikan: 5 kalimat meta 'foto/dokumentasi bertanggal ... memperlihatkan' ditulis ulang jadi kalimat berita biasa; tanggal Sabtu 29/8 untuk foto Ka'bah dihapus karena hanya stempel kirim WhatsApp 05.10 (tidak pasti tanggal ambil). Link keluar 1 (detikHikmah) dibuka: artikel benar, kutipan hadis 'Sesungguhnya Uhud adalah gunung yang mencintai kami dan kami pun mencintainya' (HR Bukhari dan Muslim) persis. Gapura 'loves us, and we love it' terlihat di raw/276.jpg. 2 link internal; URL salah satunya (slug group-8-november-...) memuat tanggal di slug post lama, teks link sudah tanpa tanggal - tidak diubah. Tidak bisa diverifikasi sendiri (hanya dari catatan penulis/lembar kontak): foto 25/8 masjid berkubah, payung Nabawi 26/8, unta/kuda 27/8, ihram di Madinah dan kereta cepat 28/8; tanggal kegiatan berasal dari stempel WhatsApp. Judul 89 karakter, excerpt 142 karakter, satu kalimat - OK. 'Program umrah 10 hari' tertulis di spanduk."
+}

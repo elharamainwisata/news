@@ -1,0 +1,42 @@
+{
+ "slot": "2026-11-18T09:40:00",
+ "category": 27,
+ "title": "Masjid Namirah di Arafah, Berdiri di Lembah Tempat Rasulullah SAW Menyampaikan Khutbah Haji Wada",
+ "excerpt": "Masjid Namirah di Arafah berdiri di lembah tempat khutbah Haji Wada, dibangun sejak era Abbasiyah dan kini menampung sekitar 350.000 jemaah.",
+ "tags": [
+  34,
+  171,
+  163,
+  545,
+  977
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/0940/masjid-namirah-arafah-spa.jpg",
+   "alt": "Masjid Namirah di Arafah dengan tiga menara bercahaya hijau pada malam hari dan jemaah berihram di pelatarannya",
+   "caption": "",
+   "seen": "Foto malam Masjid Namirah: bangunan panjang putih berjendela lengkung diterangi lampu kuning-hijau, tiga menara tinggi utuh hingga puncak, atap hijau, jemaah berpakaian ihram duduk/berjalan di pelataran, deretan atap tenda bercahaya di latar depan; sisi kiri-kanan latar buram foto yang sama; kredit kecil 'Foto: SPA' di pojok kanan bawah; logo SPA asli terpotong.",
+   "evidence": "SPA N2123165 'Namira Mosque: A Historic Landmark in Arafat' (15/6/2024), https://portalcdn.spa.gov.sa/backend/original/202406/37LBtSWbi1PtjsVWbZacbAM0EWwp66EPyoIFRBAU.jpg (media_images rilis, hashtag 'Namira Mosque'). Crop x190-1600,y40-1066 (logo SPA terbuang), dipasang di tengah 1237x900 dengan latar buram foto yang sama agar bangunan & menara utuh, 1600x900 q82, kredit kecil 'Foto: SPA'. Foto resmi lembaga untuk masjid -> kredit di gambar, caption WP kosong.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/0940/jemaah-melintas-masjid-namirah-spa.jpg",
+   "alt": "Jemaah haji berpayung melintas di samping Masjid Namirah dengan papan penunjuk bertuliskan Namirah Mosque",
+   "caption": "",
+   "seen": "Siang hari: ribuan jemaah berihram berpayung warna-warni berjalan di jalur berpagar merah di samping fasad panjang Masjid Namirah berwarna krem-putih dengan dua menara air besar; papan oranye bertuliskan 'Namirah Mosque / Mosquée De Namira / Nemire Mescidi / مسجد نمرة' terbaca jelas; kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "SPA N2334767 'Arafat's Namirah Mosque Equipped with Advanced Comfort Features for Pilgrims' (5/6/2025), https://portalcdn.spa.gov.sa/backend/original/202506/S9plJSZnYei2R5VTkWtF2J3RK5UzrJEpnJbQ3Xgj.jpg, caption API = judul rilis + papan nama di foto. Crop 0,150,1600,1050 (logo SPA terbuang), 1600x900 q82, kredit 'Foto: SPA'.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 363,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2334767 (SPA 5/6/2025; satu-satunya link keluar)",
+  "https://www.spa.gov.sa/en/N2123165 (SPA 15/6/2024; disebut tanpa link)",
+  "https://ihram.republika.co.id/berita/q9bd25430/mengenal-masjid-namirah-di-arafah (Republika 25/4/2020; hikayat Wadi Uranah, Abbasiyah; disebut tanpa link)",
+  "https://ihram.republika.co.id/berita/qebymg366/sejarah-panjang-masjid-namira-di-padang-pasir-arafah (Republika 31/7/2020; sebagian masjid di luar Arafah)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sejarah evergreen; Masjid Namirah belum pernah jadi artikel tersendiri (hanya disinggung di 16463 Arafah, 29 Okt). Nama raja perluasan sengaja tidak disebut karena sumber berbeda (SPA 2024: era Raja Abdulaziz; Republika: Raja Saud). Kapasitas pakai SPA 2025 (350.000; SPA 2024 menyebut 400.000). Hadis 'Seluruh Arafah tempat wukuf, menjauhlah dari lembah Uranah' (HR Ibnu Majah) dikutip dari pengetahuan umum hadis, mohon dicek redaktur. Calon digugurkan: Sumur Ruma/Bir Utsman (foto Wikimedia CC BY-SA ada, tapi terlalu mirip 18466 Sumur Aris 15 Nov); Masjid Abu Dzar/Sajdah Madinah (foto Wikimedia identitas ragu, deskripsi bertanda tanya); Masjid Ali bin Abi Thalib Madinah (hanya foto interior)."
+}

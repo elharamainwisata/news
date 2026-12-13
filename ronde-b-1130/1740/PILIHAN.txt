@@ -1,0 +1,2 @@
+S2 1740 FINAL (11:12): Kemenag buka pelatihan robotika untuk 350 pesantren (Kompas Cahaya 29/11 https://cahaya.kompas.com/aktual/26K29120500490/kemenag-buka-pelatihan-robotika-untuk-350-pesantren-ini-syaratnya ; rilis kemenag.go.id santri-belajar-rakit-robot...-vXabH tak terbaca curl) | LAIN (pesantren) | gambar stok santri/robotika (Pexels) atau foto resmi. Cadangan: Kemenag sertifikasi musyrif/musyrifah (detik d-8775674 / Kompas 26K30072421590).
+S2 1740 SELESAI (11:17): paket 1740/article.json + content.html, 1 gambar Pexels (tangan merakit robot, tanpa wajah). 466 kata.

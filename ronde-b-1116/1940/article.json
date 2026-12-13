@@ -1,0 +1,39 @@
+{
+ "slot": "2026-11-16T19:40:00",
+ "category": 29,
+ "title": "Manasik Mandiri Kemenhaj Merauke, Calon Jemaah Haji 2027 Dibekali Rencana Perjalanan dan Istithaah",
+ "excerpt": "Kemenhaj Merauke menggelar manasik mandiri calon jemaah haji 2027 di Masjid Jami Merauke, membahas rencana perjalanan haji dan persiapan istithaah kesehatan.",
+ "tags": [
+  34,
+  1284,
+  43,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/1940/utama-manasik-mandiri-merauke.jpg",
+   "alt": "Calon jemaah haji Merauke duduk di karpet hijau Masjid Jami Merauke menyimak pemateri di depan layar proyektor",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Interior masjid berpilar putih-emas dengan kaligrafi hijau di mihrab; puluhan jemaah, sebagian besar perempuan berjilbab, duduk membelakangi kamera di karpet hijau menghadap seorang pemateri berpeci putih di depan layar proyektor.",
+   "evidence": "thumbnail rilis papua.haji.go.id: https://papua.haji.go.id/uploads/general/df9bcfa6-22ad-43a2-a46f-1d79f02d0913-1794790143538.jpeg (rilis: manasik di Masjid Jami Merauke)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/1940/sisipan-jemaah-merauke-tanya-jawab.jpg",
+   "alt": "Calon jemaah haji Merauke duduk lesehan di masjid, seorang peserta berbicara memegang mikrofon",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Calon jemaah perempuan dan laki-laki duduk lesehan di karpet hijau masjid yang sama (pilar putih-emas, gorden kuning); seorang ibu berjilbab biru tua memegang mikrofon sambil mengangkat tangan berbicara.",
+   "evidence": "foto di badan rilis papua.haji.go.id: http://papua.haji.go.id/uploads/general/577ee1ef-1ae1-4331-a0a7-246886b3a8a4-1794790129796.jpeg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 467,
+ "sources": [
+  "https://papua.haji.go.id/berita/kemenhaj-merauke-gelar-manasik-mandiri-calon-jemaah-haji-2027-bahas-rencana-perjalanan-dan-istithaah-kesehatan-1794790143559",
+  "post 18379 (jadwal operasional haji 2027 per Kepdirjen PHU 26/2026, dari rilis Kanwil Kalteng)"
+ ],
+ "haji_go_id": "papua https://papua.haji.go.id/berita/kemenhaj-merauke-gelar-manasik-mandiri-calon-jemaah-haji-2027-bahas-rencana-perjalanan-dan-istithaah-kesehatan-1794790143559",
+ "notes": "Nama kepala kantor ditulis sesuai rilis ini 'Amran Alqasdjial' (post 16841 menulis 'Alqasdijal'). Rilis tak menyebut jumlah peserta. Sisipan menampilkan wajah jemaah dalam kelompok (foto resmi Kemenhaj, berita positif); caption tidak mengklaim sesi tanya jawab. Beda dari 16841 (olahraga+kisah karom, 3 Nov). Sudut istithaah dipertahankan sebagai sesi kedua; perlu dicek tidak bertabrakan dengan Lifestyle 22:20 (Ende pemeriksaan kesehatan cadangan)."
+}

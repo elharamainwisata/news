@@ -1,0 +1,16 @@
+{
+ "post_id": 20976,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Cara kerjanya sederhana. Peneliti lapangan",
+   "new": "Peneliti lapangan"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama: kartu tangkapan layar App Store Nusuk Qiyas (kuesioner kepuasan toilet Masjidil Haram, skala 1-5) di atas foto asli Ka'bah dan mataf padat; kredit dalam gambar 'Tangkapan layar: Aplikasi Nusuk Qiyas', caption kosong, tanpa travel: LOLOS.",
+ "catatan": "Dicek iTunes lookup id 6821601432 (sa) dan halaman App Store (HTTP 200): penjual Ministry of Hajj and Umrah, rilis 3/11/2026, v1.0, iOS 16, gratis, khusus peneliti/pengawas terakreditasi, offline, foto, lokasi, QR Kartu Nusuk, capaian harian, multiakun, Arab/Inggris; screenshot 03 cocok (5 butir termasuk kewarganegaraan dan saran terbuka). Link keluar 1; 2 link internal 200 dan relevan (Reports Service ada di artikel Mushaf). topic_type diubah dari UMROH ke LAIN (aplikasi petugas, menyangkut haji-umrah; bukan haji reguler). Astra: BERSIH."
+}

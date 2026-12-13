@@ -1,0 +1,2 @@
+S3-ulang 2100 (klaim 11:30): Paket musyrif DIGUGURKAN induk -> 2100/_gugur/. TOPIK BARU: Kemenag permudah pencatatan nikah lewat Nikah Akbar 145 pasangan Deli Serdang (27/11) - buku nikah + perubahan status KTP/KK langsung, fasilitasi isbat nikah (Wamenag Romo Syafii; Kompas Cahaya 28/11 26K28070800690) | LAIN (KUA) | foto stok akad/buku nikah (Pexels). Cadangan: IAEI Irfan Syauqi Beik VP IAIE (Republika 28/11).
+-> SELESAI 11:22: 2100/article.json, 2 foto resmi Kemenag (kredit kecil di gambar), 506 kata, fin.py lolos

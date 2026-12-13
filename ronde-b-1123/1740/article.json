@@ -1,0 +1,37 @@
+{
+ "slot": "2026-11-23T17:40:00",
+ "category": 23,
+ "title": "BI Rate Naik Jadi 6 Persen, Tabungan Haji Tetap Jadi Andalan Bank Syariah Himpun Dana",
+ "excerpt": "Kenaikan BI Rate ke 6 persen tak menyurutkan minat menabung haji. Dana tabungan haji di bank syariah tumbuh 14 persen dan ikut menopang dana pihak ketiga.",
+ "tags": [
+  34,
+  300,
+  342,
+  259,
+  594
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1123/1740/uang-rupiah-dolar-tabungan-haji.jpg",
+   "alt": "Tumpukan uang rupiah pecahan 100.000 berpita Rp10.000.000 di atas lembaran dolar AS",
+   "caption": "",
+   "seen": "Tiga gepok uang kertas Rp100.000 berpita cokelat bertuliskan Rp.10.000.000 (logo BI di lembar uang) bertumpuk di latar hitam, di bagian bawah terhampar lembaran 100 dolar AS; tanpa orang, tanpa watermark media.",
+   "evidence": "Pexels 40996019 (raw/px_40996019.jpg 1600x2400, unduhan subagen sebelumnya) -> crop 16:9 1600x900. Stok gratis tanpa caption/kredit. Bukan foto lama: dibandingkan dengan raw/old_* (zakat-serah-dana-rupiah 19307, uang-dolar-nilai-manfaat-haji-khusus 19116, menabung-haji-sejak-muda-rupiah 18971) dan daftar featured image post sejak 16 Nov; grep 40996019 di paket ronde 16-23 Nov kosong.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 478,
+ "sources": [
+  "https://money.kompas.com/read/2026/11/22/110000826/bi-rate-naik-jadi-6-persen-bsi-bidik-pertumbuhan-dpk-dari-tabungan-haji (Kompas.com Minggu 22/11/2026 11:00 WIB; link keluar satu-satunya; raw/kompas.html)",
+  "https://halalhub.republika.co.id/berita/totski423/bi-rate-naik-bsi-optimistis-bisnis-perbankan-syariah-tetap-tumbuh (Republika 21/11/2026 07:12 WIB, lokasi Tangerang & kutipan kedua; tanpa link; raw/hh.html; catatan: Republika menulis 'Agustus 2025', Kompas 'Agustus 2026' -> dipakai Kompas)",
+  "https://republika.co.id/share/tovw0s502 (Republika 23/11/2026 06:45 WIB: BI Rate 6%, DF 5,25%, LF 6,75%, RDG Rabu 18/11/2026, sasaran inflasi, GWM BUS/UUS 7,5->6,5->5,5; tanpa link; raw/t.html)",
+  "https://www.antaranews.com/berita/5871579/rupiah-pada-senin-pagi-melemah-jadi-rp18280-per-dolar-as (Antara 23/11/2026 09:10 WIB; tanpa link; raw/rp.html)",
+  "internal 19116 (setoran dolar haji khusus, BPKH Apps), 18315 (tabungan haji di rekening sendiri)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "Cadangan Ronde B. PILIHAN awal (tabungan haji bank syariah, BI Rate 6%) DIVERIFIKASI ulang: raw/ lama (kp, pa, rp, t) tidak memuat tabungan haji; Kompas 22/11 & Republika 21/11 diunduh lalu dibaca. Kontan tidak terjangkau (DNS gagal) -> tidak dipakai; klaim 'OJK' di PILIHAN lama tidak terverifikasi -> tidak dipakai. Nama bank disebut 2 kali sebagai narasumber (jabatan narasumber), tanpa nama program promosi/hadiah. Beda dari 19230 (santri tabungan haji muda OJK Cirebon) dan 18315 (imbauan rekening sendiri): sudut ini BI Rate & DPK bank syariah. Digugurkan: Kemenag undang gubernur bahas pesantren (kemenag.go.id 22/11, isi tidak terbaca, hanya judul); Pesantren Award (Antara 17/11, lama); Pabar mafia haji (dominan haji reguler daerah); Kemenag-FKUB Sulteng tanam pohon (tidak relevan jemaah); BPJPH kolaborasi halal (Antara 20/11, >48 jam)."
+}

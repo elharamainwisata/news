@@ -1,0 +1,29 @@
+{
+ "post_id": 17601,
+ "verdict": "PERBAIKI",
+ "alasan": "Sortir lolos (wakaf/lingkungan, positif; berkaitan umat, tanpa politik). Tanpa nama travel lain (logo sponsor di spanduk foto bukan travel). Fakta dicocokkan dengan BWI 10/11 dan 8/11, Antara 5844091 dan 5839559, Kompas 8/11 (raw/): Selasa (10/11/2026) dan Minggu (29/11/2026) harinya benar; Rp300.000/Rp50.000, Mosaic/IPB, 1.500 pelari, pukul 06.00 WIB, CFD Sudirman-Thamrin/GBK, hadiah umrah 2 pemenang benar; kutipan Menag (BWI dan Antara), Wahyu, Kamaruddin, dan Arief Rohman persis. SALAH: 'Edisi sebelumnya digelar BWI bersama Kementerian Agama dan Baznas'. Menurut BWI 8/11, kolaborasi dengan Kemenag dan Baznas adalah edisi 2024 (pertama), edisi kedua (2025) untuk Palestina, jadi 'edisi sebelumnya' keliru. Kalimat Mosaic hampir menyalin BWI/Antara, jadi ditulis ulang. Catatan: jabatan Wahyu Muryadi 'Bendahara BWI' ikut rilis BWI 10/11; BWI 8/11, Antara, dan Kompas menulis 'Komisioner BWI' (tidak bertentangan, dibiarkan). Gaya: pembuka benar, tanpa tanda pisah panjang, tanpa subjudul/bullet, 523 kata, penutup praktis + CTA baku. Judul 88, excerpt 142 karakter. Tautan internal HTTP 200. bwi.go.id di luar allowlist, tetapi berkas sudah ada di raw/.",
+ "gambar": [
+  {
+   "file": "menag-waqf-run-2026-konferensi-pers-bwi.jpg",
+   "terlihat": "Menag Nasaruddin Umar berjas hitam dan berpeci berbicara di depan mikrofon, diapit tiga pengurus BWI berkaus dan bermedali Waqf Run 2026, latar spanduk ungu 'Road to Waqf Run 2026, Plaza Keong Mas TMII, Minggu 29 November 2026' berlogo BWI dan logo sponsor; kredit kecil 'Foto: BWI' kanan bawah.",
+   "hasil": "lolos: foto resmi rilis BWI 10/11 dari konferensi pers yang diberitakan (figcaption menyebut Ketua BWI dan Menag), nada positif, 16:9; agak lembut karena diperbesar dari 832 px tetapi layak; kredit dalam gambar, caption WP kosong sesuai aturan foto resmi lembaga."
+  },
+  {
+   "file": "panitia-waqf-run-2026-road-to-waqf-run.jpg",
+   "terlihat": "Pria bertopi dan berkaus Waqf Run 2026 berbicara memegang mikrofon merah, diapit perempuan berhijab berkacamata hitam dan seorang pria, latar spanduk Road to Waqf Run 2026 BWI dan pepohonan, ponsel wartawan di tepi bawah; kredit 'Foto: BWI'.",
+   "hasil": "lolos: foto resmi peluncuran Road to Waqf Run 8/11 (BWI, Antara menyebut Wahyu Muryadi di tengah), tajam, nada cocok. Catatan kecil: sisipan berformat 16:9, bukan 4:5 sesuai aturan; tidak wajib diganti karena crop 4:5 akan memotong orang di tepi."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "Ini merupakan penyelenggaraan ketiga. Edisi sebelumnya digelar BWI bersama Kementerian Agama dan Baznas.",
+   "new": "Ini merupakan penyelenggaraan ketiga. Pada 2024, Waqf Run digelar BWI bersama Kementerian Agama dan Baznas."
+  },
+  {
+   "old": "<p>Dana wakaf hijau dari para pelari akan disalurkan melalui yayasan Mosaic (<em>Muslims for Shared Action on Climate Impact</em>) yang dikelola ahli wakaf hutan alumni Institut Pertanian Bogor (IPB).",
+   "new": "<p>Panitia akan menyerahkan dana wakaf hijau itu kepada Mosaic (<em>Muslims for Shared Action on Climate Impact</em>), yayasan yang dijalankan para pakar wakaf hutan lulusan Institut Pertanian Bogor (IPB)."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null
+}

@@ -1,0 +1,15 @@
+{
+ "post_id": 17743,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Rapat dipimpin Plt. Kepala Kanwil Kemenhaj Bali, Muhammad Nasihuddin, dan diikuti perwakilan",
+   "new": "Rapat dihadiri Plt. Kepala Kanwil Kemenhaj Bali, Muhammad Nasihuddin, perwakilan"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (rakor-pelunasan-haji-kanwil-kemenhaj-bali.jpg): pria berpeci hitam dan jas abu-abu berbicara dengan mikrofon di meja rapat berkotak kudapan, di sebelahnya pria berpeci dan berkacamata membaca dokumen di depan laptop berlogo Garuda, layar TV di belakang; dari kolase thumbnail resmi rilis bali.haji.go.id, tidak dinamai - LOLOS. Sisipan (peserta-rapat-pelunasan-bipih-kanwil-kemenhaj-bali.jpg): belasan peserta pria berpeci/jas dan perempuan berjilbab duduk di sepanjang meja rapat di ruang berjendela kayu, pria di kiri berbicara dengan mikrofon; panel kolase rilis yang sama, caption kredit Kemenhaj - LOLOS.",
+ "catatan": "Dicek via API bali.haji.go.id: Rapat Pelunasan BPS Bipih di Ruang Rapat Kanwil Bali, Badung, Selasa (10/11/2026); Plt. Kakanwil Muhammad Nasihuddin; BSI, Bank Muamalat, CIMB Niaga Syariah; target >90 persen tahap I hingga 10/12/2026; kuota 1447 H terisi tanpa open seat; sekitar 660 jemaah diperiksa kesehatan; dua kutipan langsung Nasihuddin persis; loket khusus lansia, literasi nontunai dan penukaran riyal - cocok. Jadwal nasional (08.00-15.00 WIB, tahap II 16-31/12) cocok dengan rilis pusat. Diperbaiki: rilis menyebut Nasihuddin 'menghadiri', bukan 'memimpin' rapat. Link internal pelunasan aktif (HTTP 200). Tidak ada salinan kalimat dominan, frasa AI terlarang, atau travel lain. Catatan redaktur: tema pelunasan juga muncul di slot 15:00 (DKI) dan 10:20 (Mandailing Natal), sudut berbeda."
+}

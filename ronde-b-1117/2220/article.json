@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-17T22:20:00",
+ "category": 32,
+ "title": "Jemaah Haji Cadangan Pulang Pisau Jalani Pemeriksaan Lanjutan, Ini Bekal Kesehatan yang Disiapkan",
+ "excerpt": "Kemenhaj Pulang Pisau mendampingi pemeriksaan kesehatan lanjutan jemaah haji cadangan 2027 di RSUD. Ini bekal yang perlu disiapkan sebelum diperiksa.",
+ "tags": [
+  34,
+  2098,
+  43,
+  42,
+  2096
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/2220/pendampingan-pemeriksaan-kesehatan-jemaah-haji-cadangan-pulang-pisau.jpg",
+   "alt": "Petugas Kemenhaj Pulang Pisau mendampingi calon jemaah haji lansia mengisi formulir di ruang tunggu RSUD Pulang Pisau",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Ruang tunggu berdinding putih: dua pria berkemeja putih (satu berpeci hitam dan berkacamata, berkalung ID card) berdiri di samping pria lansia berpeci dan berbatik hijau yang sedang menandatangani/mengisi formulir di bangku, di sebelahnya perempuan berabaya dan berjilbab hitam (dari samping-belakang). Tidak ada close-up wajah.",
+   "evidence": "thumbnail rilis kalteng.haji.go.id https://kalteng.haji.go.id/uploads/general/a918cfb4-9bce-4610-b3fa-6023c03f34cc-1794808186893.jpeg (raw/thumb.jpg); asli 4032x2268 sudah 16:9, hanya di-resize 1600x900",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 492,
+ "sources": [
+  "https://kalteng.haji.go.id/berita/pastikan-kesiapan-kesehatan-calon-jemaah-haji-kemenhaj-pulang-pisau-lakukan-pendampingan-pemeriksaan-lanjutan-calon-jemaah-haji-cadangan-2027-1794808186907",
+  "https://kemkes.go.id/id/pelaksanaan-istithaah-kesehatan-jemaah-haji (konteks tiga tahap pemeriksaan, tanpa link)",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483 (pelunasan tahap II 50% cadangan, tanpa link)"
+ ],
+ "haji_go_id": "kalteng + https://kalteng.haji.go.id/berita/pastikan-kesiapan-kesehatan-calon-jemaah-haji-kemenhaj-pulang-pisau-lakukan-pendampingan-pemeriksaan-lanjutan-calon-jemaah-haji-cadangan-2027-1794808186907 (referenceUrl API kosong; URL dibentuk dari slug)",
+ "notes": "PERHATIAN TANGGAL: rilis menulis kegiatan 'Kamis (26/11/2026)', padahal rilis diunggah 15/11 23:48 UTC (Senin 16/11 WIB) dan 26 Nov belum terjadi; jelas salah ketik di sumber, sehingga artikel tidak menyebut hari/tanggal kegiatan, hanya tanggal unggah rilis. Rilis tipis (tanpa jumlah jemaah/hasil); konteks tiga tahap pemeriksaan dari halaman Kemenkes 'Pelaksanaan Istithaah Kesehatan Jemaah Haji' (terbit 2016, mengacu Permenkes 15/2016; disebut tanpa link, tanpa tahun) - redaktur boleh cek bila ingin aturan terbaru. Sudut beda dari 18673 (Bengkulu Utara lansia), 18629 (Boalemo tes kebugaran), 18380, 18477, 18427: fokus pendampingan pemeriksaan lanjutan jemaah cadangan + bekal yang dibawa. Tips penutup bersifat umum (bawa daftar obat, hasil lama, patuhi kontrol), tanpa klaim medis. Link internal: 18427, 18380. Tag: 34, 2098 jemaah haji cadangan, 43 istithaah kesehatan, 42 kesehatan haji, 2096 Kalimantan Tengah. Tidak ada gambar sisipan (tidak ada foto kedua yang relevan; Drive 'Footage pemeriksaan kesehatan' tidak dipakai agar foto Elharamain tidak bercampur dengan kegiatan Kemenhaj)."
+}

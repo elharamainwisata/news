@@ -1,0 +1,20 @@
+{
+ "post_id": 20761,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "<p>Di Wilayah Madinah, NCM pada Senin (30/11/2026) memperingatkan hujan lebat disertai angin kencang, hujan es, banjir bandang, dan petir di Yanbu, Al-Hanakiyah, Al-Mahd, Khaybar, Al-Ais, dan Al-Rayis. Keesokan harinya, Selasa (1/12/2026), SPA melaporkan hujan lebat turun di Kota Madinah dengan langit yang masih berawan. Sebelumnya redaksi telah mengulas imbauan agar <a href=\"https://news.elharamainwisata.com/hujan-guyur-madinah-jemaah-umrah-diimbau-jauhi-aliran-wadi-dan-pantau-peringatan-ncm/\">jemaah umrah menjauhi aliran wadi dan memantau peringatan NCM</a> saat hujan mengguyur kota itu.</p>",
+   "new": "<p>Di Wilayah Madinah, NCM pada Senin (30/11/2026) <a href=\"https://news.elharamainwisata.com/hujan-guyur-madinah-jemaah-umrah-diimbau-jauhi-aliran-wadi-dan-pantau-peringatan-ncm/\">memperingatkan hujan lebat</a> disertai angin kencang, hujan es, banjir bandang, dan petir di Yanbu, Al-Hanakiyah, Al-Mahd, Khaybar, Al-Ais, dan Al-Rayis. Peringatan itu berlaku mulai pukul 23.00 waktu setempat hingga Selasa (1/12/2026) pukul 13.00. Pada hari Selasa itu, SPA melaporkan hujan lebat turun di Kota Madinah dengan langit yang masih berawan.</p>"
+  },
+  {
+   "old": "banjir bandang, dan petir. Sehari kemudian, Rabu (2/12/2026)",
+   "new": "banjir bandang, dan petir. Kondisi tersebut diperkirakan berlangsung hingga pukul 18.00 waktu setempat. Sehari kemudian, Rabu (2/12/2026)"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "NCM Saudi memprakirakan peluang hujan di atas rata-rata di sebagian Makkah mulai Desember dan sebagian Madinah mulai Januari hingga Februari 2027.",
+ "topic_type": "UMROH",
+ "gambar": "utama-jemaah-berdoa-depan-kabah-hujan-makkah.jpg: dua jemaah perempuan tampak belakang berdoa menghadap Ka'bah saat gerimis, jemaah berihram di latar, sisi kiri-kanan buram, kredit kecil 'Foto: SPA' tanpa logo (SPA N2741431, hujan Makkah 2/12). LOLOS (umrah, bukan foto haji).",
+ "catatan": "Dicek live portalapi.spa.gov.sa: N2739846 (prakiraan musiman: persen, wilayah Des/Jan/Feb, suhu 55-80% dan +2C, cocok), N2740607 (red alert Al-Jumum, sampai 18.00), N2741431 (hujan ringan Makkah 2/12), N2740162 (hujan lebat Madinah 1/12 dini hari). Peringatan Yanbu dkk tidak ada di sources paket; diverifikasi di arsip SPA N2740000 (ronde-a-1201/1320/raw) termasuk jam 23.00-13.00. Link keluar 1 (SPA N2739846, hidup); 2 link internal hidup. Excerpt lama keliru (Madinah tidak masuk daftar Desember). Kalimat 'Sebelumnya redaksi telah mengulas' dihapus, link dipindah ke anchor. Catatan: prakiraan musiman dan peringatan Madinah yang sama sudah dimuat sebagian di artikel kita 1/12 (1201/1320); sudut hari ini (rinci per bulan) masih layak."
+}

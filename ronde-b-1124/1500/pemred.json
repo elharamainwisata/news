@@ -1,0 +1,23 @@
+{
+ "post_id": 19522,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": " Istilah baru menekankan salat berjamaah di Masjid Nabawi tanpa mematok jumlah tertentu.",
+   "new": ""
+  },
+  {
+   "old": "agar sama dengan pembagian zona resmi pemerintah Arab Saudi. Dengan penamaan yang seragam, jemaah dan petugas diharapkan tidak bingung saat mencari lokasi tenda di lapangan.",
+   "new": "agar selaras dengan tata ruang dan zonasi resmi pemerintah, sehingga jemaah tidak bingung saat berada di lapangan."
+  },
+  {
+   "old": " Rincian jadwal di Madinah tetap mengikuti program masing-masing penyelenggara.",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: sekitar 20 jemaah pria berjubah hitam berkalung ID card berfoto di pelataran Masjid Nabawi dengan Kubah Hijau, kubah perak, dan menara di latar, siang cerah (Drive Elharamain, ilustrasi tanpa caption) - LOLOS. Sisipan: malam di pelataran berkarpet Masjid Nabawi, jemaah perempuan bermukena dan pria berpeci duduk bersaf menghadap seorang pria berpeci di sajadah, menara dan payung Nabawi menyala, wajah dari belakang, tanpa caption - LOLOS.",
+ "catatan": "Topik: HAJI REGULER tetapi kebijakan nasional (SKMHN, Direktur Bina Jemaah Haji Reguler pusat) yang juga relevan bagi calon haji plus/umrah (istilah Arbain di Nabawi); satu-satunya haji reguler hari ini -> boleh. Dicek dengan API haji.go.id (rilis 21/11 pusat) + detikHikmah d-8765142 (Senin 23/11/2026 09:30 WIB): Afief Mundzir & jabatan, diklat PPIH daring Minggu (22/11/2026), >200.000 jemaah, 527 kloter, 20-30% lansia (45.000-65.000), 60-75% risti, istilah Arbain->Salat 5 Waktu di Masjid Nabawi, Mina Jadid->Zona 3/4/5, Mabit Murur di bus, badal Arafah, tanazul/badal lontar, larangan fatwa pribadi/mabit di luar zona, kutipan rukhsah persis - semua cocok. Dihapus/diperbaiki klaim tambahan yang tidak ada di sumber: 'tanpa mematok jumlah tertentu', 'zona resmi pemerintah Arab Saudi'/'mencari lokasi tenda', 'Rincian jadwal di Madinah mengikuti program penyelenggara'. Link keluar 1 (haji.go.id, halaman yang dikutip) + 1 internal. Kalimat 'Salat Arbain tidak termasuk rukun maupun wajib haji' dari artikel internal 17844, fikih umum, dibiarkan. Gaya bersih, tanpa frasa terlarang."
+}

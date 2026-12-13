@@ -1,0 +1,20 @@
+{
+ "post_id": 20315,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Dalam panduan Kemenhub, power bank hingga 100 watt-jam (Wh)",
+   "new": "Dalam panduan yang dibagikan Bandara Kepi, power bank hingga 100 watt-jam (Wh)"
+  },
+  {
+   "old": "Di bandara, petugas keamanan penerbangan (Avsec) memeriksa label kapasitas power bank milik penumpang.",
+   "new": "Di Bandara Kepi, petugas keamanan penerbangan (Avsec) membantu memeriksa label kapasitas power bank milik penumpang."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama: ponsel hitam (layar 11%) diisi daya lewat kabel oranye dari power bank hitam di atas meja kayu, tanpa merek/logo/orang - LOLOS (Pexels 37475677, tanpa caption). Tanpa sisipan.",
+ "catatan": "Sumber resmi & bertanggal dibuka (raw + link Kepi dicek ulang 200): (1) UPBU Kepi, Ditjen Hubud Kemenhub, 05/08/2026 (Rabu, cocok): IM Menhub No. 3/2026, wajib tas jinjing/kabin, dilarang bagasi tercatat, bebas s.d. 20.000 mAh/100 Wh, 100-160 Wh (20.000-32.000 mAh) wajib lapor & persetujuan maskapai, >160 Wh/tanpa label dilarang, tak boleh dipakai mengisi daya selama terbang, kebakaran litium di kargo sulit dipadamkan, 'Tiga Aksi Utama Petugas Avsec' (periksa label, pamflet), kutipan Kepala UPBU soal penumpang belum tahu. (2) UPBU Tanjung Harapan 14 August 2026: isu dilarang total tidak benar, SE Ditjen Hubud 015/2018, kabin/kantong kursi, 100-160 Wh maks 2 unit, thermal runaway (sel rusak, arus pendek, benturan). (3) Kompas Travel 13/4/2026: ICAO maks 2 per penumpang, dilarang isi daya, berlaku Jumat 27/3/2026 (hari cocok). Perbaikan: 'panduan Kemenhub' untuk angka mAh -> 'panduan yang dibagikan Bandara Kepi' (konversi mAh hanya dari pamflet Kepi; Kompas/Korea memakai 160 Wh = 43.000 mAh); 'Di bandara, petugas Avsec memeriksa' digeneralisasi -> 'Di Bandara Kepi ... membantu memeriksa'. Catatan: Kompas 31/7/2026 menyebut acuan RI SE Ditjen Hubud No. 02/2023, sedangkan Tanjung Harapan menyebut SE 015/2018 - di artikel SE 015/2018 diatribusikan ke Tanjung Harapan, jadi aman, tetapi dasar hukum SE berbeda antar-sumber. Penutup bertanggal 'per Agustus 2026'. Link keluar 1 (Kepi, 200), internal 2 hidup (200). Judul 78 kar, excerpt 148 kar satu kalimat. Tak ada topik power bank di 14 hari. Tanpa travel/maskapai disebut di teks."
+}

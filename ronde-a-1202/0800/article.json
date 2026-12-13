@@ -1,0 +1,33 @@
+{
+ "slot": "2026-12-02T08:00:00",
+ "category": 29,
+ "title": "Saudi Buka Pendaftaran Haji 1448 H lewat Nusuk Hajj, Khusus Negara Program Haji Langsung",
+ "excerpt": "Kemenhaj Saudi membuka pendaftaran haji 1448 H lewat Nusuk Hajj bagi negara Program Haji Langsung, sedangkan jemaah Indonesia tetap mendaftar lewat Kemenhaj RI.",
+ "tags": [
+  34,
+  135,
+  1703,
+  36
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1202/0800/nusuk-hajj-registrasi-1448-layar-resmi.jpg",
+   "alt": "Tangkapan layar situs resmi Nusuk Hajj berisi tombol Start Registration di ponsel, berlatar jemaah haji di Jabal Rahmah, Arafah",
+   "caption": "",
+   "seen": "Ponsel besar di kanan menampilkan halaman beranda hajj.nusuk.sa: logo Nusuk Hajj, judul 'Nusuk Hajj Your Gateway to a Journey of a Lifetime', teks 'overseen by the Ministry of Hajj and Umrah, offering pilgrims from serviced countries', tombol 'Start Registration' dan 'Registration Assistance'; latar foto asli ribuan jemaah berihram berpayung di bukit Jabal Rahmah Arafah dengan tugu di puncak; kredit kecil 'Tangkapan layar: Nusuk Hajj'. Judul tertebak karena gambar menunjukkan layar pendaftaran Nusuk Hajj di atas suasana wukuf haji di Arafah.",
+   "evidence": "Layar: tangkapan layar asli https://hajj.nusuk.sa/ (emulasi iPhone 14 Pro Max, browser OpenClaw, 2 Des 2026 ±05:05 WIB), isi tidak diubah, diberi bingkai ponsel. Latar: Pexels 12765575 'Pilgrims in white garments gather on Mount Arafat for the important Hajj ritual' (https://www.pexels.com/photo/muslim-pilgrims-on-the-hill-12765575/, Pexels License, tanpa kredit). Catatan: foto Pexels lain dari bukit yang sama (12765598) dipakai sebagai separuh panel 20170 (30 Nov) - foto berbeda, sudut lain; induk/Pemred boleh menilai.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN (KABAR NUSUK - Nusuk Hajj; relevan HAJI PLUS sebagai klarifikasi jalur)",
+ "word_count": 0,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2740945",
+  "https://portalapi.spa.gov.sa/api/v1/news/N2740945?locale=en",
+  "https://hajj.nusuk.sa/ServicedCountries"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "KABAR NUSUK. SPA N2740945 (1 Des 2026 19:21 GMT). Daftar negara dari laman ServicedCountries Nusuk Hajj (variabel country di HTML, bertajuk 'Serviced Countries Included For Nusuk Hajj 1447 H - 2026 G', 128 entri, tanpa Indonesia). Tanggal Masehi 15 Rajab/1 Syakban 1448 sengaja tidak dikonversi. Tidak menyebut layanan 'global pilgrim request/register your interest' agar tak terbaca ajakan WNI. Sisipan layar ServicedCountries gagal (browser screenshot timeout) -> tanpa sisipan."
+}

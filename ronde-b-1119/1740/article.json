@@ -1,0 +1,31 @@
+{
+ "slot": "2026-11-19T17:40:00",
+ "category": 23,
+ "title": "Dahnil Ceritakan Jemaah Gadai Sawah demi Lunasi Haji: Bukan Orang Mampu, tapi Berusaha Mampu",
+ "excerpt": "Wamenhaj Dahnil Anzar Simanjuntak menceritakan jemaah lansia Aceh Tamiang yang melunasi haji dari gadai sawah, lalu utangnya dilunasi lewat bantuan UEA.",
+ "tags": [
+  34,
+  46,
+  298,
+  324,
+  590
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/1740/wamenhaj-dahnil-pengajian-gorontalo.jpg",
+   "alt": "Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak berbicara di hadapan calon jemaah haji di Masjid Al-Muqarrabin Gorontalo",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berkemeja putih, peci hitam, berkacamata memegang mikrofon berdiri di tengah ruang masjid, dikelilingi puluhan pria berbaju putih dan berpeci yang duduk lesehan; latar spanduk 'Sosialisasi Regulasi Pendaftaran dan Pembatalan Haji Reguler, Masjid Al-Muqarrabin, 01 Novem...' dan ornamen geometris masjid.",
+   "evidence": "thumbnail rilis gorontalo.haji.go.id (https://gorontalo.haji.go.id/uploads/general/842e73b9-a165-4bb3-97f0-8b43ae2251b7-1794975558590.jpeg) untuk berita Dahnil di Masjid Al-Muqarrabin 1/11/2026; spanduk di foto cocok tempat & tanggal",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 499,
+ "sources": [
+  "https://gorontalo.haji.go.id/berita/cerita-dahnil-tentang-makna-pengorbanan-jemaah-indonesia-1794975558600"
+ ],
+ "haji_go_id": "gorontalo https://gorontalo.haji.go.id/berita/cerita-dahnil-tentang-makna-pengorbanan-jemaah-indonesia-1794975558600 (referenceUrl kosong, link dicek 200)",
+ "notes": "Rilis UTAMA 17:40 (Kaltim SIGAP) DIGUGURKAN: isinya (tahapan penerimaan-verifikasi-klarifikasi-analisis-mediasi, empat tujuan, pemakaian di Kanwil, pengawasan umrah di bandara paperless) sudah seluruhnya dimuat post 17169 (7 Nov); info baru hanya pelatihan Kanwil Kaltim, terlalu tipis. Cadangan DIY dipakai slot 15:40, jadi 17:40 memakai cadangan Gorontalo 'Cerita Dahnil' -> slot 21:00 TIDAK boleh memakai cadangan Gorontalo ini (pakai sulbar). Peristiwa 1/11 sempat disebut sekilas di post 16837 (sudut penipuan/mafia), sudut kisah pengorbanan/70 persen/20 persen berutang/bantuan UEA belum pernah ditulis. Angka 'sekitar 200 jemaah Aceh penerima bantuan' dari rilis sengaja tidak dipakai karena berbeda dengan post 14302 (32 jemaah Aceh). Subsidi Rp3,2 juta ditulis sebagaimana disinggung Dahnil (rilis tidak merinci). Berita bernada positif (utang dilunasi), sebut banjir hanya sebagai latar; foto resmi haji.go.id, bukan Elharamain. Link keluar 1; internal 14302 dan 17170."
+}

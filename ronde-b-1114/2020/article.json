@@ -1,0 +1,39 @@
+{
+ "slot": "2026-11-14T20:20:00",
+ "category": 28,
+ "title": "Mudahkan Urusan Sesama Jemaah, tapi Saf Pertama Jangan Dilepas: Renungan Kaidah Itsar",
+ "excerpt": "Khutbah NU Online mengajak memudahkan urusan sesama, sementara kaidah fikih membatasi itsar dalam ibadah. Bekal sikap jemaah selama di Tanah Suci.",
+ "tags": [
+  34,
+  113,
+  1835,
+  687
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/2020/zikir-bersama-jemaah-tenda.jpg",
+   "alt": "Jemaah berpakaian ihram dan mukena duduk bersama membentuk lingkaran di dalam tenda ber-AC sambil berzikir",
+   "caption": "",
+   "seen": "Puluhan jemaah laki-laki berihram dan jemaah perempuan bermukena putih serta abaya hitam duduk melingkar di karpet dalam tenda putih ber-AC, sebagian memegang buku doa; foto tegak di tengah dengan latar kiri-kanan versi buram (komposit 1600x900).",
+   "evidence": "Drive Elharamain perpustakaan 1cg353egFOuGmZVuvhLQ3KhUdHNiv-3x9 > 'Doa & zikir bersama' (14-eKogYZvmqAORX0geInkafZOOEMDsZA), video IMG_5610.MOV (file 1GJsjNQiB2shdyhWofII_556s0BkWspMn), bingkai thumbnail Drive 1080x1920; komposit 1600x900 (foto setinggi 900 di tengah + latar GaussianBlur 30, gelap 30%), q82. Belum dipakai 7 hari (grep ID di semua article.json ronde-*/kegiatan-*). Ilustrasi Elharamain -> tanpa caption.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/2020/jemaah-duduk-sejajar-zikir.jpg",
+   "alt": "Deretan jemaah laki-laki berpakaian ihram duduk bersila berdampingan membaca buku doa di dalam tenda",
+   "caption": "",
+   "seen": "Delapan jemaah laki-laki berihram duduk bersila berjajar di karpet dalam tenda, membaca buku doa kecil, botol air mineral dan tas di depan mereka, kasur lipat abu-abu di belakang.",
+   "evidence": "Drive perpustakaan > 'Doa & zikir bersama' (14-eKogYZvmqAORX0geInkafZOOEMDsZA), video IMG_1825.MOV (file 1ZnW5imVxQVJmx6UN7Cdt_V-1jM28J6WB), thumbnail Drive 1080x1920, crop 16:9 y830-1438 lalu 1200x675 q82. Ilustrasi tanpa caption. Sisipan setelah paragraf ke-4.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 528,
+ "sources": [
+  "https://islam.nu.or.id/khutbah/khutbah-jumat-memudahkan-urusan-orang-lain-jalan-menuju-ridha-allah-GdW5v (DITAUTKAN, satu-satunya link keluar)",
+  "https://lampung.nu.or.id/kiai-menjawab/bolehkah-mendahulukan-orang-lain-dalam-ibadah-ini-hukumnya-menurut-islam-H1EHq (disebut nama, tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Hikmah evergreen: memudahkan urusan orang lain (khutbah NU Online, Ajie Najmuddin, 3/9/2026: HR Muslim, Al-Jurdani Al-Jawahirul Lu'luiyah hal 510, Nashaihul Ibad, Al-Maidah 2 + Al-Ibriz) + kaidah itsar fil qurab makruh (NU Online Lampung, Yudi Prayoga, 22/11/2024; Syekh 'Izzuddin dalam Al-Asybah wan Nazha'ir hal 226). Semua kutipan dari dua naskah yang dibaca utuh. Beda dari Hikmah 14 hari (malu, amarah, rendah hati, ikhlas, tobat, amanah, sabar-syukur, dll.). Link internal: 17493 (menahan amarah), 17905 (jam Raudhah). Contoh lift/zamzam/antar jemaah tersesat adalah penerapan redaksi, bukan kutipan sumber. Calon digugurkan: khutbah 'mendahulukan nafkah keluarga sebelum sedekah' (kurang terkait jemaah), 'membahagiakan orang lain' (tumpang tindih dengan khutbah terpilih). Foto: dua bingkai video dari sesi zikir yang sama di tenda (lokasi tidak disebut di teks/alt); wajah jemaah laki-laki di sisipan cukup jelas (foto grup, bukan close-up) -> redaktur boleh drop sisipan bila ragu."
+}

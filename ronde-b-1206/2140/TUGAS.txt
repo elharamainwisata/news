@@ -1,0 +1,4 @@
+SLOT 2140, 2026-12-06T21:40:00, Wisata Halal (31): destinasi religi/halal (Indonesia, Turki, Mesir, Saudi, Asia, dll.).
+Cek dobel grep c[31] judul_14hari.txt DAN search WP arsip. 14 hari: Sheikh Zayed, Kristal Terengganu, Sultan Singapura, Ulu Cami Bursa, Ar-Rahmah Jeddah, Putra Putrajaya, Al-Bassam, Hassan II, Kubah Emas Depok, Sang Cipta Rasa, Agung Palembang, Penyengat, Sunan Ampel. Pertimbangkan Mesir/Turki/Indonesia lain (variasikan, tidak harus masjid).
+Sumber resmi/kredibel yang terbaca (situs pemerintah/UNESCO/Antara/Kemenpar/NU Online dll.); jam buka/tiket hanya bila bertanggal jelas. Foto asli tempat itu berbukti identitas (Pexels/CC0 tanpa kredit; CC BY-SA hanya masjid, kredit kecil).
+Slot 1940 (Sejarah) mengambil situs Makkah/Madinah: hindari.

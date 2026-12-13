@@ -1,0 +1,75 @@
+{
+ "content_hash": "2ecdcae977078c4bc43924252a5c7dd451c948ea",
+ "blocks": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "hash": "150c29565845a44cee14e2f7d0ac67587d55a22b"
+  },
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "hash": "2e6b94fbda99630d6f5cb93bba922dc796f78029"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "hash": "bfc959dd6bf2bd51b9521a9859bcb0448ddc5c9f"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "hash": "b3cbd2b7e54902bf74f2864d81d7d7eea2d06988"
+  },
+  {
+   "index": 4,
+   "type": "core/image",
+   "hash": "8670694c35c8508b04fafd0d4a70a50d3f590c36"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "hash": "7271e64d3ad5c587af56c84846d981b26b23d5b6"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "hash": "f9053083d3c42e657a7e67206cc6c6c07893cfc7"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "hash": "8b40d8e03c64c070c7e58e18de887fbcd911bfef"
+  },
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "hash": "d8b819064e3e459b8738b41b180e5aa1de813aba"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "hash": "051c095f9c16cfa6337c8a6d94fa2046a5678472"
+  },
+  {
+   "index": 10,
+   "type": "core/paragraph",
+   "hash": "21d2f810f0551ce3481ccafe48355a3d77ae6f21"
+  }
+ ],
+ "edits": [
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "old_hash": "f9053083d3c42e657a7e67206cc6c6c07893cfc7",
+   "new_markup": "<!-- wp:paragraph --><p>Adab ini tidak berhenti setelah Rasulullah SAW wafat. Dalam tulisan <a href=\"https://www.nu.or.id/tasawuf-akhlak/perhatikan-lima-etika-ini-saat-ziarah-ke-makam-rasulullah-tzqMv\">NU Online</a> yang menyarikan kitab <em>Al-Hajj: Fadhail wa Ahkam</em> karya Sayyid Muhammad bin Alawi Al-Maliki, disebutkan bahwa jemaah hendaknya bersikap tenang sejak memasuki Masjid Nabawi. Disebutkan pula, Umar bin Khattab pernah menegur dua pria karena berbicara dengan suara keras di masjid tersebut. Tulisan itu juga menyebut bersuara keras di dalam Masjid Nabawi sebagai kemungkaran yang paling buruk.</p><!-- /wp:paragraph -->"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "old_hash": "8b40d8e03c64c070c7e58e18de887fbcd911bfef",
+   "new_markup": "<!-- wp:paragraph --><p>Tulisan yang sama mengutip pendapat bahwa menghormati Nabi setelah wafat sama halnya dengan menghormati beliau semasa hidup. Contoh dari generasi sesudahnya juga dicatat. Imam Malik, misalnya, tidak pernah memakai sandal selama berada di Madinah, berharap kakinya menyentuh debu yang pernah menempel pada tubuh Rasulullah SAW. Ia juga enggan menunggangi hewan tunggangannya di kota itu karena di tanahnya dimakamkan jasad Rasulullah SAW.</p><!-- /wp:paragraph -->"
+  }
+ ],
+ "missing": []
+}

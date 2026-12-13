@@ -1,0 +1,34 @@
+{
+ "slot": "2026-11-13T10:20:00",
+ "category": 23,
+ "title": "Perizinan Haji Khusus dan Umrah Berbasis Risiko, Kanwil Kalbar Pegang Verifikasi dan Rekomendasi",
+ "excerpt": "Kemenhaj RI paparkan perizinan berbasis risiko PMHU 2/2026 di Pontianak; Kanwil Kalbar berperan memverifikasi, merekomendasikan izin, dan membina PIHK-PPIU.",
+ "tags": [
+  34,
+  36,
+  281,
+  688,
+  22
+ ],
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1020/kemenhaj-kalbar-sosialisasi-perizinan-haji-khusus-umrah.jpg",
+   "alt": "Narasumber Kemenhaj memaparkan materi kebijakan perizinan haji khusus dan umrah di Hotel Orchardz Gajah Mada Pontianak",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Dua pria berseragam krem duduk di sofa biru di panggung; pria kiri berbicara memegang mikrofon, pria kanan berpeci menyimak; latar spanduk 'Provinsi Kalimantan Barat Tahun 2026, Hotel Orchardz Gajah Mada Pontianak, 11 November 2026' dengan bingkai logo Kemenhaj Wilayah Kalbar di kiri atas.",
+   "evidence": "Thumbnail resmi rilis kalbar.haji.go.id 11 Nov (uploads/general/5bd6bbf9-...-1794444760101.png), crop 16:9 membuang bilah media sosial di bawah. Identitas narasumber tidak disebut di alt karena rilis tidak menyebut siapa di foto.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "sources": [
+  "https://kalbar.haji.go.id/berita/kemenhaj-ri-paparkan-kebijakan-perizinan-haji-khusus-dan-umrah-di-kalbar-1794444760128",
+  "https://kalbar.haji.go.id/berita/kakanwil-kemenhaj-kalbar-tekankan-integritas-pihk-dalam-pelayanan-haji-khusus-1794444589695",
+  "https://kalbar.haji.go.id/berita/kakan-kemenhaj-sanggau-ikuti-sosialisasi-pedoman-pendaftaran-pembatalan-dan-pelunasan-haji-khusus-tahun-2026-1794450323469",
+  "https://kaltim.haji.go.id/berita/pengawasan-travel-umrah-diperketat-kemenhaj-bahas-standar-usaha-hingga-sanksi-1793863898520"
+ ],
+ "haji_go_id": "kalbar https://kalbar.haji.go.id/berita/kemenhaj-ri-paparkan-kebijakan-perizinan-haji-khusus-dan-umrah-di-kalbar-1794444760128",
+ "notes": "Sudut: peran Kanwil (verifikasi, rekomendasi izin, pembinaan) + sosialisasi pedoman haji khusus Kalbar; beda dari 17025 (Dirjen Pengendalian, dasar pengawasan UU 14/2025 di Batu) dan 17018 (subsidi umrah palsu & agen ilegal Sulsel); keduanya ditautkan/disinggung hanya sebagai konteks (17025, 16625). PERHATIAN: rilis kalbar 'Kakanwil Tekankan Integritas PIHK' (11 Nov) dan rilis Sanggau adalah peristiwa yang sama dan sudah dipakai sebagai konteks di sini, jadi jangan dipakai untuk artikel lain (Ronde B). Nama lengkap PMHU 2/2026 dari rilis Kaltim 5 Nov. Tidak ada nama travel. Satu gambar saja (thumbnail rilis PIHK mirip dan lebih lembut, tidak dipakai). Langkah baca contoh Kompas/Detik tidak dilakukan.",
+ "content_file": "content.html",
+ "word_count": 482
+}

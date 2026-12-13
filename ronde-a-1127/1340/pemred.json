@@ -1,0 +1,36 @@
+{
+ "post_id": 19925,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Komisi Kerajaan untuk Kota Makkah dan Tempat-Tempat Suci membuka ruas perluasan Jalan Lingkar Ketiga di Makkah. Jarak dari Simpang",
+   "new": "Ruas perluasan Jalan Lingkar Ketiga di Makkah telah dibuka. Menurut informasi proyek yang dilaporkan media Arab Saudi, jarak dari Simpang"
+  },
+  {
+   "old": "Bagi jemaah umrah, perubahan ini terasa pada perjalanan bus antara Jeddah, hotel, dan Masjidil Haram.",
+   "new": "Perluasan itu diharapkan membantu operator transportasi mengangkut jemaah secara lebih efisien antara Jeddah, hotel, dan Masjidil Haram."
+  },
+  {
+   "old": "Ia juga menyinggung penutupan jalan dan kepadatan menjelang waktu salat. Kondisi itu membuat bus sulit",
+   "new": "Ia juga menyinggung penutupan jalan dan kepadatan di sekitar waktu salat. Kondisi itu membuat bus sulit"
+  },
+  {
+   "old": "Sopir taksi juga ikut merasakan dampaknya. Junaid Tariq, pengemudi yang bekerja di Makkah, mengatakan sebelumnya ia hanya bisa melayani sekitar 30 hingga 40 penumpang. Akses jalan yang lebih baik, menurutnya, membuka peluang untuk melayani lebih banyak penumpang setiap hari.",
+   "new": "Pengemudi taksi juga diperkirakan terbantu. Junaid Tariq, yang bekerja di Makkah, mengatakan perluasan tersebut akan membantu sopir menuntaskan lebih banyak perjalanan. Menurutnya, sebelumnya mereka dapat melayani sekitar 30 hingga 40 penumpang, dan akses jalan yang membaik memberi peluang menambah jumlah itu sekaligus pendapatan."
+  },
+  {
+   "old": "Sebelumnya, Makkah juga menambah penerangan jalan, sebagaimana diulas dalam artikel <a href=\"https://news.elharamainwisata.com/spa-jalan-makkah-kini-diterangi-145-000-tiang-dan-menara-lampu-kota-suci-hidup-sepanjang-malam/\">jalan Makkah kini diterangi 145.000 tiang dan menara lampu</a>, serta menjajaki",
+   "new": "Infrastruktur kota itu sebelumnya diulas dalam artikel <a href=\"https://news.elharamainwisata.com/spa-jalan-makkah-kini-diterangi-145-000-tiang-dan-menara-lampu-kota-suci-hidup-sepanjang-malam/\">jalan Makkah kini diterangi 145.000 tiang dan menara lampu</a>. Untuk layanan kepulangan, Arab Saudi juga tengah menjajaki"
+  },
+  {
+   "old": "merupakan perkiraan Komisi Kerajaan untuk Kota Makkah dan Tempat-Tempat Suci. Waktu perjalanan di lapangan tetap bergantung pada jam keberangkatan, kepadatan musim, dan pengaturan lalu lintas di sekitar Masjidil Haram.",
+   "new": "masih berupa perkiraan Komisi Kerajaan untuk Kota Makkah dan Tempat-Tempat Suci."
+  }
+ ],
+ "title_new": "Ruas Baru Lingkar Ketiga Pangkas Jarak Simpang Pangeran Mutib–Masjidil Haram Jadi 6,5 Km",
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama (jalan-lingkar-ketiga-makkah-spa.jpg, media 19908): foto udara malam jalan layang di Makkah diapit gedung; logo SPA asli sudah terpotong, kredit kecil 'Foto: SPA' kanan bawah, dibandingkan dengan raw/an_og.jpeg (berlogo SPA); keterangan di Arab News menyebut ruas baru Third Ring Road (SPA). LOLOS. Tanpa sisipan.",
+ "catatan": "Arab News 23/11/2026 (HTTP 200, satu-satunya link keluar) dan Republika tp3738366 26/11 dibuka: jarak 16,5->6,5 km (Simpang Pangeran Mutib-Masjidil Haram), Jamarat 12->4 km, hingga 90 persen (pengumuman Komisi Kerajaan), 170.000 kendaraan/hari dua arah, 1 dari 4 jalan lingkar, Ali Abdul Lateef (kutipan cocok, dipotong), Sayed Al-Mohammed 235 bus, kutipan kedua cocok, Junaid Tariq 30-40 penumpang. Diperbaiki: 'Komisi membuka ruas' (sumber hanya menyebut pembukaan ruas dan pengumuman komisi), 'perubahan ini terasa' (sumber: diharapkan), 'menjelang waktu salat' -> di sekitar, 'sopir sudah merasakan dampak' dan 'hanya/setiap hari', 'Makkah menambah penerangan' dan 'Makkah menjajaki city terminal' (artikel internal: kondisi penerangan; penjajakan oleh Saudia Group & Kemenhaj Saudi), kalimat pengisi soal waktu tempuh. Judul diganti karena judul lama terbaca seolah semua jarak ke Masjidil Haram jadi 6,5 km (slug post future sebaiknya tetap/ disesuaikan Pemred). Dua link internal HTTP 200. Tidak dobel dengan 1140 (arus di dalam Masjidil Haram)."
+}

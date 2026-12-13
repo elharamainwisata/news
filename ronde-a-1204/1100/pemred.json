@@ -1,0 +1,40 @@
+{
+ "post_id": 20876,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Dokumentasi rombongan yang sama juga merekam jemaah naik unta di sebuah peternakan berpagar batako dan duduk di dalam kabin kereta gantung berwarna merah.",
+   "new": "Jemaah dari rombongan yang sama juga naik unta di sebuah peternakan berpagar batako dan duduk di dalam kabin kereta gantung berwarna merah."
+  },
+  {
+   "old": "bertuliskan Sayid Ashuhadda’ Square",
+   "new": "bertuliskan Sayid Ashuhadaa’ Square"
+  },
+  {
+   "old": "Foto lain menunjukkan jemaah perempuan berfoto berkelompok di tempat yang sama, beberapa di antaranya membawa payung hitam untuk menahan terik.",
+   "new": "Jemaah perempuan turut berfoto berkelompok di lapangan itu, beberapa di antaranya memakai payung berwarna gelap."
+  },
+  {
+   "old": "Pada hari lain, sekelompok jemaah laki-laki berseragam biru muda duduk berhadapan di dalam kabin kereta gantung berwarna merah dengan pintu terbuka. Lima jemaah di dalam kabin itu kompak mengacungkan jempol.",
+   "new": "Di kesempatan lain, lima jemaah laki-laki, empat di antaranya berseragam biru muda, duduk berhadapan di dalam kabin kereta gantung berwarna merah dengan pintu terbuka. Mereka kompak mengacungkan jempol."
+  },
+  {
+   "old": "Rombongan kemudian berfoto bersama dengan spanduk",
+   "new": "Rombongan juga berfoto bersama dengan spanduk"
+  },
+  {
+   "old": "Pengalaman naik kereta gantung juga pernah dialami rombongan lain, seperti terekam dalam artikel ",
+   "new": "Naik kereta gantung juga dilakukan rombongan lain, antara lain dalam kabar "
+  },
+  {
+   "old": "Dokumentasi Group Oktober 2026 Bronze juga ditutup dengan foto jemaah berpose di depan deretan huruf besar bertuliskan Corniche Center.",
+   "new": "Di lokasi berbeda, seorang jemaah Group Oktober 2026 Bronze berpose di depan deretan huruf besar bertuliskan Corniche Center."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "utama kebun kurma (16:9): puluhan jemaah berseragam biru berjajar di bawah pohon kurma membentangkan spanduk Elharamain Wisata Bronze, LOLOS. Sisipan Uhud: sekitar 20 jemaah laki-laki berspanduk di lapangan paving berlatar bukit batu kemerahan, LOLOS. Sisipan unta: dua jemaah di unta putih berpelana kuning, LOLOS. Sisipan kereta gantung: lima jemaah di kabin merah, papan Doppelmayr, LOLOS. Zoom topi/lanyard/jaket/spanduk: hanya atribut Elharamain; tidak ada travel lain. Foto umrah, tanpa unsur haji. Catatan: spanduk di dalam foto memuat rentang tanggal grup (dokumentasi asli; teks/alt/caption/slug link di artikel bersih dari tanggal).",
+ "catatan": "Dicek: detik.com/hikmah d-7048914 (Uhud sekitar 5 km utara Madinah, Perang Uhud 3 H, makam Hamzah, peziarah) cocok, 1 link keluar. Link internal Silver kereta gantung HTTP 200. Foto mentah raw/full 223,227,239,242,246,248,560,563,664,665 mendukung narasi (papan #227 tertulis 'Sayid Ashuhadaa' Square', ejaan diperbaiki; kuda, ATV, spanduk di bangunan krem, Corniche Center). Kalimat meta foto dirapikan. 'Lima jemaah berseragam' dikoreksi: satu bergamis putih. Nama folder/waktu Drive tidak muncul di teks. Pasca-penggantian: judul dan excerpt tetap."
+}

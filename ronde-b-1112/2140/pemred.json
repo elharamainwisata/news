@@ -1,0 +1,27 @@
+{
+ "post_id": 17768,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "“Ini coba kita lestarikan terus, Insya Allah bisa kita pertahankan agar juga generasi muda ke depan mereka tahu tradisi yang ada di Kesultanan Deli,”",
+   "new": "“Ini coba kita lestarikan terus, Insha Allah bisa kita pertahankan agar juga generasi muda ke depan mereka tahu tradisi yang ada di kesultanan Deli,”"
+  },
+  {
+   "old": "Pilar masjid dibuat dari marmer asal Italia, sedangkan lampu gantung dan kaca patri didatangkan dari luar negeri.",
+   "new": "Marmer Italia dipakai untuk pilar-pilarnya, sementara lampu gantung dan kaca patrinya juga barang impor."
+  },
+  {
+   "old": "Denah masjid berbentuk segi delapan dengan sayap di sisi selatan, timur, utara, dan barat.",
+   "new": "Bangunannya berdenah segi delapan, dengan sayap yang menjorok ke empat arah mata angin."
+  },
+  {
+   "old": "Bangunan utama berdiri di tengah lahan seluas kurang lebih satu hektare.",
+   "new": "Lahan tempat bangunan utama berdiri luasnya sekitar satu hektare."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (masjid-raya-al-mashun-medan.jpg, 16:9 1600x900): fasad depan Masjid Raya Al-Mashun utuh, dinding putih berpanel hijau, kubah hitam utama dan dua kubah samping, pintu lengkung dengan tangga, langit biru; badan masjid terlihat penuh, foto asli (Wikimedia Commons, Herusutimbul, CC BY-SA 4.0, identitas tertulis di halaman file), kredit kecil 'Foto: Herusutimbul/CC BY-SA' di pojok kanan bawah, caption WP kosong - sesuai aturan, LOLOS. Sisipan (masjid-raya-al-mashun-medan-foto-lama-1900an.jpg, id 17756): foto lama sepia dari ketinggian, Masjid Al-Mashun utuh dengan kubah utama dan kubah sudut dikelilingi kebun kelapa; Rijksmuseum CC0 (RP-F-F01149, ca. 1900-1920, judul file menyebut Masjid Raya Al Mashun), tanpa kredit karena CC0, alt sesuai - LOLOS.",
+ "catatan": "Fakta dicek ke salinan raw 5 sumber (detik x2, Republika, Kompas, CNN): Jl. Sisingamangaraja, Sultan Ma'mun Al Rasyid Perkasa Alam, mulai Agustus 1906 (12 vs 21 Agustus memang beda antarsumber, ditulis jujur), rampung 1909, jarak ~200 m dari Istana Maimun, van Erp/Borobudur/JA Tingdeman, satu juta gulden (Kompas), segi delapan & sayap empat sisi, gaya Timur Tengah-India-Spanyol/Moor, kubah pipih bulan sabit, ~1 hektare, pilar Kordoba lengkung setengah lingkaran, marmer Italia, lukisan cat minyak, mushaf tulisan tangan, bubur sop anyang, payung kuning dari gerbang, salat menunggu sultan, cagar budaya - cocok. Perbaikan: kutipan Hamdan dikembalikan persis ('Insha Allah', 'kesultanan Deli'); tiga kalimat yang hampir menyalin detik/Kompas/Republika ditulis ulang. Tanpa nama travel lain; tidak ada frasa AI terlarang. Link internal Baiturrahman tidak dicek ulang."
+}

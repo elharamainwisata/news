@@ -1,0 +1,20 @@
+{
+ "post_id": 20621,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": " Perubahan skema ini sebelumnya diulas dalam laporan <a href=\"https://news.elharamainwisata.com/saudi-wajibkan-skema-syarikah-menhaj-ungkap-dua-tantangan-layanan-haji-2027/\">Saudi Wajibkan Skema Syarikah, Menhaj Ungkap Dua Tantangan Layanan Haji 2027</a>.",
+   "new": ""
+  },
+  {
+   "old": "Hingga berita ini disusun, Kemenhaj belum mengumumkan daftar hotel dan dapur yang lolos verifikasi. Hasan menyebut, dengan kontrak satu pintu, seluruh kebutuhan layanan diperkirakan bisa dipenuhi dalam sekitar 25 hari.",
+   "new": "Hingga berita ini disusun, verifikasi atas fasilitas yang diajukan syarikah masih berjalan. Menurut hitungan Kemenhaj yang disampaikan Hasan, kontrak satu pintu membuat seluruh kebutuhan layanan dapat dipenuhi dalam sekitar 25 hari."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "HAJI REGULER",
+ "gambar": "Utama utama-rombongan-jemaah-haji-menara-jamarat-mina.jpg (media 20619): rombongan besar jemaah haji berompi, berkartu identitas, bermasker berfoto di depan menara 'Escalator Building (7)' kompleks Jamarat Mina di bawah jembatan Jamarat; foto ROMBONGAN Armuzna (Mina/Jamarat), sesuai artikel haji, tanpa caption, tidak ada nama travel lain terbaca -> LOLOS. Sisipan sisipan-bus-shalawat-jemaah-haji-makkah.jpg (20620): jemaah haji Indonesia berihram berselendang hijau-kuning naik bus kuning bertuliskan 'Transport from and to Al-Masjid Al-Haram' di depan hotel Makkah, caption 'Foto: Kementerian Haji dan Umrah RI' (thumbnail rilis haji.go.id) -> LOLOS, relevan dengan paragraf bus selawat. Tidak ada foto kembar dengan slot lain hari ini (cek md5 ronde-a/ronde-b 1202).",
+ "catatan": "Topik: standar hotel/dapur/bus/Masyair yang dipaparkan Menhaj di raker Komisi VIII 30/11/2026 = layanan pemerintah (syarikah Rakin & Thoyubulbait, dana PPIH reguler) -> HAJI REGULER, kebijakan nasional; tidak berlaku langsung untuk haji khusus (PIHK menyediakan hotel/layanan sendiri, standar haji khusus pernah dimuat 19529). Hitungan haji reguler 2 Des (ronde A+B): hanya slot ini = 1, sesuai batas. Fakta dicek ke HIMPUH 5417 (raw/h5417.html): 30 menit ke Masjidil Haram, Jarwal/Misfalah/Syisyah/Raudhah, 2-5 orang per kamar, Markaziyah, perlengkapan keselamatan & fasilitas hotel, dapur alur satu arah/5 mata tungku/hidrolik+GPS, bus antarkota maks 5 th min 47 kursi, bus selawat min 70 (40 duduk+30 berdiri) maks 10 th, perlengkapan armada, Nusuk aktif H-2, 10 kursi roda per markas Mina, 2 botol zamzam di Arafah, 2 petugas berbahasa Indonesia per markas, Senin 30/11/2026, kutipan Gus Irfan persis. detik d-8777531 (dibuka): Plt Karo Humas Hasan Afandi, Asrama Haji Pondok Gede Minggu 29/11/2026, bahan baku & chef dari Indonesia, menu lunak, kutipan 'tinggal mengajukan ... tim konsumsi' persis. detik d-8777535 (dibuka): full board pertama kali 2027, dua syarikah, sekitar 25 hari menurut hitungan Kemenhaj. Perbaikan: (1) hapus kalimat 'Perubahan skema ini sebelumnya diulas dalam laporan ...' (pola 'sebelumnya memberitakan'; isi full board/25 hari/dua syarikah sudah dimuat 20460 1 Des); (2) 'Kemenhaj belum mengumumkan daftar hotel dan dapur yang lolos verifikasi' tidak ada di sumber -> diganti 'verifikasi ... masih berjalan' (sumber: tim verifikasi telah berangkat, proses sedang berjalan). Link keluar 1 (HIMPUH, halaman yang dikutip, hidup). Topik tidak dobel: 20460 (skema syarikah & tantangan) dan 19529 (standar haji khusus) berbeda fokus. Judul 91 karakter, excerpt 158 karakter satu kalimat. Tanpa nama travel lain (Rakin/Thoyubulbait tidak disebut di naskah)."
+}

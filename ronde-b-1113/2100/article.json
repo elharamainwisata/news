@@ -1,0 +1,31 @@
+{
+ "slot": "2026-11-13T21:00:00",
+ "category": 23,
+ "title": "Kakanwil Kemenhaj Jambi di Rakorda Baznas: Dam Haji Harus Transparan dan Bermanfaat bagi Umat",
+ "excerpt": "Kakanwil Kemenhaj Jambi memaparkan empat jenis dam dan dua jalur pembayarannya, Adahi di Saudi atau lembaga resmi seperti Baznas di Tanah Air.",
+ "tags": [
+  34,
+  801,
+  1532,
+  1882,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/2100/kakanwil-kemenhaj-jambi-rakorda-baznas-dam-haji.jpg",
+   "alt": "Pemaparan materi penguatan pemahaman dan koordinasi pelaksanaan dam haji di Rakorda Baznas se-Provinsi Jambi 2026",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Ruang rapat dengan spanduk hijau 'RAKORDA BAZNAS SE-PROVINSI JAMBI TAHUN 2026' di kiri, layar bertuliskan 'Kementerian Haji dan Umrah Kantor Wilayah Provinsi Jambi - Penguatan Pemahaman dan Kordinasi Pelaksanaan DAM Haji', dua pria berpeci duduk di meja narasumber (satu berbicara dengan mikrofon), rangkaian bunga di depan panggung.",
+   "evidence": "thumbnail rilis jambi.haji.go.id https://jambi.haji.go.id/uploads/general/4d28b61a-5aea-4f25-9bc3-dd88baf601f8-1794469596393.jpeg (crop 16:9 dari 1169x604, diperbesar ke 1600x900, agak lembut tapi tidak pecah)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 544,
+ "sources": [
+  "https://jambi.haji.go.id/berita/kakanwil-kemenhaj-jambi-paparkan-aturan-dam-haji-di-rakorda-baznas-2026-1794469596402"
+ ],
+ "haji_go_id": "jambi https://jambi.haji.go.id/berita/kakanwil-kemenhaj-jambi-paparkan-aturan-dam-haji-di-rakorda-baznas-2026-1794469596402",
+ "notes": "BPKH DIGUGURKAN: WebSearch bpkh.go.id menemukan rilis 10 Nov 'BPKH Perluas Akses Informasi, 5,7 Juta Jemaah Mudah Pantau Pengelolaan Dana Haji' (hanya lead terbaca, belum ditulis di situs) dan rilis 6 Nov 'Tingkatkan Tata Kelola Keuangan Haji, BPKH Gandeng JAMDATUN' (belum ditulis); keduanya 403 lewat curl/WebFetch dan tidak ada media allowlist yang memuat isinya (liputan BPKH-Jamdatun di Antara/Republika/detik adalah PKS Desember 2024), jadi tidak ditulis. Dipakai cadangan BRIEF: jambi DAM Rakorda Baznas. Cadangan lain DIGUGURKAN: jambi 'Waspada Percaloan' (rilis pendek ~180 kata, tumpang tindih dengan TJ 17851 cara cek travel berizin hari ini dan 17662 cegah penipuan). CATATAN REDAKTUR: Ronde A hari ini memuat 17853 Layanan Adahi Nusuk; artikel ini bersudut koordinasi Kemenhaj-Baznas, empat jenis dam, dan opsi dam di Tanah Air (SE S-50/BN/2026), Adahi hanya disebut satu kalimat. Angka 720 SAR dan nomor SE persis dari rilis. Rujukan QS Al-Baqarah 196 untuk puasa 3+7 hari ditambahkan redaksi (ayat terkenal). Orang yang berbicara di foto tidak diidentifikasi di alt (tidak bisa dipastikan apakah Wahyudi). Tag: 34, 801 Dam Haji, 1532 Baznas, 1882 Jambi, 1711 Haji 2027."
+}

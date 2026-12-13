@@ -1,0 +1,36 @@
+{
+ "slot": "2026-11-13T13:20:00",
+ "category": 29,
+ "title": "Layanan Adahi di Aplikasi Nusuk untuk Hadyu hingga Akikah, Ini Ketentuan bagi Jemaah Haji Indonesia",
+ "excerpt": "Aplikasi Nusuk kini melayani pembelian hadyu, kurban, fidyah, hingga akikah lewat Adahi. Jemaah haji reguler Indonesia tetap mengikuti jalur dam dari Kemenhaj.",
+ "tags": [
+  34,
+  135,
+  1133,
+  801,
+  1236
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1320/domba-di-kandang-hewan-kurban.jpg",
+   "alt": "Kawanan domba bertanda telinga kuning berdiri berdesakan di kandang beralas jerami",
+   "caption": "",
+   "seen": "Puluhan domba putih dan cokelat dengan anting penanda kuning di telinga berdesakan di kandang kayu beralas jerami, beberapa menatap kamera; tanpa orang, tanpa teks.",
+   "evidence": "Pexels 15875215 ('A group of sheep huddled together inside a barn', pencarian 'sheep flock'), lisensi Pexels tanpa kredit; 1600x900 q82",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 525,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2597972",
+  "https://www.spa.gov.sa/en/N2121220",
+  "https://www.arabnews.com/saudi-arabia/digital-solutions-to-support-hajj-sacrifices-this-year-2603254",
+  "https://haj.gov.sa/en/FAQ",
+  "https://haji.go.id/berita/kemenhaj-terbitkan-edaran-pilihan-jenis-haji-dan-tata-kelola-pembayaran-dam-1773725759715",
+  "https://news.elharamainwisata.com/manasik-haji-1448-h-wajib-sisipkan-praktik-langsung-dam-tamattu-dibayar-lewat-virtual-account/"
+ ],
+ "haji_go_id": "tidak (konteks pendukung: https://haji.go.id/berita/kemenhaj-terbitkan-edaran-pilihan-jenis-haji-dan-tata-kelola-pembayaran-dam-1773725759715)",
+ "notes": "nusuk.sa/service-details/183 & 182 tidak terbaca hari ini (blokir 'bot'); catatan 12 Nov hanya 'biaya 720' tanpa satuan -> tidak dipakai; angka 720 riyal di naskah dari rilis haji.go.id (SE S-50/BN/2026, musim 1447 H). Naskah membedakan: haji reguler RI = jalur Kemenhaj (Adahi via Nusuk Masar/VA BPS), FAQ Saudi = pembeli kontrak paket haji di Nusuk, umrah = belum dirinci. Rilis haji.go.id 17 Mar 2026 dipakai sebagai konteks pendukung (bukan rilis 72 jam), tidak dihitung porsi haji.go.id. Sengaja tidak menyinggung kasus dam/KBIHU (negatif). Kandidat sisipan Pexels 38073226 (peternak menarik moncong domba) ditolak karena kesan kasar; tanpa sisipan."
+}

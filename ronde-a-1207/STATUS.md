@@ -1,0 +1,4 @@
+- 01:00 WIB 7 Des: mulai Ronde A. 0 post hari ini sebelum mulai. 11 TUGAS + BRIEF siap, subagen diluncurkan.
+- 01:04 WIB: 11 subagen diluncurkan (satu per slot).
+- 01:22 WIB slot 1220 selesai: post 21217 future 12:20
+- 01:24 WIB: SELESAI 11/11 post future 07:00-13:40 (21219 21220 21229 21214 21218 21228 21225 21233 21217 21235 21232). JATAH HAJI REGULER 7 Des TERPAKAI (21219 Daker Armuzna); 21217 (KemenPPPA/PPIH) borderline reguler -> Ronde B/Cadangan JANGAN menambah haji reguler. HIMPUH dipakai: 5446, 5187. Kegiatan: grup 27 NOV 2026 MESIR (klaim di kegiatan-1207/klaim.txt). Meta jetpack_publicize ditolak server (semua post, status tetap future). Catatan Pemred: 21232 foto KSrelief (bukan relawan Haramain); 21233 foto Haram generik (foto SPA hanya kartu logo).

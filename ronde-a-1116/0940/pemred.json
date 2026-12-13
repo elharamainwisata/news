@@ -1,0 +1,19 @@
+{
+ "post_id": 18534,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "“Betul menurut sejarah tempat lahir Nabi Muhammad,” ujarnya kepada NU Online Jatim.",
+   "new": "“Betul menurut sejarah (perpustakaan Makkah, Red) tempat lahir Nabi Muhammad,” katanya seperti dikutip NU Online Jatim."
+  },
+  {
+   "old": "Jemaah dianjurkan tidak berdoa khusus, mengusap dinding, atau berdesakan di depan pintu, dan tetap mengikuti arahan petugas di lokasi.",
+   "new": "Sesuai papan imbauan di depan gedung, kunjungan ke tempat ini sebaiknya tidak diniatkan sebagai ibadah. Jemaah juga perlu mengikuti arahan askar yang berjaga di lokasi."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Maktabah Makkah Al-Mukarramah diyakini berdiri di lahan rumah kelahiran Rasulullah SAW, dan Saudi memasang imbauan agar tak dikunjungi dengan niat ibadah.",
+ "gambar": "Utama (perpustakaan-makkah-al-mukarramah-tempat-kelahiran-nabi.jpg): gedung dua lantai krem-kuning berjendela kayu cokelat, papan nama 'مكتبة مكة المكرمة / Makkah al Mukarramah Library', pintu kayu berukir diapit dua papan biru, tangga dan pelataran, tanpa orang; Wikimedia CC BY 2.0 (Richard Mortel) dengan kredit kecil 'Foto: Richard M/CC BY' di gambar, identitas tertulis di papan nama - LOLOS. Sisipan (papan-imbauan-perpustakaan-makkah.jpg): papan biru Presidensi berlogo Vision 2030 berisi imbauan dalam tujuh bahasa ('Dear Pilgrim! Visiting this library as an act of worship is not approved by Shariah...'), kredit kecil di gambar - LOLOS; kutipan Inggris di naskah persis sama dengan papan. File sumur-raumah-utsman-madinah.jpg di folder tidak dipakai di final.html (calon gugur), abaikan.",
+ "catatan": "Fakta dicek: NU Online Jatim (10x18 m, dua lantai, antara Syib Amir dan Mahbas Jin, Ibnu Abbas/Ibnu Ishaq/Ibnu Hisyam, 570/571 M, Aqil bin Abi Thalib, Khaizuran ibu al-Hadi & Harun, Abbas Qaththan biaya pribadi & izin Raja Abdul Aziz, tutup musim haji, kutipan Ahmad Kartono) cocok. Kutipan Kartono pertama disamakan persis dengan sumber (sisipan '(perpustakaan Makkah, Red)' dikembalikan) dan atribusi 'kepada NU Online Jatim' diganti 'seperti dikutip' karena artikel NU tidak menyebut wawancara langsung ('kala itu menuturkan'). Republika (Khakzaran, dirobohkan karena tabarruk, 1371 H/1950 M, Ensiklopedi Haji dan Umrah KH Ahmad Chodri Romli) cocok. detikHikmah (Jumat 9/6/2023, askar berjaga, tertutup, gerbang As-Salam ke Terminal Bab Ali, plang 1370 H) cocok. Kalimat anjuran penutup ('tidak berdoa khusus, mengusap dinding, berdesakan') tidak ada di sumber dan terbaca seolah dari narasumber -> diganti dengan rujukan ke papan imbauan. Link keluar 1 (NU Online Jatim, artikel yang dikutip). Judul 93 karakter. Excerpt lama 2 kalimat -> excerpt_new satu kalimat 154 karakter. Panjang naskah 413 kata (batas Sejarah 250-450)."
+}

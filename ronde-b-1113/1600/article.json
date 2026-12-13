@@ -1,0 +1,45 @@
+{
+ "slot": "2026-11-13T16:00:00",
+ "category": 29,
+ "title": "Pesan Tiket Pesawat lewat Nusuk, Platform Resmi Saudi Terhubung dengan Lebih dari 25 Maskapai",
+ "excerpt": "Nusuk menyediakan layanan pemesanan tiket pesawat yang terhubung dengan lebih dari 25 maskapai. Ini cakupan layanannya dan hal yang perlu dicek jemaah.",
+ "tags": [
+  34,
+  1133,
+  135,
+  1467,
+  153
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1600/pesawat-maskapai-saudi-mendarat-bandara-arab-saudi.jpg",
+   "alt": "Pesawat Boeing 777 Saudi Arabian Airlines bersiap mendarat di landasan bandara Arab Saudi berlatar pegunungan",
+   "caption": "",
+   "seen": "Pesawat Boeing 777 bertuliskan SAUDI ARABIAN dan السعودية (registrasi HZ-AK17) melayang rendah dengan roda terbuka di atas landasan, latar pegunungan cokelat dan deretan bangunan bandara, langit biru gelap. Tajam, tanpa watermark.",
+   "evidence": "Pexels 38305750 'Boeing 777 landing at Saudi Arabian airport' (deskripsi: Saudi Arabian Airlines Boeing 777 landing on a runway with mountainous backdrop), https://www.pexels.com/photo/boeing-777-landing-at-saudi-arabian-airport-38305750/ ; stok gratis tanpa kredit. Crop 16:9 1600x900 q82.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1600/pesawat-terparkir-apron-bandara-arab-saudi.jpg",
+   "alt": "Ekor pesawat Saudia berlogo palem dan pedang serta pesawat lain terparkir di apron bandara Arab Saudi",
+   "caption": "",
+   "seen": "Dilihat dari balik kaca: ekor biru pesawat bergambar palem dan dua pedang, badan pesawat registrasi HZ-AST, dan di belakangnya pesawat Saudia kedua terparkir di apron dengan kendaraan darat; ada pantulan tipis kaca. Rasio 4:5 1080x1350.",
+   "evidence": "Pexels 35427894 'Saudia Airlines planes parked at airport terminal', https://www.pexels.com/photo/saudia-airlines-planes-parked-at-airport-terminal-35427894/ ; stok gratis tanpa kredit.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 504,
+ "sources": [
+  "nusuk.sa all-services (catatan baca 11 Nov 2026, nusuk-1111/FAKTA-RESMI.md: tiket pesawat 25+ maskapai; layanan 156 Flight Booking)",
+  "https://umrah.nusuk.sa/ (dibaca 13 Nov 2026: paket komprehensif termasuk visa, penerbangan, akomodasi, konsumsi, transportasi antarkota, bimbingan; penyedia berizin Kemenhaj Saudi)",
+  "https://www.spa.gov.sa/en/N2189245",
+  "https://www.spa.gov.sa/en/N2595546",
+  "https://www.arabnews.com/node/2638285/saudi-arabia",
+  "https://www.arabnews.com/node/2612445/saudi-arabia",
+  "https://travel.kompas.com/read/2026/08/18/080800427/cara-daftar-umrah-mandiri-resmi-tanpa-melalui-biro-travel-ini-syaratnya"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Halaman service-details/156 (Flight Booking) TIDAK terbaca (nusuk.sa blokir 'bot' sejak 13 Nov; tidak dicoba diakali). Angka '25+ maskapai' dari catatan pembacaan Panduan Layanan 11 Nov (FAKTA-RESMI.md); langkah, biaya, daftar maskapai, rute dari Indonesia tidak ditulis dan disebut belum dapat dipastikan. Sengaja tidak menyebut serangan bandara Riyadh/Dammam Okt 2026 (bukan topik). Tidak menyebut nama penyedia paket di umrah.nusuk.sa maupun harga. Foto pesawat Saudia hanya ilustrasi objek (pesawat/bandara Saudi), artikel tidak mengklaim Saudia mitra Nusuk. Foto berbeda dari artikel Nusuk 7 hari (SIM 17765 memakai frame video Landing Jeddah)."
+}

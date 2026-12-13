@@ -1,0 +1,31 @@
+{
+ "slot": "2026-11-14T07:00:00",
+ "category": 29,
+ "title": "Kemenhaj Minta Humas Jawab Kebutuhan Jemaah, Bukan Jadi Majalah Dinding Pimpinan",
+ "excerpt": "Kemenhaj meminta humas pusat dan daerah mengutamakan informasi kepastian layanan dan perubahan kebijakan bagi jemaah, bukan sekadar dokumentasi rapat pimpinan.",
+ "tags": [
+  34,
+  22,
+  1960,
+  608
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/0700/kemenhaj-komunikasi-publik-babel.jpg",
+   "alt": "Tenaga Ahli Menteri Haji dan Umrah Bidang Komunikasi Publik memaparkan materi kehumasan di hadapan peserta rapat koordinasi Kanwil Kemenhaj Bangka Belitung",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Seorang perempuan berhijab krem dan rompi biru bermotif bordir berbicara dengan mikrofon sambil mengangkat tangan di ballroom hotel; di belakangnya peserta (pegawai, sebagian berbatik/berhijab) duduk di meja bundar bertaplak krem.",
+   "evidence": "thumbnail rilis https://haji.go.id/uploads/general/a01547ec-9e29-473f-b361-0da00f41d921-1794559455693.jpeg (rilis 'Kemenhaj Benahi Komunikasi Publik...'), crop 1600x900 dari 1600x1066 (atas 120 px dinding dibuang)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "sources": [
+  "https://haji.go.id/berita/kemenhaj-benahi-komunikasi-publik-jemaah-harus-mudah-dapat-kepastian-layanan-1794559455728",
+  "haji.go.id rilis 'Kemenhaj Dorong Humas Daerah Lebih Responsif dan Adaptif di Era Digital' (4/11/2026, konteks, tanpa link)"
+ ],
+ "haji_go_id": "pusat - https://haji.go.id/berita/kemenhaj-benahi-komunikasi-publik-jemaah-harus-mudah-dapat-kepastian-layanan-1794559455728",
+ "notes": "Sudut: dampak bagi jemaah (kepastian layanan). Identitas pembicara di foto tidak disebut eksplisit di rilis; alt sengaja menyebut jabatan (narasumber tunggal rilis, foto thumbnail rilis). Topik berdekatan dengan post 17083 (Hasan Afandi, humas Jabar 4/11) tapi rilis & narasumber berbeda; 17083 dirujuk sebagai link internal. Tanpa gambar sisipan (rilis hanya 1 foto; foto Drive tidak relevan untuk rapat kehumasan). Tidak membaca berita Kompas/Detik pembanding (tidak ada liputan media atas rilis ini).",
+ "word_count": 522
+}

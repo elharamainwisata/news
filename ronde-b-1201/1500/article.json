@@ -1,0 +1,34 @@
+{
+ "slot": "2026-12-01T15:00:00",
+ "category": 29,
+ "title": "Kemenhaj Kepri Awasi PIHK di Batam, Ini Tiga Aspek yang Diperiksa Petugas",
+ "excerpt": "Kanwil Kemenhaj Kepulauan Riau mengawasi sebuah PIHK di Batam dengan memeriksa administrasi keuangan, kesiapan operasional, dan perlindungan jemaah.",
+ "tags": [
+  36,
+  281,
+  610,
+  22,
+  34
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1201/1500/utama-rombongan-jemaah-haji-jamarat-mina.jpg",
+   "alt": "Rombongan jemaah haji Indonesia berihram berkumpul di jembatan Jamarat, Mina",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Puluhan jemaah haji Indonesia berihram (kain bertuliskan INDONESIA, rompi dan bendera kloter) berdiri di lantai jembatan Jamarat bertiang beton dengan papan zona; judul tertebak karena gambar menunjukkan rombongan jemaah haji di Jamarat, Mina, yaitu layanan haji di Tanah Suci yang ikut diawasi. Bukan foto biro/logo travel (thumbnail rilis Kepri memuat logo PIHK sehingga ditolak).",
+   "evidence": "https://haji.go.id/uploads/general/05fd32bd-2fa3-489f-8238-85be470ee448-1779867428604.jpg (thumbnail rilis pusat 26/5/2026 'Seluruh Jemaah Haji Indonesia Telah Tiba di Mina, Kemenhaj Pastikan Layanan Armuzna Berjalan Terkendali')",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 486,
+ "sources": [
+  "https://kepri.haji.go.id/api/news/lakukan-pengawasan-pihk-kemenhaj-kepulauan-riau-datangi-pihk-pt-biro-perjalanan-wisata-zuliondo-kamsaindo-1796076653321",
+  "https://haji.go.id/berita/kementerian-haji-dan-umrah-perketat-pengawasan-targetkan-minimal-satu-ppns-di-setiap-provinsi-1794457091377"
+ ],
+ "haji_go_id": "kepri (rilis 30/11/2026; tidak ditautkan karena slug memuat nama PIHK) + pusat PMHU 3/2026 (ditautkan)",
+ "bpkh": "tidak",
+ "notes": "Nama PIHK tidak disebut (judul/slug rilis memuat nama). Thumbnail rilis Kepri ditolak: logo travel. Calon digugurkan: rilis Kalsel empat jemaah umrah tertunda (diambil S3), rakor pelunasan Sumut/Dairi, Sulbar 61,4% pelunasan, Gorontalo (haji reguler daerah)."
+}

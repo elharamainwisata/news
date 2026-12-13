@@ -1,0 +1,27 @@
+{
+ "post_id": 18673,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menurut rilis itu, pemantauan bertujuan memastikan pemeriksaan kesehatan ketiga calon jemaah berjalan baik sebagai bagian dari tahapan persiapan haji 2027. Kemenhaj Bengkulu Utara juga memperkuat koordinasi dengan fasilitas pelayanan kesehatan, khususnya untuk jemaah yang masuk alokasi kuota lansia.",
+   "new": "Menurut rilis itu, kunjungan tersebut dilakukan agar pemeriksaan ketiga calon jemaah berjalan lancar sebagai salah satu tahap persiapan haji 2027. Kantor Kemenhaj Bengkulu Utara menyatakan koordinasi dengan fasilitas kesehatan terus diperkuat, terutama untuk jemaah kuota lansia."
+  },
+  {
+   "old": "Kriteria prioritas lansia adalah berusia minimal 65 tahun per 10 April 2027 dan mendaftar sebelum 10 April 2022.",
+   "new": "Jemaah masuk prioritas lansia bila berumur sedikitnya 65 tahun pada 10 April 2027 dan terdaftar sebelum 10 April 2022."
+  },
+  {
+   "old": "Menantu ataupun saudara kandung tidak lagi diperkenankan seperti tahun sebelumnya.",
+   "new": "Berbeda dengan tahun sebelumnya, menantu dan saudara kandung kini tidak bisa menjadi pendamping."
+  },
+  {
+   "old": "pastikan pelunasan tahap pertama selesai sebelum 10 Desember 2026",
+   "new": "pastikan pelunasan tahap pertama selesai paling lambat 10 Desember 2026"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Kemenhaj Bengkulu Utara memantau pemeriksaan kesehatan tiga calon haji kuota lansia di Puskesmas Arga Makmur sebagai bagian dari persiapan haji 2027.",
+ "gambar": "Foto utama (pemeriksaan-kesehatan-cjh-lansia-bengkulu-utara.jpg, 1280x720): ruang pelayanan berdinding kuning, petugas berseragam cokelat berkerudung kuning bermasker menunjuk berkas kepada perempuan berkerudung hitam yang menandatangani formulir, beberapa petugas berkemeja putih berdiri, pria berpeci membelakangi kamera; foto resmi rilis Kemenhaj Bengkulu, cocok, bukan close-up wajah, nada netral - LOLOS. Sisipan (petugas-kemenhaj-bengkulu-utara-puskesmas-arga-makmur.jpg): empat orang berkemeja putih berpose di depan pintu bertuliskan PUSKESMAS ARGA MAKMUR / KECAMATAN ARGA MAKMUR; foto resmi badan rilis, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai - LOLOS.",
+ "catatan": "Fakta dicek ulang via API: rilis Bengkulu (3 CJH tambahan kuota lansia 1448 H/2027 M, Kasubbag TU Hj. Armalinar S.P., Puskesmas Arga Makmur, Senin 16/11/2026 = Senin benar); rilis pusat (203.320 kuota reguler, 10.166 lansia, Nurchalis Direktur Pelayanan Haji Dalam Negeri, Senin 9/11/2026, tahap I 10/11-10/12, tahap II 16-31/12, jam 08.00-15.00, kriteria 65 th per 10/4/2027 & daftar sebelum 10/4/2022, kutipan persis potongan dari kutipan asli); rilis Jambi (H. Wahyudi Abdul Wahab Kakanwil, terbit 11/11 = 'pekan lalu' benar, pendamping hanya anak kandung, syarat lunas tahap I). Perbaikan: 3 kalimat terlalu dekat dengan kalimat sumber ditulis ulang (D); 'selesai sebelum 10 Desember' diubah 'paling lambat 10 Desember' karena tahap I berlangsung sampai 10/12; excerpt semula 2 kalimat ('Simak ...') diganti satu kalimat 149 karakter. Judul 94 karakter OK. Link keluar 1 (rilis Bengkulu, 200, halaman berita yang dikutip); 2 link internal 200; CTA baku. Tanpa frasa terlarang/em-dash. ~477 kata (sedikit di atas minimum 450). Tidak ada nama travel lain."
+}

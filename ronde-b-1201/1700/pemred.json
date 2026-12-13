@@ -1,0 +1,20 @@
+{
+ "post_id": 20451,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Elharamain News pernah mengulas <a href=\"https://news.elharamainwisata.com/saudi-mulai-garap-proyek-gerbang-raja-salman-siap-tambah-kapasitas-masjidil-haram-hingga-900-ribu-jamaah/\">dimulainya penggarapan proyek Gerbang Raja Salman</a> pada Juli 2026.",
+   "new": "Pada Juli 2026, Arab Saudi mulai <a href=\"https://news.elharamainwisata.com/saudi-mulai-garap-proyek-gerbang-raja-salman-siap-tambah-kapasitas-masjidil-haram-hingga-900-ribu-jamaah/\">menggarap proyek Gerbang Raja Salman</a> tersebut."
+  },
+  {
+   "old": "Program Pengalaman Tamu Allah (<em>Pilgrim Experience Program</em>)",
+   "new": "Program Layanan Tamu Allah (<em>Pilgrim Experience Program</em>)"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama: dua pria (thobe-ghutrah dan jas gelap) berdiri di balik meja penandatanganan dengan map biru dan bunga putih, backdrop logo RUA AlHaram AlMakki dan Alpha Development terbaca, bendera meja RUA; logo SPA tidak tampak (terpotong), kredit kecil 'Foto: SPA' kanan bawah; sumber SPA M11354341 dari rilis N2740178. Cocok subjek, LOLOS. Tanpa sisipan.",
+ "catatan": "Fakta dicek ke SPA N2740178 (raw JSON + halaman hidup 200): RUA perusahaan PIF, master developer King Salman Gate, teken Senin (=30/11/2026, hari cocok) dengan Alpha Development, proyek sementara di Makkah, fasilitas & layanan sementara dekat Masjidil Haram, lanjutan term sheet 25 Juni, Visi 2030 & Pilgrim Experience Program - semua cocok. Latar N2421466: diumumkan MBS 15/10/2025, Ketua Dewan Direksi RUA, 12 juta m2 GFA, ~900.000 tempat salat, hunian/perhotelan/niaga/budaya, terhubung transportasi umum, ~19.000 m2 situs warisan - cocok. N2688369 MRCB: Kuala Lumpur 28/9 ('akhir September'), terminal bus, SAR21 miliar, bergantung uji tuntas/persetujuan/pembiayaan - cocok. N2689244 TAIB: dua perjanjian bersama Rua Al Madinah, JV perhotelan & hunian GDV ~SAR9,7 miliar, syarat due diligence - cocok. Link keluar 1 (SPA N2740178, halaman tepat). Link internal hidup: 'Saudi Mulai Garap Proyek Gerbang Raja Salman' (terbit 13/7/2026, cocok 'Juli 2026') dan 'BPKH Jajaki Investasi ... King Salman Gate' (12/11/2026). Perbaikan: kalimat 'Elharamain News pernah mengulas' dirapikan (tambahan brief 3); nama program diganti padanan baku 'Program Layanan Tamu Allah'. 484 kata, judul 88, excerpt 153 satu kalimat. Tidak dobel 14 hari (19422 Rua Al Madinah forum, beda topik)."
+}

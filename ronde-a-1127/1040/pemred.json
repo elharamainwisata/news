@@ -1,0 +1,20 @@
+{
+ "post_id": 19919,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "sehingga keluarga yang membawa balita di bawah lima tahun tidak bisa memesan paket lewat jalur ini.",
+   "new": "sehingga anak di bawah lima tahun tidak bisa diikutkan dalam pemesanan lewat jalur ini."
+  },
+  {
+   "old": "Hingga berita ini disusun, ketentuan tersebut berlaku per November 2026 dan dapat berubah mengikuti kebijakan platform.",
+   "new": "Seluruh ketentuan ini mengacu pada halaman bantuan Nusuk Umrah per November 2026."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Paket Nusuk Umrah baru terbuka setelah data pendaftar diverifikasi, peserta minimal lima tahun, dan status visa tertentu mewajibkan rekam sidik jari.",
+ "topic_type": "UMROH",
+ "gambar": "jemaah-berihram-di-depan-kabah.jpg (utama): Ka'bah siang hari, puluhan jemaah laki-laki berihram membelakangi kamera, menara dan derek; tanpa teks, tanpa atribut khas haji -> LOLOS. paspor-ri-untuk-visa-umrah.jpg (sisipan): tangan memegang paspor RI terbuka di halaman dalam (bukan biodata), tanpa caption; stok milik Juragan sesuai aturan pakai -> LOLOS.",
+ "catatan": "Dibuka curl https://umrah.nusuk.sa/FAQ (200, 27/11 pagi): daftar belum berarti diterima, verifikasi data, usia minimal 5 tahun, tiket bayi tak tersedia, keluarga via surel+kode, maks 7, satu negara domisili, My Family/Transfer Authority, akun lama, visa.mofa.gov.sa, Fingerprint Required (Visa Bio App), Consular Visit Required, maks 90 hari, 00966920031201 24/7, negara tak tercantum lewat penyedia layanan: cocok. https://umrah.nusuk.sa/ServicedCountries memuat Indonesia. Link internal visa 90 hari 200. Link keluar 1. Frasa 'keluarga dengan balita tak bisa memesan' diluruskan (sumber hanya membatasi usia peserta). Catatan: FAQ masih menyebut daftar negara layanan tahun 1446 H, jadi sebagian isi halaman mungkin belum diperbarui; butir yang dipakai masih tayang. Satu sumber FAQ yang sama dengan slot 0800 (dompet/tiket) tetapi sudut berbeda, tidak dobel."
+}

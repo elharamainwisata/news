@@ -1,0 +1,3 @@
+20887 | elharamainnews | d3001bcd-d9f5-4b4f-ba0f-c82e22ecc24b | https://www.threads.com/@elharamainnews/post/DghZJGImjqO | published | topic_tag=nusuk | media=83aa9da4-ee83-49d5-98c1-24fe2b171607
+20887 | newselharamainwisata | 0c8a0941-8938-408d-9985-778710790c77 | https://www.threads.com/@newselharamainwisata/post/DghZJG1GkkA | published | topic_tag=nusuk | media=ea5a1cff-23c9-4dfb-95ce-b87456804aa4
+Cek visual: dua infografis berbeda, semua kata/angka/tanggal sesuai artikel, logo resmi ditempel dengan tempel_logo.py dan tidak menutupi teks. Verifikasi get_post: published, media terpasang, topic_tag benar.

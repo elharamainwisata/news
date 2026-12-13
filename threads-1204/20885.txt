@@ -1,0 +1,3 @@
+20885 | elharamainnews | 2aa24756-bf35-4fe3-8ccf-ac0e79bb1584 | https://www.threads.com/@elharamainnews/post/DghZJAimmjP | published | topic_tag=haji | media=f0ddbe4a-cc58-4772-9fd4-4eb8951abaa4
+20885 | newselharamainwisata | f4511509-b385-4c63-9504-e908c864e84c | https://www.threads.com/@newselharamainwisata/post/DghZJEtGhNQ | published | topic_tag=haji | media=839b6985-b774-407e-9b65-015e4c0aa607
+Cek visual: dua infografis berbeda, semua kata/angka/tanggal sesuai artikel, logo resmi ditempel dengan tempel_logo.py dan tidak menutupi teks. Verifikasi get_post: published, media terpasang, topic_tag benar.

@@ -1,0 +1,27 @@
+{
+ "post_id": 19309,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kementerian Agama (Kemenag) membuka pengajuan bantuan peralatan pembelajaran bagi Lembaga Pendidikan Al-Qur’an (LPQ) dan Madrasah Diniyah Takmiliyah (MDT) Tahun Anggaran 2026. Total alokasinya Rp1 miliar, dan pengajuan dibuka secara daring pada 20 hingga 26 November 2026.",
+   "new": "Kementerian Agama (Kemenag) menyiapkan dana Rp1 miliar untuk bantuan peralatan belajar bagi Lembaga Pendidikan Al-Qur’an (LPQ) dan Madrasah Diniyah Takmiliyah (MDT) tahun anggaran 2026. Lembaga yang berminat bisa mengajukan permohonan secara daring pada 20 hingga 26 November 2026."
+  },
+  {
+   "old": "Kehadiran perangkat itu diharapkan membantu para pendidik mengembangkan cara mengajar yang lebih kreatif dan interaktif. Mahrus menilai bantuan ini juga memperkuat kapasitas lembaga pendidikan keagamaan Islam nonformal agar proses belajar mengajar lebih bermutu dan adaptif terhadap perkembangan teknologi.",
+   "new": "Perangkat itu diharapkan membantu para pendidik mengembangkan cara mengajar yang lebih kreatif dan interaktif, sekaligus memperkuat kapasitas lembaga pendidikan keagamaan Islam nonformal agar proses belajar mengajar lebih bermutu dan mengikuti perkembangan teknologi."
+  },
+  {
+   "old": "Program ini menambah daftar bantuan bagi pendidikan Al-Qur’an nonformal setelah sebelumnya ada penyaluran bantuan untuk guru ngaji, seperti dalam berita",
+   "new": "Bantuan bagi pendidikan Al-Qur’an nonformal sebelumnya juga datang dari pihak lain, seperti dalam berita"
+  },
+  {
+   "old": " Kuota dan nilai per lembaga mengikuti ketentuan dalam juknis.",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama anak-mengaji-rehal-yogyakarta.jpg: lima anak berpeci membaca mushaf di rehal kayu di atas tikar, latar lampu kaligrafi Allah malam hari, wajah kecil/menunduk (Pexels) - LOLOS. Sisipan jari-anak-menunjuk-mushaf.jpg: jari anak menunjuk baris mushaf terbuka di rehal, tanpa wajah (Pexels) - LOLOS. Tanpa caption, sesuai.",
+ "catatan": "Dicek ke detikHikmah 20/11/2026 (raw/dl.html): Rp1 miliar (Rp500 juta LPQ + Rp500 juta MDT), laptop/proyektor/layar, Mahrus Direktur Bina Dakwah Pesantren dan Pendidikan Nonformal Ditjen Pesantren, surat B/031/Dt.II.III/HM.01/11/2026 tgl 19/11/2026, 20-26 Nov via simba.kemenag.go.id, KDJ Pendis 9422 & 9423 Tahun 2026, gratis, Jumat (20/11/2026) - semua cocok; 3 kutipan Mahrus persis (dipotong, tanpa diubah). Perbaikan: lead nyaris menyalin kalimat pembuka detik (D) ditulis ulang; paragraf 3 menyebut 'Mahrus menilai' sebelum Mahrus diperkenalkan -> dijadikan kalimat tanpa atribusi ganda; kalimat penghubung link internal BPKH dinetralkan (bukan program Kemenag); kalimat tambahan 'Kuota dan nilai per lembaga mengikuti ketentuan dalam juknis' (tidak ada di sumber) dihapus. Kalimat penjelas LPQ/MDT dibiarkan (pengertian umum, akurat). Link keluar 1 (detik), internal 1. Topik LAIN, bukan haji reguler."
+}

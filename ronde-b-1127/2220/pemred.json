@@ -1,0 +1,45 @@
+{
+ "post_id": 20052,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Syaratnya, harga paket umrah yang menjadi tujuan arisan sudah jelas sejak awal dan selisih harga yang mungkin muncul disepakati bersama sebelum arisan berjalan.",
+   "new": "Syaratnya, harga paket umrah yang menjadi tujuan arisan sudah jelas, sedangkan kemungkinan perubahan dan selisih harga dibicarakan sejak arisan dimulai."
+  },
+  {
+   "old": "Menurut Oni, arisan adalah kegiatan mengumpulkan uang atau barang bernilai sama oleh beberapa orang, lalu diundi untuk menentukan siapa yang menerima lebih dulu.",
+   "new": "Dalam buku itu, arisan diartikan sebagai pengumpulan uang atau barang dengan nilai setara dari sejumlah orang. Undian lantas dipakai untuk menentukan anggota yang berhak memperolehnya."
+  },
+  {
+   "old": "Dalam arisan umrah, yang disetor dan diterima peserta tetap berupa uang. Uang yang terkumpul itulah yang kemudian dibelikan paket perjalanan umrah bagi peserta yang mendapat giliran.",
+   "new": "Republika menjelaskan, kendati tujuannya perjalanan ibadah, setoran maupun dana yang diterima peserta arisan umrah berwujud uang. Dana tersebut selanjutnya dipakai membeli paket perjalanan umrah."
+  },
+  {
+   "old": "Rambu serupa pernah disampaikan KH Ali Mustafa Yaqub, Imam Besar Masjid Istiqlal, dalam buku <em>Fatwa Imam Besar Masjid Istiqlal</em>. Ia menilai arisan boleh selama tidak ada pihak yang dirugikan dan tidak ada unsur spekulasi yang berujung judi. Bila syarat itu hilang, hukumnya bisa berubah menjadi haram.",
+   "new": "Rambu untuk arisan secara umum juga dijelaskan KH Ali Mustafa Yaqub dalam buku <em>Fatwa Imam Besar Masjid Istiqlal</em>. Ia menilai arisan boleh selama tidak ada pihak yang dirugikan dan tidak ada unsur spekulasi yang berujung judi. Bila syarat itu hilang, hukumnya bisa berubah menjadi haram. Namun, ulasan Republika yang memuat pendapat itu juga menulis bahwa ketika arisan dikaitkan dengan ibadah haji, hukumnya menjadi lain, seraya mengingatkan bahwa seorang muslim wajib berhaji ketika ia mampu menunaikannya."
+  },
+  {
+   "old": "Para musyawirin memperlakukan biaya perjalanan yang dipakai anggota sebagai pinjaman. Bila biaya naik, setoran bisa dinaikkan sesuai kesepakatan anggota, atau setoran tetap tetapi giliran berikutnya menunggu sampai uang terkumpul cukup.",
+   "new": "Forum itu menyatakan haji orang yang belum memenuhi syarat <em>istitha’ah</em> atau kemampuan tetap sah. Para musyawirin juga memperlakukan biaya perjalanan yang dipakai anggota arisan sebagai pinjaman. Saat ongkos naik, anggota dapat sepakat menambah setoran. Pilihan lainnya, nominal setoran dipertahankan, tetapi keberangkatan peserta berikutnya ditunda sampai dana kelompok mencukupi."
+  },
+  {
+   "old": "Jika anggota yang sudah berangkat meninggal dunia, sisa setorannya menjadi tanggungan ahli waris sampai seluruh anggota kelompok mendapat giliran.",
+   "new": "Dalam hal peserta yang telah berhaji wafat, ahli warisnya menanggung kelanjutan setoran hingga semua anggota kelompok dapat diberangkatkan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Arisan umrah dibolehkan dalam fikih muamalah dengan syarat harga paket jelas serta kemungkinan selisih harga dibicarakan sejak arisan pertama kali digelar.",
+ "topic_type": "UMROH",
+ "hapus_blok_gambar": [
+  "serah-terima-uang-rupiah-arisan.jpg"
+ ],
+ "ganti_foto": {
+  "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/2220/jemaah-umrah-berihram-depan-kabah-v2.jpg",
+  "sha256": "84adb79472bbfbeb93fc1c8c960673a01d704b350a6d6322fc0d898d08d3239c",
+  "alt": "Rombongan jemaah umrah berihram dan bermukena hitam berdoa bersama di pelataran Ka'bah pada malam hari",
+  "caption": ""
+ },
+ "gambar": "Utama jemaah-umrah-berihram-depan-kabah.jpg (media 20031): rombongan berihram dan bermukena hitam berdoa di depan Ka'bah pada malam hari, foto umrah cocok; GAGAL sebagian karena di tepi kanan ada teks merek 'Zata...' pada kain seorang pria (tidak teridentifikasi, bisa merek kain atau biro). Ganti dengan potongan ulang -v2 (1530x860, sudah dilihat: teks hilang, kepala dan Ka'bah utuh), tanpa caption; versi v2 LOLOS. Sisipan serah-terima-uang-rupiah-arisan.jpg: dua tangan menyerahkan uang Rp100.000; GAGAL karena Pexels 38429810 yang sama sudah jadi foto utama post 19307 tanggal 22 Nov (kurang dari 7 hari); hapus blok.",
+ "catatan": "Sumber dibuka (HTTP 200): Republika qmmb1s483 (Oni Sahroni: definisi, arisan umrah, tiga sifat, tabarru'; sumber menulis selisih harga 'dibicarakan' sejak awal, bukan 'disepakati', sudah diperbaiki di lead dan excerpt); Islamdigest Republika r47c4g366 (KH Ali Mustafa Yaqub); NU Online haji-arisan-z9WZP 26/11/2007 (Muktamar ke-28). PERBAIKAN FIQIH: naskah menghilangkan bagian sumber bahwa hukum arisan menjadi lain bila dikaitkan dengan haji; ditambahkan, juga putusan NU bahwa haji orang yang belum istitha'ah tetap sah. Di halaman Republika kalimat 'hukumnya menjadi lain' tidak jelas apakah ucapan Kiai Ali atau penulis dan tidak dirinci lebih lanjut (varian URL yang dicoba memuat teks sama), karena itu disandarkan ke ulasan Republika. Jabatan 'Imam Besar Masjid Istiqlal' sebagai jabatan kini dihapus (sumber hanya memuatnya sebagai judul buku; menurut pengetahuan umum beliau telah wafat). Putusan NU tetap disebut soal arisan haji, bukan fatwa arisan umrah. Satu link keluar (Republika qmmb1s483); dua link internal HTTP 200. Bagian penutup berisi saran redaksi turunan dari rambu sumber."
+}

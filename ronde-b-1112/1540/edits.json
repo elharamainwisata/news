@@ -1,0 +1,74 @@
+{
+ "content_hash": "0a57f0146dd0e3fc52b2fd150d831b882185dd0a",
+ "blocks": [
+  {
+   "index": 0,
+   "type": "core/paragraph",
+   "hash": "bb3c7bbaee66f812220318ec1706645de7d0b103"
+  },
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "hash": "c534fd854f2e76f9314d5547e15154351c084bdf"
+  },
+  {
+   "index": 2,
+   "type": "core/paragraph",
+   "hash": "2491393b2edaf4846dfea7710b59011c18f4020c"
+  },
+  {
+   "index": 3,
+   "type": "core/paragraph",
+   "hash": "0c9f6586d27137925d66d72b07eea6b5d061e65c"
+  },
+  {
+   "index": 4,
+   "type": "core/image",
+   "hash": "4deb07c1fddf93b24689bb82a6d728411254aa8c"
+  },
+  {
+   "index": 5,
+   "type": "core/paragraph",
+   "hash": "4087b21c1a9e400f362ac680805246f6f46d217c"
+  },
+  {
+   "index": 6,
+   "type": "core/paragraph",
+   "hash": "75a571fc0d556fd165479f1a655200719ee14177"
+  },
+  {
+   "index": 7,
+   "type": "core/paragraph",
+   "hash": "16d3e4079f3ea973856116b7c86bac3b57178e6a"
+  },
+  {
+   "index": 8,
+   "type": "core/paragraph",
+   "hash": "578d45dbea2923d5071bff911993c4bdb8fa20f1"
+  },
+  {
+   "index": 9,
+   "type": "core/paragraph",
+   "hash": "3513ca1c23b1b719d8c5d0b0486e51cdc3ed321f"
+  },
+  {
+   "index": 10,
+   "type": "core/paragraph",
+   "hash": "1fdcf4921b3dfceef41719a97d42784677aafa10"
+  },
+  {
+   "index": 11,
+   "type": "core/paragraph",
+   "hash": "a0243dbb3f5c95682e8b5506f50dd109a319b903"
+  }
+ ],
+ "edits": [
+  {
+   "index": 1,
+   "type": "core/paragraph",
+   "old_hash": "c534fd854f2e76f9314d5547e15154351c084bdf",
+   "new_markup": "<!-- wp:paragraph -->\n<p>Target itu dibahas dalam rapat pelunasan bersama bank penerima setoran di ruang rapat Kanwil Kemenhaj Bali, Kabupaten Badung, Selasa (10/11/2026), sebagaimana disampaikan dalam <a href=\"https://bali.haji.go.id/berita/pelunasan-haji-reguler-dibuka-kemenhaj-bali-bidik-capaian-di-atas-90-persen-pada-tahap-pertama-1794307155523\">rilis resmi Kementerian Haji dan Umrah Bali</a>. Rapat dihadiri Plt. Kepala Kanwil Kemenhaj Bali, Muhammad Nasihuddin, perwakilan Bank Syariah Indonesia (BSI), Bank Muamalat, CIMB Niaga Syariah, serta kepala kantor dan Kasubbag TU Kemenhaj kabupaten/kota se-Bali.</p>\n<!-- /wp:paragraph -->"
+  }
+ ],
+ "missing": []
+}

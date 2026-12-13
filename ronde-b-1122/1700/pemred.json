@@ -1,0 +1,27 @@
+{
+ "post_id": 19308,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": " Persoalan ini relevan karena aplikasi AI kini mudah dipakai untuk menyusun makalah hingga menjawab pertanyaan agama.",
+   "new": ""
+  },
+  {
+   "old": "Menurut SPA, rekomendasi tersebut juga mendorong kampus memanfaatkan upaya Arab Saudi dalam mengembangkan teknologi AI, sejalan dengan sasaran Visi Saudi 2030.",
+   "new": "Menurut SPA, forum juga merekomendasikan pemanfaatan upaya Arab Saudi dalam mengembangkan teknologi AI, serta kajian syariah yang mengikuti perkembangan teknologi untuk mendukung sasaran Visi Saudi 2030."
+  },
+  {
+   "old": "Kepala Urusan Keagamaan Masjidil Haram dan Masjid Nabawi, Syekh Dr. Abdurrahman As-Sudais,",
+   "new": "Kepala Presidensi Urusan Keagamaan Masjidil Haram dan Masjid Nabawi, Syekh Dr. Abdurrahman As-Sudais,"
+  },
+  {
+   "old": "dibatasi pada topik yang sudah disahkan,",
+   "new": "dibatasi pada topik yang sudah disetujui,"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "mushaf-dan-papan-ketik-komputer.jpg (foto utama, Pexels 12884515): mushaf bersampul hitam berornamen emas di samping papan ketik nirkabel abu-abu, tanpa orang/teks lain; cocok sebagai ilustrasi AI & syariah, tanpa caption -> LOLOS. final.html tanpa gambar sisipan; gerbang-/fakultas-...jpg di folder tidak dipakai. Catatan: klaim paket 'SPA tanpa foto' keliru: rilis Arab N2733212 punya 1 gambar SPA (F11288549) tapi isinya hanya kartu logo Universitas Islam Madinah + watermark SPA, bukan foto peristiwa -> tidak lebih layak dari foto saat ini; dibiarkan, redaktur boleh menimbang.",
+ "catatan": "Dicek vs SPA EN N2733253 dan AR N2733212 (22/11/2026, Minggu): Forum Mahasiswa Ketiga, tema, Pekan Studi Pascasarjana Kedua, Fakultas Syariah, rekomendasi (qawa'id/maqashid, peradilan-arbitrase-sengketa, panduan adab & etika untuk amanah ilmiah/hak/privasi, riset jadi proyek, konferensi, fatwa & pendidikan syariah di bawah pengawasan ahli tanpa menggantikan ijtihad mu'tabar, pelatihan & kesadaran) cocok. Kalimat tambahan 'aplikasi AI mudah dipakai menyusun makalah...' tidak ada di sumber -> dihapus. Visi 2030 di sumber terkait kajian syariah yang mengikuti teknologi, bukan pemanfaatan upaya Saudi -> diluruskan. Jabatan As-Sudais & 'disetujui' diselaraskan dengan post internal (18/11 Rabu cocok). Link internal Pekan Riset (1.964 publikasi, dibuka 15/11) aktif. 1 link keluar (SPA EN). Tanpa travel lain, tanpa frasa terlarang/kutip lurus."
+}

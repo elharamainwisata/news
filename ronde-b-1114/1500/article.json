@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-14T15:00:00",
+ "category": 29,
+ "title": "Pemeriksaan Kesehatan Haji di Bandung Dipuji Jemaah, Ada Jalur Khusus karena Wajib Puasa",
+ "excerpt": "Calon jemaah haji 2027 di Bandung menilai pemeriksaan kesehatan cepat dan petugas ramah. Dinkes minta jemaah segera periksa agar pelunasan tidak tertunda.",
+ "tags": [
+  34,
+  43,
+  42,
+  1711,
+  1811,
+  1812
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/1500/pemeriksaan-kesehatan-haji-bandung.jpg",
+   "alt": "Petugas membaca lembar dokumen sambil berbincang dengan dua calon jemaah haji lansia di ruang layanan kesehatan di Bandung",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Seorang petugas perempuan berjilbab krem memegang lembar dokumen, duduk di sofa bersama perempuan lansia berjilbab hitam-baju merah dan laki-laki lansia berkemeja kotak-kotak di ruangan berdinding putih; tanpa watermark.",
+   "evidence": "thumbnail rilis jabar.haji.go.id https://jabar.haji.go.id/uploads/general/96eb75fa-6f99-471e-9fd7-1fa04c7ccbff-1794620977401.jpeg (1280x720, sudah 16:9, tidak di-upscale). Bukan foto Drive.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 485,
+ "sources": [
+  "https://jabar.haji.go.id/berita/pelayanan-pemeriksaan-kesehatan-haji-di-bandung-tuai-apresiasi-jemaah-1794620977408",
+  "Kompas.com 8/4/2026 'Pemeriksaan Istithaah Kesehatan, Tahapan Wajib Jemaah Haji...' (disebut nama, tanpa link)"
+ ],
+ "haji_go_id": "jabar https://jabar.haji.go.id/berita/pelayanan-pemeriksaan-kesehatan-haji-di-bandung-tuai-apresiasi-jemaah-1794620977408",
+ "notes": "Sudut: layanan pemeriksaan (jalur khusus, puasa, alur puskesmas->Dinkes) & apresiasi jemaah + imbauan segera periksa demi pelunasan. Beda dari 2220 (tes kebugaran/persiapan fisik). Tanggal pemeriksaan tidak disebut rilis, jadi tidak ditulis. Nama tokoh ditulis tanpa gelar akademik. Tanpa gambar sisipan: rilis hanya 1 foto; Drive 'Footage pemeriksaan kesehatan' hampir semua video, IMG_1217 (tensi) wajah jelas/sudah ditolak paket lama; stok tensi generik tidak lolos gerbang identitas. Link keluar 1 (rilis jabar); link internal 16628 & 17532."
+}

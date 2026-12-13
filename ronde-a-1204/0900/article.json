@@ -1,0 +1,17 @@
+{
+ "slot": "2026-12-04T09:00:00",
+ "category": 26,
+ "title": "Dam Haji Tamattu’ Wajib Disembelih di Tanah Haram atau Boleh di Tanah Air? Ini Penjelasan Fiqihnya",
+ "excerpt": "Kemenhaj membuka dua pilihan tempat membayar dam haji 2027, sementara MUI, NU, dan Muhammadiyah berbeda pandangan soal lokasi penyembelihannya.",
+ "tags": [34, 801, 510, 1236],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-a-1204/0900/utama-adahi-dam-makkah.jpg", "alt": "Rombongan petugas haji Indonesia berjalan di depan gedung pengelola Adahi, lembaga resmi penyembelihan dam di Makkah", "caption": "Foto: Kementerian Haji dan Umrah RI", "seen": "Rombongan petugas berompi krem Kemenhaj (bendera Merah Putih di lengan) dipandu petugas Saudi berjalan di depan dinding bertuliskan logo 'أضاحي adahi' dan 'إدارة المشروع' (manajemen proyek), latar bukit batu Makkah. Judul tertebak karena gambar menunjukkan fasilitas Adahi, lembaga resmi penyembelihan dam haji di Tanah Suci.", "evidence": "thumbnail rilis pusat haji.go.id 26/5/2026 'Menhaj Tinjau Adahi, Pastikan Layanan Dam Jemaah Indonesia Berjalan Optimal' https://haji.go.id/uploads/general/2f7b3921-ccf1-4e0c-b106-9fdb003da3b1-1780239669907.jpg (3840x2160 -> 1600x900); tidak ada di article.json 7 hari", "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 0,
+ "sources": ["https://kepri.haji.go.id/berita/kepala-kemenhaj-batam-ikuti-sosialisasi-sop-pembayaran-dan-pelaporan-dam-haji-1448h2027m-1796287490267", "https://mui.or.id/baca/berita/respons-kemenhaj-komisi-fatwa-mui-tegaskan-penyembelihan-di-luar-tanah-haram-tak-sah", "https://jateng.nu.or.id/nuonline/munas-nu-2025-putuskan-3-hal-tentang-penyembelihan-dan-distribusi-dam-haji-tamattu-lABGB", "https://islam.nu.or.id/syariah/hukum-penyembelihan-dan-distribusi-dam-haji-di-indonesia-ndvVb", "https://muhammadiyah.or.id/2026/04/muhammadiyah-tegaskan-boleh-sembelih-dam-haji-di-luar-tanah-haram-dengan-syarat/", "https://muhammadiyah.or.id/2026/11/muhammadiyah-nilai-penyembelihan-dam-tamattu-di-indonesia-sah-secara-syari/", "https://muhammadiyah.or.id/2022/03/kapan-waktu-membayar-dam/", "https://jatim.nu.or.id/nuonline/kemenhaj-putuskan-tetap-perbolehkan-jamaah-haji-bayar-dam-di-indonesia-4F1KR"],
+ "haji_go_id": "kepri (referenceUrl kosong -> https://kepri.haji.go.id/berita/<slug>, HTTP 200)",
+ "notes": "Fiqih dam tamattu/qiran (lintas pandangan MUI/NU/Muhammadiyah, netral) + SOP KEP-61/BN/2026. SOP khusus jemaah haji REGULER (ditulis jujur); fiqih berlaku juga bagi haji khusus. Gambar utama bukan Armuzna: sesi Armuzna album HAJJ 1447 & foto haji.go.id Mina sudah terpakai 7 hari; dipilih foto resmi Adahi karena subjeknya tepat dam (judul tertebak). Cadangan rilis pusat 2 Des 'Fikih Kemudahan' tidak dipakai. Thumbnail rilis kepri (pejabat di meja laptop) DITOLAK: tidak menggambarkan dam. Sisipan tidak dipasang (foto kambing Pexels berlatar Dhaka/India tidak cocok konteks Tanah Haram; foto serah terima daging dam ke Palestina dihindari karena nuansa politik)."
+}

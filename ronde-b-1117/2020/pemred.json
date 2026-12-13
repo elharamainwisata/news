@@ -1,0 +1,31 @@
+{
+ "post_id": 18727,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Ia juga menukil riwayat Abu Hurairah yang berisi pesan, “Jadilah orang yang qanaah, niscaya engkau menjadi orang yang paling bersyukur.”",
+   "new": "Ia juga menukil hadits riwayat Abu Hurairah yang memuat sabda Rasulullah SAW, “Jadilah kamu orang yang qanaah, niscaya kamu menjadi orang yang paling bersyukur.”"
+  },
+  {
+   "old": "“Kekayaan bukanlah tentang banyaknya harta, tetapi kekayaan sesungguhnya adalah kekayaan jiwa.”",
+   "new": "“Kekayaan bukanlah tentang banyaknya harta. Namun kekayaan sesungguhnya adalah kekayaan jiwa.”"
+  },
+  {
+   "old": "juga mengutip wasiat Rasulullah SAW kepada Abu Hurairah riwayat At-Tirmidzi, “Terimalah dengan penuh kerelaan apa yang Allah bagikan kepadamu, niscaya engkau menjadi orang yang paling kaya.”",
+   "new": "juga mengutip wasiat Rasulullah SAW yang diriwayatkan Abu Hurairah dalam hadits riwayat At-Tirmidzi, “Terimalah dengan penuh kerelaan apa yang Allah bagikan kepadamu, niscaya engkau akan menjadi orang yang paling kaya.”"
+  },
+  {
+   "old": "menyebut qanaah sebagai kerajaan yang hanya menempati hati orang beriman.",
+   "new": "menyebut qanaah sebagai kekuasaan yang hanya bertempat di hati orang beriman."
+  },
+  {
+   "old": "Orang yang qanaah melihat ke dalam dirinya dan mensyukuri pemberian Allah sekecil apa pun, sementara orang yang terus membandingkan miliknya dengan milik orang lain mudah gelisah.",
+   "new": "Ulasan itu menggambarkan orang yang qanaah sibuk menakar diri sendiri dan tetap berterima kasih atas karunia yang kecil, sedangkan orang yang gemar membandingkan hartanya dengan harta orang lain mudah gelisah."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (jemaah-makan-bersama-satu-nampan.jpg, featured, tidak ada <img> sisipan): tiga jemaah duduk lesehan di karpet merah makan bersama dari satu nampan nasi, pria berpeci putih berkemeja abu-abu tampak setengah badan, dua jemaah lain membelakangi/menunduk; frame video tegak di tengah bingkai 16:9 dengan sisi buram. Tidak tampak promosi: tidak ada spanduk/logo/tulisan paket, tulisan pada tali lanyard kecil dan tidak terbaca jelas; nada sesuai renungan qanaah (makan sederhana bersama). Foto Drive Elharamain, ilustrasi tanpa caption (benar). LOLOS.",
+ "catatan": "Sortir A lolos (Hikmah evergreen). B: tidak ada nama travel/biro/PPIU/KBIHU. C: NU Online (Alhafiz Kurniawan, Sabtu 12/6/2021) dibuka langsung; Ar-Risalah Al-Qusyairiyyah, riwayat Jabir 'al-qana'atu kanzun la yafna' + terjemah persis, Bisyr Al-Hafi, 'man tabi'at 'ainahu...' dan uraian kaya/miskin cocok. NU Online menulis 'Surat Al-An'am ayat 97' tetapi teks Arab yang dikutip adalah An-Nahl 97; artikel menulis An-Nahl 97 (benar, dibiarkan). Kutipan hadits disamakan persis dengan sumber: Abu Hurairah (NU Online: 'Jadilah kamu ... niscaya kamu ...'), HR Bukhari-Muslim (islam.nu.or.id: '... harta. Namun kekayaan sesungguhnya ...'), HR Tirmidzi (Republika: '... niscaya engkau akan menjadi ...'); atribusi Tirmidzi diluruskan menjadi diriwayatkan Abu Hurairah (bukan 'kepada Abu Hurairah'). Bisyr: 'kerajaan' -> 'kekuasaan' sesuai terjemah sumber. D: kalimat 'melihat ke dalam ... sekecil apa pun' terlalu dekat sumber, ditulis ulang. E: tidak ada frasa terlarang/em-dash; pembuka, penutup praktis, CTA baku ada. Link keluar 1 (NU Online, menuju artikel yang dikutip, HTTP 200); 2 link internal. Judul 94, excerpt 150 karakter (OK). final.html = wp_raw.html."
+}

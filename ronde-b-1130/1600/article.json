@@ -1,0 +1,35 @@
+{
+ "slot": "2026-11-30T16:00:00",
+ "category": 29,
+ "title": "Nusuk AI Kini Dukung Lebih dari 180 Bahasa, Bisa Ditanya soal Raudhah hingga Museum Madinah",
+ "excerpt": "Kementerian Haji dan Umrah Saudi menyebut Nusuk AI kini mendukung lebih dari 180 bahasa dan sudah dimanfaatkan lebih dari 2 juta pengguna aplikasi Nusuk.",
+ "tags": [
+  34,
+  135,
+  1133,
+  2084
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/1600/nusuk-ai-layar-resmi-masjidil-haram.jpg",
+   "alt": "Tangkapan layar resmi aplikasi Nusuk berisi menu Ask Nusuk AI dan contoh pertanyaan, berlatar Ka'bah dan jemaah di Masjidil Haram",
+   "caption": "",
+   "seen": "Ponsel besar di kanan menampilkan layar 'Ask Nusuk AI' dengan sembilan contoh pertanyaan (Find verses about patience, How can I book a Rawdah visit?, How can I book Umrah?, Fatwa..., museums in Madinah) dan kolom 'Ask Nusuk AI..' berikon mikrofon; di kiri Ka'bah siang hari dengan jemaah berihram di mataf, gedung & derek di belakang; kredit kecil 'Tangkapan layar: Aplikasi Nusuk' pojok kanan bawah.",
+   "evidence": "Layar: App Store lookup id 6469515422 country=sa (seller Ministry of Hajj and Umrah, v11.19.4, 22 Nov 2026), screenshot ke-4 Status_U003d04 https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/83/21/c18321eb-f07e-30d3-e4c1-3d9534e2d9a1/Status_U003d04_U002c_RTL_U003dOff.png/1290x2796bb.png (raw/as/ss4.png), hanya ponsel dipotong mask, isi layar tidak diubah; identitas fitur tertulis di layar ('Ask Nusuk AI') + slide ss9 'Shariah-Compliant Artificial Intelligence'. Latar: Pexels 33372679 'Pilgrims at the Kaaba in Makkah, Saudi Arabia' (raw/pexels-33372679.jpg, Pexels License, tanpa kredit; tidak ada di paket 7 hari). Skrip: ronde-b-1130/tools-s8/compose_s8.py",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 467,
+ "sources": [
+  "https://www.arabnews.com/tourism-transport/world-tourism-day-2026-how-ai-is-transforming-saudi-arabias-tourism-experience-3002903",
+  "https://www.spa.gov.sa/en/N2333983",
+  "https://www.spa.gov.sa/en/N2597972",
+  "https://apps.apple.com/sa/app/id6469515422 (lookup API v11.19.4, release notes & screenshots)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "ULASAN NUSUK (kabar fitur). Sudut baru vs 17605 (11 Nov, Nusuk AI 5 bahasa): kini >180 bahasa & >2 juta pengguna (Kemenhaj Saudi via Arab News 26/9/2026), label Beta & 9 contoh pertanyaan di layar resmi App Store. Klaim 'paling akurat di fikih' & angka bahasa/pengguna diatribusikan ke kementerian. SPA N2597972 pernah dipakai 13 Nov (ronde-a-1113) hanya sebagai konteks tanpa link. 1 link keluar: Arab News. Calon digugurkan: Raudhah jam kunjungan (17905), kereta listrik Nusuk (17907, 13 Nov), pesan hotel/pesawat Nusuk (17848/17904), Explore/eksplorasi (17762), waktu salat/kiblat/siaran (17592) - semua sudah ditulis; nusuk.txt S4: tidak ada kabar Nusuk baru di SPA 24-30 Nov."
+}

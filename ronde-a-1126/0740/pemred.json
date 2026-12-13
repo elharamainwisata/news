@@ -1,0 +1,15 @@
+{
+ "post_id": 19719,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": " Hingga berita ini disusun, angka-angka tersebut masih berupa proyeksi dan dapat berubah mengikuti kondisi ekonomi.",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: etalase kaca warung makan Indonesia berisi lauk (ayam goreng, balado, telur, gulai), pedagang perempuan berjilbab biru berkacamata di baliknya; ilustrasi UMKM kuliner sesuai topik, tanpa teks/watermark, tanpa caption -> LOLOS.",
+ "catatan": "Fakta dicek ke 2 artikel Republika (raw/ekosy.html, raw/halal.html): Rp1.296 T tumbuh 10%, IKNB Rp230,4 T, ZIS-DSKL Rp63,6 T, pangsa 7,53% Sep 2026, UMKM 18,5%->14,8%, SGIE peringkat 4, 87% UMKM, tenggat Okt 2028, pagu BPJPH Rp327 M vs Rp1,38 T, 3,3 juta sertifikat, ekspor 63,4 M USD surplus 51,2 M USD, 80% mamin, survei 102 pakar 74,7%/71,3%, Tika Arundina & Putu Rahwidhiyasa, Rabu 25/11/2026 Auditorium Soeria Atmadja -> cocok. Kutipan Putu dipotong (bagian 'tidak hanya...tetapi juga' diparafrase) sah. Hapus kalimat 'Hingga berita ini disusun...proyeksi' (tak ada di sumber; angka survei bukan proyeksi). Tanpa nama bank/travel. Link keluar tepat 1 (Republika ekosy) + 2 internal. Lint gaya bersih."
+}

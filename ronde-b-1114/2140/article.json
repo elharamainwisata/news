@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-14T21:40:00",
+ "category": 31,
+ "title": "Masjid Sultan Suriansyah, Wisata Religi Tertua di Kalsel dari Kayu Ulin di Tepi Sungai Kuin",
+ "excerpt": "Masjid Sultan Suriansyah di Kuin Utara, Banjarmasin, dibangun sekitar 1526 dari kayu ulin dan menjadi jejak awal Islam di tanah Banjar. Ini daya tariknya.",
+ "tags": [
+  34,
+  724,
+  53,
+  196,
+  738
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/2140/masjid-sultan-suriansyah-banjarmasin.jpg",
+   "alt": "Masjid Sultan Suriansyah di Kuin Utara, Banjarmasin, dengan atap tumpang berhias ornamen dan papan nama hijau di depan pagar",
+   "caption": "",
+   "seen": "Bangunan masjid kayu bercat hijau dengan atap tumpang lancip dan sirap gelap di balik deretan pohon palem; di depan pagar ada papan nama hijau bertuliskan 'MASJID BERSEJARAH SULTAN SURIANSYAH KUIN UTARA BANJARMASIN', jalan aspal di kiri.",
+   "evidence": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Masjidbersejarahsultansuriansyah.jpg (deskripsi: 'Gambar Masjid Bersejarah Sultan Suriansyah, Kuin Utara, Banjarmasin', foto Ahyaru Andrestyo, lisensi Public domain) -> tanpa kredit; thumb 1920x1080 diperkecil 1600x900 q82. Nama masjid juga terbaca di papan dalam foto.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/2140/interior-masjid-sultan-suriansyah.jpg",
+   "alt": "Ruang salat Masjid Sultan Suriansyah dengan tiang kayu berukir, lampu gantung kristal, kaligrafi, dan mimbar kayu di depan mihrab",
+   "caption": "",
+   "seen": "Interior masjid kayu: tiang-tiang besar berukir emas-hijau, tiga lampu gantung kristal, dinding hijau muda penuh kaligrafi emas, mimbar berundak hijau-emas di depan mihrab, karpet merah, satu orang duduk membelakangi kamera di kiri bawah; kredit kecil 'Foto: Volstand/CC BY-SA' di pojok kanan bawah.",
+   "evidence": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Interior_masjid_Sultan_Suriansyah.jpg (deskripsi: 'Interior masjid Sultan Suriansyah, Banjarmasin', pemotret Volstand, CC BY-SA 4.0, 27/6/2025) -> diizinkan aturan MASJID dengan kredit kecil di gambar (15 px, putih di kotak hitam transparan, kanan bawah); crop 4:5 1080x1350 q82; caption WP kosong. Sisipan setelah paragraf arsitektur, dekat paragraf interior.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 532,
+ "sources": [
+  "https://www.detik.com/kalimantan/wisata/d-8050603/melihat-masjid-sultan-suriansyah-masjid-tertua-di-kalimantan-selatan (DITAUTKAN, satu-satunya link keluar; terbit 8/8/2025)",
+  "https://travel.kompas.com/read/2023/08/04/091800827/mengenal-masjid-sultan-suriansyah-masjid-tertua-di-kalimantan (disebut nama, tanpa link; kutipan Syarifuddin Noor)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Wisata Halal evergreen, destinasi baru (belum pernah ditulis: cek search 'Suriansyah'). Fakta dari detikKalimantan & Kompas.com yang dibaca utuh. Versi sejarah Pangeran Samudera ditulis mengikuti detik (perang, bantuan Demak); Kompas punya versi tambahan (belajar ke Jawa bersama Khatib Dayan) -> hanya disebut peran Khatib Dayan. Detik menyebut 'Pangeran Tumanggu' lalu 'Pangeran Tumenggung' untuk tokoh yang sama; dipakai 'Tumanggu' (sesuai Kompas). Unsur wafak/jimat di tiang (detik, 'konon') sengaja tidak ditulis. Status cagar budaya: detik pakai SK 2008 (sumber lain sebut 1978) -> ditulis versi detik dengan atribusi. Link internal: 17910 (Demak). Calon digugurkan: Masjid Cheng Ho Surabaya (foto Wikimedia yang jelas-jelas Surabaya hanya CC BY-SA, banyak foto Cheng Ho kota lain -> risiko salah identitas), Masjid Agung Sang Cipta Rasa Cirebon (tidak dicek lebih jauh setelah Suriansyah memenuhi syarat foto PD)."
+}

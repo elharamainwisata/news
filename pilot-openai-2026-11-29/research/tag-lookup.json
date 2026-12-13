@@ -1,0 +1,351 @@
+[
+  {
+    "query": "Masjid Nabawi",
+    "result": {
+      "data": [
+        {
+          "id": 1750,
+          "name": "imbauan masjid nabawi",
+          "slug": "imbauan-masjid-nabawi"
+        },
+        {
+          "id": 231,
+          "name": "masjid nabawi",
+          "slug": "masjid-nabawi"
+        },
+        {
+          "id": 794,
+          "name": "sistem pendingin Masjid Nabawi",
+          "slug": "sistem-pendingin-masjid-nabawi"
+        },
+        {
+          "id": 1885,
+          "name": "Tiga Makam Masjid Nabawi",
+          "slug": "tiga-makam-masjid-nabawi"
+        }
+      ],
+      "pagination": {
+        "total": 4,
+        "total_pages": 1
+      }
+    }
+  },
+  {
+    "query": "kurma",
+    "result": {
+      "data": [
+        {
+          "id": 834,
+          "name": "1.000 ton kurma",
+          "slug": "1-000-ton-kurma"
+        },
+        {
+          "id": 308,
+          "name": "kebun kurma",
+          "slug": "kebun-kurma"
+        },
+        {
+          "id": 145,
+          "name": "kurma",
+          "slug": "kurma"
+        },
+        {
+          "id": 622,
+          "name": "Kurma Lokal",
+          "slug": "kurma-lokal"
+        },
+        {
+          "id": 146,
+          "name": "kurma saudi",
+          "slug": "kurma-saudi"
+        }
+      ],
+      "pagination": {
+        "total": 5,
+        "total_pages": 1
+      }
+    }
+  },
+  {
+    "query": "Madinah",
+    "result": {
+      "data": [
+        {
+          "id": 1326,
+          "name": "bandara madinah",
+          "slug": "bandara-madinah"
+        },
+        {
+          "id": 1328,
+          "name": "berita madinah",
+          "slug": "berita-madinah"
+        },
+        {
+          "id": 1321,
+          "name": "bus madinah",
+          "slug": "bus-madinah"
+        },
+        {
+          "id": 1327,
+          "name": "infrastruktur madinah",
+          "slug": "infrastruktur-madinah"
+        },
+        {
+          "id": 1314,
+          "name": "insiden madinah",
+          "slug": "insiden-madinah"
+        },
+        {
+          "id": 1561,
+          "name": "kkhi madinah",
+          "slug": "kkhi-madinah"
+        },
+        {
+          "id": 1559,
+          "name": "linjam madinah",
+          "slug": "linjam-madinah"
+        },
+        {
+          "id": 240,
+          "name": "Madinah",
+          "slug": "madinah"
+        },
+        {
+          "id": 978,
+          "name": "madinah 2026",
+          "slug": "madinah-2026"
+        },
+        {
+          "id": 1319,
+          "name": "madinah buses",
+          "slug": "madinah-buses"
+        },
+        {
+          "id": 1588,
+          "name": "madinah haji",
+          "slug": "madinah-haji"
+        },
+        {
+          "id": 1629,
+          "name": "makkah madinah kereta",
+          "slug": "makkah-madinah-kereta"
+        },
+        {
+          "id": 971,
+          "name": "ramadan di madinah",
+          "slug": "ramadan-di-madinah"
+        },
+        {
+          "id": 744,
+          "name": "Ramadan Madinah",
+          "slug": "ramadan-madinah"
+        },
+        {
+          "id": 754,
+          "name": "Rua Al Madinah",
+          "slug": "rua-al-madinah"
+        },
+        {
+          "id": 1323,
+          "name": "rute bus madinah",
+          "slug": "rute-bus-madinah"
+        },
+        {
+          "id": 1439,
+          "name": "suhu Makkah Madinah",
+          "slug": "suhu-makkah-madinah"
+        },
+        {
+          "id": 1320,
+          "name": "transportasi madinah",
+          "slug": "transportasi-madinah"
+        },
+        {
+          "id": 1726,
+          "name": "Transportasi Publik Madinah",
+          "slug": "transportasi-publik-madinah"
+        },
+        {
+          "id": 2094,
+          "name": "Universitas Islam Madinah",
+          "slug": "universitas-islam-madinah"
+        },
+        {
+          "id": 974,
+          "name": "wisata religi madinah",
+          "slug": "wisata-religi-madinah"
+        },
+        {
+          "id": 1289,
+          "name": "ziarah madinah",
+          "slug": "ziarah-madinah"
+        }
+      ],
+      "pagination": {
+        "total": 22,
+        "total_pages": 1
+      }
+    }
+  },
+  {
+    "query": "umrah",
+    "result": {
+      "data": [
+        {
+          "id": 482,
+          "name": "13 asosiasi haji dan umrah",
+          "slug": "13-asosiasi-haji-dan-umrah"
+        },
+        {
+          "id": 1141,
+          "name": "58 Ribu Jemaah Umrah",
+          "slug": "58-ribu-jemaah-umrah"
+        },
+        {
+          "id": 657,
+          "name": "Agen Travel Umrah",
+          "slug": "agen-travel-umrah"
+        },
+        {
+          "id": 423,
+          "name": "angkutanhajiumrah",
+          "slug": "angkutanhajiumrah"
+        },
+        {
+          "id": 521,
+          "name": "asuransi haji umrah",
+          "slug": "asuransi-haji-umrah"
+        },
+        {
+          "id": 1352,
+          "name": "aturan haji umrah",
+          "slug": "aturan-haji-umrah"
+        },
+        {
+          "id": 668,
+          "name": "Berita Haji Umrah",
+          "slug": "berita-haji-umrah"
+        },
+        {
+          "id": 998,
+          "name": "Berita Umrah",
+          "slug": "berita-umrah"
+        },
+        {
+          "id": 995,
+          "name": "Berita Umrah. Elharamain Wisata",
+          "slug": "berita-umrah-elharamain-wisata"
+        },
+        {
+          "id": 1273,
+          "name": "biaya umrah",
+          "slug": "biaya-umrah"
+        },
+        {
+          "id": 1118,
+          "name": "CIQ Umrah",
+          "slug": "ciq-umrah"
+        },
+        {
+          "id": 1788,
+          "name": "Desain Payung Haji dan Umrah",
+          "slug": "desain-payung-haji-dan-umrah"
+        },
+        {
+          "id": 943,
+          "name": "dualisme hukum umrah",
+          "slug": "dualisme-hukum-umrah"
+        },
+        {
+          "id": 1945,
+          "name": "Edukasi Haji dan Umrah",
+          "slug": "edukasi-haji-dan-umrah"
+        },
+        {
+          "id": 1128,
+          "name": "Ekosistem Haji dan Umrah",
+          "slug": "ekosistem-haji-dan-umrah"
+        },
+        {
+          "id": 425,
+          "name": "ekosistemhajiumrah",
+          "slug": "ekosistemhajiumrah"
+        },
+        {
+          "id": 1876,
+          "name": "Expo Haji dan Umrah",
+          "slug": "expo-haji-dan-umrah"
+        },
+        {
+          "id": 908,
+          "name": "Fasilitas Haji Umrah",
+          "slug": "fasilitas-haji-umrah"
+        },
+        {
+          "id": 1283,
+          "name": "forum umrah",
+          "slug": "forum-umrah"
+        },
+        {
+          "id": 1488,
+          "name": "Haji &amp; Umrah Store",
+          "slug": "haji-umrah-store"
+        },
+        {
+          "id": 255,
+          "name": "haji dan umrah",
+          "slug": "haji-dan-umrah"
+        },
+        {
+          "id": 633,
+          "name": "Haji umrah",
+          "slug": "haji-umrah"
+        },
+        {
+          "id": 1361,
+          "name": "haji umrah digital",
+          "slug": "haji-umrah-digital"
+        },
+        {
+          "id": 56,
+          "name": "Hajiumrah",
+          "slug": "hajiumrah"
+        },
+        {
+          "id": 88,
+          "name": "hajiumrah2026",
+          "slug": "hajiumrah2026"
+        },
+        {
+          "id": 1420,
+          "name": "Hajj and Umrah Tech Series",
+          "slug": "hajj-and-umrah-tech-series"
+        },
+        {
+          "id": 2038,
+          "name": "Harga Minimum Umrah",
+          "slug": "harga-minimum-umrah"
+        },
+        {
+          "id": 2051,
+          "name": "hukum umrah",
+          "slug": "hukum-umrah"
+        },
+        {
+          "id": 537,
+          "name": "ibadah haji dan umrah",
+          "slug": "ibadah-haji-dan-umrah"
+        },
+        {
+          "id": 1501,
+          "name": "Ibadah Umrah",
+          "slug": "ibadah-umrah"
+        }
+      ],
+      "pagination": {
+        "total": 141,
+        "total_pages": 5
+      }
+    }
+  }
+]

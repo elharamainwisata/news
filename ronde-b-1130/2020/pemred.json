@@ -1,0 +1,36 @@
+{
+ "post_id": null,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Ghazzawi membuka khutbah dengan wasiat takwa. Ia mengajak jemaah bertobat kepada Allah, mengikhlaskan amal, dan memperbaiki kualitas ibadah.",
+   "new": "Ghazzawi berwasiat kepada kaum muslimin agar bertakwa kepada Allah, bertobat kepada-Nya, ikhlas kepada-Nya, dan membaguskan ibadah."
+  },
+  {
+   "old": "Kewaspadaan yang sama, kata Ghazzawi, semestinya dipakai untuk menjaga agama. “Seorang mukmin tidak mempertaruhkan iman dan tauhidnya, tidak mempertaruhkan salatnya yang menjadi tiang agama, dan tidak mempertaruhkan dirinya dengan mengonsumsi sesuatu yang membuat akalnya hilang dan tidak berfungsi,” tuturnya.",
+   "new": "Ia kemudian menambahkan, “Seorang mukmin tidak mempertaruhkan iman dan tauhidnya, tidak mempertaruhkan salatnya yang menjadi tiang agama, dan tidak mempertaruhkan dirinya dengan mengonsumsi sesuatu yang membuat akalnya hilang dan tidak berfungsi.”"
+  },
+  {
+   "old": "Ia lalu merinci bentuk pertaruhan yang sering tidak disadari. Di antaranya",
+   "new": "Menurut Ghazzawi, bentuk pertaruhan itu banyak. Di antaranya"
+  },
+  {
+   "old": "Ghazzawi juga menyebut kebiasaan membuka situs buruk yang menampilkan hal-hal yang merusak rasa malu.",
+   "new": "Ghazzawi juga menyebut tindakan menerjang sumber-sumber <em>syubhat</em>, seperti membuka situs buruk untuk menonton hal-hal yang merusak rasa malu."
+  },
+  {
+   "old": "Ia juga mengingatkan bahaya mengorbankan prinsip demi mengejar urusan dunia.",
+   "new": "Ia juga mengingatkan bahaya mempertaruhkan prinsip demi urusan dunia."
+  },
+  {
+   "old": "Meski begitu, khutbah itu tidak menolak semua bentuk risiko. Ghazzawi menjelaskan bahwa keberanian mengambil risiko hanya terpuji bila ada tujuan syar’i yang benar atau kebutuhan yang dapat dipertanggungjawabkan. Di luar itu, akibat buruknya berat dan dampaknya besar.",
+   "new": "Ghazzawi menjelaskan, mempertaruhkan diri tidak terpuji kecuali untuk tujuan syar’i yang benar atau kebutuhan yang diakui. Menurutnya, akibat buruk dari pertaruhan semacam itu berat dan dampaknya besar."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama (utama-imam-masjidil-haram-ghazzawi-khutbah.jpg, 1600x900): imam bersorban/jubah putih bergaris emas berkhutbah di mimbar putih dengan mikrofon emas, latar kiswah Ka'bah dan arkade Masjidil Haram; crop dari SPA M11331508 (foto is_main rilis N2737619 yang menyebut Sheikh Faisal Ghazzawi), logo SPA kiri atas terpotong, kredit kecil 'Foto: SPA' kanan bawah terbaca (kontras agak lemah tapi jelas di ukuran penuh), caption WP kosong -> LOLOS. Sisipan (sisipan-jemaah-salat-jumat-depan-kabah.jpg, 900x1125 4:5): ribuan jemaah berpakaian putih bersujud di pelataran depan Ka'bah, dua petugas berdiri, arkade lama Haram; dari SPA M11331513 rilis yang sama, kredit 'Foto: SPA', logo terpotong -> LOLOS. Tidak dipakai paket lain hari ini.",
+ "catatan": "Sumber dibuka: SPA ar N2737577 (raw JSON + halaman live 200, judul 'خطبة الجمعة من المسجد الحرام') dan SPA en N2737619 (raw). Cocok: nama/jabatan Syekh Dr. Faisal bin Jamil Ghazzawi imam & khatib Masjidil Haram; tanggal Jumat 27/11/2026 = 17 Jumadil Akhir 1448 H (27 Nov 2026 memang Jumat). Tiga kutipan langsung dicek ke teks Arab: kutipan 'Manusia menghindari kebinasaan...' terjemahan setia potongan kalimat pertama (subjek dari klausa 'جبل الإنسان'); kutipan 'Seorang mukmin tidak mempertaruhkan...' setia; kutipan penutup 'musibah terbesar ... modal utamanya' setia. Diperbaiki: (1) wasiat takwa: 'membuka khutbah'/'mengikhlaskan amal'/'memperbaiki kualitas ibadah' -> disetiakan ke 'أوصى ... بتقوى الله والتوبة إليه والإخلاص له وحسن عبادته'; (2) jembatan 'Kewaspadaan yang sama, kata Ghazzawi, semestinya dipakai untuk menjaga agama' diatribusikan padahal tidak ada di SPA -> dihapus; (3) 'sering tidak disadari' tambahan -> dihapus; (4) 'kebiasaan membuka situs buruk' -> sesuai SPA 'الاقتحام في موارد الشبهات مثل المواقع السيئة'; (5) 'mengorbankan prinsip' -> 'mempertaruhkan prinsip' (المخاطرة بالمبادئ); (6) 'khutbah itu tidak menolak semua bentuk risiko'/'Di luar itu' (tafsiran) -> disetiakan ke 'لا تحمد إلا لغرض شرعي صحيح أو حاجة معتبرة'. Kebaruan: khutbah 27 Nov belum ditulis di judul 14 hari (19236 22 Nov = khutbah pekan sebelumnya 'hidup seimbang'; 20212 = khutbah Nabawi 27 Nov tema syukur, beda masjid); N2737619 hanya fallback Ronde A yang tak terbit. Link keluar 1 (SPA ar, halaman yang dikutip, hidup). Link internal 19236 & 19312 hidup (200, judul cocok). Judul 83 kar, excerpt 149 kar satu kalimat, ±470 kata, tanpa kutip lurus/tanda pisah panjang, pembuka & CTA baku ada. Paragraf penutup praktis (salat, teman, tanya pembimbing) adalah penerapan redaksi, bukan klaim atas nama khatib -> dibiarkan."
+}

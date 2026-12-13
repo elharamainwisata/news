@@ -1,0 +1,32 @@
+{
+ "post_id": 20797,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "<p>Ketentuan itu tercantum di ",
+   "new": "<p>Per Desember 2026, ketentuan itu tercantum di "
+  },
+  {
+   "old": "Ada tiga kelompok yang bisa ditambahkan, yaitu tanggungan atau orang yang disponsori, pendamping biasa, dan permintaan yang masih menunggu. Kelompok terakhir ikut dihitung dalam total pendamping.",
+   "new": "Daftar pendamping terbagi atas tanggungan atau orang yang disponsori, pendamping biasa, serta permintaan yang masih menunggu jawaban. Kategori terakhir sudah ikut dihitung dalam jumlah pendamping."
+  },
+  {
+   "old": "<!-- wp:paragraph --><p>Hingga berita ini disusun, tampilan menu dan batas jumlah pendamping dapat berubah mengikuti pembaruan aplikasi Nusuk.</p><!-- /wp:paragraph -->",
+   "new": ""
+  },
+  {
+   "old": "Bagi jemaah umrah yang berangkat bersama keluarga, buat akun Nusuk untuk setiap anggota sejak di Tanah Air dan pastikan masing-masing bisa membuka akunnya sendiri.",
+   "new": "Bagi jemaah umrah yang berangkat bersama keluarga, siapkan akun Nusuk untuk anggota yang akan ditautkan sebagai pendamping dan pastikan masing-masing bisa membuka akunnya sendiri. Kementerian menyebut pengunjung dapat mendaftar Nusuk dari luar Saudi asalkan memegang visa yang masih berlaku."
+  },
+  {
+   "old": "Anak yang ikut juga perlu memenuhi batas usia izin umrah, sebagaimana dibahas dalam artikel",
+   "new": "Orang tua yang membawa anak berusia di atas lima tahun juga perlu memperhatikan izin umrah untuk anak, sebagaimana dibahas dalam artikel"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "nusuk-pendamping-companions-layar-resmi-nabawi.jpg: potongan layar resmi Nusuk (kartu Companions + tombol Add, layar Al-Rawdah) di atas foto asli pelataran payung Masjid Nabawi dengan dua orang tampak belakang, kredit 'Tangkapan layar: Aplikasi Nusuk'. LOLOS.",
+ "catatan": "Dicek live haj.gov.sa/en/FAQ (last updated 15/11/2026 3:44 PM): langkah Add Companion, pending dihitung & follow up 24 jam, unlink 15 hari sejak permintaan, nama+nomor ID terlihat, terima via Tawakkalna / Settings-Companions, daftar Nusuk tanpa Tawakkalna, batas 4 di luar tanggungan, pesan Exceeded..., daftar dari luar Saudi perlu visa berlaku. Services Guide Sept 2026 layanan 18 dicek dari salinan teks (produksi-openai-2026-11-29/research/services-guide.txt): daring, tautkan & pantau reservasi, Family and Friends, Nusuk ID/kontak; biaya 0. Ditambah 'per Desember 2026', kalimat pengisi 'Hingga berita ini disusun...' dihapus, saran daftar akun diluruskan (perlu visa). Link keluar 1 (FAQ); 2 internal hidup. Batas 4 vs layar App Store '14 maximum' sudah ditulis sebagai perbedaan."
+}

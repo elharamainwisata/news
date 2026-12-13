@@ -1,0 +1,31 @@
+{
+ "slot": "2026-12-03T07:40:00",
+ "category": 23,
+ "title": "Al-Azhar Perketat Seleksi Mahasiswa Indonesia Mulai 2027, Kemenag Benahi Jalur Pengiriman",
+ "excerpt": "Kemenag membenahi pengiriman pelajar ke Al-Azhar Mesir, sementara Al-Azhar menyiapkan seleksi lebih ketat mulai 2027 termasuk syarat bebas TBC.",
+ "tags": [
+  34,
+  21,
+  749,
+  2082
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1203/0740/rapat-kemenag-pengiriman-mahasiswa-al-azhar.jpg",
+   "alt": "Rapat lintas kementerian membahas pengiriman mahasiswa Indonesia ke Al-Azhar, dengan Atase Pendidikan KBRI Kairo tampil di layar secara daring",
+   "caption": "",
+   "seen": "Ruang rapat dengan peserta berjilbab dan berbatik di meja panjang memegang laptop; di layar podium dan proyektor tampak pria berjas tersambung daring dengan latar bertuliskan 'Atase Pendidikan dan Kebudayaan KBRI Kairo'; kredit kecil 'Foto: Kemenag' kanan bawah. Judul tertebak karena gambar menunjukkan rapat Kemenag dengan Atase Pendidikan KBRI Kairo soal mahasiswa ke Mesir.",
+   "evidence": "Thumbnail resmi rilis Kemenag JmAJn (https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8VAXD48QKS13Q0ZY4M6AZJY.jpeg), caption API: 'Pertemuan lintas K/L bahas pembenahan tata kelola pengiriman pelajar ke Mesir'",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 477,
+ "sources": [
+  "https://kemenag.go.id/internasional/kemenag-perbaiki-tata-kelola-untuk-tuntaskan-masalah-pengiriman-pelajar-dan-mahasiswa-ke-mesir-JmAJn (API /api/articles/JmAJn, terbit 2/12/2026 19:51 WIB)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Post 20748 semula BPKH ISEO (target NM Rp13,5 T) lalu diisi ulang karena angka RKAT/dana kelolaan sudah dimuat 18668 (17 Nov). BPKH dicek: ISEO 1/12 (gugur, dobel 18668), KBIHU 19/11 & Muhammadiyah 17/11 (lewat/sudah 19464/19838). Rilis Kemenag menulis 'Arsad' dan 'Arsyad' -> dipakai Arsad Hidayat (penulisan pertama)."
+}

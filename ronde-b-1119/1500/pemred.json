@@ -1,0 +1,15 @@
+{
+ "post_id": 18962,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "menyebut pemantauan ini untuk memastikan administrasi calon jemaah haji 2027 di dua provinsi itu berjalan tertib, akurat, dan sesuai ketentuan.",
+   "new": "menyebut pemantauan ini dilakukan agar administrasi calon jemaah haji 2027 di dua provinsi itu tertib dan sesuai ketentuan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: ruang kerja berpartisi kayu, petugas perempuan berjilbab hitam meletakkan paspor hijau di mesin pemindai, pria berkopiah di depan laptop, pria berjas-dasi kupu-kupu-kopiah duduk mengamati; thumbnail resmi rilis pabar.haji.go.id, cocok, LOLOS. Sisipan: pria berjas dan kopiah mengamati petugas berjilbab di depan laptop, paspor hijau berpasfoto kecil di meja (tak ada nama/nomor terbaca); foto kedua rilis, caption 'Foto: Kementerian Haji dan Umrah RI' benar, LOLOS.",
+ "catatan": "Dicek ke API pabar.haji.go.id: nama/jabatan H. Aziz Hegemur, Kamis 19/11/2026 (hari benar), Ruang Siskohat, Papua Barat & Papua Barat Daya, tiga pekerjaan (scan paspor, unggah foto, endorsement), dua kutipan persis sama dengan rilis. Konteks: 50 tenaga pendukung/Ian Heriyawan 2/11 dan Sumsel pindai paspor cocok dengan artikel internal 16798; Al-Rabiah, Jeddah 8/11/2026, visa ditutup 1 Syawal cocok dengan artikel internal 17549 (sumber SPA). 1 link keluar (rilis pabar, 200, halaman yang benar); 2 link internal 200. Judul 94, excerpt 148 karakter, 492 kata, tanpa travel lain, tanpa em-dash. Perbaikan: hanya merapikan kalimat yang meniru deretan rilis 'tertib, akurat, dan sesuai ketentuan'. Catatan kecil: 'Manokwari' diambil dari dateline rilis."
+}

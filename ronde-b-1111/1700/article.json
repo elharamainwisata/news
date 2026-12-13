@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-11T17:00:00",
+ "category": 29,
+ "title": "SFDA Pakai Kecerdasan Buatan Cek Obat Terkontrol Bawaan Jemaah Haji, Dukung Lebih dari 50 Bahasa",
+ "excerpt": "Otoritas Makanan dan Obat Saudi memakai alat berbasis kecerdasan buatan RASID untuk memeriksa obat terkontrol bawaan jemaah haji, hemat 1.500 jam kerja.",
+ "tags": [
+  34,
+  150,
+  1666,
+  1665,
+  2083
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/1700/sfda-sesi-kesehatan-jemaah-konferensi-haji-jeddah.jpg",
+   "alt": "Panggung sesi Health Services for the Guests of Allah di Konferensi dan Pameran Haji keenam Jeddah dengan layar nama CEO SFDA Hisham Saad Aljadhey",
+   "caption": "",
+   "seen": "Panggung sesi 'Fireside Chat' bertajuk Health Services for the Guests of Allah: From Readiness to Care; layar kanan memuat foto dan nama H.E. Prof. Hisham Saad Aljadhey (President of Saudi Food and Drug Authority), tiga panelis duduk di meja panggung, penonton bersorban di latar depan; kredit kecil 'Foto: SPA' pojok kanan bawah, logo SPA kiri atas sudah terpotong.",
+   "evidence": "SPA N2722355 media_images file 2 https://portalcdn.spa.gov.sa/backend/original/202611/M11194094.jpeg (caption rilis: SFDA CEO: Hajj Challenges Drive Innovation...)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/1700/hisham-aljadhey-sfda-konferensi-haji.jpg",
+   "alt": "CEO SFDA Hisham Saad Aljadhey duduk di meja panel Konferensi dan Pameran Haji keenam di Jeddah",
+   "caption": "",
+   "seen": "Pria bersorban putih, berkacamata dan berjanggut, mengenakan bisht cokelat, duduk di meja panel dengan latar logo Vision 2030; tulisan Arab 'Muktamar wa Ma'rad al-Hajj' di meja; kredit 'Foto: SPA' pojok kanan bawah. Format 4:5 (1080x1350).",
+   "evidence": "SPA N2722355 foto utama (is_main=1) https://portalcdn.spa.gov.sa/backend/original/202611/M11194093.jpeg; wajah cocok dengan foto bernama Hisham Saad Aljadhey di layar panggung foto 1",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 501,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2722355",
+  "https://www.arabnews.com/saudi-arabia/sfda-chief-says-serving-hajj-umrah-pilgrims-inspires-innovation-and-better-regulatory-oversight-3010952",
+  "https://www.spa.gov.sa/en/N2378719"
+ ],
+ "haji_go_id": "tidak (MEDIA ARAB)",
+ "notes": "MEDIA ARAB. Sumber utama rilis SPA 9/11/2026 (dibaca lewat API portalapi.spa.gov.sa/api/v1/news/N2722355) + Arab News 10/11/2026; konteks izin obat terkontrol dari SPA N2378719 (14/8/2025). Beda dari 17389 (tanda halal Saudi Halal Center) dan dari topik Nusuk. Sisipan %%IMG2%% = foto 2 (4:5, center). Identitas foto 2: rilis SPA tidak menulis nama di caption, tetapi foto ini foto utama rilis tentang Aljadhey dan wajahnya cocok dengan foto bernama di layar panggung (foto 1); bila redaktur ragu, buang sisipan. Calon digugurkan: Passengers with No Bags 15 menit (N2723324, dekat dengan Makkah Route 17552); King Abdullah Zamzam project (N2723694, bersinggungan topik zamzam/Nusuk subagen lain); bus Madinah tiket via Tawakkalna (N2723766, tanpa foto SPA, aplikasi lebih untuk penduduk); kursus Kementerian Urusan Islam di Pakistan (relevansi rendah bagi jemaah); penyelamatan pasangan lansia saat banjir Madinah (foto bukan SPA, nada insiden)."
+}

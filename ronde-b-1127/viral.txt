@@ -1,0 +1,12 @@
+RISET TOPIK VIRAL - Ronde B 27 Nov 2026 (S1, 11:02-11:20 WIB). Melanjutkan ronde-a-1127/viral.txt (tidak diulang dari nol); dicari yang BARU setelah 27 Nov 05:00 WIB.
+Dicek: indeks detikHikmah haji-dan-umrah + tag umrah (terbaru d-8772306, 26/11), Antara tag umrah & haji-khusus, Republika khazanah + tag umrah, Kompas cahaya (beranda s.d. 27/11 08:20), CNN Indonesia tag umrah, infopublik haji-umrah, haji.go.id API (terbaru 26/11 14:10 UTC), WebSearch allowlist ("umrah jemaah viral November 2026", "umrah 27 November 2026 Kemenhaj", "Menhaj Gus Irfan umrah", "haji khusus PIHK terbaru").
+HASIL: TIDAK ADA topik viral umrah/haji/Haramain baru setelah 05:00 yang lolos sortir. Pemberitaan 27 Nov pagi didominasi khutbah Jumat/Hari Guru, MUI, dan politik.
+DIGUGURKAN (baru/tambahan dari Ronde A):
+- Unggahan selebritas umrah (detik d-8772166, gaya/tanpa makeup) - gosip/hiburan, tanpa nilai imbauan.
+- Wacana petugas haji nonmuslim, DPR akan panggil Kemenhaj (detik d-8761759) - polemik/politik.
+- 53 jemaah Boyolali di Bangkok, Kemenhaj mediasi pengembalian uang (Republika 26/11) - kasus biro tertentu, sudah digugurkan Ronde A / 19239.
+- Biaya umrah berpotensi naik karena penerbangan ke Saudi terganggu (detik d-8769471) - berakar konflik/serangan (Houthi), dilarang.
+- Pakta Pertahanan Makkah / bantahan Kemlu (Republika 27/11) - politik/militer.
+- MUI soal pengganti Ma'ruf Amin di Wantim (Kompas 27/11) - organisasi/politik, tidak terkait jemaah.
+- Dokter: vaksinasi jelang libur Nataru (Antara 26/11) - bukan viral; sudah diambil S3 2100.
+- Kemenhaj sesuaikan panduan Salat Arbain (detik d-8772306) - sudah 19522.

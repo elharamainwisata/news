@@ -1,0 +1,28 @@
+{
+ "post_id": 20981,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Integrasi lewat Sistem Informasi Manajemen Zakat (SIMZAT) itu ditujukan agar bantuan zakat tidak tumpang tindih dan menjangkau warga yang luput dari perlindungan sosial pemerintah.",
+   "new": "Penyatuan data lewat Sistem Informasi Manajemen Zakat (SIMZAT) itu dimaksudkan untuk mencegah bantuan ganda serta membuka akses bagi warga yang belum tersentuh perlindungan sosial negara."
+  },
+  {
+   "old": "Sisanya tersebar di desil 1 sebanyak 4.887 NIK, desil 2 sebanyak 4.878 NIK, desil 3 sebanyak 4.832 NIK, dan desil 4 sebanyak 4.384 NIK.",
+   "new": "Rilis yang sama juga mencantumkan 4.887 NIK pada desil 1, 4.878 NIK pada desil 2, 4.832 NIK pada desil 3, dan 4.384 NIK pada desil 4."
+  },
+  {
+   "old": "hingga penanganan tunawisma dan anak terlantar, sepanjang memenuhi ketentuan <em>asnaf</em>.",
+   "new": "hingga penanganan tunawisma dan anak terlantar."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "alt_new": {
+  "media_id": 20977,
+  "alt": "Pembicara berbatik di podium sesi pleno ICONZ ke-10 di IPB University Bogor dengan layar paparan data rumah tangga miskin"
+ },
+ "gambar": "utama: pembicara berbatik di podium berlogo Baznas, layar paparan data kemiskinan, panelis duduk, banner 10th ICONZ, kredit 'Foto: Kemenag' -> lolos (logo sponsor di banner bukan travel). Caption rilis hanya 'Sesi Pleno 3 ICONZ', nama pembicara tidak tertulis, jadi alt media diusulkan netral (alt_new).",
+ "catatan": "API kemenag.go.id/api/articles/02L3r dibuka: 147 lembaga, 53.046 NIK, desil 0-4, Waryono Abdul Ghafur, Sesi Pleno 3 ICONZ IPB Kamis 3/12, angka kemiskinan, UU 13 & 23/2011, fatwa MUI, RKAT, beasiswa S2/S3, tiga kutipan persis -> cocok. Astra ('Sisanya'): benar & ditindak (jumlah desil 0-4 = 39.375 dari 53.046; selisih tidak dijelaskan rilis). Kalimat lead yang menyalin sumber ditulis ulang, pengulangan syarat asnaf dibuang. Link internal 17121 & 19174 hidup dan relevan; 17121 (6 Nov) di luar 14 hari. Link keluar 1."
+}

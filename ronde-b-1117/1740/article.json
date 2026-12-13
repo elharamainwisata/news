@@ -1,0 +1,32 @@
+{
+ "slot": "2026-11-17T17:40:00",
+ "category": 23,
+ "title": "Kemenhaj Binjai Monev Layanan Kesehatan Haji di Puskesmas Tanah Tinggi Bersama Dinkes",
+ "excerpt": "Kemenhaj Kota Binjai bersama Dinkes memantau kesiapan layanan kesehatan haji di Puskesmas Tanah Tinggi, titik awal calon jemaah memenuhi syarat istithaah.",
+ "tags": [
+  34,
+  1870,
+  1834,
+  43,
+  42
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/1740/monev-haji-puskesmas-tanah-tinggi-binjai.jpg",
+   "alt": "Petugas Kemenhaj Kota Binjai berdiskusi dengan petugas kesehatan dalam monev layanan haji di Puskesmas Tanah Tinggi",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Ruang kantor berwallpaper krem: dua pria berkemeja putih berpeci hitam duduk di sofa kulit, dikelilingi beberapa perempuan berjilbab berseragam cokelat ASN (satu memegang berkas), meja berisi air mineral, bendera merah putih kecil, dan bunga hias.",
+   "evidence": "Thumbnail rilis sumut.haji.go.id (https://sumut.haji.go.id/uploads/general/f3819f43-d98d-4415-acb6-b927d9b5be49-1794818578855.jpeg), satu-satunya foto rilis; crop 16:9 dari 1496x1496 menjadi 1496x841 (di atas minimum 1200).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 460,
+ "sources": [
+  "https://sumut.haji.go.id/berita/kementerian-haji-dan-umrah-kota-binjai-laksanakan-monitoring-dan-evaluasi-operasional-penyelenggaraan-ibadah-haji-di-puskesmas-tanah-tinggi-1794818578860",
+  "https://ntt.haji.go.id/api/news/kementerian-haji-dan-umrah-kabupaten-ende-gelar-sosialisasi-penyelenggaraan-ibadah-haji-tahun-1448-h2027-m-1794807267345 (jadwal pelunasan, tanpa link)"
+ ],
+ "haji_go_id": "sumut + https://sumut.haji.go.id/berita/kementerian-haji-dan-umrah-kota-binjai-laksanakan-monitoring-dan-evaluasi-operasional-penyelenggaraan-ibadah-haji-di-puskesmas-tanah-tinggi-1794818578860 (referenceUrl API null)",
+ "notes": "Sudut monev layanan puskesmas & dasar aturan (Permenhaj 3/2025, 3/2026, PMK 15/2016, 62/2016), beda dari 18673 Bengkulu Utara (pemeriksaan 3 CJH lansia). Rilis Binjai tipis (tanpa angka/temuan); naskah menyatakan terang bahwa rilis tidak memuat jumlah jemaah/temuan. Cadangan Ende tidak dipakai: isinya pelunasan Bipih (Embarkasi Surabaya Rp58.146.279) yang sudah sangat sering ditulis 14 hari terakhir dan dekat dengan cadangan slot 15:00/21:00; hanya jadwal pelunasan dipinjam sebagai konteks. Hanya 1 gambar (rilis hanya punya 1 foto; tanpa sisipan). Nama pada tag dada pria di foto ('ARIF') tidak dipakai. Konteks Gorontalo dari post 17079 (tanpa link). Link internal: 18417."
+}

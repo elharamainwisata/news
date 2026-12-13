@@ -1,0 +1,187 @@
+{
+ "data": {
+  "id": 22271,
+  "date": "2026-12-10T13:40:00",
+  "date_gmt": "2026-12-10T06:40:00",
+  "guid": {
+   "rendered": "https://news.elharamainwisata.com/?p=22271",
+   "raw": "https://news.elharamainwisata.com/?p=22271"
+  },
+  "modified": "2026-12-10T13:40:00",
+  "modified_gmt": "2026-12-10T06:40:00",
+  "password": "",
+  "slug": "sai-dari-shafa-ke-marwah-titik-awal-titik-akhir-dan-tujuh-kali-perjalanan",
+  "status": "publish",
+  "type": "post",
+  "link": "https://news.elharamainwisata.com/sai-dari-shafa-ke-marwah-titik-awal-titik-akhir-dan-tujuh-kali-perjalanan/",
+  "title": "Sa’i dari Shafa ke Marwah: Titik Awal, Titik Akhir, dan Tujuh Kali Perjalanan",
+  "content": "<!-- wp:paragraph -->\n<p><strong>ELHARAMAIN NEWS</strong> – Sa’i dalam haji dan umrah ditempuh dalam tujuh perjalanan bolak-balik, berangkat dari Bukit Shafa dan selesai di Bukit Marwah, seperti diulas <a href=\"https://www.tribunnews.com/haji/7830340/tata-cara-sai-dari-shafa-ke-marwah-titik-awal-akhir-dan-jumlah-putaran\">Tribunnews.com</a> pada 16/05/2026. Jemaah melaksanakannya sesudah thawaf, mengikuti ketentuan yang digariskan syariat.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Akun Instagram @kantorurusanhaji menegaskan bahwa urutan lintasan sa’i sudah ditetapkan dan tidak boleh ditukar.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Tata cara sa’i, mengutip laman bpkh.go.id, mencakup dzikir dan doa selama pelaksanaan. Setibanya di Bukit Shafa, jemaah dianjurkan melafalkan <em>nabda’u bimaa bada’allaahu bihi</em>, yang berarti kami memulai dengan apa yang dimulai Allah.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Laki-laki juga disunnahkan berlari kecil di bagian tertentu lintasan.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Tribunnews.com mengaitkan lintasan Shafa dan Marwah dengan Siti Hajar, yang bolak-balik mencari air untuk putranya di padang pasir tandus sampai Allah memancarkan Zamzam.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Media itu memaknai kisah tersebut sebagai teladan untuk bekerja keras, tetap optimis, dan bertawakal kepada Allah SWT ketika diuji. Setiap langkah dalam sa’i dipahami sebagai ikhtiar yang diiringi doa dan pengharapan.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Saat berada di Mas’a, jemaah cukup memastikan perjalanan pertama berangkat dari Shafa dan perjalanan ketujuh berakhir di Marwah, sambil mengisi langkah dengan zikir dan doa.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><em>Ingin berangkat umrah atau haji plus dengan bimbingan sesuai sunnah? Konsultasikan rencana ibadah Anda bersama Elharamain Wisata melalui <a href=\"https://api.whatsapp.com/send?phone=6281287292422\">WhatsApp</a> atau lihat <a href=\"https://elharamainwisata.com/\">pilihan paket</a>.</em></p>\n<!-- /wp:paragraph -->",
+  "excerpt": "Sa’i dimulai dari Bukit Shafa, berakhir di Bukit Marwah, dan dilakukan tujuh kali perjalanan setelah thawaf, menapaktilasi kisah perjuangan Siti Hajar.",
+  "author": 7,
+  "featured_media": 22270,
+  "comment_status": "",
+  "ping_status": "open",
+  "sticky": false,
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "jetpack_seo_llms_txt_always_include": false,
+   "_wpcom_ai_launchpad_first_post": false,
+   "footnotes": ""
+  },
+  "categories": [
+   29
+  ],
+  "tags": [
+   34,
+   2162,
+   2190,
+   2189
+  ],
+  "permalink_template": "https://news.elharamainwisata.com/%postname%/",
+  "generated_slug": "sai-dari-shafa-ke-marwah-titik-awal-titik-akhir-dan-tujuh-kali-perjalanan",
+  "class_list": [
+   "post-22271",
+   "post",
+   "type-post",
+   "status-publish",
+   "format-standard",
+   "has-post-thumbnail",
+   "hentry",
+   "category-umroh-haji",
+   "tag-elharamain-wisata",
+   "tag-sai-3",
+   "tag-shafa-marwah",
+   "tag-tata-cara-umrah"
+  ],
+  "generateblocks_dynamic_data_disabled": false,
+  "generateblocks_content_has_dynamic_markers": false,
+  "jetpack_shortlink": "https://wp.me/phrrdI-5Nd",
+  "jetpack_featured_media_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/12/sa-i-dari-shafa-ke-marwah-titik-awal-titik-akhir-dan-tujuh-k.jpg",
+  "_links": {
+   "self": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/users/7"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/comments?post=22271"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 22291,
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271/revisions/22291"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/media/22270"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/media?parent=22271"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/categories?post=22271"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/tags?post=22271"
+    }
+   ],
+   "wp:action-publish": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271"
+    }
+   ],
+   "wp:action-unfiltered-html": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271"
+    }
+   ],
+   "wp:action-sticky": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271"
+    }
+   ],
+   "wp:action-assign-author": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271"
+    }
+   ],
+   "wp:action-trash": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271"
+    }
+   ],
+   "wp:action-create-categories": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271"
+    }
+   ],
+   "wp:action-assign-categories": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271"
+    }
+   ],
+   "wp:action-create-tags": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271"
+    }
+   ],
+   "wp:action-assign-tags": [
+    {
+     "href": "https://news.elharamainwisata.com/wp-json/wp/v2/posts/22271"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+}

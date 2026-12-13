@@ -1,0 +1,23 @@
+{
+ "post_id": 19240,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kementerian juga menyiapkan 350 judul terbitan tentang wawasan keislaman",
+   "new": "Kementerian juga menyiapkan 350 terbitan tentang wawasan keislaman"
+  },
+  {
+   "old": "terjemahan maknanya ke berbagai bahasa setiap tahun, serta",
+   "new": "terjemahan maknanya ke berbagai bahasa, serta"
+  },
+  {
+   "old": " Hingga berita ini disusun, ketentuan kunjungan dapat berubah sehingga sebaiknya dicek ulang menjelang keberangkatan.",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (paviliun-saudi-pameran-buku-kuwait-mushaf.jpg, 1600x900): foto resmi SPA (N2732773) interior stan hijau-krem Kementerian Urusan Islam Saudi, petugas bersyemagh merah-putih menunjukkan tablet kepada pengunjung pria, rak mushaf dan layar di belakang, anak berbaju hijau tampak dari belakang (bukan fokus), kredit kecil 'Foto: SPA' kanan bawah, logo SPA terpotong -> LOLOS. Sisipan (stan-kementerian-urusan-islam-saudi-kuwait.jpg, 1600x900): foto resmi SPA (N2731087) meja pamer kaca berisi manuskrip, tablet berkode QR, mushaf sampul hijau-emas, petugas bicara dengan pengunjung perempuan berkerudung putih yang memegang ponsel, kredit 'Foto: SPA', tanpa figcaption -> LOLOS (rasio 16:9, bukan 4:5).",
+ "catatan": "Sortir: topik Dunia Islam/Media Arab netral, layak; tanpa travel lain. Fakta dicek ke SPA API: N2732773 (21/11: kunjungan pelajar Kamis, aplikasi Rushd/Correct Citation/Virtual Hajj, 2.000 mushaf hadiah Khadimul Haramain, 350 publikasi, 18-28 Nov, 592 entitas dari 34 negara), N2731087 & N2731038 AR (pembukaan Rabu 18/11, berbagai edisi & ukuran, Kompleks Raja Fahd, tahapan cetak, manuskrip Perpustakaan Makkah, VR Masjidil Haram & Nabawi), N2732376 AR (tujuan memperlihatkan perhatian pada Al-Qur'an & hubungan budaya; 'amsi al-khamis' = Kamis 19/11), N2481892 (5 Jan 2026: hampir 1 juta pengunjung 2025, >12 juta eksemplar), N2603294 (30 Mei 2026: 1,9 juta mushaf >80 bahasa di bandara Jeddah), N2526369 (240.000 mushaf Masjid Miqat Februari): cocok. Perbaikan: '350 judul' -> '350 terbitan' (sumber: 350 publikasi, bukan judul); 'setiap tahun' dihapus (SPA tidak menyebut per tahun); kalimat pengisi kehati-hatian di paragraf penutup dihapus. Link keluar 1 (SPA N2732773, judul cocok); 2 link internal (Mauritania 16/11 sehingga 'bulan ini' benar; Museum Hira 6/11). Arab News tidak dicek ulang (tidak ditautkan, klaim sudah tertutup SPA). Tanpa frasa AI terlarang/tanda pisah panjang di isi."
+}

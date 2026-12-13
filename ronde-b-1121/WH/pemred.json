@@ -1,0 +1,39 @@
+{
+ "post_id": 19175,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "menjadi salah satu tujuan wisata religi yang hampir selalu masuk rute jemaah umrah plus Turki.",
+   "new": "menjadi salah satu tujuan wisata religi bagi jemaah umrah plus Turki."
+  },
+  {
+   "old": "Sang sultan ingin meninggalkan bangunan yang tidak kalah megah dari Hagia Sophia, baik dari ukuran maupun keindahannya. Karena tidak memiliki harta rampasan perang yang cukup seperti para pendahulunya, ia membiayai pembangunan dari kas negara.",
+   "new": "Ahmed I ingin mewariskan masjid yang mampu menandingi Hagia Sophia dalam ukuran dan keindahan. Dananya diambil dari kas negara, sebab sang sultan tidak punya harta rampasan perang sebanyak sultan-sultan sebelumnya."
+  },
+  {
+   "old": "Rancangannya memadukan gaya arsitektur Islam tradisional dengan unsur Bizantium yang terinspirasi Hagia Sophia.",
+   "new": "Bentuknya mengikuti tradisi masjid Islam, sekaligus meminjam sejumlah unsur Bizantium dari Hagia Sophia di seberangnya."
+  },
+  {
+   "old": "Mengutip Britannica, Kompas menulis bagian dalam masjid dilapisi lebih dari 20.000 ubin keramik terbaik dari Iznik dengan motif bunga, pepohonan, dan pola abstrak. Dinding di atas ubin dicat dengan motif yang umumnya berwarna biru, sementara cahaya matahari masuk melalui lebih dari 200 jendela kaca patri.",
+   "new": "Mengutip Britannica, Kompas menulis lebih dari 20.000 keping ubin keramik Iznik bermotif bunga, pohon, dan pola abstrak menutup dinding bagian dalam. Bagian dinding di atasnya dicat dengan corak yang didominasi biru. Cahaya matahari masuk lewat lebih dari 200 jendela kaca patri."
+  },
+  {
+   "old": "Kubah utamanya berdiameter 23,5 meter dengan tinggi 43 meter, ditopang empat pilar besar dan dikelilingi delapan kubah yang lebih kecil.",
+   "new": "Kubah utama setinggi 43 meter itu bergaris tengah 23,5 meter. Empat pilar besar menyangganya, dan delapan kubah kecil mengelilinginya."
+  },
+  {
+   "old": "Republika melaporkan, masjid dibuka kembali pada 21 April 2023 bertepatan dengan salat Idul Fitri, sesuai pengumuman Menteri Kebudayaan dan Pariwisata Turki Mehmet Nuri Ersoy. Saat itu perancah",
+   "new": "Republika pada 8 April 2023 melaporkan, masjid dijadwalkan dibuka kembali pada 21 April 2023 untuk salat Idul Fitri, sesuai pengumuman Menteri Kebudayaan dan Pariwisata Turki Mehmet Nuri Ersoy. Menjelang pembukaan itu, perancah"
+  },
+  {
+   "old": " Bila waktunya memungkinkan, ikut salat berjemaah di dalam masjid akan memberi pengalaman yang berbeda dari sekadar berfoto di halaman.",
+   "new": " Bila waktunya memungkinkan, jemaah dapat ikut salat berjemaah di dalam masjid."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama masjid-biru-sultan-ahmed-istanbul.jpg (1600x900): foto dari ketinggian Masjid Sultan Ahmed utuh, kubah utama berpuncak emas, kubah-kubah bertingkat, enam menara (satu berperancah), badan masjid terlihat jelas, Bosporus/Laut Marmara di latar -> LOLOS (masjid itu sendiri, badan terlihat). Sisipan masjid-biru-taman-sultanahmet-senja.jpg (1600x900): Masjid Biru saat senja dari taman Sultanahmet dengan air mancur, palem, pengunjung kecil tak dikenali; enam menara, kubah dan sebagian badan masjid terlihat (sebagian bawah tertutup pepohonan) -> LOLOS. Keduanya Pexels (37077718, 37395651), lisensi Pexels bebas pakai tanpa kredit; caption kosong, sesuai aturan. Halaman Pexels tidak bisa dibuka ulang (Cloudflare), lisensi/ID mengacu catatan penulis + berkas raw/px_*.jpg yang cocok.",
+ "catatan": "Semua 4 sumber dibuka ulang (Kompas Cek Fakta 21/3/2024, Kompas Travel 7/5/2019, Republika 8/4/2023, Kompas 29/11/2025). Cocok: 1609-1616, Sultan Ahmed I, kas negara, Sedefkar Mehmed Agha murid Mimar Sinan, 1617, >20.000 ubin Iznik, >200 jendela, kubah 23,5 m/43 m, 4 pilar, 8 kubah kecil, 10.000 jemaah, Zsitvatorok/Persia, Laut Marmara, Menteri Mehmet Nuri Ersoy, finial emas, enam menara (atribusi Republika), masuk tanpa sepatu. Diperbaiki: Republika 8/4/2023 hanya memberitakan RENCANA pembukaan 21 April (bukan sudah dibuka) -> 'dijadwalkan'; 4 kalimat hampir menyalin Kompas 2024 ditulis ulang; klaim 'hampir selalu masuk rute umrah plus Turki' tak bersumber dinetralkan; penutup petuah dipangkas. Link keluar 1 (Kompas 2024, mendukung paragraf yang dikutip) + internal Topkapi + elharamainwisata.com + WA: sesuai. Topik LAIN (wisata halal), tanpa travel lain, tanpa em dash. Judul 99 karakter, excerpt sesuai."
+}

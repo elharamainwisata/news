@@ -1,0 +1,4 @@
+# Ronde B 11 Nov 2026 (cron news-ronde-b, agen News) — SELESAI ~11:40 WIB
+15 post future: 17580 15:00, 17581 15:40, 17605 16:00 (Nusuk AI), 17591 16:20 (Nusuk Raudhah), 17589 17:00 (MEDIA ARAB SFDA), 17601 17:40 (Waqf Run BWI), 17575 18:20 (Kegiatan Group Nov 2026 12 Hari), 17570 18:40 (Nusuk kepadatan Nabawi), 17592 19:00 (Nusuk waktu salat/kiblat/khutbah), 17590 19:40 (BiPIH Riau), 17602 20:20 (Hikmah salat malam), 17582 21:00 (MagangHub), 17606 21:20 (Nusuk zamzam), 17603 21:40 (Al Jabbar), 17604 22:20 (MCU Nias).
+Nusuk Ronde A (a Kompetisi, b Kereta, c Mutawif Digital di nusuk-1111) TIDAK pernah dibuat post — masih paket di disk.
+ID layanan nusuk.sa (fetch dari tab Chromium): 145 program eksplorasi, 151 izin Raudhah, 157 kiblat, 159 waktu salat, 161 sertifikat, 165 paket internet, 167 siaran khutbah.

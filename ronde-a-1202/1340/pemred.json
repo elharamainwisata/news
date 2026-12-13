@@ -1,0 +1,28 @@
+{
+ "post_id": 20502,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Satgas PASTI adalah satuan tugas yang dikoordinasikan OJK untuk memberantas aktivitas keuangan ilegal. Menurut laporan Antara, OJK mencatat Satgas PASTI menghentikan 1.222 entitas ilegal sepanjang 1 Januari hingga 31 Agustus 2026.",
+   "new": "Di tingkat nasional, OJK melaporkan Satgas PASTI telah menemukan dan menghentikan 1.222 entitas ilegal sepanjang 1 Januari hingga 31 Agustus 2026, seperti dikutip Antara."
+  },
+  {
+   "old": "Data tersebut dipaparkan Kepala Eksekutif Pengawas Perilaku Pelaku Usaha Jasa Keuangan, Edukasi, dan Pelindungan Konsumen OJK, Dicky Kartikoyono, di Jakarta pada September 2026.",
+   "new": "Data tersebut dipaparkan Kepala Eksekutif Pengawas Perilaku Pelaku Usaha Jasa Keuangan, Edukasi, dan Pelindungan OJK, Dicky Kartikoyono, dalam konferensi pers di Jakarta, Senin (7/9/2026)."
+  },
+  {
+   "old": "Imbauan dari Ambon ini sejalan dengan langkah Kemenhaj pusat yang sebelumnya <a href=\"https://news.elharamainwisata.com/kemenhaj-temukan-catatan-pada-1-499-ppiu-calon-jemaah-umrah-diminta-cek-izin-sebelum-bayar/\">menemukan catatan pada 1.499 PPIU</a> dalam proses verifikasi dan tengah <a href=\"https://news.elharamainwisata.com/kemenhaj-rancang-escrow-account-ppiu-jaminan-dana-jemaah-umrah-diusulkan-naik-ke-rp1-miliar/\">merancang <em>escrow account</em> bagi PPIU</a> untuk mengamankan dana jemaah umrah.",
+   "new": "Imbauan memeriksa izin sebelum membayar juga disampaikan Kemenhaj pusat saat <a href=\"https://news.elharamainwisata.com/kemenhaj-temukan-catatan-pada-1-499-ppiu-calon-jemaah-umrah-diminta-cek-izin-sebelum-bayar/\">menemukan catatan pada 1.499 PPIU</a>. Kementerian juga tengah <a href=\"https://news.elharamainwisata.com/kemenhaj-rancang-escrow-account-ppiu-jaminan-dana-jemaah-umrah-diusulkan-naik-ke-rp1-miliar/\">merancang <em>escrow account</em> bagi PPIU</a> untuk mengamankan dana jemaah umrah."
+  },
+  {
+   "old": "menghubungi Kontak OJK 157 bila menerima tawaran tabungan atau investasi berkedok umrah yang janjinya tak masuk akal.",
+   "new": "menghubungi Kontak OJK 157 bila menerima tawaran investasi atau produk keuangan yang meragukan."
+  }
+ ],
+ "title_new": "Kemenhaj Maluku Perkuat Koordinasi Satgas PASTI Cegah Penipuan Umrah, Investasi Dicek lewat OJK 157",
+ "excerpt_new": "Kanwil Kemenhaj Maluku ikut rapat Satgas PASTI di Ambon, minta calon jemaah cek izin travel ke kantor Kemenhaj dan tawaran investasi ke Kontak OJK 157.",
+ "topic_type": "UMROH",
+ "gambar": "Utama (thumbnail rilis maluku.haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI'): ±20 peserta berseragam ASN/polisi/batik berpose di panggung depan layar 'Rapat Koordinasi SATGAS PASTI' berlogo OJK, PASTI, IASC -> LOLOS (foto peristiwa itu sendiri, bukan foto Elharamain). Sisipan (foto badan rilis): pria berpeci hitam batik ungu bicara di mikrofon, papan nama 'M.AKRAM SOMUAL' terbaca -> LOLOS, identitas tertulis cocok alt.",
+ "catatan": "Sumber dibuka: API maluku.haji.go.id/api/news/lindungi-jemaah-kemenhaj-maluku-perkuat-koordinasi-lintas-sektor-1796115822898 (publish 1/12/2026) dan Antara 5730336 (curl). Cocok kata per kata ke rilis: Rakor Satgas PASTI Daerah Maluku digelar OJK Provinsi Maluku di Kantor OJK Maluku, Ambon, Selasa (1/12/2026); H. M. Akram Somual, Kabid Bina Haji dan Umrah dan Pelayanan; Kanwil anggota Satgas PASTI; kutipan langsung PERSIS (rilis: 'ujar Kabid'); imbauan izin resmi Kemenhaj, rincian biaya, harga murah/janji cepat; legalitas penyelenggara ke Kantor Kemenhaj kab/kota atau Kanwil; tawaran investasi/produk keuangan via Kontak OJK 157; prinsip legal dan logis. Tanpa nama travel (hanya 'travel nakal' dalam kutipan). Antara: 1.222 = 951 pinjol + 242 investasi + 27 gadai + 2 lain, 1 Jan-31 Agu 2026, cocok. Perbaikan: (1) 'Satgas PASTI ... dikoordinasikan OJK' tidak tertulis di sumber -> diganti 'OJK melaporkan'; (2) jabatan Dicky disamakan dengan Antara ('...Edukasi, dan Pelindungan OJK', tanpa 'Konsumen') dan tanggal dipertegas Senin (7/9/2026) dari Antara; (3) paragraf 'sejalan dengan langkah Kemenhaj pusat yang sebelumnya...' dirapikan jadi kalimat netral (link internal tetap, hidup 200); (4) penutup 'tabungan atau investasi berkedok umrah' -> sesuai rilis 'investasi atau produk keuangan yang meragukan'; (5) judul & excerpt lama menyiratkan legalitas travel dicek lewat OJK 157, padahal rilis: izin travel ke kantor Kemenhaj, OJK 157 untuk tawaran investasi/keuangan -> judul 'Perkuat Satgas PASTI' juga diganti 'Perkuat Koordinasi Satgas PASTI' (sesuai judul rilis). 1 link keluar (rilis yang dikutip), Antara disebut tanpa link. 522 kata. Catatan topik: 0700 (sanksi 1.499 PPIU, Satgas Umrah Ilegal) satu tema 'cegah travel ilegal' hari yang sama tapi peristiwa & sudut beda (rakor OJK daerah); tidak dobel 14 hari (19602 Batam, 19718 UU Perampasan Aset beda peristiwa). Pemred induk boleh menilai apakah dua berita satgas/penipuan dalam satu hari terlalu rapat."
+}

@@ -1,0 +1,15 @@
+{
+ "post_id": null,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Makam tersebut berjarak sekitar dua kilometer dari Pasar Badar dan kerap diziarahi umat Islam, terutama pada musim haji.",
+   "new": "Menurut Republika, kompleks makam itu berada kurang lebih dua kilometer dari Pasar Badar dan ramai dikunjungi peziarah, khususnya saat musim haji."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Utama: hamparan pemakaman berpasir dengan nisan batu kecil, permukiman putih dan menara masjid, perbukitan cokelat di belakang, kredit 'Foto: R. Mortel/CC BY' di pojok kanan bawah; foto asli Wikimedia 'battlefield and burial ground of Badr' (CC BY 2.0 terverifikasi via API) -> LOLOS. Sisipan (nisan-makam-syuhada-badar.jpg): tegak 4:5, lereng berpasir penuh nisan batu tanpa tulisan, semak kering, rumah di atas, kredit sama; Wikimedia file (3) CC BY 2.0 -> LOLOS. Caption WP kosong, sesuai aturan.",
+ "catatan": "Sumber dicek: Republika ihram (bukit Udwah al-Qushwa/ad-Dunya/al-Asfal, Badar Hunain ~130 km, tembok menyerupai benteng = lokasi pertempuran+makam) cocok; Republika khazanah 2017 (2 km dari Pasar Badar, diziarahi musim haji) cocok tapi kalimat hampir menyalin -> ditulis ulang dengan atribusi; detikHikmah (17 Ramadan 2 H, 313 vs 1000, tugu 14 syuhada di bundaran) cocok; NU Online (sumur pertama, Khubab bertanya wahyu, jawaban pendapat pribadi, kolam, adz-Dzahabi) cocok; Arab News (decisive victory near Badr wells, kepemimpinan Nabi) cocok; SPA N2530287 7 Mar 2026 (157 km, >40 landmark, Madinah Region Development Authority + Pilgrim Experience Program, kamp/rest stop, platform digital peta interaktif) cocok. Panjang ~370 kata (rentang Sejarah 250-450). Tak ada travel lain, tak ada frasa terlarang. post_id tidak tercantum di post.json (featured_media 17820)."
+}

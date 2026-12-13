@@ -1,0 +1,40 @@
+{
+ "slot": "2026-12-03T15:00:00",
+ "category": 29,
+ "title": "Tujuh Tahap Tawaf Sesuai Sunah, Ini Panduan HIMPUH dari Hajar Aswad hingga Minum Zamzam",
+ "excerpt": "HIMPUH merangkum tujuh tahap tawaf sesuai sunah, dari idtiba dan memulai di Hajar Aswad, raml tiga putaran, hingga salat dua rakaat di belakang Maqam Ibrahim.",
+ "tags": [
+  34,
+  111,
+  1478,
+  2086,
+  1991
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/1500/utama-jemaah-tawaf-keliling-kabah-siang.jpg",
+   "alt": "Jemaah bertawaf mengelilingi Ka'bah di Masjidil Haram pada siang hari",
+   "caption": "",
+   "seen": "Ka'bah berkiswah hitam di tengah, kerumunan jemaah (sebagian berihram, sebagian berbaju gamis dan peci) berjalan mengelilinginya di pelataran mataf siang hari; judul tertebak karena gambar menunjukkan jemaah sedang tawaf di sekeliling Ka'bah",
+   "evidence": "Pexels 7984586 'Pilgrims in traditional attire perform Tawaf around the Kaaba in Mecca' (lisensi Pexels, tanpa kredit); terakhir dipakai ronde-a-1124 (9 hari lalu, >7 hari)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/1500/sisipan-tawaf-malam-kabah-long-exposure.jpg",
+   "alt": "Arus jemaah berihram bertawaf di depan pintu Ka'bah pada malam hari",
+   "caption": "",
+   "seen": "Foto pajanan panjang malam hari: Ka'bah dengan pintu emasnya, di bawahnya arus jemaah berihram putih tampak kabur karena bergerak mengelilingi Ka'bah; judul tertebak karena gambar menunjukkan gerakan tawaf",
+   "evidence": "Pexels 26436652 'A long exposure shot of pilgrims performing Tawaf at the Kaaba during night' (lisensi Pexels, tanpa kredit); belum pernah dipakai (grep ronde-*)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 522,
+ "sources": [
+  "https://himpuh.or.id/blog/detail/5415/tata-cara-tawaf-yang-benar-sesuai-sunah-rasulullah"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "TIPS HIMPUH id 5415 (30 Nov 2026), tulis ulang total. Beda dari 19600 (lintasan tawaf), 20386 (tawaf qudum), 19927 (Multazam), 19727 (ihram melorot). Digugurkan: HIMPUH 5433 cara daftar Raudhah (dobel 20341), 5413 tiga mitos haji khusus (dobel 19033), 5409 istilah salat arbain (dobel 19522), 5370 tersesat saat haji (mirip 19372/20041, dilepas)."
+}

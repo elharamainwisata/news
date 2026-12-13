@@ -1,0 +1,6 @@
+Sesi 22:15 WIB, 2 Desember 2026.
+Tebar list_posts limit 50 per akun: 25 posting terbit hari ini per akun; artikel nonseri dilewati karena jatah 7 sudah terlampaui sebelum sesi ini.
+Seri dipilih: 20653,20654,20661,20642; WordPress publish; link tidak ditemukan di 50 posting kedua akun. Prioritas wajib seri; pelunasan, cadangan, istithaah berdampak langsung pada jemaah; profil termasuk seri wajib.
+Tidak ada create_post dilakukan. URL infografis artikel 20653 gagal dibaca (HTTP Error 403: Forbidden); upload_media_from_url gagal: media_invalid_format: Supported media: JPEG or PNG images up to 8 MB, MP4 or MOV videos up to 2 GB.
+File asli lokal sudah dilihat: keempatnya memuat janji pendampingan Elharamain yang tidak tercantum dalam isi artikel; tidak digunakan sebagai pengganti tanpa koreksi.
+Satu generasi gambar akun kedua 20653 telah dimulai via image_generate openai/gpt-image-2 high 4:5; belum diunggah. Seri haji terverifikasi terunggah: 0/11 berdasarkan pemeriksaan sesi ini.

@@ -1,0 +1,28 @@
+{
+ "post_id": 20970,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Rangkaian kegiatan itu terekam dalam album dokumentasi grup yang menjalani program perjalanan sembilan hari.",
+   "new": "Rombongan tersebut mengikuti program perjalanan sembilan hari."
+  },
+  {
+   "old": "Kegiatan berikutnya yang terdokumentasi adalah naik kereta gantung.",
+   "new": "Agenda lain rombongan adalah naik kereta gantung."
+  },
+  {
+   "old": "Dalam sesi yang sama, jemaah berpose",
+   "new": "Jemaah juga berpose"
+  },
+  {
+   "old": "Sebelum ke Pameran Wahyu, membaca kembali kisah turunnya wahyu pertama di Gua Hira akan membuat kunjungan terasa lebih bermakna.",
+   "new": "Sebelum ke Pameran Wahyu, jemaah dapat membaca kembali kisah turunnya wahyu pertama di Gua Hira sebagai bekal menyimak sajian pameran."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "utama spanduk-rombongan: puluhan jemaah di belakang spanduk Elharamain Bronze berlatar bangunan krem; spanduk diperbesar (nama grup, 'Program Perjalanan 9 Hari'), papan toko Arab di latar bukan travel -> lolos. kereta-gantung-kuning: enam jemaah di kabin kuning no.4 -> lolos. makan-lesehan-tenda: puluhan jemaah makan di tenda merah -> lolos. pameran-wahyu: satu jemaah perempuan (seluruh badan) di depan gedung Revelation Exhibition -> lolos. Kredit dokumentasi sesuai; tanpa foto khas haji.",
+ "catatan": "SPA N2454581 dibuka lewat portalapi.spa.gov.sa: kaki Gunung Hira, wahyu para nabi, sajian interaktif, suasana Gua Hira, 67.000 m2, Museum Al-Qur'an/suvenir/kafe cocok. raw/full 443, 490, 538, 539, 559 dilihat: kabin merah & biru serta panel Taibah Merchant Caravan terbukti. Dua link internal HTTP 200; link keluar 1. Kalimat meta dokumentasi dihapus. Topik: 20876 (kemarin) berjudul 'Group Oktober 2026 Bronze ... Kereta Gantung' tetapi folder/grup berbeda (19 Okt vs 12 Okt) dan foto berbeda; judul mirip, tidak ditahan. Spanduk di foto utama memuat tanggal grup (bagian foto asli; teks/alt/slug bersih). Astra: bersih, tidak ada temuan."
+}

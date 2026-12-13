@@ -1,0 +1,19 @@
+{
+ "post_id": 17852,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menantu dan saudara kandung, yang sebelumnya bisa menjadi pendamping, tidak lagi diperkenankan.",
+   "new": "Menantu ataupun saudara kandung tidak lagi diperkenankan menjadi pendamping."
+  },
+  {
+   "old": "lengkap dengan akta kelahiran dan Kartu Keluarga untuk membuktikan hubungan keluarga.",
+   "new": "beserta dokumen yang membuktikan hubungan keluarga."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: ruang layanan Kemenhaj dengan layar bertuliskan 'Pelimpahan Nomor Porsi Jamaah Haji Kabupaten Kerinci' berlogo Kementerian Haji dan Umrah, petugas di meja dan warga duduk membelakangi kamera; foto resmi rilis jambi.haji.go.id, cocok subjek, caption 'Foto: Kementerian Haji dan Umrah RI' benar - LOLOS. Tanpa sisipan.",
+ "catatan": "Dicek ke API jambi.haji.go.id (terbit 10/11 23:58 UTC = Rabu 11/11 WIB): nama/jabatan H. Wahyudi Abdul Wahab, kedua kutipan persis, aturan anak kandung, syarat lunas tahap I. Antara Jatim Kamis 12/11/2026 (Tulungagung, anak kandung maupun menantu -> hanya anak kandung) cocok. Rilis pusat pelunasan: 10/11-10/12, tahap II 16-31/12, 10.166 lansia dari 203.320 cocok. PMHU 3/2025: pendamping lansia anak kandung atau menantu (saudara kandung hanya untuk penggabungan mahram) - maka lead diluruskan agar tidak menyiratkan saudara kandung dulu boleh jadi pendamping lansia. Saran akta kelahiran/KK tidak ada di sumber -> dinetralkan. Belum ada regulasi pusat 2027 tertulis; artikel sudah beratribusi Kanwil + paragraf kehati-hatian."
+}

@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-12T21:00:00",
+ "category": 23,
+ "title": "Pelunasan Haji 2027 Dibuka, Kemenhaj Bali Bidik 90 Persen di Tahap Pertama dan Dorong QRIS di Saudi",
+ "excerpt": "Kemenhaj Bali menargetkan lebih dari 90 persen jemaah melunasi Bipih 2027 pada tahap pertama, sambil mendorong bank menyiapkan QRIS untuk belanja di Saudi.",
+ "tags": [
+  34,
+  324,
+  1711,
+  1804,
+  484,
+  43
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1540/rakor-pelunasan-haji-kanwil-kemenhaj-bali.jpg",
+   "alt": "Pejabat Kanwil Kemenhaj Bali berbicara dengan mikrofon dalam rapat pelunasan Bipih haji reguler 1448 H di Badung",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Seorang pejabat berpeci hitam dan jas abu-abu berbicara memakai mikrofon di meja rapat, di sebelahnya pejabat lain membaca dokumen di depan laptop berlogo Garuda; layar TV di belakang.",
+   "evidence": "Thumbnail rilis bali.haji.go.id (panel atas kolase): https://bali.haji.go.id/uploads/general/ce724cf0-028e-4f01-8c24-dde71880853c-1794307155517.jpg ; crop 16:9 1280x720",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1540/peserta-rapat-pelunasan-bipih-kanwil-kemenhaj-bali.jpg",
+   "alt": "Peserta rapat pelunasan Bipih dari Kemenhaj kabupaten/kota se-Bali dan perwakilan bank duduk mengelilingi meja panjang",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Belasan peserta rapat (pria berpeci/jas, perempuan berjilbab) duduk di sepanjang meja rapat di ruangan berjendela kayu; seorang pria di kiri berbicara dengan mikrofon.",
+   "evidence": "Panel kanan bawah kolase thumbnail rilis yang sama; crop 955x537 (16:9)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 544,
+ "sources": [
+  "https://bali.haji.go.id/berita/pelunasan-haji-reguler-dibuka-kemenhaj-bali-bidik-capaian-di-atas-90-persen-pada-tahap-pertama-1794307155523",
+  "https://news.elharamainwisata.com/pelunasan-bipih-haji-reguler-1448-h-dibuka-hingga-10-desember-ini-besaran-tiap-embarkasi/"
+ ],
+ "haji_go_id": "bali + https://bali.haji.go.id/berita/pelunasan-haji-reguler-dibuka-kemenhaj-bali-bidik-capaian-di-atas-90-persen-pada-tahap-pertama-1794307155523",
+ "notes": "CADANGAN dipakai. Digugurkan: (1) pusat 'Kemenhaj Perketat Pengawasan ... Bandit Agama' (publish 11/11 01:54 UTC) = peristiwa sama dengan post 17548 (11 Nov 10:20): keterangan Wamenhaj Dahnil di Jakarta Selasa 10/11, kutipan 70 persen korban, PPNS 3 per kabupaten, bandit agama; hal baru hanya 3.600-an PPIU 50 persen tidak aktif & moratorium izin PPIU (bisa jadi follow-up redaktur bila mau, tapi menurut BRIEF bila sama peristiwanya pakai cadangan). Juga satu tema dengan 17662 Kemendes (12 Nov 07:40). (2) kaltim 'Pengawasan Travel Umrah Diperketat ... Standar Usaha hingga Sanksi' = sosialisasi PMHU 2&3/2026 di Batu 4-6 Nov, SUDAH ditulis (post 5 Nov 17:40 'Dirjen Pengendalian Kemenhaj: Pengawasan Travel Umrah Berpijak pada UU 14/2025 dan Dua Permen Baru' + post panitia pengawasan umrah 10 bulan dari acara yang sama). PERHATIAN redaktur: tema pelunasan juga ada di 12 Nov 10:20 (Mandailing Natal) dan slot 15:00 (DKI rakor pelunasan); sudut artikel ini dibedakan: target 90 persen Bali, QRIS belanja di Saudi, 660 jemaah istithaah, loket khusus lansia. Pejabat di foto utama tidak disebut namanya (rilis tidak memberi keterangan foto). Kategori Berita sesuai slot."
+}

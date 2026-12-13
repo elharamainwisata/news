@@ -1,0 +1,47 @@
+{
+ "slot": "1140",
+ "category": 29,
+ "title": "Marmer Thassos, Payung Otomatis, dan Kipas Kabut Sejukkan Jemaah di Masjid Nabawi",
+ "excerpt": "SPA memaparkan cara Masjid Nabawi menyejukkan jemaah, mulai air dingin dari instalasi pusat, marmer Thassos, hingga payung otomatis dan kipas kabut.",
+ "tags": [
+  34,
+  231,
+  240,
+  794,
+  687
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "payung-pelataran-masjid-nabawi-lantai-marmer.jpg",
+   "alt": "Payung otomatis terbuka di atas lantai marmer pelataran Masjid Nabawi di Madinah",
+   "caption": "",
+   "seen": "Pelataran Masjid Nabawi: payung besar terbuka, lantai marmer mengilap, dinding masjid di kiri",
+   "evidence": "SPA N2743705 M11384083"
+  },
+  "2": {
+   "file": "kisi-udara-dingin-tiang-masjid-nabawi.jpg",
+   "alt": "Kisi saluran udara dingin di dasar tiang Masjid Nabawi di bawah susunan mushaf Al-Qur'an",
+   "caption": "",
+   "seen": "Kisi udara berbingkai emas di dasar tiang marmer dengan tumpukan mushaf",
+   "evidence": "SPA N2743705 M11384075"
+  },
+  "3": {
+   "file": "kipas-kabut-tiang-pelataran-masjid-nabawi.jpg",
+   "alt": "Kipas pengembun terpasang pada tiang di antara payung pelataran Masjid Nabawi",
+   "caption": "",
+   "seen": "Dua kipas pengembun pada tiang granit berpapan petunjuk, latar deretan payung",
+   "evidence": "SPA N2743705 M11384081"
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 529,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2743705",
+  "https://spa.gov.sa/en/N2596962",
+  "https://www.spa.gov.sa/en/N2524442",
+  "https://www.spa.gov.sa/en/N2125798"
+ ],
+ "notes": "MEDIA ARAB. Cadangan N2741717 (130,5 juta kunjungan) tidak dipakai karena calon utama layak. Jumlah payung berbeda antarrilis SPA (250 vs 244), disebut keduanya. Al-Ghamama sudah ditulis."
+}

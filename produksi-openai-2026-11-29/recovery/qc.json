@@ -1,0 +1,62 @@
+[
+  {
+    "key": "hotel",
+    "words": 472,
+    "excerpt_chars": 148,
+    "title_chars": 85,
+    "source_links": [
+      "https://haj.gov.sa/en/E-Services/Services-Guide"
+    ],
+    "topic_dedupe_347posts": [],
+    "banned": [],
+    "gutenberg": true,
+    "no_headings_or_bullets": true,
+    "required_tag": true,
+    "cta": true,
+    "visual_qc": "LOLOS dilihat 1600x900: dokumen sesuai topik, halaman32/41/37 utuh, label bukan tampilan aplikasi, navy dominan, tanpa foto AI/tokoh/landmark",
+    "image_file": "hotel-media.jpg",
+    "image_type": "Grafis dokumen primer, bukan foto",
+    "image_wp_rendition": "Belum diunggah; QC rendition WP masih harus dilakukan bila terbit",
+    "status": "local_draft_ready"
+  },
+  {
+    "key": "companions",
+    "words": 492,
+    "excerpt_chars": 146,
+    "title_chars": 80,
+    "source_links": [
+      "https://haj.gov.sa/en/E-Services/Services-Guide"
+    ],
+    "topic_dedupe_347posts": [],
+    "banned": [],
+    "gutenberg": true,
+    "no_headings_or_bullets": true,
+    "required_tag": true,
+    "cta": true,
+    "visual_qc": "LOLOS dilihat 1600x900: dokumen sesuai topik, halaman32/41/37 utuh, label bukan tampilan aplikasi, navy dominan, tanpa foto AI/tokoh/landmark",
+    "image_file": "companions-media.jpg",
+    "image_type": "Grafis dokumen primer, bukan foto",
+    "image_wp_rendition": "Belum diunggah; QC rendition WP masih harus dilakukan bila terbit",
+    "status": "local_draft_ready"
+  },
+  {
+    "key": "certificate",
+    "words": 499,
+    "excerpt_chars": 145,
+    "title_chars": 90,
+    "source_links": [
+      "https://haj.gov.sa/en/E-Services/Services-Guide"
+    ],
+    "topic_dedupe_347posts": [],
+    "banned": [],
+    "gutenberg": true,
+    "no_headings_or_bullets": true,
+    "required_tag": true,
+    "cta": true,
+    "visual_qc": "LOLOS dilihat 1600x900: dokumen sesuai topik, halaman32/41/37 utuh, label bukan tampilan aplikasi, navy dominan, tanpa foto AI/tokoh/landmark",
+    "image_file": "certificate-media.jpg",
+    "image_type": "Grafis dokumen primer, bukan foto",
+    "image_wp_rendition": "Belum diunggah; QC rendition WP masih harus dilakukan bila terbit",
+    "status": "local_draft_ready"
+  }
+]

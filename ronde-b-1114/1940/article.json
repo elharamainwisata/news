@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-14T19:40:00",
+ "category": 29,
+ "title": "Pelunasan Haji Tahap I Gorontalo Baru 21 Persen, 216 dari 601 Jemaah Sudah Istithaah",
+ "excerpt": "Baru 128 dari 601 jemaah haji reguler Gorontalo melunasi Bipih tahap I per 13 November 2026, sementara 216 jemaah sudah memenuhi syarat istithaah kesehatan.",
+ "tags": [
+  34,
+  324,
+  2074,
+  825,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/1940/pelunasan-tahap-1-gorontalo-utama.jpg",
+   "alt": "Infografis Kanwil Kemenhaj Gorontalo tentang pelunasan tahap 1 musim haji 1448 H/2027 M per kabupaten/kota per 13 November 2026",
+   "caption": "Infografis: Kementerian Haji dan Umrah RI",
+   "seen": "Infografis resmi bertuliskan KANWIL KEMENTERIAN HAJI DAN UMRAH PROVINSI GORONTALO, PELUNASAN TAHAP 1 MUSIM HAJI TAHUN 1448H/2027M, update Jumat 13 November 2026, tabel enam kabupaten/kota (jumlah 601, 128, 473, 21%) dengan latar Ka'bah dan menara jam; bagian ini dipotong dari infografis lalu diberi latar samping buram agar 16:9.",
+   "evidence": "thumbnail rilis gorontalo.haji.go.id (https://gorontalo.haji.go.id/uploads/general/cdd2e8d7-2411-4c4b-a921-5a6061d56eb0-1794564118858.jpeg); angka di gambar cocok dengan isi rilis",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1114/1940/infografis-pelunasan-tahap-1-gorontalo.jpg",
+   "alt": "Infografis lengkap pelunasan tahap 1 dan status istithaah jemaah haji per kabupaten/kota di Provinsi Gorontalo serta jadwal dua tahap pelunasan Bipih",
+   "caption": "Infografis: Kementerian Haji dan Umrah RI",
+   "seen": "Infografis utuh 4:5: tabel pelunasan per daerah, tabel Sudah/Belum Istithaah (jumlah 216/385) dan kotak Tahap Pelunasan (Tahap 1 10 Nov-10 Des 2026, Tahap 2 16-31 Des 2026).",
+   "evidence": "file thumbnail yang sama, utuh (1280x1600 = 4:5), dipasang dekat paragraf istithaah karena memuat tabel istithaah yang tidak ada di foto utama",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 465,
+ "sources": [
+  "https://gorontalo.haji.go.id/berita/pelunasan-haji-tahap-i-di-gorontalo-capai-21-persen-128-jemaah-telah-melunasi-1794564118864",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483 (ketentuan tahap II, cara bayar, lapor bukti lunas; tanpa link)"
+ ],
+ "haji_go_id": "gorontalo + https://gorontalo.haji.go.id/berita/pelunasan-haji-tahap-i-di-gorontalo-capai-21-persen-128-jemaah-telah-melunasi-1794564118864",
+ "notes": "Rincian istithaah per kabupaten (107/218, 47/91, 13/40, Pohuwato 32) diambil dari infografis resmi di thumbnail rilis, bukan dari teks rilis. Angka 88 = selisih 216 istithaah - 128 lunas (hitungan redaksi, dinyatakan sebagai perbandingan). Nominal Bipih Gorontalo TIDAK ditulis karena embarkasi jemaah Gorontalo tidak terkonfirmasi di sumber yang terbaca. Jam layanan 08.00-15.00 WIB dari rilis pusat sengaja tidak ditulis (Gorontalo WITA, berpotensi membingungkan). Beda dari 17896 (layanan Bank Muamalat Boalemo) dan 17854 (pelunasan Sulsel). Gaya meniru detik.com 'Hari Ini Tahap Pelunasan Haji 2027 Dibuka'."
+}

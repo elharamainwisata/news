@@ -1,0 +1,52 @@
+{
+ "post_id": 20049,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Waktu terbaik untuk vaksinasi disebut 4–6 minggu sebelum keberangkatan.",
+   "new": "Persiapan kesehatan itu disarankan dilakukan 4–6 minggu sebelum berangkat, paling lambat dua minggu sebelumnya."
+  },
+  {
+   "old": "Menurut Sukamto, masa liburan selalu identik dengan keramaian di bandara, stasiun, dan tempat wisata, tempat penyakit infeksi saluran napas mudah berpindah dari satu orang ke orang lain.",
+   "new": "Menurut Sukamto, ramainya bandara, stasiun, dan tempat wisata selama liburan membuat infeksi saluran napas gampang menular."
+  },
+  {
+   "old": "menempatkan vaksin influenza di urutan teratas bagi orang dewasa.",
+   "new": "menilai vaksin influenza sangat dianjurkan bagi orang dewasa."
+  },
+  {
+   "old": "Vaksin pneumokokus dianjurkan bagi lansia dan pemilik penyakit penyerta, sedangkan vaksin Tdap/Td dan COVID-19 diberikan kepada kelompok risiko tinggi sesuai rekomendasi.",
+   "new": "Vaksin pneumokokus juga dianjurkan, terutama bagi lansia dan pemilik penyakit penyerta, begitu pula vaksin Tdap/Td dan COVID-19 untuk kelompok risiko tinggi sesuai rekomendasi."
+  },
+  {
+   "old": "Soal waktu, Sukamto meminta vaksinasi tidak ditunda sampai menjelang hari keberangkatan.",
+   "new": "Soal waktu, Sukamto menekankan perlunya jarak yang cukup sebelum keberangkatan, sebab bisa jadi masih ada vaksin yang diperlukan."
+  },
+  {
+   "old": "Menurutnya, tidak semua orang wajib menjalani",
+   "new": "Menurutnya, tidak semua orang perlu menjalani"
+  },
+  {
+   "old": "Untuk lansia, perhatian tidak berhenti pada tekanan darah dan gula darah. Sukamto meminta keluarga mewaspadai risiko jatuh, kurang minum, dan pembekuan darah di kaki selama perjalanan panjang dengan pesawat, kereta, atau mobil.",
+   "new": "Untuk lansia, selain tekanan darah dan gula darah, Sukamto meminta risiko jatuh, kurang minum, dan pembekuan darah di kaki pada perjalanan panjang dengan pesawat, kereta, atau mobil turut diperhatikan."
+  },
+  {
+   "old": "Vaksin influenza dapat diberikan kepada anak mulai usia 6 bulan setelah berkonsultasi dengan dokter anak.",
+   "new": "Vaksin influenza juga dapat diberikan kepada anak mulai usia 6 bulan, dan pemberiannya sebaiknya dikonsultasikan dengan dokter anak."
+  },
+  {
+   "old": "jadwal vaksinasi sebaiknya disusun mundur dari tanggal keberangkatan agar ada jeda minimal dua minggu.",
+   "new": "jadwal konsultasi dan vaksinasi bisa dihitung mundur dari tanggal keberangkatan dengan mengingat penjelasan Sukamto bahwa tubuh butuh sekitar dua minggu untuk membentuk kekebalan."
+  },
+  {
+   "old": " juga bisa dimulai pada pekan yang sama.",
+   "new": " juga bisa disiapkan sejak jauh hari."
+  }
+ ],
+ "title_new": "PAPDI Ingatkan Vaksin Meningitis untuk Umrah, Siapkan Kesehatan 4–6 Minggu sebelum Berangkat",
+ "excerpt_new": "Jelang libur Nataru, dokter PAPDI mengingatkan soal vaksin flu, vaksin meningitis untuk umrah, serta kontrol bagi penderita penyakit kronis sebelum pergi.",
+ "topic_type": "UMROH",
+ "gambar": "Utama (vaksinasi-lengan-sebelum-bepergian.jpg): petugas bersarung tangan biru memegang jarum suntik di lengan atas pasien, tanpa wajah, tanpa nama travel; objek vaksin sesuai judul, LOLOS (catatan: tidak bercirikan umrah, dipilih mengikuti aturan objek spesifik; isi berita juga soal libur Nataru umum). Sisipan (lansia-menyiapkan-obat-rutin.jpg, media 20027): tangan lansia menata obat ke kotak obat mingguan berlabel hari huruf Sirilik kecil, tanpa wajah; cocok dengan bagian obat/lansia, LOLOS. Berkas di WP sama secara visual.",
+ "catatan": "Dibuka 27/11: Antara 5881475 (26/11/2026 22:58): nama dan jabatan Sukamto, 3 kutipan langsung cocok persis, daftar vaksin, meningitis untuk umrah, saran penyakit kronis, lansia, anak, flu anak mulai 6 bulan. PENTING: kutipan '4–6 minggu ... kalau ternyata perlu vaksin' di Antara tidak menyebut jelas 'waktunya' untuk apa (susunan kalimatnya lebih mengarah ke waktu cek/konsultasi sebelum pergi), jadi klaim 'waktu terbaik vaksinasi' di lead dan judul dinetralkan menjadi persiapan kesehatan. Slug masih memuat 'vaksinasi-ideal-4-6-minggu' dan perlu disesuaikan dengan judul baru. Juga diperbaiki: 'urutan teratas', 'wajib MCU' (sumber: 'perlu'), 'keluarga' (tak ada di sumber), flu anak 'setelah berkonsultasi', excerpt lama yang menempelkan 'paling lambat dua pekan' ke kontrol penyakit kronis, tips jeda 'minimal dua minggu'. Tidak ada klaim aturan wajib vaksin di teks. Lead 'PAPDI mengingatkan' bersandar pada Wakil Ketua I PP PAPDI. 1 link keluar (Antara); 3 link internal. Topik beda sudut dari 19669 (syarat vaksin Saudi). Halaman Antara memuat larangan crawling/pengindeksan otomatis untuk AI tanpa izin tertulis; halaman diambil satu kali untuk cek fakta, kebijakan pemakaiannya perlu diputuskan pemilik."
+}

@@ -1,0 +1,31 @@
+{
+ "slot": "2026-11-14T09:00:00",
+ "category": 29,
+ "title": "Kemenhaj Batam Kumpulkan PIHK, Sosialisasikan Aturan Haji Khusus hingga Sanksi Administratif",
+ "excerpt": "Kemenhaj Kota Batam menyosialisasikan PMHU 4/2025 dan PMHU 2/2026 kepada PIHK, mulai standar usaha, pengawasan, hingga sanksi administratif.",
+ "tags": [
+  34,
+  36,
+  281,
+  22,
+  884
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/0900/kemenhaj-batam-sosialisasi-regulasi-pihk.jpg",
+   "alt": "Jajaran Kemenhaj Kota Batam dan peserta berfoto di depan layar bertuliskan sosialisasi regulasi dalam rapat bersama PIHK di Batam",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Belasan pria berbatik/gamis berdiri berjajar di depan layar biru bertuliskan 'SOSIALISASI REGULASI' di ruang kafe berpanel kayu; di kiri peserta duduk di meja panjang dengan kudapan. Tidak tampak logo/spanduk travel.",
+   "evidence": "thumbnail resmi rilis kepri.haji.go.id (https://kepri.haji.go.id/uploads/general/25964620-b069-40d9-82fe-ffbc3d0507ea-1794576655224.png), crop 16:9 1600x900",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 532,
+ "sources": [
+  "https://kepri.haji.go.id/berita/kemenhaj-batam-perkuat-pembinaan-pihk-sosialisasikan-standar-usaha-dan-sanksi-administratif-1794576655241"
+ ],
+ "haji_go_id": "kepri https://kepri.haji.go.id/berita/kemenhaj-batam-perkuat-pembinaan-pihk-sosialisasikan-standar-usaha-dan-sanksi-administratif-1794576655241",
+ "notes": "Nama travel/PIHK peserta di rilis sengaja tidak disebut; nama venue (kafe) juga tidak disebut. Konteks PMHU 4/2025 & pelunasan Bipih Khusus dari artikel internal 17484 dan 17171 (bersumber rilis Kemenhaj). Tanpa gambar sisipan: tidak ada foto kedua yang lolos gerbang (rilis hanya 1 foto; foto Drive tidak relevan dengan rapat regulasi). JANGAN tautkan post 16586 (Batam direct flight) karena isinya menyebut nama travel; redaktur mungkin perlu membersihkan post lama itu. Tidak ada calon topik lain (slot sudah ditugaskan)."
+}

@@ -1,0 +1,43 @@
+{
+ "slot": "2026-11-13T15:40:00",
+ "category": 23,
+ "title": "Jelang Tes CAT 14 November, Kanwil Kemenhaj DKI Verifikasi Berkas Calon Petugas Haji Daerah 2027",
+ "excerpt": "Kanwil Kemenhaj DKI Jakarta memverifikasi berkas calon Petugas Haji Daerah 1448 H/2027 M sebelum tes CAT 14 November dan pengumuman hasil 16 November 2026.",
+ "tags": [
+  34,
+  2075,
+  1797,
+  399,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1540/verifikasi-berkas-calon-phd-kanwil-kemenhaj-dki.jpg",
+   "alt": "Tim verifikator Kanwil Kemenhaj DKI Jakarta mencermati berkas calon Petugas Haji Daerah di layar ruang rapat",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Delapan orang berpakaian hitam (sebagian berpeci, sebagian berjilbab) duduk mengelilingi meja rapat melengkung dengan laptop, menghadap dua layar besar yang menampilkan dokumen dan dasbor data.",
+   "evidence": "thumbnail rilis dki.haji.go.id https://dki.haji.go.id/uploads/general/30c62383-f729-45ce-a902-830f6129809e-1794473902630.jpeg (rilis rapat verifikasi berkas PHD 12/11/2026)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/1540/tim-verifikator-phd-dki-periksa-berkas.jpg",
+   "alt": "Dua anggota tim verifikator seleksi PHD Kanwil Kemenhaj DKI Jakarta bekerja di depan tablet dan laptop",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Dua pria berpeci hitam dan jas hitam duduk di meja rapat abu-abu, satu menghadap tablet, satu mengetik di laptop, kalender meja dan berkas di dekatnya, ruang kantor dengan tirai vertikal di belakang; potongan jilbab buram di pojok kiri bawah.",
+   "evidence": "foto di badan rilis dki.haji.go.id http://dki.haji.go.id/uploads/general/1879f7ba-63ea-4384-905d-45ec9824385e-1794473723170.jpeg (WhatsApp Image 2026-11-12). Nama orang di foto tidak disebut di caption karena tidak tertulis di rilis.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 458,
+ "sources": [
+  "https://dki.haji.go.id/berita/kanwil-kemenhaj-dki-jakarta-gelar-rapat-verifikasi-berkas-petugas-haji-daerah-phd-1448-h2027-m-1794473902635",
+  "https://haji.go.id/berita/pengumuman-seleksi-petugas-haji-daerah-phd-tahun-1448-h2027-m-1793869109345",
+  "https://haji.go.id/berita/seleksi-petugas-haji-daerah-2027-dimulai-kemenhaj-tekankan-transparansi-1793866849497",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8746162/pesan-khofifah-untuk-seleksi-petugas-haji-jatim-2027-jangan-diskriminatif"
+ ],
+ "haji_go_id": "dki + https://dki.haji.go.id/berita/kanwil-kemenhaj-dki-jakarta-gelar-rapat-verifikasi-berkas-petugas-haji-daerah-phd-1448-h2027-m-1794473902635",
+ "notes": "Rilis DKI tipis (2 paragraf, tanpa angka lolos verifikasi); konteks dari rilis pusat PHD (KMHU 78/2026, CAT 14/11, pengumuman 16/11, berita acara, APBD), kuota PHD 864 dari rilis pelunasan pusat, 455 pendaftar DKI dari artikel kita 17075 (rilis DKI 5/11), jadwal verifikasi Jatim 11-13/11 dari detikcom. Topik beda dari 17075 (pembukaan seleksi) dan 17386 (TJ PHD). Foto utama & sisipan dari rilis yang sama, berbeda dari foto 17075/17222."
+}

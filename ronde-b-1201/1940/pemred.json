@@ -1,0 +1,20 @@
+{
+ "post_id": 20460,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menurut dia, perubahan itu menjadi perhatian karena layanan yang dipilih <em>syarikah</em> akan dipakai jemaah Indonesia. Bila mutunya tidak sesuai harapan, keluhan jemaah tetap akan tertuju kepada Pemerintah Indonesia.",
+   "new": "Gus Irfan menilai perubahan itu perlu diwaspadai. Jemaah Indonesia yang akan memakai hotel, katering, dan bus pilihan <em>syarikah</em>, sehingga bila layanannya mengecewakan, keluhan tetap berpotensi sampai ke Pemerintah Indonesia."
+  },
+  {
+   "old": "Tantangan kedua menyangkut waktu pembayaran. Pemerintah Arab Saudi meminta sejumlah layanan dibayar sebelum akhir 2026, sementara anggaran penyelenggaraan haji 2027 di Indonesia direncanakan lewat anggaran tahun 2027.",
+   "new": "Tantangan kedua menyangkut waktu pembayaran. Saudi meminta sejumlah layanan dilunasi sebelum 2026 berakhir, padahal dana penyelenggaraan haji 2027 di Indonesia baru dialokasikan dalam anggaran tahun 2027."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "HAJI REGULER",
+ "gambar": "Utama: rombongan jemaah haji Indonesia (syal hijau, pakaian putih, tas paspor) berjalan di jalan aspal berpagar pembatas, deretan tenda putih runcing khas Mina saat fajar; tanpa tulisan lembaga terbaca, tanpa close-up wajah. Sumber thumbnail rilis haji.go.id 28/5/2026, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai. Foto khas haji untuk artikel haji -> LOLOS. Tanpa sisipan.",
+ "catatan": "Satu-satunya HAJI REGULER hari ini (Ronde A 0700-1420 & Ronde B lain: tidak ada yang bertopik haji reguler; 1500 = HAJI PLUS). Kebijakan nasional besar (syarikah wajib untuk semua negara) yang juga relevan bagi haji khusus -> lolos A2. Dibuka: haji.go.id API rilis 'Skema Syarikah Berubah...' (30/11/2026): Menhaj Mochamad Irfan Yusuf, usai raker Komisi VIII Senin (30/11/2026), kutipan 'Tahun ini beda...' dan 'Kondisi ini memang...' dan 'Bukan sekadar datang...' persis, tantangan pembayaran sebelum akhir 2026 - cocok. detikHikmah d-8777535: Plt Kabiro Humas Moh. Hasan Afandi, full board, standar layanan, review, sekitar 25 hari, dua syarikah sejak 2026 - cocok. haji.go.id API rilis Tim Penyediaan Layanan: berangkat 28/11/2026, penilaian kinerja penyedia tahun sebelumnya - cocok. Dua paragraf hampir menyalin rilis (perhatian syarikah; waktu pembayaran) ditulis ulang. Link keluar 1 (rilis haji.go.id, halaman yang dikutip); internal Rapimtas Haji 2027 hidup (200) dan memuat syarikah. Judul 77 karakter, excerpt 150, 478 kata."
+}

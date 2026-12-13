@@ -1,0 +1,16 @@
+{
+ "post_id": 20455,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Karena syaratnya masuk dengan akun Nusuk, jemaah perlu menyiapkan akun lebih dulu. Redaksi sebelumnya mengulas <a href=\"https://news.elharamainwisata.com/daftar-akun-nusuk-sebagai-pengunjung-wajib-punya-visa-nomor-hp-indonesia-bisa-dipakai/\">cara mendaftar akun Nusuk sebagai pengunjung</a>, yang mensyaratkan visa, serta <a href=\"https://news.elharamainwisata.com/akun-nusuk-umrah-tak-boleh-dipinjamkan-ini-isi-syarat-penggunaan-platform-resmi-saudi/\">larangan meminjamkan akun Nusuk Umrah</a> kepada orang lain.",
+   "new": "Karena syaratnya masuk dengan akun Nusuk, jemaah perlu menyiapkan akun lebih dulu. <a href=\"https://news.elharamainwisata.com/daftar-akun-nusuk-sebagai-pengunjung-wajib-punya-visa-nomor-hp-indonesia-bisa-dipakai/\">Pendaftaran akun Nusuk sebagai pengunjung</a> mensyaratkan visa, dan <a href=\"https://news.elharamainwisata.com/akun-nusuk-umrah-tak-boleh-dipinjamkan-ini-isi-syarat-penggunaan-platform-resmi-saudi/\">akun Nusuk Umrah tidak boleh dipinjamkan</a> kepada orang lain."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama (1600x900): ponsel di kanan menampilkan layar asli App Store Nusuk 'Book an Umrah Visit' (kartu 'Hotel Name, 400m from the Holy Mosque', 5 bintang, Nusuk Choice, 3 Nights' Stay 2,415 riyal) di atas foto asli Menara Jam Abraj Al Bait dan menara Masjidil Haram (Pexels); kredit kecil 'Tangkapan layar: Aplikasi Nusuk'. Layar resmi fitur pemesanan hotel dari App Store Nusuk (penjual Ministry of Hajj and Umrah, terverifikasi lookup), bukan foto jemaah generik, bukan potongan dokumen, bukan CC BY. Catatan kecil: layar placeholder bertuliskan 'Stays in Jeddah' (contoh resmi aplikasi). LOLOS. Tanpa sisipan.",
+ "catatan": "Sumber dibuka: Services Guide Kemenhaj Saudi (raw/guide-32.png, layanan 09 Hotel Booking, versi 1.0): deskripsi (hemat-mewah, layanan tambahan, lihat/ubah/batalkan), 10 langkah (termasuk 'Services and choose Transportations'), syarat login Nusuk, data 'Accommodation Information', pengguna warga/penduduk/pengunjung, fee 0, instan, iOS/Android/Huawei, Arab/Inggris, peluncuran 1/4/2025, semua cocok. Link keluar tunggal haj.gov.sa/en/E-Services/Services-Guide hidup (301->200, judul 'Guide to the Services and Platforms of the Ministry of Hajj and Umrah'). iTunes lookup id 6469515422 (sa): versi 11.19.4, 22/11/2026, Ministry of Hajj and Umrah, cocok. Perbaikan: paragraf 'Redaksi sebelumnya mengulas' dirapikan menjadi kalimat fakta dengan dua link internal (keduanya hidup 200). Topik Hotel Booking tidak ada di judul 14 hari (Nusuk: kiblat, AI, Raudhah, SIM, Souq, Maps, Zamzam, dll.) dan tidak dobel dengan 1840 (Flight Booking, berbeda layanan/layar). Judul 88, excerpt 154, ~470 kata."
+}

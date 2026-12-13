@@ -1,0 +1,40 @@
+{
+ "post_id": 17602,
+ "verdict": "PERBAIKI",
+ "alasan": "Sortir layak (Hikmah ibadah). Tanpa travel lain. Takhrij dicek: hadis salat/puasa Nabi Dawud kepada Abdullah bin Amr = Bukhari no. 1131 (juga Muslim 1159), teks dan terjemah kutipan cocok dengan NU Online dan isi hadis (tidur separuh malam, bangun sepertiga, tidur seperenam; puasa sehari berbuka sehari); hadis al-Mughirah kaki bengkak = Bukhari 1130, kutipan cocok; tiga simpul setan riwayat Abu Hurairah = Bukhari 1142; ta'arra minal lail riwayat Ubadah bin Shamit = Bukhari 1154; pendapat Ibnu al-Arabi dalam Fathul Bari cocok dengan sumber. Perbaikan: (1) kutipan 'Mereka sedikit sekali tidur...' adalah ayat 17-18, bukan 15-18, atribusi ayat diperjelas; (2) teguran kepada Abdullah bin Amr ditulis mengikuti terjemah NU yang kurang tepat - redaksi Bukhari 1152: 'la takun mitsla fulan, kana yaqumul laila fataraka qiyamal lail' (dulu biasa salat malam lalu meninggalkannya), bukan 'bangun malam tetapi tidak bertahajud'. (3) GAMBAR: foto utama (IMG_4142, Tahajjud Makkah) adalah jepretan beruntun dari adegan yang sama dengan foto utama Nusuk 'ibadah' 19:00 (post 17592, IMG_4143: imam berjubah putih, saf pria lalu perempuan, latar Abraj Al-Bait/wakaf King Abdulaziz, menara marmer kanan) - terbit di hari yang sama, wajib diganti. Usul: jadikan salat-malam-jemaah-perempuan-masjidil-haram-169.jpg (crop 16:9 IMG_3840, sudah ada di folder) sebagai foto utama, alt 'Barisan jemaah perempuan bermukena berdiri dalam saf salat malam di pelataran Masjidil Haram', caption 'Foto: Dokumentasi Elharamain Wisata'. Gambar sisipan %%IMG2%% tidak ada di final.html (placeholder dibuang fin.py, tanpa blok gambar, tersisa baris kosong) - dengan penggantian di atas biarkan tanpa sisipan (IMG_3840 jangan dipakai dua kali). Gaya bersih, tanpa —, judul 99 karakter (batas atas), excerpt 149, 513 kata, penutup praktis dan CTA ada.",
+ "gambar": [
+  {
+   "file": "tahajud-jemaah-pelataran-masjidil-haram.jpg",
+   "terlihat": "Malam hari, imam berjubah putih berpeci di depan kiri, saf pria lalu belasan perempuan bermukena bermasker berdiri bersedekap di karpet hijau pelataran Masjidil Haram, latar gedung Abraj Al-Bait (tulisan wakaf King Abdulaziz) dan dinding/menara marmer di kanan.",
+   "hasil": "GAGAL - adegan sama (jepretan beruntun) dengan foto utama Nusuk 17592 (nusuk2/salat-berjamaah-pelataran-masjidil-haram-malam-elharamain.jpg) yang terbit 19:00 hari ini; ganti."
+  },
+  {
+   "file": "jemaah-salat-malam-masjidil-haram.jpg",
+   "terlihat": "Foto tegak: barisan jemaah perempuan bermukena hitam bermotif bunga dan putih, bermasker dan berkalung ID Elharamain, berdiri dalam saf di karpet hijau sepanjang dinding marmer Masjidil Haram, menara berlampu di kiri atas, tas di lantai, malam hari.",
+   "hasil": "LOLOS isi, tetapi tidak terpasang di final.html; tidak perlu dipasang bila versi 16:9 dari foto yang sama dijadikan foto utama."
+  },
+  {
+   "file": "salat-malam-jemaah-perempuan-masjidil-haram-169.jpg",
+   "terlihat": "Versi 16:9 dari foto yang sama (IMG_3840): saf jemaah perempuan bermukena dan bermasker di depan dinding marmer Masjidil Haram, gedung dan pelataran berlampu di kanan, malam hari; wajah bermasker, tanpa anak-anak.",
+   "hasil": "LOLOS - adegan berbeda dari foto Nusuk (nusuk2 memakai IMG_4143 Makkah dan video Nabawi IMG_5277); usul jadi foto utama pengganti."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "Ia merujuk Surah Adz-Dzariyat ayat 15-18 tentang orang bertakwa: “Mereka sedikit sekali tidur",
+   "new": "Ia merujuk Surah Adz-Dzariyat ayat 15-18 tentang orang bertakwa, yang pada ayat 17-18 disebut: “Mereka sedikit sekali tidur"
+  },
+  {
+   "old": "agar tidak meniru seseorang yang bangun malam tetapi tidak bertahajud.",
+   "new": "agar tidak meniru seseorang yang dulu biasa salat malam, lalu meninggalkannya."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "featured_media_baru": {
+  "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/2020/salat-malam-jemaah-perempuan-masjidil-haram-169.jpg",
+  "alt": "Barisan jemaah perempuan bermukena berdiri dalam saf salat malam di pelataran Masjidil Haram",
+  "caption": "Foto: Dokumentasi Elharamain Wisata",
+  "sumber": "Drive perpustakaan Elharamain > Tahajjud Makkah, IMG_3840.JPG (id 1HTTi5_tMVS1bSteQxzajB0Xykt-EWcU2)"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "slot": "1700",
+ "category": 25,
+ "title": "Museum Al-Qur’an Makkah Pamerkan Pelepah Kurma, Media Pencatatan Wahyu di Masa Rasulullah SAW",
+ "excerpt": "Museum Al-Qur’an di Distrik Budaya Hira, Makkah, memamerkan pelepah kurma yang dipakai para penulis wahyu untuk mencatat ayat di masa Rasulullah SAW.",
+ "tags": [
+  34,
+  1368,
+  1087,
+  176
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "pelepah-kurma-pencatatan-wahyu-museum-al-quran-makkah.jpg",
+   "alt": "Contoh media tulis wahyu bertuliskan huruf Arab dalam rilis SPA tentang pelepah kurma di Museum Al-Qur’an Makkah",
+   "caption": "",
+   "seen": "Lima bilah/benda bertulisan aksara Arab berlatar abu gelap",
+   "evidence": "SPA N2739578 foto utama M11349345; Arab News 3014607 memakai berkas sama dengan keterangan Examples of usub, or palm stalks (SPA)",
+   "media_id": 21121
+  },
+  "2": {
+   "file": "pengunjung-etalase-mushaf-museum-al-quran-makkah.jpg",
+   "alt": "Pengunjung melihat mushaf di etalase kaca Museum Al-Qur’an Distrik Budaya Hira, Makkah",
+   "caption": "",
+   "seen": "Pengunjung di sekitar etalase kaca berisi mushaf, di belakangnya menara rak bundar",
+   "evidence": "SPA N2739578 foto M11349348 (EXIF: Palm Fronds Document Early Recording of Holy Quran at Makkah Museum)",
+   "media_id": 21122
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 526,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2739578",
+  "https://www.arabnews.com/saudi-arabia/makkah-museum-displays-palm-stalks-used-to-record-quran-3014607",
+  "https://www.arabnews.com/node/2650739/saudi-arabia",
+  "https://www.spa.gov.sa/en/N2275422",
+  "https://islam.nu.or.id/ilmu-al-quran/teknik-kodifikasi-al-qur-an-di-masa-rasulullah-saw-U0sa1",
+  "https://islam.nu.or.id/ilmu-al-quran/kodifikasi-al-qur-an-di-masa-sahabat-abu-bakar-ra-ooLns"
+ ],
+ "notes": "Digugurkan: Nabteker (N2740025, login Nafath), air mengalir Wadi Al-Aqiq (N2739554, sumber terlalu tipis), diskon bus Madinah 50% (N2741968, penerima tak jelas bagi jemaah)."
+}

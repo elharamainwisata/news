@@ -1,0 +1,19 @@
+{
+ "post_id": 17902,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Ia meminta peserta dari puskesmas dan rumah sakit menyampaikan kendala yang ditemui di lapangan agar dicarikan jalan keluar bersama.",
+   "new": "Ia mengajak seluruh peserta menyampaikan permasalahan, kendala, dan masukan dari lapangan agar dicarikan jalan keluar bersama."
+  },
+  {
+   "old": "Sosialisasi serupa digelar Puskes Haji di sejumlah daerah. Sehari sebelumnya, forum yang sama di Sleman menekankan bahwa",
+   "new": "Sehari sebelumnya, Rabu (11/11/2026), kunjungan Tim Puskes Haji ke Sleman menekankan bahwa"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "1) Foto utama: aula bertirai hijau, tiga narasumber di meja depan, peserta berhijab di meja U dengan laptop, difoto dari belakang - LOLOS (thumbnail rilis sumsel.haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI'). 2) Tiga pria di meja pimpinan, pria tengah berpeci & jas hitam bicara ke mikrofon - LOLOS (foto badan rilis yang sama, tanpa nama di alt/caption).",
+ "catatan": "Dicek ke API sumsel.haji.go.id: Gedung Jabal Rahmah Asrama Haji Sumsel, Kamis (12/11/2026) benar; peserta luring/daring; Kabid Bina dan Pengendalian Haji dan Umrah H.M. Muhibbullah; Kakankemenhaj Kota Palembang H. Nanang Suherman; dr. Muhammad Imran, MKM (Tim Puskes Haji). Kutipan Muhibbullah dan kutipan kedua Imran persis; kutipan pertama Imran hanya dirapikan kapital & 'di antaranya' (sumber: 'untuk', 'diantaranya'). Diperbaiki: Muhibbullah mengajak 'seluruh peserta', bukan hanya puskesmas/RS; kalimat tambahan 'Sosialisasi serupa digelar ... di sejumlah daerah' (tak ada di rilis) diganti fakta dari artikel Sleman (Rabu 11/11/2026, paket ronde-a-1113/0900). Rilis tidak merinci bentuk pembatasan layanan Saudi; paragraf kehati-hatian sudah ada."
+}

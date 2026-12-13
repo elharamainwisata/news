@@ -1,0 +1,32 @@
+{
+ "slot": "2026-11-18T12:20:00",
+ "category": 30,
+ "title": "Data di Surat Pendaftaran Haji Tak Sama dengan KTP, Bagaimana Cara Mengubahnya?",
+ "excerpt": "Perubahan nama, tanggal lahir, hingga status haji di Surat Pendaftaran Haji diajukan tertulis ke Kemenhaj kabupaten/kota dan perlu persetujuan Kanwil.",
+ "tags": [
+  34,
+  484,
+  675,
+  1948,
+  57
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/1220/sosialisasi-pendaftaran-pembatalan-haji-1448-h-asrama-haji-bengkulu.jpg",
+   "alt": "Pejabat Kemenhaj berbicara di podium berlogo Kementerian Haji dan Umrah dalam sosialisasi pendaftaran dan pembatalan haji 1448 H di Asrama Haji Bengkulu",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berpeci hitam dan batik biru-hitam berbicara di podium kayu berlogo Kementerian Haji dan Umrah, di belakangnya peserta duduk di sofa hijau dan kursi merah di aula berpilar putih; foto versi rilis bergaya kolase dengan latar diputihkan. 1280x720 (asli hanya 1133x708, sedikit diperbesar).",
+   "evidence": "thumbnail resmi rilis bengkulu.haji.go.id/uploads/general/e40d257e-1179-4701-b06b-3501343c455c-1794901703974.jpg (rilis 'Kemenhaj Bengkulu Utara Ikuti Sosialisasi Pendaftaran dan Pembatalan Haji Tahun 1448 H', Asrama Haji Provinsi Bengkulu 17/11/2026). Nama pembicara tidak dicantumkan di rilis, jadi tidak disebut.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 584,
+ "sources": [
+  "https://bengkulu.haji.go.id/berita/kemenhaj-bengkulu-utara-ikuti-sosialisasi-pendaftaran-dan-pembatalan-haji-tahun-1448-h-1794901703980",
+  "https://haji.go.id/uploads/general/53de0f4a-22cf-4710-adb1-01b89d9b9f49-1769065687583.pdf (PMHU 3/2025, disebut tanpa link: Pasal 2, 10, 11, 20, 61)"
+ ],
+ "haji_go_id": "bengkulu https://bengkulu.haji.go.id/berita/kemenhaj-bengkulu-utara-ikuti-sosialisasi-pendaftaran-dan-pembatalan-haji-tahun-1448-h-1794901703980",
+ "notes": "Sudut Tanya Jawab: perubahan data SPH (nama/ortu/TTL/status kawin/status haji perlu persetujuan Kanwil; PMHU 3/2025 Psl 10-11) + pengaktifan kembali porsi batal karena salah input (Psl 20), dikaitkan materi imigrasi soal kesesuaian data di sosialisasi Bengkulu. referenceUrl API kosong; link disusun dari pola https://bengkulu.haji.go.id/berita/<slug>. 1 link keluar (rilis Bengkulu); PMHU disebut tanpa link. Link internal: 17581 (Itjen 400 ribu tak padan Dukcapil), 17841 (Parepare). Rilis menyebut pembatalan mengacu PMA 13/2021, tetapi PMHU 3/2025 (di haji.go.id) yang lebih baru; artikel memakai PMHU 3/2025 dan tidak membahas PMA. DIGUGURKAN: (a) sudut pembatalan & pengembalian saldo Bipih: sudah dibahas rinci di 18672 (Katingan, PMHU 3/2025); (b) syarat usia 12 tahun: sudah 18416; (c) jeda 18 tahun pernah haji: sudah 18516; (d) cadangan sumut 'Sosialisasi Layanan Data Keimigrasian' tidak dipakai karena rilis utama memadai. Gambar: tanpa sisipan (tidak ada foto lain di rilis Bengkulu)."
+}

@@ -1,0 +1,32 @@
+{
+ "slot": "2026-12-05T12:20:00",
+ "category": 23,
+ "title": "53.046 Data Mustahik dari 147 Lembaga Zakat Masuk DTSEN, Kemenag Perluas Sasaran ke Tunawisma",
+ "excerpt": "Kemenag mencatat 147 lembaga zakat telah memasukkan 53.046 NIK mustahik ke DTSEN lewat SIMZAT agar bantuan zakat tepat sasaran dan tidak tumpang tindih.",
+ "tags": [
+  34,
+  329,
+  21,
+  1532
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1205/1220/utama-pleno-iconz-zakat-dtsen-kemenag.jpg",
+   "alt": "Direktur Pemberdayaan Zakat dan Wakaf Kemenag berbicara di podium sesi pleno ICONZ ke-10 di IPB University Bogor",
+   "caption": "",
+   "seen": "Aula konferensi: pria berbatik berbicara di podium berlogo Baznas di kiri, layar besar menampilkan paparan 'Kerentanan Pekerjaan, Mata Pencaharian, dan Kebutuhan Dasar Rumah Tangga Miskin' (data BPS), lima panelis duduk di kursi putih, banner '10th ICONZ International Conference' di kiri; kredit kecil 'Foto: Kemenag' di pojok kanan bawah. Judul tertebak karena gambar menunjukkan forum zakat (ICONZ, Baznas) membahas data rumah tangga miskin.",
+   "evidence": "thumbnail rilis Kemenag 02L3r (cms2025.kemenag.go.id/storage/posts/thumbnails/01M8Z321J7M5RRJY02TC56RTQR.jpeg), caption rilis: 'Sesi Pleno 3 The 10th International Conference on Zakat (ICONZ) di IPB University'; fotografer: Istimewa",
+   "ai_prompt": "",
+   "media_id": 20977
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN (zakat, Kemenag)",
+ "word_count": 506,
+ "sources": [
+  "https://kemenag.go.id/nasional/kemenag-integrasikan-data-baznas-dan-ratusan-laz-ke-dtsen-optimalkan-potensi-zakat-entaskan-kemiskinan-02L3r"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sumber: rilis Kemenag 4/12/2026 WIB (API 02L3r). Kemiripan dengan 17121 (6 Nov, >14 hari, konsep zakat-DTSEN): artikel ini membawa data baru realisasi (147 lembaga, 53.046 NIK, rincian desil), perluasan sasaran tunawisma/anak terlantar, beasiswa S2/S3, etika publikasi mustahik; 17121 ditautkan sebagai latar. Kredit foto lembaga di dalam gambar, caption WP kosong. Calon digugurkan: Imtihan Wathani 12.463 santri (pesantren sudah sering di c23: 20767, 20597, 20513), wakaf IPB (feature, sudah banyak wakaf produktif 20796/20439), ZISWAF ekologis (FGD, kurang relevan jemaah), integrasi MDT-TPQ (pendidikan), BPJPH halal global (tanpa info baru), BPKH (tak ada rilis baru). Alt foto menyebut Direktur Pemberdayaan Zakat dan Wakaf: caption rilis hanya Sesi Pleno 3 (tempat Waryono memaparkan), identitas pembicara di podium belum tertulis eksplisit; mohon cek."
+}

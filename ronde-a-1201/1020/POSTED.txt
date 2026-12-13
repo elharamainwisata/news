@@ -1,0 +1,3 @@
+post 20393 | future 2026-12-01T10:20:00 | c[23] | "Gerakan Men of Fajr Viral, Anak-Anak dari Aljazair hingga Kuwait Ramaikan Salat Subuh di Masjid"
+media: 1 (utama) = 20391 utama-anak-salat-berjamaah-masjid.jpg (Pexels 22897348, tanpa caption); 2 (sisipan) = 20392 sisipan-ayah-anak-berdoa-masjid.jpg (Pexels 36612196, tanpa caption)
+_content_warnings: meta_keys_dropped jetpack_publicize_feature_enabled (normal)

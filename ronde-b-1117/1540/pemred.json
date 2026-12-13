@@ -1,0 +1,23 @@
+{
+ "post_id": 18722,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Program berjalan mulai 16 November 2026 hingga 15 Mei 2027 dan diperuntukkan bagi lulusan baru D3 dan S1 yang lulus paling lama satu tahun sebelum mengikuti program.",
+   "new": "Masa magang berlangsung dari 16 November 2026 sampai 15 Mei 2027. Pesertanya lulusan D3 dan S1 yang baru lulus, dengan batas kelulusan satu tahun sebelum program dimulai."
+  },
+  {
+   "old": " Penyambutan serupa juga dilaporkan antara lain dari Sibolga, Tapanuli Tengah, Dairi, Pulang Pisau, Seruyan, dan Palangka Raya.",
+   "new": ""
+  },
+  {
+   "old": "Pelunasan biaya haji reguler 1448 H/2027 M tahap pertama dibuka hingga 10 Desember 2026, sehingga kantor Kemenhaj kabupaten/kota sedang banyak didatangi calon jemaah untuk konsultasi berkas dan status <em>istithaah</em>.",
+   "new": "Pelunasan biaya haji reguler 1448 H/2027 M tahap pertama dibuka hingga 10 Desember 2026, dan kantor Kemenhaj kabupaten/kota menjadi tempat calon jemaah mengurus berkas serta menanyakan status <em>istithaah</em>."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "MagangHub Kemenhaj resmi dimulai 16 November 2026 dengan 838 peserta terpilih dari 15.332 pelamar yang bertugas enam bulan di pusat, daerah, dan asrama haji.",
+ "gambar": "Foto utama (maganghub-pembukaan-auditorium-kemenhaj.jpg): aula besar berplafon kotak dengan lampu gantung kristal, ratusan peserta muda berkemeja putih (laki-laki kiri, perempuan berjilbab hitam kanan) berdiri berbaris, deretan pejabat berkemeja putih membelakangi kamera di depan; foto dari badan rilis haji.go.id, cocok subjek, nada netral, caption 'Foto: Kementerian Haji dan Umrah RI' - LOLOS. Sisipan (maganghub-pengarahan-peserta.jpg): pejabat berkacamata berkemeja putih bicara dengan mikrofon di depan peserta berkemeja putih (tampak belakang), dua pejabat duduk di sofa; thumbnail rilis haji.go.id, alt tanpa nama tokoh - LOLOS.",
+ "catatan": "Fakta dicek ke API haji.go.id (rilis pusat 16/11/2026, link keluar HTTP 200 dan merupakan satu-satunya link keluar): Senin 16/11/2026, 838 dari 15.332 pelamar, Auditorium H.M. Rasjidi, luring pusat/daring daerah, 740 vertikal+asrama haji dan 98 pusat, 16 Nov 2026-15 Mei 2027, D3/S1 maks 1 tahun, SIAPkerja Kemnaker, 1.577/13.755, CAT 9.243, Muhammad Arif Kepala Biro Organisasi dan SDM, dua kutipan persis, UMK, pemaparan eselon I - cocok. Mukomuko (bengkulu.haji.go.id) dan DKI (dua peserta) cocok dengan raw. Pelunasan tahap I s.d. 10 Desember 2026 cocok dengan rilis Kemenhaj (raw ronde-a-1113). Perbaikan: kalimat masa program/syarat peserta yang hampir menyalin rilis ditulis ulang; kalimat 'penyambutan serupa dari Sibolga ... Palangka Raya' dihapus karena hanya dari judul rilis daerah, tidak ada salinan sumber di folder (tidak bisa diverifikasi); klausa tak bersumber 'kantor ... sedang banyak didatangi calon jemaah' dinetralkan; excerpt dua kalimat diganti satu kalimat (lihat excerpt_new). 'Biro Organisasi dan SDM' adalah unit Kemenhaj, bukan biro travel; tidak ada nama travel/KBIHU/PPIU. Judul 94 karakter OK. Tanpa tanda pisah panjang. Link internal (9.281 CAT, Satu Haji) HTTP 200."
+}

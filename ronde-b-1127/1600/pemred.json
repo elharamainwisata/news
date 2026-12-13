@@ -1,0 +1,32 @@
+{
+ "post_id": 20040,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Platform Nusuk Umrah milik Kementerian Haji dan Umrah Arab Saudi menyediakan",
+   "new": "Platform Nusuk Umrah di bawah pengawasan Kementerian Haji dan Umrah Arab Saudi menyediakan"
+  },
+  {
+   "old": "boleh memilih tanggal fleksibel hingga tujuh hari,",
+   "new": "boleh memilih tanggal fleksibel dengan selisih hingga tujuh hari lebih awal atau lebih lambat,"
+  },
+  {
+   "old": "Gift Package memang muncul sebagai kategori tersendiri,",
+   "new": "Gift Package muncul sebagai kategori tersendiri,"
+  },
+  {
+   "old": "Pembayaran di platform ini mengikuti aturan umum Nusuk Umrah, termasuk dompet elektronik dan potongan biaya pemrosesan 3 persen saat saldo ditarik, sebagaimana diulas dalam artikel <a href=\"https://news.elharamainwisata.com/beli-paket-di-nusuk-umrah-wajib-lewat-dompet-platform-tarik-saldo-dipotong-3-persen/\">aturan dompet Nusuk Umrah</a>. Karena paket hadiah tidak memuat visa, penerima tetap harus mengurus visa umrah dan memantau statusnya sendiri.",
+   "new": "Soal cara bayar paket di platform ini, termasuk dompet elektronik dan potongan 3 persen saat saldo ditarik, pernah diulas dalam artikel <a href=\"https://news.elharamainwisata.com/beli-paket-di-nusuk-umrah-wajib-lewat-dompet-platform-tarik-saldo-dipotong-3-persen/\">aturan dompet Nusuk Umrah</a>. Untuk hadiah yang ditolak atau kedaluwarsa, ketentuan di halaman paket menyebut dana dikembalikan ke metode pembayaran semula. Ketentuan itu juga menegaskan paket tidak mencakup visa, sehingga visa umrah penerima perlu diurus di luar paket hadiah."
+  },
+  {
+   "old": "apakah penerima di setiap negara bisa langsung memakai paket tersebut. Hingga berita ini disusun, ketentuan di atas berlaku per November 2026 dan dapat berubah mengikuti kebijakan platform.",
+   "new": "apakah penerima di setiap negara bisa langsung memakai paket tersebut. Rincian di atas merupakan ketentuan yang tayang per November 2026."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "1) utama: Ka'bah di mataf Masjidil Haram saat senja, banyak jemaah pria berihram dan jemaah perempuan di balik pagar pembatas; teks kecil di tas seorang jemaah tidak terbaca, tanpa watermark; foto stok tanpa caption, suasana umrah: LOLOS.",
+ "catatan": "Dibuka (curl, 200): umrah.nusuk.sa/umrah-gift (ajakan hadiah, tanggal fleksibel ±1 s.d. ±7, jemaah 1-9, kewarganegaraan, saringan penyedia & rating hotel, tab Packages Gifted to You/Sent Packages, kode 6 digit WhatsApp, cari nomor pemesanan), halaman gift-package c02b0000-... (2 malam Makkah, sarapan, hotel 4+, antar bandara, tanpa visa, 7 butir Gift Policy cocok; butir 'tidak mencakup visa' ada di dalam Gift Policy), umrah.nusuk.sa/available-packages (kategori). Diperbaiki: klaim 'paket hadiah mengikuti aturan dompet/potongan 3 persen' tidak ada di sumber (Gift Policy justru menyebut refund ke metode bayar semula) -> ditulis ulang; 'milik Kementerian' -> 'di bawah pengawasan' (halaman hanya memuat logo kementerian; rumusan sama dengan 19915); 'penerima tetap harus mengurus visa sendiri' dilunakkan; kalimat pengisi 'dapat berubah' dibuang. Internal 19915 dan 17851 terbit. Link keluar 1. Nama penyedia/hotel di halaman sumber tidak dibawa ke artikel. Catatan: paket yang ditautkan sebagai contoh bisa hilang dari platform; tidak ada halaman yang menjelaskan keberlakuan bagi WNI (artikel sudah jujur)."
+}

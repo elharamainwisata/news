@@ -1,0 +1,20 @@
+{
+ "post_id": 20471,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": " Harga tiket mengikuti penerbangan dan paket yang dipilih.",
+   "new": ""
+  },
+  {
+   "old": "Rincian itu perlu dibaca di aplikasi sebelum membayar karena tampilan dan pilihan rute bisa berubah mengikuti pembaruan.",
+   "new": "Rincian itu perlu dibaca di aplikasi sebelum membayar."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "Utama: ponsel di kanan menampilkan layar ringkasan perjalanan Nusuk (kartu penerbangan '22 August 2025, 2 bags - 23 kg', harga 3,600 riyal, 'Airlines Riyadh'; kartu Hotel Royal suite; 'You and 3 members. All documents have been submitted'), latar foto asli menara dan kubah hijau-perak Masjid Nabawi dengan payung; kredit 'Tangkapan layar: Aplikasi Nusuk'. Layar = screenshot resmi App Store Nusuk (id 6469515422, penjual Ministry of Hajj and Umrah, Status=06 terverifikasi di iTunes lookup); latar Pexels 36739005 (lisensi Pexels, bukan CC BY). Fitur tiket pesawat terlihat jelas -> LOLOS. Tidak dobel dengan 1600 (layar 'Book an Umrah Visit / Stays in Jeddah' berlatar Menara Jam). Tanpa sisipan (file nusuk-haram-live-khutbah tidak dipakai).",
+ "catatan": "Services Guide Kemenhaj Saudi (edisi September 2026, salinan teks produksi-openai-2026-11-29/research/services-guide.txt; link haj.gov.sa hidup 200): layanan no.11 Flight Booking - tiket ke Makkah & Madinah tanpa datang ke lokasi fisik, pulang-pergi, kelas kabin, bagasi tambahan, lihat/ubah/batal di aplikasi; 10 langkah (login, Journey, Flights Service, rincian, pilih penerbangan, paket, data penumpang, kontak, tinjau, bayar untuk konfirmasi); syarat login; data visa pengunjung = jenis visa + nomor paspor, GCC = ID, warga/penduduk = ID/iqamah; biaya 0; iOS/Android/Huawei; Arab-Inggris - cocok. Hotel Booking lewat menu Services (langkah 2 layanan 9) - cocok dengan kalimat pembanding. App Store lookup: versi 11.19.4 rilis 22/11/2026, Ministry of Hajj and Umrah - cocok. Catatan 'flights only via Jeddah and Madinah airports' dari screenshot Trip Preferences (menurut catatan penulis; tidak saya buka ulang). Link keluar tepat 1; dua link internal hidup (SIM/eSIM 20204, daftar akun 19724). 'Per' bertanggal ada (September 2026, 22 November 2026). Tidak dobel 14 hari (19311 tips HIMPUH memilih penerbangan beda topik) dan beda dengan 1600 (hotel). Perbaikan: hapus kalimat harga tiket yang tidak ada di panduan dan ekor kalimat pengisi 'tampilan dan pilihan rute bisa berubah'."
+}

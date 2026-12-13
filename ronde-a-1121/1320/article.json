@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-21T17:00:00",
+ "category": 25,
+ "title": "Bundaran Dawariq di Gerbang Makkah, Monumen Kendi yang Mengenang Tradisi Penyaji Air Zamzam",
+ "excerpt": "Bundaran Dawariq di gerbang Makkah menampilkan monumen kendi tanah liat, pengingat tradisi zamazimah menyajikan air Zamzam bagi jemaah haji dan umrah.",
+ "tags": [
+  34,
+  176,
+  1043,
+  71,
+  1162
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1121/1320/bundaran-dawariq-makkah-menara-jam.jpg",
+   "alt": "Bundaran Dawariq dengan monumen kendi di median jalan masuk Kota Makkah, Menara Jam tampak di kejauhan",
+   "caption": "",
+   "seen": "Foto udara jalan raya bertajuk pohon kurma dengan median panjang berisi monumen lengkung dan patung kendi putih; gedung-gedung Makkah, Menara Jam di latar, perbukitan batu; tanpa logo SPA, kredit kecil 'Foto: SPA' di pojok kanan bawah. 1600x900.",
+   "evidence": "Foto rilis SPA N2732638 'Al-Dawariq Square in Makkah Recalls Tradition of Serving Zamzam Water' (20/11/2026), file M11281094 (gambar utama rilis), https://portalcdn.spa.gov.sa/backend/original/202611/M11281094.jpeg; logo dipotong, kredit via tools/spa_credit.py",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1121/1320/monumen-dawariq-kendi-zamzam-makkah.jpg",
+   "alt": "Monumen kendi Zamzam berpayung lengkung di Bundaran Dawariq, Makkah, dilihat dari udara",
+   "caption": "",
+   "seen": "Foto udara tegak 4:5: median segitiga berumput di persimpangan dengan monumen kubah lengkung terbuka berisi patung kendi putih, diapit jalan padat mobil dan bus; tanpa logo, kredit kecil 'Foto: SPA' di pojok kanan bawah. 1000x1250.",
+   "evidence": "Foto rilis SPA N2732638 (M11281096/M11281097, galeri rilis yang sama), https://www.spa.gov.sa/en/N2732638",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 465,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2732638",
+  "https://www.spa.gov.sa/en/N2731434 (konteks, tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "MEDIA ARAB (SPA). Kategori 25 (kabar kota/warisan, bukan aturan/layanan jemaah). Fakta dicek ulang 21/11 14:10 WIB via portalapi.spa.gov.sa/api/v1/news/N2732638: lokasi Jl. Pangeran Mohammed bin Salman, dekat Jl. Al-Sitteen, Al-Rusayfah, Pasar Al-Hijaz; luas 5.664 m2; inisiatif Creative Touch for Square Design sejak 2022; Visi 2030. Paragraf 'Kamis (19/11)' merujuk SPA N2731434 'Makkah's Public Squares Blend Art with Historic Character' (terverifikasi, tanpa link). Link keluar 1 (SPA). Link internal: Shafa-Marwah (19064), Souq Nusuk Zamzam (17606). Tidak dobel judul 14 hari (zamzam hanya 17664/17606, topik lain)."
+}

@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-12T17:00:00",
+ "category": 29,
+ "title": "Konferensi Haji Keenam Ditutup: 200.000 Pengunjung, 2.553 Kesepakatan, Pengaturan 74 Negara Final",
+ "excerpt": "Konferensi Haji keenam di Jeddah ditutup dengan 200.000 pengunjung dan 2.553 kesepakatan, termasuk pengaturan haji 1448 H yang final bersama 74 negara.",
+ "tags": [
+  34,
+  2083,
+  1703,
+  1711,
+  233
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1700/konferensi-haji-keenam-pengunjung-pameran-jeddah.jpg",
+   "alt": "Pengunjung memadati area pameran Konferensi dan Pameran Haji keenam di Jeddah Superdome",
+   "caption": "",
+   "seen": "Aula pameran berkarpet ungu dipadati pengunjung berbaju gamis, bersyal merah-putih, dan berabaya di sekitar stan dengan maket kawasan bangunan; kredit kecil 'Foto: SPA' di kanan bawah, logo SPA kiri atas sudah terpotong.",
+   "evidence": "Foto resmi SPA M11217515 dari rilis N2724846 (caption rilis: Sixth Hajj Conference and Exhibition Draws More Than 200,000 Visitors, Seals 2,553 Agreements) https://portalcdn.spa.gov.sa/backend/original/202611/M11217515.jpeg",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1700/jeddah-superdome-konferensi-haji-malam.jpg",
+   "alt": "Jeddah Superdome berlampu ungu dikelilingi parkiran penuh mobil saat Konferensi dan Pameran Haji keenam",
+   "caption": "",
+   "seen": "Foto udara malam: kubah Jeddah Superdome bersinar ungu, di depannya parkiran luas penuh ribuan mobil; kredit kecil 'Foto: SPA' kanan bawah, logo SPA terpotong.",
+   "evidence": "Foto resmi SPA M11217512 dari rilis yang sama N2724846 https://portalcdn.spa.gov.sa/backend/original/202611/M11217512.jpeg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 519,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2724846",
+  "https://portalapi.spa.gov.sa/api/v1/news/N2724846?locale=en",
+  "https://news.elharamainwisata.com/teken-mou-haji-2027-di-jeddah-menhaj-sejumlah-usulan-indonesia-diterima-arab-saudi/"
+ ],
+ "haji_go_id": "tidak (MEDIA ARAB, sumber SPA)",
+ "notes": "MEDIA ARAB. Sumber utama rilis SPA N2724846 (12/11/2026 01:00 waktu Saudi) tentang penutupan Konferensi Haji keenam; beda dari artikel pembukaan 9 Nov (pengguna Nusuk 70 juta) dan MoU Indonesia 11 Nov (hanya ditautkan sebagai konteks). %%IMG2%% setelah paragraf Hajj Talk. Nama penghargaan ditulis persis rilis (Labbitom, Tawasul, Mobdeoon). Foto utama memperlihatkan stan properti (papan Sulaiman Al Rajhi Real Estate, The Clock Towers) - bukan travel umrah. Calon digugurkan: Madinah Buses tiket via Tawakkalna (rilis tanpa foto, Tawakkalna terutama untuk penduduk); relawan Masjid Nabawi (tanpa foto, pendaftaran untuk penduduk); paviliun Zamzam & Sumur Ghars di konferensi (isi rilis tipis, tanpa foto); Pilgrim Readiness Index (sudah tercakup di rilis penutupan); berita rudal Houthi/puing di Makkah (politik/militer, negatif); hujan di lembah Makkah (mirip artikel Wadi Aqiq 10 Nov)."
+}

@@ -1,0 +1,5 @@
+SLOT 0820, 2026-12-06T08:20:00, kategori 29, NUSUK #1: fitur APLIKASI Nusuk (ponsel). Milik slot 1020: laman web umrah.nusuk.sa & haj.gov.sa.
+Sumber: App Store penjual Ministry of Hajj and Umrah, id 6469515422 (https://itunes.apple.com/lookup?id=6469515422&country=sa; deskripsi, release notes, layar), SPA, Arab News. www.nusuk.sa memblokir bot: jangan diakali.
+SUDAH ditulis (jangan): Kompetisi, kereta listrik/electric cart, Explore, Sertifikat, Pendamping, izin anak, Nusuk Hajj, tiket pesawat, hotel, kiblat/salat, Nusuk AI, Raudhah, syarat akun, data paspor, Mosque Status, SIM/eSIM, Souq, Maps, zamzam, Motawef, mushaf/kuis, hadiah umrah, status visa, dompet/Wallet, akun pengunjung, telat izin umrah, tanpa kuota, kereta Haramain, Kartu Nusuk hilang, Qiyas, aduan. Cari fitur lain lalu cek search WP.
+Bila habis: tips/panduan resmi HIMPUH soal Nusuk (id baru) dan laporkan.
+Gambar utama: layar resmi App Store di atas foto asli (contoh skrip di ../ronde-a-1204/0820 atau 1020).

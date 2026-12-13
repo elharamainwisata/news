@@ -1,0 +1,33 @@
+{
+  "applied": false,
+  "minimum_existing_posts_changed": 1,
+  "other_existing_posts_shifted": 0,
+  "timezone": "Asia/Jakarta",
+  "date": "2026-11-29",
+  "actions": [
+    {
+      "id": 20155,
+      "action": "reschedule existing only",
+      "from": "11:40",
+      "proposed": "15:20",
+      "requires": "Pengecualian jeda20menit non-Nusuk; baca ulang status/date/modified sebelum update"
+    },
+    {
+      "key": "hotel",
+      "action": "upload media then create future",
+      "proposed": "17:20"
+    },
+    {
+      "key": "companions",
+      "action": "upload media then create future",
+      "proposed": "20:00"
+    },
+    {
+      "key": "certificate",
+      "action": "upload media then create future",
+      "proposed": "22:40"
+    }
+  ],
+  "condition": "Persetujuan Juragan untuk pengecualian20menit; audit ulang slot live sebelum eksekusi",
+  "result_if_applied": "30 harian:27existing+3baru, tanpa seri19032; post20155 tidak digandakan"
+}

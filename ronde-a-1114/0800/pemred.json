@@ -1,0 +1,15 @@
+{
+ "post_id": 18306,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "memangkas waktu jemaah mencari jalur di dalam masjid.",
+   "new": "memangkas waktu jemaah mencari rute."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama jemaah-tawaf-dekat-kabah-masjidil-haram.jpg: malam di mataf, Ka'bah berkiswah dan dua menara, jemaah berkerudung hitam (dari belakang) dan berihram bertawaf; sesuai topik tawaf, tanpa caption (ilustrasi Drive) - LOLOS. Tidak ada gambar sisipan di final.html; file suasana-mataf-kabah-masjidil-haram-malam.jpg (Ka'bah + menara jam, malam) ada di folder tetapi tidak dipakai.",
+ "catatan": "Dicek terhadap SPA N2724297 (og:description): panel 'Transforming the Pilgrims' Experience...', jalur Development and Sustainability, Rabu 11/11/2026 (benar Rabu), Nusuk/Absher/Tawakkalna, Kartu Nusuk, AI & sensor + pelacakan putaran tawaf, diluncurkan awal di Dua Masjid Suci, Adaa >90 layanan, >28.000 survei, 18 kewarganegaraan, >7 bahasa, umrah 82%->94% (2019-2025), haji 84%->93% - semua cocok. N2724263 lokakarya Kartu Nusuk cocok. Satu-satunya perbaikan: 'mencari jalur di dalam masjid' -> 'mencari rute' (sumber tidak menyebut di dalam masjid). Link keluar 1 (SPA N2724297, halaman berita yang dikutip). 2 link internal HTTP 200. Judul 82 kar, excerpt 147 kar satu kalimat. Tanpa em-dash, tanpa frasa AI terlarang, tanpa travel lain."
+}

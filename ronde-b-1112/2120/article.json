@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-12T21:20:00",
+ "category": 29,
+ "title": "Tautkan Keluarga dan Teman Seperjalanan lewat Nusuk ID, Begini Cara Pakai Fitur Family and Friends",
+ "excerpt": "Aplikasi Nusuk punya layanan Family and Friends untuk menautkan pendamping lewat Nusuk ID, dibantu Kartu Nusuk digital di profil pengguna. Simak langkahnya.",
+ "tags": [
+  34,
+  135,
+  1133,
+  543,
+  998
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/2120/nusuk-pendamping-rombongan-jemaah-elharamain-quba.jpg",
+   "alt": "Rombongan jemaah pria Elharamain Wisata berseragam krem berfoto bersama di pelataran Masjid Quba, Madinah",
+   "caption": "Foto ilustrasi: Dokumentasi Elharamain Wisata",
+   "seen": "Enam belas jemaah pria berseragam krem dengan lanyard biru dan tas selempang biru berfoto bersama (sebagian berjongkok di depan, sebagian berdiri), banyak yang mengacungkan jempol; di belakang Masjid Quba putih dengan kubah dan menara, pohon kurma, langit biru. Tidak ada close-up satu wajah, tanpa anak-anak, tanpa spanduk travel lain.",
+   "evidence": "Google Drive Elharamain, HAJI 2026 > FOTO ALBUM HAJJ 1447 H (1vD09YXp1ae-7-rfp3OSL0gcomkDpCSiR), indeks JPG 0-based 1249, 'WhatsApp Image 2026-06-09 at 11.51.23.jpeg', file ID 1AUiR-_AE5YtGpOSG1yvxSAk4ds826FWr; identitas Quba: foto sesi yang sama (indeks 1251-1252, 9 Jun 2026 11.4x) memperlihatkan papan 'Welcome to Quba'; asli 1280x591, crop 16:9 x 72-1123, resize 1600x900, q82",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/2120/nusuk-pendamping-keluarga-pasangan-jemaah.jpg",
+   "alt": "Pasangan jemaah Elharamain Wisata berfoto berdua di pelataran berkerikil dengan Masjid Quba di latar belakang",
+   "caption": "Foto ilustrasi: Dokumentasi Elharamain Wisata",
+   "seen": "Seorang jemaah pria berpeci putih dan seragam krem Elharamain merangkul jemaah wanita bergamis krem berkerudung hitam, berdiri utuh di pelataran berkerikil merah dengan merpati; Masjid Quba putih dengan menara di belakang, jemaah lain berjalan di kanan. Bukan close-up, tanpa anak-anak.",
+   "evidence": "Drive album HAJJ 1447 H, indeks JPG 1242, 'WhatsApp Image 2026-06-09 at 11.47.52.jpeg', file ID 1qZDtHJ4BG0QGaSBdrrhLlRmGestVYoKo; asli 1200x1600, crop 4:5 (y 100-1600), q82",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 499,
+ "sources": [
+  "https://www.nusuk.sa/service-details/170 (via FAKTA_NUSUK.md, dibaca agen News lewat Chromium)",
+  "https://www.nusuk.sa/service-details/177 (via FAKTA_NUSUK.md)",
+  "https://haj.gov.sa/en/FAQ (dibaca WebFetch 12 Nov 2026: Add Companion, persetujuan dari akun pendamping, maks 4 pendamping di luar tanggungan, lepas tautan setelah 15 hari)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Absher ditulis sebagai platform untuk warga/penduduk Saudi; jemaah Indonesia diarahkan ke Nusuk ID/kontak. Kartu Nusuk digital dibedakan tegas dari Kartu Nusuk fisik musim haji (link ke post 17549). FAQ haj.gov.sa sebagian berkonteks haji domestik/izin; ditulis umum dengan paragraf kehati-hatian. Arab News/SPA/Saudi Gazette tidak memuat liputan khusus fitur Family and Friends (WebSearch), jadi tidak dipakai. Foto: tidak memakai indeks 314/316/319 maupun klaster 14.29-14.47 tanggal 26 Mei, bukan foto Nusuk sebelumnya; foto stasiun/kereta dihindari agar tidak terbaca sebagai artikel kereta. Tag 1427 'Nusuk ID Card' ada (count 1) bila redaktur ingin mengganti 998."
+}

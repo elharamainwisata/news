@@ -1,0 +1,48 @@
+{
+ "post_id": 20875,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kementerian Haji dan Umrah (Kemenhaj) menyosialisasikan standar operasional prosedur (SOP) pembayaran dan pelaporan dam bagi jemaah haji reguler 1448 H/2027 M. Aturan ini memberi dua pilihan tempat membayar dam, di Tanah Air atau di Tanah Suci, sementara ulama di Indonesia berbeda pandangan soal tempat penyembelihannya.",
+   "new": "Jemaah haji <em>tamattu’</em> dan <em>qiran</em> terkena kewajiban dam, sementara ulama di Indonesia berbeda pandangan soal tempat penyembelihannya. Kementerian Haji dan Umrah (Kemenhaj) menyosialisasikan standar operasional prosedur (SOP) pembayaran dan pelaporan dam bagi jemaah haji reguler 1448 H/2027 M yang memuat dua pilihan tempat membayar, di Tanah Air atau di Tanah Suci."
+  },
+  {
+   "old": "Menurut SOP itu, pemotongan dan penyaluran dam di Tanah Suci dilakukan melalui lembaga <em>Adahi</em> yang ditunjuk, sedangkan pelaksanaan di Tanah Air melalui lembaga amil zakat (LAZ) yang telah ditetapkan. Pembayaran dam tidak boleh lewat pihak yang tidak berwenang.",
+   "new": "Dalam SOP itu, dam di Tanah Suci dipotong dan disalurkan oleh lembaga <em>Adahi</em> yang ditunjuk. Pilihan di Tanah Air ditangani lembaga amil zakat (LAZ) yang sudah ditetapkan. Pihak yang tidak diberi kewenangan oleh SOP tidak boleh menjadi saluran pembayaran dam."
+  },
+  {
+   "old": "disembelih pada hari nahar, 10 Zulhijah, atau pada hari-hari tasyrik. Adapun soal tempat, pandangan ormas Islam terbagi tiga.",
+   "new": "disembelih pada hari nahar, 10 Zulhijah, sebelum tahalul, atau pada hari-hari tasyrik. Adapun soal tempat, MUI, NU, dan Muhammadiyah punya rumusan yang berbeda."
+  },
+  {
+   "old": "Dagingnya diutamakan bagi fakir miskin Tanah Haram, tetapi boleh disalurkan ke luar bila ada pertimbangan kemaslahatan.",
+   "new": "Dagingnya disalurkan untuk fakir miskin Tanah Haram, tetapi dapat diberikan kepada fakir miskin di luar Tanah Haram bila ada pertimbangan kemaslahatan yang lebih."
+  },
+  {
+   "old": "misalnya kambing tidak tersedia di Tanah Haram atau ada aturan Arab Saudi yang melarang penyembelihan di sana.",
+   "new": "misalnya kambing tidak tersedia di Tanah Haram atau ada aturan Arab Saudi yang melarang penyembelihan di sana karena alasan lingkungan yang tidak memadai."
+  },
+  {
+   "old": "menilai penyembelihan dam di Indonesia sah dalam kondisi saat ini. Ketua Majelis Tarjih Hamim Ilyas menyebut syaratnya antara lain potensi pencemaran akibat penyembelihan massal di Tanah Haram, risiko daging tidak termanfaatkan, dan masih adanya kebutuhan gizi warga miskin di Tanah Air.",
+   "new": "menilai penyembelihan dam <em>tamattu’</em> di Indonesia sah secara syar’i dalam kondisi saat ini. Ketua Majelis Tarjih Hamim Ilyas menjelaskan tiga syarat utama kebolehan itu, yakni potensi pencemaran akibat penyembelihan massal di Tanah Haram, risiko daging tidak termanfaatkan, dan masih adanya kebutuhan gizi warga miskin di Tanah Air."
+  },
+  {
+   "old": "mengatakan kepada NU Online bahwa jemaah yang meyakini dam harus di Tanah Haram dipersilakan menyembelih di sana, asalkan melalui <em>Adahi</em>, lembaga resmi yang diakui Pemerintah Arab Saudi.",
+   "new": "mengatakan kepada NU Online bahwa jemaah yang mengikuti fikih yang membolehkan pemotongan di dalam negeri dipersilakan. Jemaah yang meyakini dam harus di Tanah Haram juga dipersilakan menyembelih di sana, asalkan melalui <em>Adahi</em>, lembaga resmi yang diakui Pemerintah Arab Saudi."
+  },
+  {
+   "old": " digelar daring pada Kamis (3/12/2026), diikuti antara lain Kepala Kantor Kemenhaj Kota Batam, Syahbudi.",
+   "new": " digelar daring pada Kamis (3/12/2026)."
+  },
+  {
+   "old": "Dasar kewajiban dam bagi jemaah haji <em>tamattu’</em> (umrah dulu, lalu haji)",
+   "new": "Dasar kewajiban dam bagi haji <em>tamattu’</em> (umrah dulu, lalu haji)"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "utama-adahi-dam-makkah.jpg (media 20872): petugas berompi krem Kemenhaj dipandu petugas Saudi di depan dinding berlogo 'أضاحي adahi / إدارة المشروع' berlatar bukit batu Makkah; tidak ada nama travel lain. LOLOS: bukan rombongan Armuzna, tetapi subjek tepat (lembaga resmi dam, musim haji), bukan Ka'bah/Haram, kredit Kemenhaj. Tidak ada sisipan.",
+ "catatan": "Fiqih dicek ke sumber yang dibuka 4 Des: rilis kepri.haji.go.id API (KEP-61/BN/2026, daring Kamis 3/12, Puji Raharjo, bukan fatwa, Adahi/LAZ); mui.or.id (fatwa 41/2011 empat diktum: seekor kambing, puasa 3+7, wajib di Tanah Haram/di luar tidak sah, distribusi; KH Miftahul Huda soal uzur); jateng.nu.or.id + islam.nu.or.id (Munas NU 6/2/2025 tiga tingkatan, mazhab Hanbali, penentu uzur negara); muhammadiyah.or.id 2026/04 (Hamim Ilyas, tiga syarat) dan 2026/11 (dam tamattu' di Indonesia sah dalam kondisi saat ini); muhammadiyah.or.id 2022/03 (waktu: 10 Zulhijah sebelum tahallul atau tasyrik; Al-Baqarah 196); jatim.nu.or.id (Dahnil 14/5/2026, Adahi). Link keluar 1 (HTTP 200), link internal fidyah/ihshar hidup dan relevan. Perbaikan: presisi fiqih (sebelum tahalul, dam tamattu', tiga syarat, distribusi daging, alasan uzur), kalimat SOP yang hampir menyalin, keberimbangan kutipan Wamen, lead dibingkai fiqih. topic_type LAIN (fiqih haji umum, berlaku juga haji khusus); penulis menandai HAJI PLUS padahal pengait beritanya SOP haji REGULER, bukan kebijakan reguler utama."
+}

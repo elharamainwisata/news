@@ -1,0 +1,19 @@
+1500 1 18355
+1540 1 18356
+1540 2 18357 https://news.elharamainwisata.com/wp-content/uploads/2026/11/seleksi-phd-lampung-dirjen-kakanwil-1024x576.jpg
+1740 1 18358
+1820 1 18359
+1820 2 18360 https://news.elharamainwisata.com/wp-content/uploads/2026/11/jemaah-duduk-bersama-taman-bustan-al-mustadal-1024x576.jpg
+1820 3 18361 https://news.elharamainwisata.com/wp-content/uploads/2026/11/jemaah-memilih-kurma-di-toko-kurma-madinah-819x1024.jpg
+1820 4 18362 https://news.elharamainwisata.com/wp-content/uploads/2026/11/jemaah-berihram-di-stasiun-kereta-haramain-1024x576.jpg
+1940 1 18363
+1940 2 18364 https://news.elharamainwisata.com/wp-content/uploads/2026/11/infografis-pelunasan-tahap-1-gorontalo-819x1024.jpg
+2100 1 18365
+2100 2 18366 https://news.elharamainwisata.com/wp-content/uploads/2026/11/calon-jemaah-haji-murung-raya-ikuti-pembinaan-1024x576.jpg
+2100 3 18367 https://news.elharamainwisata.com/wp-content/uploads/2026/11/foto-bersama-pembinaan-jemaah-haji-murung-raya-1024x576.jpg
+2220 1 18368
+1700 1 18372
+1700 2 18373 https://news.elharamainwisata.com/wp-content/uploads/2026/11/bus-madinah-halte-penumpang-spa-1024x576.jpg
+2020 1 18374
+2140 1 18375
+2140 2 18376 https://news.elharamainwisata.com/wp-content/uploads/2026/11/interior-masjid-sultan-suriansyah-819x1024.jpg

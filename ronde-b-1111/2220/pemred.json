@@ -1,0 +1,32 @@
+{
+ "post_id": 17604,
+ "verdict": "PERBAIKI",
+ "alasan": "Sortir lolos (persiapan kesehatan calon haji, nada netral). Tanpa travel lain. Fakta dicek vs API sumut.haji.go.id: nama/jabatan Nurul Aini, Saprial Bahri, Fadillah Fikri Zaman Nasution, Klinik Sehat Gunungsitoli, Senin 9/11/2026 (hari cocok), 1448 H/2027 M; dua kutipan Aini persis. Republika 24/11/2025 (dr. Emirald Isfihan) dan Antara 15/11/2025 (Kemenag Madiun, jenis pemeriksaan) cocok. Perbaikan: (1) 'keterangan kesehatan yang benar menghasilkan data akurat' adalah atribusi yang dipelintir - di rilis yang diharapkan menghasilkan data akurat adalah proses pemeriksaan; sekaligus kalimat 'tidak mengabaikan informasi dari petugas' hampir menyalin rilis; (2) kalimat 'bukan sekadar ... melainkan modal utama' parafrase sangat dekat dengan rilis dan berpola 'tidak hanya...tetapi juga'; (3) 'kepada Republika' - pernyataan disampaikan di Mataram, bukan wawancara khusus Republika, diganti 'seperti dikutip'; (4) excerpt dua kalimat diubah jadi satu. Gaya: pembuka benar, tanpa em-dash/subjudul, 475 kata, penutup praktis + CTA. Judul 99 karakter. Catatan: alt foto utama (media WP, bukan konten) menyebut perempuan berdiri sebagai 'petugas Kemenhaj' padahal tidak teridentifikasi di rilis; sebaiknya alt jadi 'Petugas kesehatan mengambil sampel darah calon jemaah haji saat MCU istithaah di Klinik Sehat Gunungsitoli'.",
+ "gambar": [
+  {
+   "file": "2220/mcu-istithaah-jemaah-haji-gunungsitoli.jpg",
+   "terlihat": "Ruang klinik: petugas pria berseragam putih menyiapkan pengambilan darah di lengan seorang ibu berkerudung cokelat yang duduk (tourniquet hijau, bantal bunga), perempuan berkerudung abu-abu berdiri di kanan, safety box kuning di bawah meja.",
+   "hasil": "LOLOS - sama dengan thumbnail resmi rilis sumut.haji.go.id (dicocokkan dengan raw/nias_prev.jpg), subjek MCU cocok, bukan foto Elharamain, bukan close-up wajah, kredit 'Foto: Kementerian Haji dan Umrah RI' sesuai. Alt perlu dinetralkan (lihat alasan)."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "Ia meminta jemaah tidak mengabaikan informasi dari petugas selama pemeriksaan. Keterangan kesehatan yang benar dan lengkap, kata Aini, menghasilkan data akurat yang menjadi dasar penilaian istithaah.",
+   "new": "Selama pemeriksaan, jemaah diminta memperhatikan penjelasan petugas dan memberi keterangan kesehatan secara benar dan lengkap. Menurut Aini, pemeriksaan itu diharapkan menghasilkan data kesehatan yang akurat sebagai dasar penilaian istithaah."
+  },
+  {
+   "old": "Menurut Aini, kesiapan kesehatan bukan sekadar syarat administrasi penetapan istithaah, melainkan modal utama untuk menjalankan rangkaian ibadah haji.",
+   "new": "Aini menyebut tubuh yang sehat sebagai modal utama jemaah untuk menjalani rangkaian ibadah haji, di luar fungsinya sebagai syarat penetapan istithaah."
+  },
+  {
+   "old": "dr. Emirald Isfihan, kepada <a href=",
+   "new": "dr. Emirald Isfihan, seperti dikutip <a href="
+  },
+  {
+   "old": "</a> (24/11/2025) menjelaskan,",
+   "new": "</a> (24/11/2025), menjelaskan"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Calon haji 2027 di Kepulauan Nias menjalani MCU istithaah dan diminta memberi keterangan kesehatan secara benar serta menjaga kondisi fisik sejak sekarang."
+}

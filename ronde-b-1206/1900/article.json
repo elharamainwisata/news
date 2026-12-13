@@ -1,0 +1,44 @@
+{
+ "slot": "2026-12-06T19:00:00",
+ "category": 29,
+ "title": "Fidyah hingga Akikah Jemaah Umrah Bisa Diwakilkan ke Adahi, Proyek Resmi di Makkah",
+ "excerpt": "Proyek Adahi Arab Saudi melayani fidyah, sedekah, dan akikah lewat perwakilan sepanjang tahun, termasuk bagi jemaah umrah, serta ada di Nusuk.",
+ "tags": [
+  34,
+  802,
+  1133,
+  687
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "layanan-adahi-aplikasi-nusuk-pengemasan-daging.jpg",
+   "alt": "Petugas mengemas daging dalam kardus berlogo Adahi di fasilitas pengolahan, disertai tampilan halaman aplikasi Nusuk di App Store",
+   "caption": "",
+   "seen": "Puluhan petugas berseragam biru dan penutup kepala mengemas kardus hijau-putih berlogo adahi di gudang; kartu halaman App Store aplikasi Nusuk di kanan atas; kredit 'Foto: SPA' kanan bawah. Judul tertebak karena gambar menunjukkan pengemasan daging Adahi dan aplikasi Nusuk.",
+   "evidence": "SPA N2601839 (28/5/2026) 'Saudi Arabia's Hady and Adahi Project...' https://portalcdn.spa.gov.sa/backend/original/202605/M10129917.jpeg (logo SPA terpotong crop); tangkapan halaman https://apps.apple.com/sa/app/id6469515422 diambil 6/12/2026 (bagian ikon & nama, bukan layar fitur)"
+  },
+  "2": {
+   "file": "proyek-adahi-jalur-pengolahan-pembekuan-cepat.jpg",
+   "alt": "Jalur pengolahan dan pembekuan cepat daging sembelihan dengan petugas berseragam biru di fasilitas proyek Adahi",
+   "caption": "",
+   "seen": "Aula pengolahan dengan ban berjalan merah, banyak petugas berpenutup kepala, papan 2.5 Kg bertuliskan proyek pembekuan cepat; kredit 'Foto: SPA'.",
+   "evidence": "SPA N2601839 https://portalcdn.spa.gov.sa/backend/original/202605/M10129916.jpeg (caption rilis: Hady and Adahi Project)"
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "sources": [
+  "https://adahi.org/en/Pages/about-adahi.aspx",
+  "https://www.spa.gov.sa/en/N2597972",
+  "https://www.spa.gov.sa/en/N2121220",
+  "https://www.spa.gov.sa/en/N2714060"
+ ],
+ "notes": "TIPS/ULASAN NUSUK, sudut baru beda dari 17853. App Store Nusuk tidak punya layar Adahi: gambar utama = foto SPA Adahi + kartu header listing App Store Nusuk. adahi.org menolak browser (Access Denied), tidak diakali; teks dibaca via curl. Harga SR720 musim haji 1447 tidak dimuat (sudah lewat).",
+ "word_count": 534,
+ "post_id": 21138,
+ "media": [
+  21134,
+  21135
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "slot": "2026-11-16T08:20:00",
+ "category": 26,
+ "title": "Mandi dan Shalat Sunnah Ihram, Wajibkah bagi Jemaah Umrah? Ini Penjelasan Fiqihnya",
+ "excerpt": "Mandi dan shalat dua rakaat sebelum ihram berhukum sunnah. Ini penjelasan NU Online, MUI, dan Tarjih Muhammadiyah, termasuk bagi jemaah perempuan haid.",
+ "tags": [
+  34,
+  510,
+  107,
+  38,
+  406
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/0820/jemaah-berpakaian-ihram-serambi-masjid.jpg",
+   "alt": "Rombongan jemaah umrah laki-laki berpakaian ihram berfoto di serambi masjid beratap lengkung bata oranye",
+   "caption": "",
+   "seen": "Delapan jemaah laki-laki (termasuk seorang anak) berbalut kain ihram putih, sebagian menenteng tas pinggang dan botol air, berdiri berjajar di lorong beratap lengkung bata oranye bertiang krem; lorong memanjang ke belakang, jemaah berihram lain di kejauhan.",
+   "evidence": "Drive album 1448 H > 6.NOVEMBER > 5 NOVEMBER 2026 12HARI (1R95mrp6wmSQvKiBg2ilndKCD01Mhx0J3), 'WhatsApp Image 2026-11-09 at 19.00.48.jpeg' id 1suLPO_UO7onKbMcVrt7ihA_QJtuAXu3m (1280x720, diperbesar 1600x900). Sesi foto yang sama dengan foto 19.00.32 yang di paket ronde-b-1111/1820 diidentifikasi sebagai Masjid Bir Ali; foto 19.00.48 sendiri belum pernah dipakai (grep ID di semua article.json). Ilustrasi, bukan peristiwa yang diberitakan -> tanpa caption; teks dan alt tidak menyebut nama masjid.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/0820/jemaah-perempuan-berpakaian-ihram-putih.jpg",
+   "alt": "Dua jemaah umrah perempuan berpakaian ihram putih dan berkalung tanda pengenal berdiri di lorong masjid",
+   "caption": "",
+   "seen": "Dua jemaah perempuan berjilbab dan bergamis putih, berkalung tanda pengenal biru, berdiri berdampingan di lorong beratap lengkung yang sama; potongan 4:5 setinggi lutut.",
+   "evidence": "Drive album yang sama, 'WhatsApp Image 2026-11-09 at 19.00.48 (1).jpeg' id 1DYdEZFFW2_yyBCQRR8XSA4rHLQNHg3Ax (720x1280), crop y330-1230 lalu 864x1080 q82. Dipasang dekat paragraf mandi ihram bagi perempuan haid/nifas. Ilustrasi tanpa caption.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 507,
+ "sources": [
+  "https://nu.or.id/syariah/bolehkah-berihram-haji-atau-umrah-tanpa-mandi-dahulu-Zk5ti (link keluar satu-satunya)",
+  "https://mui.or.id/baca/bimbingan/panduan-mandi-ihram-dalam-ibadah-haji-dan-umroh-69e8657c96c3d (disebut nama)",
+  "https://tarjih.or.id/miqat-makani-dalam-ibadah-haji/ (fatwa Tarjih disidangkan 18/4/2008, disebut nama)",
+  "https://muhammadiyah.or.id/2026/04/miqat-makani-menentukan-titik-awal-ihram-dalam-perjalanan-haji-dan-umrah/ (disebut nama)",
+  "https://jabar.nu.or.id/nasional/mengenal-tempat-miqat-dan-larangan-ihram-yang-mesti-dipatuhi-jamaah-haji-koLgQ (disebut nama)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Fiqih evergreen; topik belum pernah ditulis (cek search 'mandi', 'shalat sunnah ihram'; Fiqih 14 hari: haji anak, ragu putaran, Arbain, murur, obat haid, talbiyah, lewat depan orang salat, utang, umrah Tan'im, jamak-qashar, istithaah). Calon digugurkan: (1) shalat sunnah ihram saja - tidak ada artikel NU Online yang khusus membahas, sehingga digabung dengan mandi ihram; (2) badal lontar jumrah - belum sempat dicari rujukan yang dibaca, ditunda. Perbedaan pendapat yang disebut: al-Hasan al-Basri & Atha' soal wajibnya mandi (via Ibnu Mundzir), dan miqat pesawat vs Bandara Jeddah (Tarjih 2008 vs muhammadiyah.or.id 2026). Redaktur: cek nuansa kalimat 'Tarjih menilai ... shalatnya dikerjakan setelah tiba di bandara' (sesuai fatwa untuk jemaah yang miqatnya di Bandara King Abdulaziz). Foto: sesi foto Bir Ali grup November 2026 12 Hari; anak laki-laki ikut dalam foto utama tetapi bukan fokus."
+}

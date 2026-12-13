@@ -1,0 +1,23 @@
+{
+ "post_id": 19846,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "<p>Pekan lalu, Presidensi Urusan Agama",
+   "new": "<p>Sebelumnya, Presidensi Urusan Agama"
+  },
+  {
+   "old": "Nomor layanan dan cakupan bahasa di atas mengacu pada laporan SPA per Oktober 2026. Hingga berita ini disusun, belum ada pengumuman perubahan nomor dari kementerian terkait.",
+   "new": "Hingga berita ini disusun, nomor layanan dan cakupan bahasa di atas mengacu pada laporan SPA per Oktober 2026."
+  },
+  {
+   "old": "lalu pilih bahasa Indonesia saat menelepon agar jawaban mudah dipahami.",
+   "new": "lalu gunakan layanan berbahasa Indonesia saat menelepon."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "utama.jpg: rombongan jemaah umrah (pria berihram, perempuan bermukena hitam berkartu biru) berfoto malam hari di mataf dengan Ka'bah dan menara Masjidil Haram di latar; foto umrah Drive Elharamain, tanpa caption, tanpa logo travel lain -> LOLOS.",
+ "catatan": "Cek ke SPA N2703705 (Jeddah, 17/10/2026 = Sabtu): nomor 8002451000 PERSIS sama, >100.000 pertanyaan kuartal I musim umrah 1448 H, 15 bahasa + 9 bahasa yang disebut cocok, konsultasi telepon/video dengan dai saat Ramadan & haji cocok. N2693199 (5/10/2026) pusat layanan tamu: arah, penitipan, barang hilang, lansia/disabilitas, anak/perempuan/tersesat, peta QR, round-the-clock cocok. N2734147 (23/11/2026) 4.550 kegiatan tanya jawab, penerjemah cocok. 1 link keluar (SPA N2703705), 2 link internal aktif. Perbaikan: 'Pekan lalu' (tanggal rilis asisten AI tidak dicek, post 19 Nov) -> 'Sebelumnya'; hapus klaim tak bersumber 'belum ada pengumuman perubahan nomor'; tip 'pilih bahasa Indonesia agar mudah dipahami' dinetralkan (menu pilihan bahasa tidak disebut sumber)."
+}

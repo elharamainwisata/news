@@ -1,0 +1,45 @@
+{
+ "post_id": 20754,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kopi almond kembali hadir di banyak rumah dan pertemuan keluarga di Makkah seiring datangnya musim dingin.",
+   "new": "Kopi almond tetap menjadi sajian di rumah tangga dan pertemuan sosial warga Makkah saat musim dingin tiba."
+  },
+  {
+   "old": "Minuman ini berakar kuat dalam warisan kuliner rumah tangga Makkah dan hingga kini tetap tersaji di berbagai acara sosial.",
+   "new": "Minuman ini berakar kuat dalam warisan kuliner rumah tangga Makkah."
+  },
+  {
+   "old": "Arab News dalam ulasan kuliner musim dingin Saudi pernah menyebut minuman ini",
+   "new": "Arab News dalam ulasan kuliner musim dingin Saudi pada Desember 2016 menyebut minuman ini"
+  },
+  {
+   "old": "lalu menjadi tradisi bulan-bulan dingin",
+   "new": "lalu tampaknya menjadi tradisi bulan-bulan dingin"
+  },
+  {
+   "old": "Arab News menulis, dahulu saat hujan musim dingin",
+   "new": "Dalam ulasan yang sama diceritakan, dahulu saat hujan musim dingin"
+  },
+  {
+   "old": "Sebelumnya, Elharamain News juga mengulas <a href=\"https://news.elharamainwisata.com/desa-global-atareek-dibuka-60-hari-di-musim-dingin-makkah-hadirkan-paviliun-budaya-dan-kuliner/\">Desa Global Atareek yang dibuka selama musim dingin Makkah</a>.",
+   "new": "Agenda musim dingin lain di kota itu adalah <a href=\"https://news.elharamainwisata.com/desa-global-atareek-dibuka-60-hari-di-musim-dingin-makkah-hadirkan-paviliun-budaya-dan-kuliner/\">Desa Global Atareek</a>."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "ganti_foto": {
+  "jenis": "sisipan",
+  "media_lama": 20751,
+  "file_lama": "kopi-almond-makkah-dua-cangkir-taburan-almond.jpg",
+  "file_baru": "/home/khaeruddien/elharamain-news/ronde-a-1203/1140/kopi-almond-makkah-cangkir-nampan-putih-asli.jpg",
+  "alt": "Secangkir kopi almond bertabur almond di tatakan bermotif biru, dengan teko, wadah gula, dan cangkir lain di atas nampan putih",
+  "caption": "",
+  "alasan": "M11363298 tampak versi olahan AI/rekayasa dari foto SPA M11363301 (latar marmer, bunga, dan serbet ditambahkan; adegan lain sama). Pakai foto asli M11363301 (sudah dipotong 4:5, logo SPA dibuang, kredit 'Foto: SPA'). Bila tak bisa unggah, hapus blok gambar 20751."
+ },
+ "gambar": "Utama (20750, SPA M11363300): dua cangkir kopi almond, teko, wadah gula di meja kayu, logo dipotong, kredit 'Foto: SPA' -> LOLOS. Sisipan 20751 (M11363298): sajian sama di meja marmer berbunga, terindikasi olahan AI -> GAGAL, ganti dengan file asli (lihat ganti_foto).",
+ "catatan": "Fakta dicek ke raw JSON SPA (diambil 01:0x) : N2741205 (2/12/2026: bahan, tanpa biji kopi, tahun baru Hijriah/putih, industri rumahan & kafe), N2741431 (hujan ringan Makkah 2/12), N2741089 (757,6 mm total stasiun se-Saudi 24 jam), N2739668 (Makkah Winter Season, Majanna seberang Al-Naseem Walkway). Arab News 1028291 (23/12/2016): kopi putih, susu-tepung beras-gula-kayu manis/almond/pistachio, ma'doos, saleeg Thaif; diberi tahun dan 'tampaknya' sesuai sumber. 1 link keluar (SPA, 200), 2 internal 200. Tidak dobel judul 14 hari."
+}

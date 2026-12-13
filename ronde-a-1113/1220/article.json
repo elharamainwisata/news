@@ -1,0 +1,36 @@
+{
+ "slot": "2026-11-13T12:20:00",
+ "category": 30,
+ "title": "Bagaimana Memastikan Travel Umrah Berizin Resmi sebelum Mendaftar? Ini Penjelasan Kemenhaj",
+ "excerpt": "Kemenhaj Tanah Bumbu memantau perizinan travel umrah. Calon jemaah diminta cek izin dan masa aktif PPIU, kantor cabang, serta harga sebelum menyetor uang.",
+ "tags": [
+  34,
+  1837,
+  2052,
+  662,
+  2050
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/1220/kemenhaj-tanah-bumbu-monitoring-perizinan-umrah.jpg",
+   "alt": "Jajaran Kemenhaj Kabupaten Tanah Bumbu berbincang saat koordinasi dan monitoring perizinan umrah",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Empat orang duduk di sofa kulit merah marun di ruang tamu berdinding putih: pria berbatik dan peci di kiri, dua perempuan berhijab berseragam krem di tengah, pria berpeci hitam berseragam krem di kanan; meja dengan kue, tisu, minuman kemasan. Tidak terlihat logo, spanduk, atau nama travel.",
+   "evidence": "Thumbnail resmi rilis kalsel.haji.go.id 11/11/2026 (Rep/Dok: Padhil) https://kalsel.haji.go.id/uploads/general/4deb7f4c-e3dd-4dc9-aa02-1bfe9135401d-1794451530493.jpg ; asli 2528x1696, crop y 250-1672 lalu 1600x900 q82.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 621,
+ "sources": [
+  "https://kalsel.haji.go.id/api/news/pastikan-penyelenggaraan-umrah-sesuai-regulasi-kemenhaj-tanah-bumbu-koordinasi-dan-monitoring-pt-arminareka-perdana-1794451530504",
+  "https://haji.go.id/berita/cegah-penipuan-hingga-pelosok-desa-kemenhaj-gandeng-kemendes-pdt-perluas-literasi-haji-dan-umrah-1794391967693",
+  "https://haji.go.id/berita/lindungi-200-ribu-jemaah-setiap-bulan-kemenhaj-tegaskan-kewajiban-travel-berizin-dan-standar-harga-umrah-1790681946443",
+  "https://haji.go.id/berita/50-persen-travel-umrah-tak-aktif-kemenhaj-rombak-aturan-dan-digitalisasi-perizinan-1790673896123",
+  "https://haji.go.id/berita/dua-tahun-pemerintahan-prabowo-gibran-kemenhaj-benahi-tata-kelola-dan-perkuat-layanan-jemaah-1792484128681",
+  "https://haji.go.id/berita/dorong-kepastian-legalitas-kemenhaj-batang-perkuat-pengawasan-penyelenggaraan-umrah-1788244859030"
+ ],
+ "haji_go_id": "kalsel + referenceUrl https://kalsel.haji.go.id/berita/pastikan-penyelenggaraan-umrah-sesuai-regulasi-kemenhaj-tanah-bumbu-koordinasi-dan-monitoring-pt-arminareka-perdana-1794451530504 (TIDAK ditautkan di naskah karena slug memuat nama travel; ditulis 'sebagaimana disampaikan dalam rilis resmi Kanwil Kemenhaj Kalimantan Selatan' tanpa link)",
+ "notes": "Rilis kalsel memuat nama travel yang dimonitor; nama itu tidak disebut di judul/isi/excerpt/alt/nama file (ditulis 'sebuah biro perjalanan umrah'), dan referenceUrl tidak ditautkan karena slug-nya memuat nama travel. Nada imbauan, bukan negatif -> foto resmi haji.go.id (tanpa logo/spanduk travel terlihat). Cara cek: izin + masa aktif PPIU (Fauzin), hotline 0811 888 5888 24 jam (rilis 20/10), kantor Kemenhaj kab/kota, kantor cabang jelas pusatnya (Batang), waspada flyer/influencer (Atty), batas bawah harga ~Rp27 juta masih RENCANA. SIMPU/umrahcerdas.kemenag.go.id sengaja tidak disebut: tidak terbaca (simpu timeout, umrahcerdas 503) dan statusnya setelah peralihan ke Kemenhaj belum terkonfirmasi. Penutup memakai 'Wallahu a’lam bisshawab' sesuai pola Tanya Jawab; boleh dihapus redaktur karena topiknya administratif. Calon sudut digugurkan: menulis kunjungan monitoring sebagai berita (milik slot lain/menonjolkan travel bernama) dan sudut daftar travel diblokir (wajib sebut nama travel)."
+}

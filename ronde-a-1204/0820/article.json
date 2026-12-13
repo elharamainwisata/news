@@ -1,0 +1,33 @@
+{
+ "slot": "2026-12-04T08:20:00",
+ "category": 29,
+ "title": "Kereta Cepat Haramain Bisa Dipesan lewat Aplikasi Nusuk, Jemaah Pilih Kursi dan Jadwal Sendiri",
+ "excerpt": "Aplikasi Nusuk melayani pemesanan tiket Kereta Cepat Haramain dengan pilihan kursi dan jadwal, cukup memakai akun Nusuk, jenis visa, dan nomor paspor.",
+ "tags": [
+  34,
+  135,
+  1133,
+  728,
+  1272
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1204/0820/nusuk-pesan-tiket-kereta-haramain-layar-resmi.jpg",
+   "alt": "Tangkapan layar resmi aplikasi Nusuk pada halaman The journey dengan ikon Train untuk pemesanan Kereta Haramain, berlatar aula Stasiun Kereta Cepat Haramain",
+   "caption": "",
+   "seen": "Kiri: kartu tangkapan layar resmi App Store Nusuk (bagian bawah ponsel Status=07): ubin Daily Essentials/Shopping/Historic Landmarks, tulisan 'The journey', kolom Search, deretan ikon Flight-Hotels-Train-Dishes-Places, 'Explore by Category'. Kanan: aula stasiun Kereta Cepat Haramain berpilar bercabang dan plafon keemasan, sepasang jemaah (pria bermasker & topi, perempuan berjilbab) berdiri membawa tas di lantai stasiun, papan gerbang di latar. Kredit kecil 'Tangkapan layar: Aplikasi Nusuk'. Judul tertebak karena gambar menunjukkan ikon 'Train' di aplikasi Nusuk dan stasiun Kereta Haramain.",
+   "evidence": "Layar: App Store Nusuk id 6469515422 (penjual Ministry of Hajj and Umrah, v11.19.4, 22 Nov 2026) screenshot Status=07 https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/ab/88/ffab8803-343f-21da-97da-f1872dafa863/Status_U003d07_U002c_RTL_U003dOn.png/1290x2796bb.png, dipotong bagian ponsel (x40-1202, y1500-2688), isi tidak diubah. Catatan: screenshot sama dipakai utuh pada 20774 (3 Des, latar Menara Jam malam) - di sini hanya potongan baris ikon perjalanan + latar berbeda. Latar: Drive perpustakaan 'Kereta Cepat' (1QhvvMAW35DQ3dXVJIZKSa1Am8L4Bo_rJ) IMG_4416.JPG id dari kc_list.txt, belum dipakai 7 hari (grep paket: hanya 4389/4415/4440 pernah dipakai). Foto Elharamain ilustrasi -> tanpa caption.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 0,
+ "sources": [
+  "https://www.haj.gov.sa/en/E-Services/Services-Guide (PDF ServiceGuide-AREN-compressed.pdf v1.0 hlm 33 layanan 10 Booking Haramain Train; laman diperbarui 15/11/2026)",
+  "https://apps.apple.com/sa/app/nusuk/id6469515422 (screenshot Status=07, v11.19.4)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "ULASAN FITUR Nusuk (nusuk.txt S4 = kosong, tidak ada kabar baru). Layanan 10 belum pernah diulas (19603/20524 hanya menyebut kereta Haramain umum). Fakta tabel PDF: rusum layanan 'la yujad', nilai 0, metode bayar tidak ada, waktu eksekusi fauri, tanggal peluncuran 1/4/2025, kanal iOS/Android/Huawei, bahasa Arab-Inggris, pengguna warga/mukim/pengunjung. Digugurkan: Nusuk Card (dobel 20041 27 Nov kartu digital), Golf/Electric Cart (sudah 19921 + artikel kereta listrik Nusuk; rilis App Store 22 Nov 'Electric Cart Booking'), Haircut/Tahalul (layar resmi tidak ada; dekat fiqih 20529), Al-Adahi (dam = topik S3 hari ini), Live Masjidil Haram (17592)."
+}

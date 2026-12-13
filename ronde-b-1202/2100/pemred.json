@@ -1,0 +1,20 @@
+{
+ "post_id": 20585,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Lewat lembaga baru ini, layanan tersebut diharapkan mendapat pembinaan dan dukungan dalam sistem pendidikan keagamaan, bukan lagi bertumpu pada kerja sukarela.",
+   "new": "Lewat lembaga baru ini, Mahrus berharap layanan tersebut memperoleh pembinaan, fasilitasi, dan dukungan dalam sistem pendidikan keagamaan, di samping inisiatif sosial dan kerja sukarela yang sudah berjalan."
+  },
+  {
+   "old": "Masjid Nabawi, misalnya, termasuk masjid yang menyediakan <a href=\"https://news.elharamainwisata.com/ada-mushaf-braille-hingga-digital-layanan-al-quran-di-masjid-nabawi-semakin-lengkap/\">mushaf Braille bagi pengunjung</a>, sehingga jemaah bisa tetap bertadarus tanpa bergantung pada pendamping.",
+   "new": "Masjid Nabawi, misalnya, menyediakan <a href=\"https://news.elharamainwisata.com/ada-mushaf-braille-hingga-digital-layanan-al-quran-di-masjid-nabawi-semakin-lengkap/\">mushaf Braille bagi jemaah tunanetra</a>."
+  }
+ ],
+ "title_new": "Kemenag Luncurkan Lembaga Al-Qur’an Inklusif Tunanetra, 90 Persen Belum Bisa Baca Mushaf Braille",
+ "excerpt_new": "Kemenag meluncurkan Lembaga Pendidikan Al-Qur’an Inklusif bagi tunanetra saat baru 10 persen dari 3,5 juta muslim tunanetra bisa membaca Al-Qur’an Braille.",
+ "topic_type": "LAIN",
+ "gambar": "Utama utama-festival-tunanetra-mengaji-istiqlal-hdi-2026.jpg (media 20579): pria berpeci dan baju koko putih berpidato di podium kayu, latar spanduk biru 'FESTIVAL TUNANETRA MENGAJI Masjid Istiqlal Jakarta' & 'HDI 2026', tokoh duduk lesehan di panggung, ratusan peserta bermukena/berjilbab putih di depan; kredit kecil 'Foto: Kemenag' kanan bawah, tanpa caption WP. Foto resmi rilis Kemenag XUZTt (caption API: Mahrus di podium), identitas acara tertulis di spanduk -> LOLOS (mutu agak lembut tapi layak). Sisipan sisipan-tangan-meraba-huruf-braille.jpg (20582, Pexels 7188870): close-up tangan sawo matang meraba huruf Braille timbul di buku spiral, tanpa wajah, tanpa caption -> LOLOS. Tanpa CC BY, tidak kembar dengan slot lain hari ini.",
+ "catatan": "Sumber dibuka: kemenag.go.id API /api/articles/XUZTt (identik dengan raw/kmg.json; terbit 2/12/2026 05:30). Cocok: peluncuran di Masjid Istiqlal rangkaian HDI 2026, Selasa (1/12/2026) (hari benar), Zikir dan Doa Nasional + Festival Al-Qur'an Braille 1.000 Tunanetra oleh YRATI & PP ITMI, ±1.500 peserta, Mahrus (Direktur Bina Dakwah Pesantren dan Pendidikan Al-Qur'an) mewakili Menag Nasaruddin Umar, kutipan Mahrus (2 kutipan) persis, estimasi ITMI 2026: 3,5 juta, 10% = 350 ribu bisa, 90% = 3,15 juta belum, UU 8/2016, Kitab Kuning Braille fiqih/akhlak/tasawuf, Ketua YRATI Arief Pribadi & Asta Cita ke-4, potongan kutipan Arief persis, Dirut PLN Suroso Isnandar luncurkan kWh Aksesibel. Perbaikan: (1) 'bukan lagi bertumpu pada kerja sukarela' menyimpang dari rilis ('tidak hanya bertumpu ... tetapi juga memperoleh pembinaan') -> ditulis ulang sesuai makna rilis tanpa frasa terlarang; (2) judul '90 Persen Belum Bisa Baca Braille' -> '...Baca Mushaf Braille' (rilis: belum dapat membaca Al-Qur'an Braille), 96 karakter; (3) excerpt diganti ke 'Al-Qur'an Braille' (151 karakter, satu kalimat); (4) klausa tambahan 'sehingga jemaah bisa tetap bertadarus tanpa bergantung pada pendamping' dihapus (tak bersumber). Internal link Masjid Nabawi (post 12959) hidup dan memuat 65 mushaf Braille. Link keluar 1 (rilis Kemenag yang dikutip). ±484 kata. Topik tidak dobel 14 hari (tak ada judul braille/tunanetra)."
+}

@@ -1,0 +1,5 @@
+- 01:01 WIB: mulai Ronde A 5 Des; 0 post 5 Des saat mulai; BRIEF siap.
+- 01:02 WIB: 7 subagen diluncurkan.
+- 01:15 WIB: SELESAI 11 post future 20960–20989 (07:00–13:40 lengkap, diverifikasi posts-list): 0700 20975 rokok jemaah haji 2027 (Menhaj, detik/Kompas; ilustrasi) | 0740 20972 ekonomi haji-umrah Kaltim | 0820 20976 Nusuk Qiyas | 0900 20984 fikih rambut rontok saat ihram | 0940 20960 Sulsel blokir biro umrah tak berizin/vaksin palsu (tanpa nama; ilustrasi) | 1020 20986 aduan Nusuk Umrah | 1100 20970 Kegiatan 12 OKT BRONZE | 1140 20983 kubah geser Nabawi (SPA) | 1220 20981 zakat DTSEN Kemenag | 1300 20989 buggy Nabawi–Quba (HIMPUH 4813) | 1340 20973 khutbah Jumat Haramain (SPA).
+- JATAH HAJI REGULER 5 Des: dihitung TERPAKAI secara konservatif oleh 20975 (imbauan Menhaj untuk semua jemaah haji 2027) → Ronde B/Cadangan JANGAN menambah artikel haji reguler.
+- HIMPUH dipakai: 4813. Ditolak: 5444, 5134, 5312, 5058.

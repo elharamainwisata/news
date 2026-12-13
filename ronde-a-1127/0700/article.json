@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-27T07:00:00",
+ "category": 29,
+ "title": "Kemenhaj Inhil: Mau Pindah ke Haji Khusus, Porsi Haji Reguler Wajib Dibatalkan Dulu",
+ "excerpt": "Satu jemaah hanya boleh memegang satu nomor porsi, sehingga pendaftar haji reguler yang ingin beralih ke haji khusus wajib membatalkan porsi lamanya.",
+ "tags": [
+  34,
+  36,
+  675,
+  484,
+  688
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/0700/haji-khusus-satu-porsi-rombongan-masyair-utama.jpg",
+   "alt": "Rombongan jemaah haji perempuan berpakaian ihram putih dan bertopi lebar berdiri di depan pagar dengan latar bukit batu kawasan Masyair",
+   "caption": "",
+   "seen": "Delapan jemaah perempuan berpakaian ihram putih, tujuh bertopi lebar biru tua dan berkacamata hitam, berkalung kartu identitas, berdiri berjajar di depan pagar kawat dengan latar bukit batu cokelat dan tiang listrik; tanpa spanduk/nama travel lain.",
+   "evidence": "Drive album HAJI 2026 > FOTO ALBUM HAJJ 1447 H (1vD09YXp1ae-7-rfp3OSL0gcomkDpCSiR) indeks 388, file id 1Ftp--li_DxKpZp-5OkHGmZBemW-3yIas (1280x960), rentang 334-405 'berihram di bukit berpagar Masyair' (memori). Crop (0,150,1280,870) -> 1600x900. Belum ada di article.json ronde/seri 7 hari; beda sesi dari featured 19663 (tenda) dan 19529 (tenda). 326/313 ditolak (326 sesi kembar 19529; 313 spanduk travel lain). Ilustrasi Elharamain -> tanpa caption.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/0700/sosialisasi-haji-khusus-kemenhaj-inhil.jpg",
+   "alt": "Narasumber memaparkan materi dalam sosialisasi kebijakan pendaftaran dan pembatalan haji khusus di Kantor Kemenhaj Kabupaten Indragiri Hilir",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Dua pria duduk di kursi kulit hitam, satu berbatik, satu berkemeja krem berpeci hitam memegang mikrofon sambil berbicara; di belakang spanduk bertuliskan 'Dan Pembatalan Haji Khusus', 'Rabu, 25 November 2026', 'Kantor Kemenhaj Kab. Inhil'.",
+   "evidence": "Thumbnail resmi rilis https://riau.haji.go.id/uploads/general/2894f07e-92ac-43c4-b7e1-42dc31c274e5-1795659246202.jpeg (1280x960), crop atas 1280x720 (16:9). Identitas acara tertulis di spanduk & rilis.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 477,
+ "sources": [
+  "https://riau.haji.go.id/berita/-1795659246207",
+  "https://riau.haji.go.id/api/news/-1795659246207"
+ ],
+ "haji_go_id": "riau, https://riau.haji.go.id/berita/-1795659246207 (referenceUrl kosong; HTTP 200)",
+ "notes": "Sumber tunggal rilis Kemenhaj Riau 25/11/2026. Nama narasumber Erwin disebut tanpa perusahaannya (rilis pun tak menyebut). Angka setoran awal USD 4.000-4.500 & masa tunggu 5-7 tahun = paparan narasumber, diberi kalimat kehati-hatian. Gambar utama mengikuti aturan 27 Nov (rombongan Masyair); foto rilis dipasang sebagai sisipan. Sudut beda dari seri 19032 (beda reguler-khusus): fokus satu porsi & pindah jalur. Link keluar 1 (rilis riau)."
+}

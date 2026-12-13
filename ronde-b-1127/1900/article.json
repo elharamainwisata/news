@@ -1,0 +1,36 @@
+{
+ "slot": "2026-11-27T19:00:00",
+ "category": 29,
+ "title": "Empat Doa saat Mabit di Muzdalifah, Ini Bacaan yang Dirangkum HIMPUH bagi Calon Jemaah Haji",
+ "excerpt": "HIMPUH merangkum empat doa saat mabit di Muzdalifah, dari doa ketika tiba, permohonan kebaikan, doa sapu jagat, hingga doa memohon ampunan dan rahmat.",
+ "tags": [
+  34,
+  601,
+  327,
+  1478,
+  123
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/1900/lautan-jemaah-haji-berihram-mabit-muzdalifah-utama.jpg",
+   "alt": "Ribuan jemaah haji berihram bermalam di bawah jalan layang Muzdalifah yang terang lampu, sebagian berbaring dan sebagian berdiri, dengan bus melintas di atasnya",
+   "caption": "",
+   "seen": "Malam hari, lautan jemaah berpakaian ihram putih memenuhi area di bawah dan di sekitar jalan layang beton; sebagian berbaring beralas tikar, sebagian berdiri; dua bus merah-cokelat melintas di jalan layang; deretan tiang lampu tinggi; pagar pembatas di latar depan. Tidak ada wajah yang dapat dikenali, tidak ada tulisan terbaca.",
+   "evidence": "Drive perpustakaan tematik 1cg353egFOuGmZVuvhLQ3KhUdHNiv-3x9 > subfolder 'MUSDALIFAH' (1470OzhfVSRj4wgz-9q8dZNKpYJuu1BSu) > IMG_2150.MOV (file 180nAuSikR8DwL-FnWWI8FNNnwnEG5Yka, 4K 2160x3840 tegak), frame ke-6 (ffmpeg fps 1/2), crop (0,1500,2160,2715) -> 1600x900 q82. Subfolder MUSDALIFAH tidak ada di evidence article.json paket 7 hari (hanya di raw/lib.html). Foto Elharamain sebagai ilustrasi -> TANPA caption. Identitas lokasi = nama subfolder Drive 'MUSDALIFAH'.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS",
+ "word_count": 508,
+ "sources": [
+  "https://himpuh.or.id/blog/detail/5372/doa-saat-mabit-di-muzdalifah-untuk-jemaah-haji (HIMPUH rubrik Khazanah, ditulis 25 November 2026 15:00; LINK KELUAR SATU-SATUNYA) - TIPS HIMPUH",
+  "https://quran.nu.or.id/doa/doa-haji-umrah (NU Online, no. 16 'Doa ketika Sampai di Muzdalifah': lafal latin & arti dipakai dari sini; disebut nama tanpa link)",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8491564/doa-doa-yang-dianjurkan-selama-armuzna (detikHikmah 17 Mei 2026; konfirmasi doa kedua 'jawami'al khairi kullahu'; disebut nama tanpa link)",
+  "QS Al-Baqarah 201 (doa sapu jagat); HIMPUH mengutip MUI bahwa doa ini dapat dibaca saat mabit"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "TIPS HIMPUH (cadangan slot grid Nusuk 19:00). Lafal Arab tidak dicantumkan (mengikuti gaya 19663): hanya latin miring + arti. Doa keempat HIMPUH ('Allahumma kama auqaftana...') tidak terkonfirmasi di sumber kedua -> hanya ditulis maknanya secara tak langsung atas nama HIMPUH, tanpa lafal. Tanpa sisipan: frame IMG_2151 (jemaah bershaf di Muzdalifah) agak lembut/buram karena zoom digital -> ditolak gerbang mutu. Topik beda dari doa wukuf 19663 (25 Nov), lempar jumrah (Ronde B 26 Nov), doa melihat Ka'bah 19840; murur 17681 (12 Nov) bersudut fiqih, bukan doa. Calon digugurkan: lihat notes ../1620/article.json."
+}

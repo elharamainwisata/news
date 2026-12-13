@@ -1,0 +1,23 @@
+{
+ "post_id": 18855,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kantor Wilayah Kementerian Haji dan Umrah (Kemenhaj) Sumatera Barat menjalin koordinasi dengan Direktorat Intelijen dan Keamanan (Dit Intelkam) Polda Sumatera Barat untuk memperkuat pengawasan penyelenggaraan ibadah haji dan umrah. Kerja sama itu",
+   "new": "Pengawasan haji dan umrah di Sumatera Barat kini melibatkan intelijen kepolisian. Kantor Wilayah Kementerian Haji dan Umrah (Kemenhaj) Sumbar menggelar pertemuan koordinasi dengan Direktorat Intelijen dan Keamanan (Dit Intelkam) Polda Sumbar. Kerja sama itu"
+  },
+  {
+   "old": "Menurut dia, kepolisian perlu dilibatkan untuk mengantisipasi berbagai potensi penyimpangan dalam perjalanan ibadah haji dan umrah.",
+   "new": "Rifki menilai keterlibatan polisi dibutuhkan agar penyimpangan dalam perjalanan ibadah bisa dicegah lebih awal."
+  },
+  {
+   "old": "Riki menyebut pertemuan itu bagian dari upaya memperkuat pengawasan terhadap aktivitas penyelenggaraan haji dan umrah di Sumatera Barat.",
+   "new": "Bagi Riki, pertemuan itu memperkuat pengawasan kegiatan haji dan umrah di wilayah Sumbar."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (kemenhaj-sumbar-polda-pengawasan-haji-umrah.jpg, 1219x686): empat pria berbincang di sofa krem ruang bertirai putih, dua berpeci hitam berbatik, satu batik marun, satu kemeja biru tua; meja berisi toples kue dan air mineral; crop dari thumbnail rilis sumbar.haji.go.id, tanpa watermark. Cocok dengan subjek, kredit 'Foto: Kementerian Haji dan Umrah RI' benar. LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Sumber API sumbar.haji.go.id dibaca ulang: nama/jabatan (M. Rifki, Muhammad Rifki, Yudi Hidayat, Riki Kurniawawan [ejaan sesuai rilis], John Hendriks, Edisyah Putra Lubis), 3 kutipan persis cocok, tanggal rilis Rabu 18/11/2026 benar (pertemuan sendiri tidak bertanggal di rilis, naskah sudah menulis 'diumumkan ... Rabu'). Konteks Agam Jumat 6/11, inspeksi BIM, Banjar 9/11, Dahnil/PPNS cocok dengan post internal 17272/17492/17548. Perbaikan: lead hampir menyalin kalimat pertama rilis, plus 2 kalimat parafrase terlalu dekat -> ditulis ulang. Link keluar 1 (rilis yang dikutip, valid). Judul 90 kar, excerpt satu kalimat 150 kar. Tanpa travel lain."
+}

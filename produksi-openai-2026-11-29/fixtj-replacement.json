@@ -1,0 +1,84 @@
+{
+  "media": {
+    "alt_text": "Rombongan jemaah Elharamain Wisata di area mataf Masjidil Haram pada siang hari; foto dokumentasi, bukan penggambaran waktu salat tertentu",
+    "caption": "",
+    "date": "2026-11-29T13:30:57",
+    "edit_link": "https://news.elharamainwisata.com/wp-admin/post.php?post=20228&action=edit",
+    "id": 20228,
+    "media_details": {
+      "file": "2026/11/utama-jemaah-masjidil-haram-tanya-jawab.jpg",
+      "filesize": 152598,
+      "height": 675,
+      "image_meta": {
+        "alt": "",
+        "aperture": "0",
+        "camera": "",
+        "caption": "",
+        "copyright": "",
+        "created_timestamp": "0",
+        "credit": "",
+        "focal_length": "0",
+        "iso": "0",
+        "keywords": [],
+        "orientation": "0",
+        "shutter_speed": "0",
+        "title": ""
+      },
+      "sizes": {
+        "full": {
+          "file": "utama-jemaah-masjidil-haram-tanya-jawab.jpg",
+          "height": 675,
+          "mime_type": "image/jpeg",
+          "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-jemaah-masjidil-haram-tanya-jawab.jpg",
+          "width": 1200
+        },
+        "large": {
+          "file": "utama-jemaah-masjidil-haram-tanya-jawab-1024x576.jpg",
+          "height": 576,
+          "mime_type": "image/jpeg",
+          "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-jemaah-masjidil-haram-tanya-jawab-1024x576.jpg",
+          "virtual": true,
+          "width": 1024
+        },
+        "medium": {
+          "file": "utama-jemaah-masjidil-haram-tanya-jawab-300x169.jpg",
+          "height": 169,
+          "mime_type": "image/jpeg",
+          "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-jemaah-masjidil-haram-tanya-jawab-300x169.jpg",
+          "virtual": true,
+          "width": 300
+        },
+        "medium_large": {
+          "file": "utama-jemaah-masjidil-haram-tanya-jawab-768x432.jpg",
+          "height": 432,
+          "mime_type": "image/jpeg",
+          "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-jemaah-masjidil-haram-tanya-jawab-768x432.jpg",
+          "virtual": true,
+          "width": 768
+        },
+        "thumbnail": {
+          "file": "utama-jemaah-masjidil-haram-tanya-jawab-150x150.jpg",
+          "height": 150,
+          "mime_type": "image/jpeg",
+          "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-jemaah-masjidil-haram-tanya-jawab-150x150.jpg?crop=1",
+          "virtual": true,
+          "width": 150
+        }
+      },
+      "width": 1200
+    },
+    "media_type": "image",
+    "mime_type": "image/jpeg",
+    "source_url": "https://news.elharamainwisata.com/wp-content/uploads/2026/11/utama-jemaah-masjidil-haram-tanya-jawab.jpg",
+    "title": "Utama Jemaah Masjidil Haram Tanya Jawab"
+  },
+  "update": {
+    "data": {
+      "date": "2026-11-29T23:00:00",
+      "featured_media": 20228,
+      "id": 20192,
+      "link": "https://news.elharamainwisata.com/?p=20192",
+      "status": "future"
+    }
+  }
+}

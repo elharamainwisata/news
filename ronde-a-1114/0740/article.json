@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-14T07:40:00",
+ "category": 23,
+ "title": "Kemenhaj Jambi Imbau Warga Waspadai Calo Haji, Aduan Bisa Lewat Hotline 08118885888",
+ "excerpt": "Kanwil Kemenhaj Jambi mengimbau warga mewaspadai calo haji dan layanan tak resmi, memastikan informasi dari kanal resmi, serta melapor ke hotline 08118885888.",
+ "tags": [
+  34,
+  525,
+  1882,
+  2077,
+  554
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/0740/jemaah-periksa-berkas-setoran-haji-kantor-layanan.jpg",
+   "alt": "Calon jemaah haji memeriksa dokumen setoran dan buku tabungan haji di meja layanan kantor pemerintah",
+   "caption": "Ilustrasi",
+   "seen": "Pasangan lansia Indonesia (pria berpeci hitam & batik, wanita berhijab krem) memeriksa berkas dan buku tabungan di meja layanan, petugas berhijab navy menjelaskan dari depan; tanpa teks terbaca, tanpa logo.",
+   "evidence": "ilustrasi AI wajib: berita bernada negatif (percaloan/penipuan)",
+   "ai_prompt": "Ultra-realistic documentary news photograph, shot on full-frame DSLR with 35mm lens, natural available light from office windows. Inside a modest Indonesian government service office, a middle-aged Indonesian couple with tan brown skin (the wife in a plain beige hijab and long tunic, the husband in a batik shirt and black peci) sit at a service desk carefully checking a stack of printed registration papers and a savings passbook, the husband pointing at a page while the wife holds a mobile phone face-down beside the documents; across the desk an Indonesian female staff member in a neat navy uniform and dark hijab, seen partly from behind, explains calmly. Calm, careful, attentive mood, candid unposed moment, realistic skin texture with pores and fine wrinkles, natural imperfect expressions, slight film grain, shallow depth of field, true-to-life colors. Indonesian Southeast Asian people with tan brown skin, no Caucasian, no Western-looking people, all people fictional (not real public figures), modest Muslim clothing. No readable text on papers or walls, no logos, no brand names, no flags, no weapons, no money piles, no Kaaba, no Masjid al-Haram, no Masjid an-Nabawi. Not CGI, not 3D render, not painting, not illustration, not plastic or airbrushed skin. 16:9."
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/0740/infografis-waspada-percaloan-haji-jambi.jpg",
+   "alt": "Infografis Kanwil Kemenhaj Jambi berjudul Waspada Percaloan Haji, berisi kanal informasi resmi, cara menyampaikan pengaduan, dan hotline 08118885888",
+   "caption": "Infografis: Kementerian Haji dan Umrah RI",
+   "seen": "Poster resmi berlogo Kementerian Haji dan Umrah Kanwil Provinsi Jambi dan 'Humas Kemenhaj': judul 'Waspada Percaloan Haji - Jangan Tergiur Tawaran Layanan yang Tidak Resmi', kotak Informasi Resmi (haji.go.id, Kanwil, medsos), Cara Menyampaikan Pengaduan (siapkan bukti & kronologi, laporkan, ikuti tindak lanjut), Hotline Pengaduan 08118885888, latar foto Masjidil Haram/Ka'bah, akun medsos kemenhaj.jambi di bawah.",
+   "evidence": "thumbnail rilis https://jambi.haji.go.id/uploads/general/64b9af9e-d598-490b-b172-53bec35dd983-1794465536465.jpeg; 1081x1351 (4:5) dipotong 1 px saja",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": true,
+ "sources": [
+  "https://jambi.haji.go.id/berita/waspada-percaloan-kemenhaj-jambi-imbau-jemaah-hindari-layanan-haji-tak-resmi-1794465536474",
+  "bali.haji.go.id 'Punggawa Haji Ditantang Bernyali Tertibkan...' (5/11/2026, SIGAP & hotline Bongkar Mafia; tanpa link)",
+  "haji.go.id 'Kemenhaj Resmi Buka Pelunasan Bipih Haji Reguler 1448 H/2027' (jadwal 10 Nov-10 Des 2026; tanpa link)"
+ ],
+ "haji_go_id": "jambi - https://jambi.haji.go.id/berita/waspada-percaloan-kemenhaj-jambi-imbau-jemaah-hindari-layanan-haji-tak-resmi-1794465536474",
+ "notes": "Berita negatif/imbauan -> foto utama ilustrasi AI (ai_prompt diisi, file kosong; induk membuat). Sisipan = infografis resmi thumbnail rilis (caption 'Infografis: ...' karena bukan foto; redaktur boleh ubah ke 'Foto: Kementerian Haji dan Umrah RI' atau buang bila tak ingin Ka'bah di artikel negatif). Rilis sangat pendek; isi ditambah konteks dari rilis Kemenhaj lain (Bali/SIGAP, jadwal pelunasan) dan dua link internal (17169 SIGAP, 17548 Wamenhaj). Nomor 08118885888 hanya disebut sebagai 'hotline pengaduan' sesuai rilis Jambi; tidak dikaitkan langsung dengan nama 'hotline Bongkar Mafia' karena rilis tidak menyatakannya. Paragraf tips (curigai janji percepatan antrean, transfer ke rekening pribadi) adalah saran redaksi, bukan kutipan rilis. Topik dekat 17851 (cek izin travel umrah) & 17662 (Kemendes) tapi sudut berbeda: calo haji + kanal pengaduan Jambi.",
+ "word_count": 501
+}

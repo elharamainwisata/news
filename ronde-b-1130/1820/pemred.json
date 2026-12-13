@@ -1,0 +1,32 @@
+{
+ "post_id": null,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Selama di Makkah, rombongan tampil dengan seragam hitam.",
+   "new": "Di Makkah, rombongan tampil dengan seragam hitam."
+  },
+  {
+   "old": "Semua anggota rombongan mengalungkan kartu identitas bertali biru.",
+   "new": "Para jemaah mengalungkan kartu identitas bertali biru."
+  },
+  {
+   "old": "Sejumlah jemaah lain bergantian mengambil gambar di sudut yang sama.",
+   "new": "Sejumlah jemaah lain bergantian berfoto di sudut yang sama."
+  },
+  {
+   "old": "sebagian jemaah berteduh di bawah payung biru tua.",
+   "new": "sebagian jemaah berteduh di bawah payung."
+  },
+  {
+   "old": "Karena Pameran Wahyu menghadirkan kisah turunnya wahyu dalam bentuk visual, membaca lebih dulu riwayat Gua Hira dapat membuat kunjungan terasa lebih bermakna.",
+   "new": "Pameran Wahyu menyajikan kisah turunnya wahyu secara visual, sehingga riwayat Gua Hira bisa dibaca lebih dulu sebelum berkunjung."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "UTAMA utama-group-november-2026-silver-spanduk-jabal-nur.jpg (1280x720): ~45 jemaah berseragam gelap, spanduk Elharamain Wisata label SILVER, bendera biru, latar Jabal Nur, pohon kurma, gedung pameran; anak di kereta dorong di tepi kanan (bukan fokus); tanggal grup hanya terbaca kecil di spanduk (bukan teks artikel) -> LOLOS. SISIPAN 3 pelataran Nabawi: puluhan jemaah berderet, kubah hijau & menara jelas, anak di kereta dorong di tepi kiri (bukan fokus) -> LOLOS. SISIPAN 4 depan Ka'bah: ~20 jemaah, laki-laki berihram, perempuan abaya hitam tas Elharamain, Ka'bah di tengah -> LOLOS (foto umrah, cocok artikel umrah). Sisipan 2 replika gua (close-up satu jemaah) sudah dibuang induk -> benar; content.html masih memuat placeholder %%IMG2%% (final.html sudah tanpa itu) -> pastikan %%IMG2%% dibuang saat unggah. Semua foto dari Drive 1448 H/6.NOVEMBER/16 NOVEMBER 2026 SILVER (13DBwm...), id file tidak dipakai di paket lain; caption 'Foto: Dokumentasi Elharamain Wisata' (foto peristiwa yang diberitakan) benar.",
+ "catatan": "SPA N2454581 dibuka (curl, 28 Nov 2025 'Makkah's Hira Cultural District: Home to the Revelation Exhibition and the Holy Quran Museum'): kaki Gunung Hira, kisah wahyu kepada para nabi khususnya Nabi Muhammad SAW, visual interaktif, teknologi modern menghadirkan Gua Hira/wahyu pertama, 67.000 m2, Museum Al-Qur'an, toko suvenir, kafe -> cocok, bukan salinan. Klaim tempat dicek di lembar kontak raw/sheet_1-4: spanduk di Masjid Quba (no.35), urutan Madinah (unta/ATV) -> ihram/kereta Haramain -> Makkah (no.40-57), Thaif gerbang lengkung/hiasan mawar hati/kereta gantung (no.67-73), spanduk Jabal Rahmah berpayung (no.89-90; warna payung gelap, bukan pasti biru tua -> dihapus), batu tiruan gua Pameran Wahyu dengan beberapa jemaah bergantian berfoto (no.98-99). Tanpa nama jemaah/maskapai/hotel/kota asal/tanggal keberangkatan di teks/alt/judul/excerpt. Link keluar 1 (SPA); 2 link internal hidup (200, judul cocok: Juli 2026 Bronze/19424 & Agustus 2026 Bronze Hira). Judul 100 kar, excerpt 160 kar satu kalimat, 517 kata. Dobel: kegiatan-1130/klaim.txt mengklaim 16 NOV SILVER untuk slot ini; folder ini belum pernah diberitakan (cek klaim 26-29 Nov, grep id file). Post Kegiatan 7 hari dengan 'November 2026 Silver' hanya 20044 (27 Nov, folder BEDA 15 NOV SILVER 1xMg3s..., tema Uhud/unta/kereta gantung, jemaah berjaket navy); judul & foto utama baru beda (Jabal Nur/Hira), Thaif hanya disebut singkat -> tidak dobel. Perubahan: generalisasi 'Selama di Makkah'/'Semua anggota' dinetralkan, 'mengambil gambar'->'berfoto', warna payung tak terbukti dihapus, kalimat petuah penutup diganti kalimat praktis."
+}

@@ -1,0 +1,5 @@
+[B4] 1540 Nusuk #1 (kat 29) - TIPS/ULASAN FITUR NUSUK: menambah pendamping (Companions / Family and Friends) - permintaan pending wajib disetujui pendamping dalam 24 jam, pending dihitung dalam jumlah pendamping, tautan baru bisa dilepas setelah 15 hari, pendamping melihat nama & nomor identitas penambah, cek izin aktif di akun pendamping.
+Sumber: haj.gov.sa FAQ (diperbarui 15/11/2026) + Services Guide v1.0 layanan 18; App Store Nusuk screenshot Status=05 (kartu "Companions ... Add ... Eligible").
+Catatan: fitur pernah diulas 17744 (12 Nov, >14 hari) -> sudut baru aturan 24 jam/15 hari + link internal 17744.
+Foto: layar App Store Status=05 (potongan kartu Companions + layar Al-Rawdah) di atas Pexels 35638066 (pelataran payung Masjid Nabawi, ayah-anak dari belakang).
+-> POSTED 20797 15:40 (02:40)

@@ -1,0 +1,42 @@
+{
+ "slot": "2026-12-05T07:40:00",
+ "category": 23,
+ "title": "Ekonomi Haji-Umrah Ditaksir Lebih dari Rp100 Triliun, Kemenhaj Kaltim: Produk Nasional Belum Optimal",
+ "excerpt": "Perputaran ekonomi haji dan umrah ditaksir lebih dari Rp100 triliun per tahun, tetapi kebutuhan jemaah masih banyak dipenuhi produk dari luar negeri.",
+ "tags": [
+  34,
+  624,
+  984,
+  1120,
+  22
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1205/0740/utama-fgd-umkm-haji-umrah-kaltim.jpg",
+   "alt": "Narasumber berbicara dalam FGD Forum UMKM Haji dan Umrah Kanwil Kemenhaj Kalimantan Timur di depan layar paparan kebocoran nilai ekonomi",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Ruang rapat: layar besar menampilkan grafik '80% Kebocoran Devisa' dan rantai pasok terfragmentasi, dua narasumber berpeci di meja depan (satu memegang mikrofon), peserta berpeci dan berhijab di latar depan. Judul tertebak karena gambar menunjukkan forum diskusi tentang nilai ekonomi yang mengalir ke luar negeri.",
+   "evidence": "thumbnail rilis kaltim.haji.go.id (uploads/general/ffdd7694-...png), https://kaltim.haji.go.id/berita/kanwil-kemenhaj-kaltim-soroti-potensi-ekonomi-haji-dan-umrah-yang-belum-optimal-dinikmati-produk-nasional-1796365602356",
+   "ai_prompt": "",
+   "media_id": 20965
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1205/0740/sisipan-narasumber-ekosistem-ekonomi-haji.jpg",
+   "alt": "Narasumber memaparkan materi ekosistem ekonomi haji dan umrah terintegrasi dalam FGD di Samarinda",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berpeci hitam dan batik memegang mikrofon, tampak samping, di depan layar bertuliskan 'Dari: Pendekatan Sektoral-Ritualistik, Indonesia hanya sebagai Pasar Jemaah' menuju 'Ekosistem Ekonomi Terintegrasi'. Judul tertebak karena gambar menunjukkan paparan ekosistem ekonomi haji.",
+   "evidence": "foto badan rilis kaltim.haji.go.id DSC04775.JPG (uploads/general/bf4716f8-...JPG)",
+   "ai_prompt": "",
+   "media_id": 20966
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN (ekonomi haji-umrah, Kemenhaj)",
+ "word_count": 529,
+ "sources": [
+  "https://kaltim.haji.go.id/berita/kanwil-kemenhaj-kaltim-soroti-potensi-ekonomi-haji-dan-umrah-yang-belum-optimal-dinikmati-produk-nasional-1796365602356"
+ ],
+ "haji_go_id": "kaltim + https://kaltim.haji.go.id/berita/kanwil-kemenhaj-kaltim-soroti-potensi-ekonomi-haji-dan-umrah-yang-belum-optimal-dinikmati-produk-nasional-1796365602356 (referenceUrl kosong; link berita HTTP 200)",
+ "notes": "Rilis Kanwil Kaltim 4/12/2026 (FGD Forum UMKM Haji dan Umrah, Hotel Aston Samarinda tidak disebut). Angka >Rp100 T & >3 juta jemaah = paparan narasumber Ikhwan Saputera (jabatan tidak disebut di rilis). Angka 80% di layar foto TIDAK dikutip di teks. Rilis kepri Batam UMKM digugurkan (pilih satu). BPKH: tak ada siaran pers baru selain ISEO 20863. Viral: lihat viral.txt (semua gugur)."
+}

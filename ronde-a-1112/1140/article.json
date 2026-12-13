@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-12T11:40:00",
+ "category": 29,
+ "title": "Layanan Tanpa Bagasi Pangkas Proses Jemaah Haji di Bandara Saudi dari Dua Jam Jadi 15 Menit",
+ "excerpt": "Layanan Musafir bila Haqibah menangani 2,9 juta koper jemaah pada musim haji 1447 H dan kini mencakup kedatangan serta kepulangan, lapor SPA.",
+ "tags": [
+  34,
+  711,
+  418,
+  1587,
+  1703
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1112/1140/bagasi-musafir-bila-haqibah-pameran-haji-jeddah.jpg",
+   "alt": "Anjungan layanan Musafir bila Haqibah (Penumpang Tanpa Bagasi) dengan ban berjalan dan koper di Konferensi dan Pameran Haji Jeddah",
+   "caption": "",
+   "seen": "Replika ban berjalan bagasi dengan dua koper bersegel pita kuning-hitam dan papan hijau bertuliskan Arab 'Musafir bila Haqibah', di belakangnya meja Matarat Holding dengan petugas melayani dua pengunjung perempuan, papan ARRIVALS di kiri; logo SPA terpotong, kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "SPA N2723324 media_images M11205221 (caption rilis: 'Passengers with No Bags' Initiative Cuts Airport Processing Time for Pilgrims to 15 Minutes) https://portalcdn.spa.gov.sa/backend/original/202611/M11205221.jpeg",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1112/1140/anjungan-gaca-layanan-bagasi-jemaah.jpg",
+   "alt": "Replika ban berjalan bagasi layanan Penumpang Tanpa Bagasi di anjungan GACA, Konferensi Haji Jeddah",
+   "caption": "",
+   "seen": "Replika konveyor bagasi berisi tiga koper bersegel pita kuning, papan 'Musafir bila Haqibah', meja GACA dengan dua petugas berghutrah di depan layar biru bertuliskan Arab 'Khidmatukum Syaraf'; kredit 'Foto: SPA'.",
+   "evidence": "SPA N2723324 media_images M11205219 https://portalcdn.spa.gov.sa/backend/original/202611/M11205219.jpeg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 503,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2723324",
+  "https://www.spa.gov.sa/en/N2722623",
+  "https://www.spa.gov.sa/en/N2722922"
+ ],
+ "haji_go_id": "tidak (MEDIA ARAB - SPA)",
+ "notes": "MEDIA ARAB. Sumber utama SPA via portalapi (rilis 10/11/2026). %%IMG2%% setelah paragraf 4. Link internal: post 17304 (pembukaan Konferensi Haji keenam) & 10545 (layanan bebas bagasi, Nov 2025). Artikel tidak menyatakan layanan pasti berlaku untuk jemaah Indonesia 1448 H (SPA tidak merinci). Calon digugurkan: penutupan Konferensi Haji 200.000 pengunjung/2.553 kesepakatan N2724846 (seremonial, konferensi sudah 3x ditulis); Indeks Kesiapan Kesadaran Jemaah N2722828 (rilis terlalu tipis); bus Madinah via Tawakkalna N2723766 (tanpa foto SPA, wajib foto SPA untuk slot ini); sejarah layanan Zamzam N2723694 (tumpang tindih dengan artikel zamzam Souq Nusuk 11 Nov); serangan Houthi/rudal (politik-militer); bantuan KSrelief gempa Flores N2724788 (bencana = sensitif, wajib ilustrasi AI, bertentangan dengan wajib foto SPA)."
+}

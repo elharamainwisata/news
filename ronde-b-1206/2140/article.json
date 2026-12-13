@@ -1,0 +1,40 @@
+{
+ "slot": "2140",
+ "category": 31,
+ "title": "Safranbolu, Kota Tua Utsmaniyah di Turki dengan Karavanserai sejak 1645 yang Kini Jadi Hotel",
+ "excerpt": "Safranbolu di Turki utara menyimpan rumah tua era Utsmaniyah, karavanserai Cinci Han, dan hamam yang menarik disinggahi pelancong muslim Indonesia.",
+ "tags": [
+  34,
+  196,
+  724,
+  372
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "kota-lama-safranbolu-turki-atap-merah.jpg",
+   "alt": "Kota tua Safranbolu di Turki dengan rumah beratap genting merah, bangunan berkubah, dan menara masjid",
+   "caption": "",
+   "seen": "panorama kota tua Safranbolu: atap merah, bangunan berkubah, menara, bukit batu",
+   "evidence": "Pexels 8391270, lokasi Safranbolu, Turkey"
+  },
+  "2": {
+   "file": "rumah-utsmaniyah-safranbolu-jalan-batu.jpg",
+   "alt": "Rumah tradisional era Utsmaniyah berangka kayu di balik tembok batu dan jalan berbatu di Safranbolu",
+   "caption": "",
+   "seen": "rumah rangka kayu tiga lantai, tembok batu, jalan batu",
+   "evidence": "Pexels 32263956, lokasi Safranbolu, Turkey"
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 512,
+ "sources": [
+  "https://www.ktb.gov.tr/EN-113772/safranbolu-houses.html",
+  "https://www.ktb.gov.tr/EN-36243/safranbolu.html",
+  "https://www.aa.com.tr/en/culture-and-art/turkey-safranbolu-hosts-nearly-1m-visitors-annually-/1216554",
+  "https://www.aa.com.tr/tr/kultur-sanat/tarihi-cinci-hani-gecmisten-gelecege-uzaniyor/1687481",
+  "https://www.aa.com.tr/tr/yasam/safranbolunun-temel-yapilari-ihtisamini-koruyor/1399967"
+ ],
+ "notes": "Kairo (Benteng Shalahuddin/M. Muhammad Ali) gugur: sudah dimuat 17490. whc.unesco.org menolak 403, tidak dipakai."
+}

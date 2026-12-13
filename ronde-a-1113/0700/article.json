@@ -1,0 +1,32 @@
+{
+ "slot": "2026-11-13T07:00:00",
+ "category": 29,
+ "title": "Kemenhaj dan Imigrasi Parepare: Samakan Data KTP hingga Ijazah sebelum Urus Paspor Haji 2027",
+ "excerpt": "Kemenhaj dan Imigrasi Parepare minta calon jemaah haji 2027 samakan data KTP, KK, akta, buku nikah, dan ijazah agar paspor M-Paspor terbit lancar.",
+ "tags": [
+  34,
+  22,
+  1711,
+  182,
+  221
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1113/0700/bincang-santai-kemenhaj-imigrasi-parepare.jpg",
+   "alt": "Narasumber Kemenhaj dan Imigrasi Parepare di depan spanduk Bincang Santai bersama Kantor Imigrasi Kelas II TPI Parepare",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Tiga narasumber (perempuan berjilbab hitam, pria berpeci hitam berjas berbicara dengan mikrofon, petugas berseragam putih imigrasi) duduk di meja bertaplak merah dengan dua tudung saji emas; latar spanduk 'Bincang Santai Bersama Kantor Imigrasi Kelas II TPI Parepare' dan tulisan '...M-Paspor sampai All Indonesia', bendera Merah Putih dan panji Imigrasi di kiri.",
+   "evidence": "Thumbnail resmi rilis sulsel.haji.go.id https://sulsel.haji.go.id/uploads/general/4d6f39ec-cbc7-444b-9890-e070ddb84c2e-1794478709347.jpg (rilis bincang santai Kemenhaj-Imigrasi Parepare 12/11/2026); spanduk di foto mencocokkan acara. Asli 960x948, crop 16:9 (960x540) lalu diperbesar ke 1600x900 + unsharp; agak lembut tapi tidak pecah.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 520,
+ "sources": [
+  "https://sulsel.haji.go.id/berita/kemenhaj-dan-imigrasi-parepare-gelar-bincang-santai-bahas-kesiapan-dokumen-jemaah-haji-2027-1794478709354",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8514460/dear-jemaah-haji-jangan-lupa-isi-form-kedatangan-saat-pulang-ke-ri"
+ ],
+ "haji_go_id": "sulsel https://sulsel.haji.go.id/berita/kemenhaj-dan-imigrasi-parepare-gelar-bincang-santai-bahas-kesiapan-dokumen-jemaah-haji-2027-1794478709354",
+ "notes": "Lolos sortir: informasi praktis dokumen (sinkron data kependudukan untuk M-Paspor, IKD, All Indonesia), belum ada di situs 14 hari; topik pelunasan sudah sering ditulis sehingga angka kuota/BPIH Makassar hanya jadi paragraf pendukung. referenceUrl di API kosong; link dibentuk https://sulsel.haji.go.id/berita/<slug>. Pria berpeci yang berbicara di foto TIDAK disebut namanya di alt/caption karena rilis tidak menyebut identitas orang di foto. Konteks All Indonesia dari detikHikmah 2/6/2026 (pernyataan Jubir Kemenhaj Maria Assegaff). Catatan angka: Rp27.005.700 = 'sisa pelunasan' versi rilis Parepare (setelah setoran awal & VA), berbeda konsep dengan Bipih Embarkasi Makassar Rp55.428.465 di rilis pusat; artikel memakai istilah rilis. Tanpa gambar sisipan (rilis tidak memuat foto kedua). Calon lain yang dipertimbangkan untuk slot ini: sulsel 'Kemenhaj Kota Parepare Rakor Satgas Penegakan Istithaah' (digugurkan: topik satgas istitaah sudah 17730 & 17082, dan kota sama)."
+}

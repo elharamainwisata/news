@@ -1,0 +1,35 @@
+{
+ "slot": "2026-11-19T22:20:00",
+ "category": 32,
+ "title": "Antre Haji 32 Tahun di Mukomuko, Begini Menyiapkan Biaya Haji sejak Usia Muda",
+ "excerpt": "Kemenhaj Mukomuko mendorong warga mendaftar haji sejak muda. Usia minimal daftar 12 tahun, setoran awal Rp25 juta bisa dicicil lewat tabungan haji di bank.",
+ "tags": [
+  34,
+  1941,
+  342,
+  730,
+  151
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/2220/menabung-haji-sejak-muda-rupiah.jpg",
+   "alt": "Tangan memegang beberapa lembar uang pecahan seratus ribu rupiah",
+   "caption": "",
+   "seen": "Close-up dua tangan pria berlengan kemeja putih menggenggam kipas lembaran uang Rp100.000 (tulisan 'Seratus Ribu Rupiah' terbaca), latar gelap buram; tanpa wajah.",
+   "evidence": "Pexels foto 31679217 (alt: hands holding 100,000 IDR bills), https://images.pexels.com/photos/31679217/pexels-photo-31679217.jpeg ; stok gratis tanpa kredit. Pexels 8463694 ditolak karena sudah dipakai 18473 (15 Nov). Thumbnail rilis bengkulu (dua pria berbincang di ruang kantor, tanpa caption identitas) ditolak: tidak menggambarkan tabungan/biaya haji.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 490,
+ "sources": [
+  "https://bengkulu.haji.go.id/berita/antrean-haji-di-mukomuko-capai-4536-jemaah-kemenhaj-dorong-program-haji-muda-1795002903872 (sumber utama, satu-satunya link keluar; HTTP 200)",
+  "https://haji.go.id/uploads/general/53de0f4a-22cf-4710-adb1-01b89d9b9f49-1769065687583.pdf (Permen Haji dan Umrah 3/2025 Pasal 2: usia paling rendah 12 tahun, daftar sepanjang tahun; disebut nama tanpa link)",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8699950/perbedaan-bpih-bipih-dan-nilai-manfaat-dana-haji-2027 (komponen Bipih 2027; disebut nama tanpa link)",
+  "https://news.elharamainwisata.com/usia-bukan-alasan-menunda-daftar-haji-pesan-kemenhaj-dairi-di-majelis-taklim-sinehu-dan-parbuluan/ (internal)",
+  "https://news.elharamainwisata.com/baru-daftar-haji-kapan-masa-tunggu-dihitung-dan-bagaimana-cek-perkiraan-berangkat/ (internal 18313)"
+ ],
+ "haji_go_id": "bengkulu - https://bengkulu.haji.go.id/berita/antrean-haji-di-mukomuko-capai-4536-jemaah-kemenhaj-dorong-program-haji-muda-1795002903872 (referenceUrl kosong)",
+ "notes": "Sudut keuangan: perencanaan biaya haji sejak muda (bukan paspor Mukomuko 18860, bukan jemaah cadangan 18721). Rilis menulis 'Selasa (18/11/2026)' padahal 18/11/2026 hari Rabu; naskah memakai tanggal terbit rilis Rabu (18/11/2026) tanpa menyebut hari wawancara. Hitungan Rp500 ribu x 50 bulan = Rp25 juta adalah ilustrasi aritmetika redaksi. Tidak menyebut nama bank tertentu. Tag: 34, 1941 Gerakan Haji Muda, 342 keuangan syariah, 730 Daftar Tunggu Haji, 151 bpkh."
+}

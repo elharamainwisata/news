@@ -1,0 +1,24 @@
+{
+ "post_id": 20469,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Hingga 20 November 2026, realisasi anggaran tahap ini mencapai 88,46 persen.",
+   "new": "Per 20 November 2026, anggaran tahap kedua sudah terealisasi 88,46 persen."
+  },
+  {
+   "old": "Untuk 50.000 mushaf, produksinya dimulai sejak 19 Oktober 2026 dan bahan bakunya dikirim paling lambat 10 November 2026. Distribusi ke masyarakat ditargetkan selesai pada 20 Desember 2026.",
+   "new": "Pencetakan 50.000 mushaf berjalan sejak 19 Oktober 2026, dengan bahan baku dikirim paling lambat 10 November 2026. Kemenag menargetkan seluruh mushaf itu sampai ke masyarakat pada 20 Desember 2026."
+  },
+  {
+   "old": "KUA yang diperbaiki itu adalah kantor layanan keagamaan di tingkat kecamatan, mulai dari pencatatan nikah hingga ikrar wakaf. Peran KUA dalam urusan wakaf juga tengah diperluas, seperti diulas dalam artikel <a href=\"https://news.elharamainwisata.com/?p=20439\">5.917 KUA yang disiapkan menggarap wakaf produktif</a>.",
+   "new": "Di luar program pemulihan ini, Kemenag juga tengah menyiapkan <a href=\"https://news.elharamainwisata.com/?p=20439\">5.917 KUA untuk menggarap wakaf produktif</a>."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama: tujuh orang di depan spanduk Kemenag 'Dialog Penguatan Lembaga Keagamaan di Aceh, Kabupaten Bireuen, Kamis 22 Oktober 2026', pejabat berbaju putih berlogo Kemenag menyerahkan map kepada pria berpeci putih; kredit 'Foto: Kemenag'; foto resmi kemenag.go.id (rilis bantuan pascabanjir Aceh). Bukan foto Elharamain, nada tenang, LOLOS. Sisipan IMG 20466: Abu Rokhmad berpeci hitam, nama 'ABU ROKHMAD' tersulam di kemeja, kredit 'Foto: Kemenag'; caption API Kemenag rilis W1FYx 'Direktur Jenderal Bimbingan Masyarakat Islam, Abu Rokhmad' -> tokoh benar, foto asli beridentitas, LOLOS (catatan kecil: sisipan 16:9, bukan 4:5).",
+ "catatan": "Semua fakta dicek ke API resmi https://kemenag.go.id/api/articles/W1FYx (rilis 1/12/2026): Rp43,81 M = Rp14,78 M + Rp29,03 M; PRRP Sumatra; tahap I 11.300 mushaf, 316 masjid/musala (130 Kemenag + 186 lembaga zakat), 119 penerima ormas, 71 KUA (47 Aceh, 24 Sumut) tuntas 100%; tahap II 434 masjid/musala, 72 ormas, 85 KUA, 50.000 mushaf Sumut; realisasi 88,46% per 20/11; KUA Rp4.974.640.352 = 70,52%, fisik 94,73%; mushaf produksi 19/10, bahan baku maks 10/11, distribusi target 20/12; Abu Rokhmad, Jakarta, Selasa (1/12/2026) - semua cocok. Dua kutipan langsung adalah potongan persis dari kutipan di rilis. Link keluar 1 = rilis yang dikutip. Perbaikan: dua kalimat terlalu mirip rilis ditulis ulang; kalimat penjelasan KUA (nikah-wakaf) yang tidak ada di sumber dihapus, dan pengantar link internal dirapikan. PERHATIAN: link internal ?p=20439 = post slot 1540 (future 15:40), kini 404; akan hidup bila 1540 terbit. Bila 1540 DITAHAN, lepas link itu (teks tetap)."
+}

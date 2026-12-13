@@ -1,0 +1,20 @@
+{
+ "post_id": 21090,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Jejak keterampilan tukang kayu kota ini juga pernah diulas lewat ",
+   "new": "Jejak keterampilan tukang kayu kota ini juga tersimpan pada "
+  },
+  {
+   "old": "Redaksi sebelumnya juga mengulas pemakaiannya pada ",
+   "new": "Pemakaian jendela kayu ini antara lain terlihat pada "
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama (SPA M11379050): tiga jendela kayu menjorok berkisi, LOLOS. 21087 (M11379055): dua roshan cokelat kemerahan berkaca, LOLOS. 21088 (M11379057): deretan roshan pada fasad modern di atas jendela lengkung, LOLOS. Pojok kiri atas ketiganya dizoom: tanpa logo SPA dan tanpa tambalan; kredit 'Foto: SPA' kanan bawah.",
+ "catatan": "Dicek kalimat demi kalimat ke raw API SPA N2743143 (n.json, Jumat 4/12/2026): definisi, kota, bentuk roshan, bagian, warna, fungsi sosial, pelestarian, Visi 2030; cocok. Dua link internal HTTP 200; link keluar 1. Dua kalimat meta 'pernah diulas/Redaksi sebelumnya' dirapikan (teks tautan tetap). Topik 16799 (3/11) di luar 14 hari. Astra: tidak ada temuan (BERSIH)."
+}

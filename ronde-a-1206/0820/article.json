@@ -1,0 +1,32 @@
+{
+ "slot": "2026-12-06T08:20:00",
+ "category": 29,
+ "title": "Nusuk Punya Tasbih Digital, Doa Hisnul Muslim, dan Bacaan Al-Qur’an dari Dua Masjid Suci",
+ "excerpt": "Aplikasi Nusuk menyediakan tasbih digital, panduan doa Hisnul Muslim, dan bacaan Al-Qur’an dari Masjidil Haram serta Nabawi yang bisa dibuka di ponsel.",
+ "tags": [
+  34,
+  1133,
+  135,
+  327
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "nusuk-tasbih-digital-layar-resmi.jpg",
+   "alt": "Layar tasbih digital Sibha dan halaman mushaf di aplikasi Nusuk, di samping tangan jemaah memegang tasbih",
+   "caption": "",
+   "seen": "Dua layar ponsel Nusuk (Sibha angka 100 dan halaman mushaf) di atas foto tangan memegang tasbih",
+   "evidence": "Tangkapan layar App Store id 6469515422 (Ministry of Hajj and Umrah); foto Pexels 7129581"
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 494,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2264592",
+  "https://portalapi.spa.gov.sa/api/v1/news/N2403190?locale=en",
+  "https://portalapi.spa.gov.sa/api/v1/news/N2597972?locale=en",
+  "https://apps.apple.com/sa/app/nusuk/id6469515422"
+ ],
+ "notes": "Gugur: penghitung putaran tawaf (sudah 18306/20194); siaran Haramain (17592/20389); mushaf/kuis (20167). Rilis utama SPA Feb 2025 (ulasan evergreen)."
+}

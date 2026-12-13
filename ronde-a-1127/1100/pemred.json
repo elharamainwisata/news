@@ -1,0 +1,60 @@
+{
+ "post_id": 19920,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Album dokumentasi grup merekam tiga kegiatan yang paling menonjol: rombongan membentangkan spanduk di pelataran Masjid Quba, jemaah singgah di Maktabah Abdullah bin Abbas di Thaif, dan rombongan berziarah ke Jabal Rahmah di Padang Arafah.",
+   "new": "Di antara agendanya, rombongan membentangkan spanduk di pelataran Masjid Quba, singgah di Maktabah Abdullah bin Abbas di Thaif, dan berziarah ke Jabal Rahmah di Padang Arafah."
+  },
+  {
+   "old": "Masjid Quba menjadi salah satu tujuan ziarah yang hampir selalu ada dalam program umrah Elharamain, seperti yang juga dijalani rombongan dalam liputan",
+   "new": "Masjid Quba juga disinggahi rombongan lain, seperti dalam liputan"
+  },
+  {
+   "old": "Di Madinah, album grup ini juga memuat foto jemaah menikmati senja di anjungan pandang Uhud Eye, dengan papan nama kayu dan tirai peneduh yang menghadap perbukitan.",
+   "new": "Di Madinah, sejumlah jemaah perempuan grup ini juga berfoto saat senja di Uhud Eye, di dekat gerbang kayu bertuliskan nama tempat itu dengan latar perbukitan."
+  },
+  {
+   "old": "Dalam perjalanan ke Thaif, jemaah singgah",
+   "new": "Di Thaif, jemaah singgah"
+  },
+  {
+   "old": "Sejumlah jemaah perempuan berkacamata hitam dan berkartu identitas bertali biru berfoto di depannya,",
+   "new": "Jemaah perempuan berkacamata hitam dan berkartu identitas bertali biru berfoto di depannya,"
+  },
+  {
+   "old": "Dilansir <a href=",
+   "new": "Bangunan itu merupakan perpustakaan (<em>maktabah</em>). Dalam laporan yang terbit pada 2017, <a href="
+  },
+  {
+   "old": "laman Kementerian Agama</a>, perpustakaan ini berada di sisi timur Masjid Jami Abdullah bin Abbas. Catatan di dinding luarnya menyebut perpustakaan dibangun pada 1291 H oleh penguasa Hijaz Muhammad Rasyid Pasya asy-Syarwani, dilebur dengan Perpustakaan Haram Makkah pada 1346 H, lalu dibuka kembali pada 1384 H di masa Raja Faisal bin Abdul Aziz. Ruangan seluas sekitar 100 meter persegi itu menyimpan prasasti,",
+   "new": "laman Kementerian Agama</a> menyebut perpustakaan ini berada di sisi timur Masjid Jami Abdullah bin Abbas. Menurut catatan di dinding luarnya, perpustakaan dibangun pada 1291 H oleh penguasa Hijaz Muhammad Rasyid Pasya asy-Syarwani. Laporan itu juga menyebut perpustakaan dilebur dengan Perpustakaan Haram Makkah pada 1346 H, lalu dibuka kembali pada 1384 H di masa Raja Faisal bin Abdul Aziz. Saat laporan ditulis, ruangan seluas sekitar 100 meter persegi itu menyimpan prasasti,"
+  },
+  {
+   "old": "Rangkaian ziarah berikutnya membawa rombongan ke Padang Arafah.",
+   "new": "Rombongan juga berziarah ke Padang Arafah."
+  },
+  {
+   "old": "sementara peziarah tampak memadati jalur menuju puncak bukit.",
+   "new": "sementara sejumlah peziarah tampak berada di bagian puncak bukit."
+  },
+  {
+   "old": "dan sebagian memakai topi lebar untuk menahan terik.",
+   "new": "dan ada pula yang memakai topi lebar."
+  },
+  {
+   "old": "Di tempat yang sama, seluruh rombongan kembali membentangkan spanduk grup, kali ini berlatar Jabal Rahmah. Jemaah laki-laki berbaju hitam berdiri di barisan belakang, sementara seorang jemaah mengibarkan bendera biru Elharamain di sisi kanan barisan. Kartu identitas bertali biru tetap dikenakan jemaah sepanjang kunjungan, sehingga anggota rombongan mudah dikenali di tengah keramaian peziarah.",
+   "new": "Di tempat yang sama, rombongan kembali membentangkan spanduk grup, kali ini berlatar Jabal Rahmah. Jemaah laki-laki, yang banyak mengenakan baju hitam, berdiri di barisan belakang dan samping, sedangkan sebagian jemaah lain berjongkok di bagian depan. Di sisi kanan barisan, sebuah bendera biru dikibarkan."
+  },
+  {
+   "old": "Saat singgah di Thaif, siapkan waktu untuk membaca papan keterangan di lokasi agar kunjungan ke situs bersejarah terasa lebih bermakna.",
+   "new": "Saat singgah di Thaif, luangkan waktu untuk membaca papan keterangan di lokasi."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Jemaah Group November 2026 12 Hari Elharamain Wisata membentangkan spanduk di Quba, singgah di Maktabah Ibnu Abbas Thaif, dan ziarah ke Jabal Rahmah.",
+ "topic_type": "UMROH",
+ "gambar": "utama-group-november-2026-12-hari-spanduk-quba.jpg: rombongan dengan spanduk 'Keluarga Besar Jamaah Umroh Elharamain Wisata', 12 HARI, di pelataran dengan Masjid Quba utuh di belakang; ada anak kecil tetapi bukan fokus; tanggal grup hanya terbaca di spanduk -> LOLOS. sisipan-jabal-rahmah-rombongan.jpg: satu laki-laki dan tiga perempuan berkartu identitas, bukit granit bertugu putih Jabal Rahmah -> LOLOS (foto umrah/ziarah, tanpa atribut haji). sisipan-maktabah-abdullah-bin-abbas-thaif.jpg ada di folder dan article.json (images.2) tetapi TIDAK ada di final.html (blok kosong); dilihat: dua jemaah perempuan di depan tulisan 'مكتبة عبد الله بن العباس', layak bila memang hendak dipasang.",
+ "catatan": "Drive (folder 191B_hVN-f-ouy485VJ9HO-4s2lH3qPgw): diunduh ulang foto Quba 0793, Maktabah 02.54.19 (papan keterangan Arab dan Inggris terlihat), Jabal Rahmah 16.47.32 dan spanduk Jabal Rahmah 16.47.51 (spanduk dan bendera biru terbukti); raw/big/249.jpg membuktikan Uhud Eye. Kemenag https://kemenag.go.id/nasional/menengok-koleksi-perpustakaan-abdullah-ibn-abbas-di-thaif-lh9lzf (200, judul cocok, datePublished 14/09/2017; badan di-render JS) dan teks rilis yang sama di https://ihram.republika.co.id/berita/owbfnh396/ : sisi timur masjid, 1291 H Muhammad Rasyid Pasya asy-Syarwani, 1346 H, 1384 H masa Raja Faisal, sekitar 100 m2, prasasti/Alquran/ribuan kitab. Perbaikan utama: data 2017 sebelumnya ditulis seolah kondisi sekarang; klaim generalisasi promosi Quba, kalimat meta album, 'seluruh rombongan', klaim kartu identitas sepanjang kunjungan, dan petuah penutup dibuang. Link keluar 1."
+}

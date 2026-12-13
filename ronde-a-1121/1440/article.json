@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-21T16:20:00",
+ "category": 25,
+ "title": "Masjid Nabawi Gelar Murajaah Hafalan Al-Qur’an 21-28 November, Tersedia Jalur 30, 20, dan 10 Juz",
+ "excerpt": "Program murajaah intensif bagi penghafal Al-Qur’an digelar di Masjid Nabawi dekat Pintu 22 setiap hari selepas Subuh, mulai 21 hingga 28 November 2026.",
+ "tags": [
+  34,
+  231,
+  240,
+  1087,
+  1162
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1121/1440/jemaah-salat-di-dalam-masjid-nabawi.jpg",
+   "alt": "Jemaah bersujud di antara pilar-pilar marmer berornamen emas di dalam Masjid Nabawi, Madinah",
+   "caption": "",
+   "seen": "Interior Masjid Nabawi: deretan pilar marmer putih berkepala emas dan lengkungan bergaris cokelat-krem khas Nabawi, ratusan jemaah (mayoritas perempuan bermukena) sedang sujud, beberapa kursi roda di kanan; tanpa logo SPA (sudah terpotong), kredit kecil 'Foto: SPA' di pojok kanan bawah. 1600x901, tajam.",
+   "evidence": "Foto resmi rilis SPA N2732239 'Intensive Quran Memorization Review Program to Run at the Prophet's Mosque from November 21 to 28' (20/11/2026), file M11278196, https://portalcdn.spa.gov.sa/backend/original/202611/M11278196.png; identitas masjid tertulis di rilis; foto lembaga berkredit kecil di gambar sesuai aturan MASJID",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 458,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2732239",
+  "https://www.spa.gov.sa/en/N2563211 (konteks April 2026, tanpa link)",
+  "https://www.spa.gov.sa/en/N2483866 (data halaqah 2025, tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Dunia islam (pengganti slot Nusuk#1 16:20). Fakta dicek ulang 21/11 14:10 WIB via portalapi SPA: Presidency of Religious Affairs, libur sekolah musim gugur, 21-28 Nov, tiga jalur (30/20/10 juz), selepas Subuh s.d. 11.15 waktu Saudi (=15.15 WIB), dekat Gate 22. April: 17-18 April, dekat Gate 22 (N2563211). Jan: 8.335 khatam hafalan, >1,2 juta jemaah, >200.000 sertifikat, 200.000 pendaftar baru, >375 juta jam, >3 juta porsi makan (N2483866). Penutup diubah agar tidak berspekulasi soal keramaian. Link keluar 1 (SPA). Internal: program April (masjid-nabawi-buka-program-intensif-untuk-hafiz-quran), 18964 pusat layanan tamu. Tidak dobel judul 14 hari. Hanya 1 gambar (tidak ada foto SPA kedua yang relevan); tanpa %%IMG2%%."
+}

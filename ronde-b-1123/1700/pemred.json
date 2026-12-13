@@ -1,0 +1,20 @@
+{
+ "post_id": 19422,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "html_file": "final.html",
+ "replacements": [
+  {
+   "old": "Kebutuhan kamar di Madinah memang terus naik. Pada April 2026,",
+   "new": "Pada April 2026,"
+  },
+  {
+   "old": "Ia menyebut Rua Al Madinah sebagai salah satu proyek yang disiapkan untuk menjawab kebutuhan tersebut.",
+   "new": "Dalam forum yang sama, ia menyoroti proyek Rua Al Madinah seluas 1,5 juta meter persegi di dekat Masjid Nabawi."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (madinah-jalan-menuju-masjid-nabawi-spa.jpg): jalan kawasan pusat Madinah malam hari, mobil menuju gerbang berlengkung, menara Masjid Nabawi (satu berkubah hijau) menyala di latar, kredit kecil 'Foto: SPA' kanan bawah, logo SPA terpotong - LOLOS (foto resmi SPA proyek pembangunan Madinah N2622700; rilis forum tanpa foto). Sisipan 19407 (madinah-kawasan-pusat-menara-nabawi-spa): gedung krem berlengkung, lampu hias, pepohonan, menara dan payung Masjid Nabawi di kejauhan, kredit 'Foto: SPA', tanpa caption - LOLOS.",
+ "catatan": "MEDIA ARAB/LAIN, bukan haji reguler (A2 aman). Fakta dicek ke API SPA: N2734022/N2733993 (forum 10/12/2026 = Kamis, King Salman International Convention Center, 3 tema, festival 9-12 Des, pendaftaran daring, rilis Senin 23/11 04.00 waktu Saudi) cocok; N2043143 (Feb 2024: 1,5 juta m2, 47.000 unit, 149.000 pengunjung 2030, 25% infrastruktur kata CEO, 12 merek hotel >8.000 kamar) cocok; N2551649 (Apr 2026, Mazen Rajab, 79.000 kamar hingga 2030) cocok; N2622700 (Jun 2026: Distrik Dunia Islam, Madinah Gate, humanisasi kawasan pusat, situs Khandaq + panduan digital) cocok. Diperbaiki: kalimat tambahan tak bersumber 'Kebutuhan kamar ... memang terus naik' dihapus; klaim Rajab menyebut Rua 'disiapkan untuk menjawab kebutuhan' dilunakkan sesuai sumber ('highlighted'). Link keluar 1 (SPA N2734022), 2 link internal tidak dicek isinya. Tidak ada kutip lurus, tanda pisah panjang, atau frasa terlarang."
+}

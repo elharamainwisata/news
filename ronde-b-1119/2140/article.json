@@ -1,0 +1,43 @@
+{
+ "slot": "2026-11-19T21:40:00",
+ "category": 31,
+ "title": "Istana Topkapi Istanbul, Wisata Religi Bekas Pusat Utsmaniyah yang Menyimpan Jubah dan Pedang Nabi",
+ "excerpt": "Istana Topkapi di Istanbul kini menjadi museum yang menyimpan jubah, janggut, dan pedang yang diyakini peninggalan Rasulullah, tujuan favorit umrah plus Turki.",
+ "tags": [
+  34,
+  724,
+  196,
+  2101,
+  372
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/2140/topkapi-gerbang-salam-utama.jpg",
+   "alt": "Gerbang Salam (Gate of Salutation) Istana Topkapi Istanbul dengan menara kembar dan kaligrafi syahadat di atas pintu",
+   "caption": "",
+   "seen": "Gerbang batu bergaya benteng dengan dua menara bersegi di kiri-kanan, deretan kubu (crenellations) di atas, lengkung besar dengan panel kaligrafi emas syahadat di atas pintu, tughra di bawahnya, dan plakat kaligrafi di kiri-kanan pintu; langit biru, tanpa orang. Kredit kecil 'Foto: Premeditated/CC BY-SA' di pojok kanan bawah.",
+   "evidence": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Gate_of_Salutation_(Topkapı_Palace)_(2024).jpg ; judul file menyebut Gate of Salutation (Topkapı Palace), pemotret Premeditated, 22/9/2024, lisensi CC BY-SA 4.0 -> kredit kecil di dalam gambar sesuai aturan landmark (15 px, kanan bawah), caption WP kosong. Crop 16:9 (y560-2828 dari 4032x3024) -> 1600x900.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/2140/topkapi-paviliun-jubah-suci.jpg",
+   "alt": "Pintu hijau berhias emas di dinding ubin Iznik biru menuju Ruang Jubah Suci (Hırka-i Saadet) Istana Topkapi",
+   "caption": "",
+   "seen": "Serambi berpilar marmer dengan dinding ubin Iznik biru-putih, pintu ganda hijau berornamen emas, panel kaligrafi syahadat emas di atas pintu dan dua tughra di kiri-kanan, tali pembatas antrean bertuliskan Directorate of National Palaces/Milli Saraylar; tanpa orang. Kredit kecil 'Foto: Yair/CC BY-SA' kanan bawah.",
+   "evidence": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Chamber_of_the_Holy_Mantle_-_Hirka-i_Saâdet_Dairesi.jpg ; judul file 'Chamber of the Holy Mantle - Hırka-i Saâdet Dairesi' (ruang relik suci di Topkapi), pemotret Yair Haklai, 16/4/2023, CC BY-SA 4.0 -> kredit kecil di gambar, caption WP kosong. Crop 16:9 tengah (x320-3712) -> 1600x900. Taruh di %%IMG2%% sebelum paragraf ruang relik.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 518,
+ "sources": [
+  "https://www.antaranews.com/berita/5724249/kemegahan-dan-senja-di-sisi-eropa-istanbul",
+  "https://ihram.republika.co.id/berita/q9i7aj320/istana-topkapi-turki-wisata-sejarah-digemari-jamaah-umroh",
+  "https://khazanah.republika.co.id/berita/dunia-islam/islam-digest/17/05/17/oq3a4f313-istana-topkapi-simpan-peninggalan-rasulullah",
+  "https://www.detik.com/hikmah/khazanah/d-8695347/bukan-cuma-rambut-nabi-ini-relik-rasulullah-yang-tersimpan-di-museum-topkapi",
+  "https://www.detik.com/hikmah/foto/d-8162129/museum-topkapi-di-turki-simpan-helai-rambut-hingga-pedang-rasulullah"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Wisata Halal non-masjid (Turki) sesuai brief. Link keluar hanya Antara (3/9/2026); Republika dan detikHikmah disebut nama tanpa link. Tahun pembangunan beda antarsumber (Antara 1460–1478, Republika 1459); dipakai versi Antara. Relik ditulis 'diyakini' sesuai sumber. Jam buka/tiket tidak ada di sumber -> tidak ditulis, hanya saran cek ke pemandu. Link internal 16671 (wisata religi Turki); link situs utama /umroh-plus-turki/. Foto Wikimedia CC BY-SA dengan kredit kecil (pengecualian landmark); Pexels 403 dari lingkungan ini. Foto belum pernah dipakai (grep topkapi di paket lama kosong; satu-satunya post Topkapi terkait 16671 1 Nov). Digugurkan: Thaif (sudah sering di Kegiatan 10-17 Nov), Museum Hijaz Madinah (18667 17 Nov), Menara Jam/museum Makkah (18857)."
+}

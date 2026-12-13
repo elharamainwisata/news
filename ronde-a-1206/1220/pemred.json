@@ -1,0 +1,16 @@
+{
+ "post_id": 21082,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Banyaknya jemaah Indonesia setiap tahun dinilai membuka peluang untuk meningkatkan mutu pelayanan ibadah sekaligus memperluas manfaat ekonomi bagi masyarakat dan pelaku usaha nasional.",
+   "new": "Menurut rilis itu, jumlah jemaah Indonesia yang besar setiap tahun bisa menjadi modal untuk membenahi layanan ibadah sekaligus membawa keuntungan ekonomi lebih luas kepada warga dan dunia usaha dalam negeri."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama (thumbnail rilis haji.go.id): empat pria berjajar di taman, satu berjas abu-abu berpeci dan tiga berbusana Saudi, LOLOS (foto resmi, caption 'Foto: Kementerian Haji dan Umrah RI', alt tidak mengidentifikasi per orang). Tanpa nama travel.",
+ "catatan": "Rilis haji.go.id ...1796444221258 (raw news.json + API dicek): pertemuan di Bali Jumat 4/12, nama dan jabatan, dua kutipan persis, rantai pasok/UMKM, kemitraan setara. Antara 447407 (roundtable Nusa Dua 3/12, ajakan investasi properti Makkah-Madinah), 447503 (Al-Saif-Airlangga, 2-3 juta umrah per tahun), 441815 (11/11, 13 perusahaan, dua syarikah, SFDA/BPOM) cocok dari arsip raw. Satu kalimat yang dekat dengan rilis ditulis ulang. Link internal 2 HTTP 200; link keluar 1. Bukan haji reguler. Astra: tidak ada temuan (BERSIH)."
+}

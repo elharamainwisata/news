@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-27T08:00:00",
+ "category": 29,
+ "title": "Beli Paket di Nusuk Umrah Wajib lewat Dompet Platform, Tarik Saldo Dipotong 3 Persen",
+ "excerpt": "Paket di Nusuk Umrah hanya dibayar lewat dompet akun, penarikan saldo dipotong 3 persen, dan pembatalan tiket dikenai biaya 30 riyal per penumpang.",
+ "tags": [
+  34,
+  135,
+  131,
+  69
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/0800/tawaf-malam-masjidil-haram.jpg",
+   "alt": "Jemaah bertawaf mengelilingi Ka'bah di Masjidil Haram pada malam hari",
+   "caption": "",
+   "seen": "Ka'bah di tengah mataf Masjidil Haram pada malam hari, jemaah bertawaf terekam sebagai pusaran putih (pajanan panjang), latar menara dan gedung Makkah; tanpa orang yang dikenali, tanpa teks/watermark",
+   "evidence": "Pexels 26436662 'Vibrant night view of the Kaaba and worshippers' https://www.pexels.com/photo/al-kaba-mosque-in-mecca-26436662/ (stok bebas, tanpa kredit; tidak dipakai 7 hari terakhir)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/0800/ponsel-pembayaran-dan-kartu.jpg",
+   "alt": "Ponsel bertuliskan PAY dan kartu pembayaran di atas meja",
+   "caption": "",
+   "seen": "Ponsel layar putih bertuliskan PAY di samping kartu abu-abu di permukaan hijau toska (4:5), tanpa logo merek/watermark",
+   "evidence": "Pexels 6214373 'Phone showing Pay beside a card' https://www.pexels.com/photo/black-smartphone-on-green-table-6214373/ (stok bebas tanpa kredit; tulisan dadu 'online shopping' dipotong); sisipan dekat paragraf dompet/pembayaran",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 538,
+ "sources": [
+  "https://umrah.nusuk.sa/FAQ (laman bantuan Nusuk Umrah, faqData bagian packages/payments/flight; dibaca curl 27/11/2026 05:05 WIB; footer '© 2026 Nusuk Umrah 1448'; FAQ tanpa tanggal per butir -> ditulis 'per November 2026') - SATU-SATUNYA link keluar",
+  "internal 17843 (Nusuk Wallet aplikasi, dibedakan)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "ULASAN NUSUK (cadangan slot tengah, kabar Nusuk baru KOSONG per nusuk.txt S6 & SPA API halaman 1-3). Sudut beda dari 17843 (Nusuk Wallet aplikasi) dan 17904 (tiket pesawat lewat Nusuk, tanpa aturan batal/ubah). Angka: refund saldo potong 3%, biaya batal 30 SAR/penumpang, maks 9 penumpang/pemesanan, nomor 00966920031201 - persis FAQ. Halaman FAQ tidak menyebut apakah Indonesia termasuk negara layanan paket perorangan -> tidak ditulis. Digugurkan: umrah-gift (Gift Umrah, halaman hanya form pencarian, tak ada aturan), nusuk/guidelines (Health Guidelines mengarah ke pha.gov.sa di luar allowlist; navigating sudah dipakai 19603), SPA N2736841 mobilitas Masjidil Haram (diklaim S6, tanpa Nusuk), ServiceProviders (memuat nama perusahaan)."
+}

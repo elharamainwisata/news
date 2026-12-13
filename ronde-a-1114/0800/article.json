@@ -1,0 +1,32 @@
+{
+ "slot": "2026-11-14T08:00:00",
+ "category": 29,
+ "title": "Saudi Bahas Penghitung Putaran Tawaf Otomatis di Nusuk, Pakai AI dan Sensor Pintar",
+ "excerpt": "Konferensi Haji di Jeddah membahas pelacakan otomatis putaran tawaf lewat Nusuk berbasis AI dan sensor, direncanakan hadir dulu di Dua Masjid Suci.",
+ "tags": [
+  34,
+  135,
+  1133,
+  111,
+  185
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/0800/jemaah-tawaf-dekat-kabah-masjidil-haram.jpg",
+   "alt": "Jemaah umrah berkerudung hitam dan berihram bertawaf di dekat Ka'bah, Masjidil Haram, pada malam hari",
+   "caption": "",
+   "seen": "Malam hari di mataf: Ka'bah berkiswah hitam dengan dua menara di belakangnya, di depan kerumunan jemaah (perempuan berkerudung hitam dari belakang, laki-laki berihram, beberapa memakai earphone pemandu dan lanyard) bergerak mengelilingi Ka'bah.",
+   "evidence": "Drive Elharamain, perpustakaan > Umroh Qudum (1BTVbzfqbYmpsttSf33uqV8mjDDKlZp_N), file IMG_0667.JPG id 1ZIRkVfmGjZitx3ssBCl8-UwWojr9tlRY (EXIF 21/05/2026); crop 16:9 dari foto tegak. Foto ilustrasi (bukan dari peristiwa yang diberitakan) -> tanpa caption. Belum dipakai 7 hari terakhir (dicek ID & nama file di article.json ronde 1107-1113).",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 490,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2724297 (SPA, 11/11/2026, panel 'Transforming the Pilgrims' Experience in Performing the Rituals') - satu-satunya link keluar",
+  "https://www.spa.gov.sa/en/N2724263 (SPA, 11/11/2026, lokakarya 'The Nusuk Card for an Easy Hajj Journey') - disebut tanpa link"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Satu-satunya bahan Nusuk baru yang belum ditulis: rencana (BELUM diluncurkan) layanan AI & sensor di Nusuk termasuk pelacakan otomatis putaran tawaf; naskah ditulis sebagai rencana/pembahasan, bukan fitur yang sudah tersedia. Angka kepuasan umrah 82%->94% (2019-2025) dan Adaa 28.000 survei/18 kebangsaan/7+ bahasa persis dari SPA. Tag: 34, 135 nusuk, 1133 Aplikasi Nusuk, 111 tawaf, 185 kartu nusuk. Paragraf penutup praktis tidak memuat klaim fikih spesifik selain putaran dimulai/diakhiri sejajar Hajar Aswad. Calon digugurkan: lihat laporan subagen. | INDUK: sisipan IMG_4326 dibuang karena dipakai sebagai foto utama Fiqih 08:20."
+}

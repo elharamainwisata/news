@@ -1,0 +1,15 @@
+{
+ "post_id": 18308,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "<!-- wp:paragraph --><p>Pembinaan serupa digelar di sejumlah daerah dalam beberapa pekan terakhir. Di Kalimantan Barat dan Sumatera Barat, kantor wilayah Kemenhaj juga memaparkan PMHU Nomor 2 Tahun 2026 serta kewajiban izin dan akreditasi kepada penyelenggara haji khusus dan umrah.</p><!-- /wp:paragraph -->\n\n",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama kemenhaj-batam-sosialisasi-regulasi-pihk.jpg (thumbnail resmi rilis kepri.haji.go.id): belasan pria berbatik/gamis berfoto berjajar di depan layar biru 'SOSIALISASI REGULASI' di kafe berpanel kayu, peserta lain duduk di meja panjang; tidak tampak logo/spanduk travel; caption 'Foto: Kementerian Haji dan Umrah RI' sesuai aturan - LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Dicek via API kepri.haji.go.id/api/news/<slug>: Jumat 13/11/2026 (benar Jumat), Bengkong Indah Batam, Kepala Kemenhaj Kota Batam Syahbudi, Kasi Sri Mulelni dan Kasi Nurhidayati (jabatan cocok), PMHU 4/2025 dan PMHU 2/2026 (judul cocok), kutipan Syahbudi persis, komitmen pembinaan & pengawasan - cocok. Nama 3 PIHK peserta di rilis (travel lain) dan nama kafe tidak disebut di artikel - benar. Satu perbaikan: hapus seluruh blok paragraf 'Pembinaan serupa digelar di sejumlah daerah ... Kalimantan Barat dan Sumatera Barat ...' karena tidak ada di sumber tertaut dan tidak tercantum di sources (pola kesalahan 'pembekalan serupa di daerah lain'); replacement old = blok paragraf utuh termasuk komentar wp:paragraph, new = kosong. Paragraf konteks PMHU 4/2025 (hari kerja, setoran BPS lalu BPKH hari yang sama) dan pelunasan s.d. 5/12/2026 + pindah PIHK izin tidak berlaku cocok dengan artikel internal tertaut (keduanya HTTP 200). Link keluar 1 (rilis kepri.haji.go.id yang dikutip). Judul 92 kar, excerpt 140 kar satu kalimat. Tanpa em-dash/frasa AI terlarang."
+}

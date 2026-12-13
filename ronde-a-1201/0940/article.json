@@ -1,0 +1,40 @@
+{
+ "slot": "2026-12-01T09:40:00",
+ "category": 27,
+ "title": "Masjid Al-Mustarah di Madinah, Tempat Rasulullah SAW Beristirahat dalam Perjalanan ke Uhud",
+ "excerpt": "Masjid Al-Mustarah atau Masjid Bani Haritsah di Madinah diriwayatkan menjadi tempat Rasulullah SAW beristirahat dan salat saat menuju Uhud.",
+ "tags": [
+  34,
+  240,
+  1289,
+  397
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1201/0940/utama-masjid-al-mustarah-madinah.jpg",
+   "alt": "Bangunan putih Masjid Al-Mustarah di Madinah dengan satu menara pada malam hari",
+   "caption": "",
+   "seen": "Bangunan masjid putih utuh dengan satu menara tinggi berlampu, kubah kecil, pintu masuk melengkung, dan gedung dua lantai di kanan, malam hari; sisi kiri-kanan latar buram gelap; kredit kecil 'Foto: SPA'. Judul tertebak karena gambar menunjukkan bangunan Masjid Al-Mustarah sendiri (identitas tertulis di rilis SPA).",
+   "evidence": "SPA N2528014 'Al-Mustarah Mosque: Historical Landmark Linked to Prophet's Biography in Madinah' (4/3/2026), media_images[0] https://portalcdn.spa.gov.sa/backend/original/202603/k8x3HUCdBurfoQWWLDzjYSY4xL4VKIwfkffo9dab.jpg ; rilis yang sama memuat foto plakat 'مسجد المستراح'. Logo SPA dipotong, kredit kecil di gambar.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1201/0940/sisipan-interior-masjid-al-mustarah.jpg",
+   "alt": "Ruang salat Masjid Al-Mustarah Madinah dengan tiang putih dan lampu gantung",
+   "caption": "",
+   "seen": "Interior ruang salat: tiang persegi putih, lampu gantung emas, mihrab dan mimbar di tengah, beberapa jamaah salat dan membaca dari belakang/samping (tanpa close-up wajah); kredit 'Foto: SPA'. Judul tertebak karena gambar menunjukkan bagian dalam masjid yang diberitakan.",
+   "evidence": "SPA N2528014 media_images[2] https://portalcdn.spa.gov.sa/backend/original/202603/Ot5b3nhlPcTpoSQDgzNUHR6t0vA1o2BP7By4EfmN.jpg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 0,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2528014",
+  "https://www.arabnews.com/node/292756"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sejarah Islam Madinah, belum pernah ditulis di situs (search 'Mustarah' kosong). Digugurkan: Masjid Abdullah bin Abbas Thaif (foto Drive hanya gerbang, bukan bangunan masjid; IMG_3188 dipakai 22 Nov; foto lain berlatar musim haji dengan kartu identitas), Museum Al-Qur'an Makkah pelepah kurma SPA 30/11 (museum sama dengan 19599, 25 Nov), Masjid Ju'ranah (sudah 16528, 30 Okt), Quba/Uhud/Jabal Rumat (beririsan dengan 20342, 19605). Foto Commons CC BY tidak dipakai."
+}

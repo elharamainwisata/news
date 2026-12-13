@@ -1,0 +1,15 @@
+{
+ "post_id": 19657,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Hingga berita ini disusun, laman kementerian tidak menyebut batas waktu berlakunya fasilitas bebas kuota tersebut. Ketentuan teknis di tiap operator juga bisa berbeda.",
+   "new": "Hingga berita ini disusun, laman kementerian tidak menyebut batas waktu berlakunya fasilitas bebas kuota tersebut."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Utama (jemaah-berihram-memakai-ponsel.jpg): jemaah pria berkain ihram duduk di kursi rotan teras berdinding batu krem, mengetik di ponsel, tas hitam di pangkuan, jemaah perempuan berabaya di latar; foto tegak dengan sisi kiri-kanan buram; foto umrah (ihram) sesuai topik aplikasi, tanpa caption -> LOLOS. Sisipan (jemaah-di-kereta-cepat-haramain.jpg): dua jemaah perempuan berlanyard Elharamain Wisata duduk di kursi bermotif geometris ungu-oranye gerbong kereta Haramain, iklan Arab di plafon, jendela dengan kereta lain; cocok dengan paragraf tiket kereta Haramain, tanpa caption -> LOLOS.",
+ "catatan": "Sumber dibuka ulang: haj.gov.sa (curl 25/11 12:32 WIB, terbit 06 Aug 2025, last updated 15/11/2026): STC/Mobily/Zain, jubir Dr. Ghassan Al-Nuaimi, pengguna SIM di dalam Kerajaan (warga, penduduk, pengunjung), tanpa paket data/koneksi aktif, izin Raudhah, kereta Haramain, peta Nusuk, Nusuk AI, laporan & pertanyaan; CEO Eng. Ahmed Al-Maiman: manajemen kepadatan, mengurangi jemaah tersesat, percepat verifikasi izin Raudhah; transformasi digital tanpa kendala teknis/biaya - semua cocok. Arab News (raw/an.html) 7 Agustus 2025 menyebut Saudi Press Agency - cocok. Perbaikan: kalimat 'Ketentuan teknis di tiap operator juga bisa berbeda' tidak ada di sumber -> dihapus. Link keluar 1 (haj.gov.sa, halaman yang dikutip), 2 internal. Catatan: pengumuman Agustus 2025, artikel sudah memberi tanggal & 'per November 2026'. Kalimat 'Harga paketnya tidak tercantum di panduan layanan resmi Nusuk' dari FAKTA_NUSUK ronde-b-1112, tidak dicek ulang."
+}

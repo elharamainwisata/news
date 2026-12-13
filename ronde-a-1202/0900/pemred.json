@@ -1,0 +1,28 @@
+{
+ "post_id": 20512,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Jemaah lanjut usia dan pemilik penyakit penyerta disebut paling rentan.",
+   "new": "Jemaah lanjut usia dan pemilik penyakit penyerta disebut lebih berisiko terganggu kesehatannya."
+  },
+  {
+   "old": "Langkah pertama adalah minum air putih secara teratur, terutama setelah beraktivitas di luar ruangan. Jemaah diminta tidak menunggu haus, karena rasa haus bukan satu-satunya tanda tubuh kekurangan cairan. Dehidrasi bisa membuat badan lemas, pusing, dan sulit berkonsentrasi, sedangkan pada kondisi berat dapat memicu <em>heatstroke</em>.",
+   "new": "Langkah pertama menyangkut cairan. Air putih sebaiknya diminum berkala, apalagi sehabis berkegiatan di luar ruangan, tanpa menunggu muncul rasa haus. Menurut HIMPUH, tubuh yang kekurangan cairan mudah lemas, pusing, dan susah fokus, bahkan bisa berujung <em>heatstroke</em> bila kondisinya berat."
+  },
+  {
+   "old": "Haus berlebihan, keringat banyak, sakit kepala, dan lemas bisa menjadi tanda kelelahan panas. Kebingungan, penurunan kesadaran, atau tubuh yang terasa sangat panas tergolong tanda bahaya yang butuh pertolongan medis segera, dan jemaah yang mengalaminya tidak boleh ditinggal sendirian.",
+   "new": "Kelelahan panas biasanya ditandai haus berlebihan, banyak berkeringat, sakit kepala, pusing, dan lemas. Bila jemaah tampak bingung, kesadarannya menurun, atau badannya terasa sangat panas, segera panggil petugas kesehatan dan dampingi jemaah tersebut sampai bantuan datang."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "HAJI PLUS",
+ "ganti_foto": {
+  "alasan": "Foto utama SAMA dengan foto utama post 20348 (30 Nov 2026, '20348-rombongan-jemaah-haji-berpayung-tenda-mina.jpg') - jemaah berpayung, gedung, menara, tenda Mina identik. Melanggar larangan ulang foto 7 hari.",
+  "usulan": "/home/khaeruddien/elharamain-news/ronde-a-1202/0900/raw/c8.jpg (1280x960, kandidat haji.go.id dari ronde: rombongan jemaah haji berihram berselendang merah berjalan di jalan kawasan tenda Mina, berlatar bukit batu dan gedung tinggi, siang terik) - crop 16:9 tanpa memotong kepala, caption 'Foto: Kementerian Haji dan Umrah RI'. Induk: pastikan dulu URL asal c8 di haji.go.id dan bahwa foto ini tidak dipakai 7 hari terakhir."
+ },
+ "gambar": "Utama (berkas sekarang): rombongan jemaah haji Indonesia berihram (kain bertuliskan INDONESIA) berjalan berpayung warna-warni di jalan beraspal, tenda putih Mina, menara listrik dan bukit batu, siang terik; foto khas haji & cocok topik panas -> isi lolos, TETAPI identik dengan foto utama 20348 (30 Nov) -> GAGAL (ulang <7 hari), ganti_foto diusulkan raw/c8.jpg. Tanpa sisipan.",
+ "catatan": "A3 HIMPUH: sumber himpuh.or.id/blog/detail/5425 dibuka live (200, 'Ditulis pada 01 Desember 2026' = Selasa, cocok). Tujuh langkah (minum teratur, payung/pelindung kepala + kipas & semprotan, istirahat di teduh & gejala pusing/mual/lemas/bingung, hindari aktivitas berat siang, kacamata UV & masker ganti bila lembap/kotor, tanda kelelahan panas vs tanda bahaya, jangan paksakan ibadah tambahan & konsultasi lansia/komorbid) dan daftar perlengkapan Pusat Kesehatan Haji Kemenhaj (kacamata, payung lipat, masker, tas paspor, semprotan air, kresek/totebag untuk sandal, alas kaki) cocok. Tepat 1 link keluar (HIMPUH 5425 aktif), ada 'per Desember 2026', tanpa nama travel/PIHK, tanpa polemik. Topik tidak dobel 14 hari (cek judul_14hari: tidak ada tips cuaca panas; dekat tapi beda: 19528 isi tas Armuzna, 19916 fiqih topi/payung ihram) dan satu-satunya slot HIMPUH hari ini. Bukan haji reguler (tips umum, sasaran calon jemaah haji khusus). Link internal: cek kesehatan 9.425 (200) dan pelunasan 48,37% (200, memuat tahap I sampai 5 Desember 2026) - relevan. Perbaikan: 3 kalimat yang terlalu dekat dengan kalimat sumber ditulis ulang; 'paling rentan' (melebihi sumber) -> 'lebih berisiko'. 467 kata, judul 87, excerpt 152."
+}

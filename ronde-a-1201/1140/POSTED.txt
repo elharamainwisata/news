@@ -1,0 +1,3 @@
+post 20400 | future 2026-12-01T11:40:00 | kategori 29 | MEDIA ARAB
+media: 1=20394 (utama jemaah-umrah-berihram-mataf-kabah.jpg, Pexels 11934382), 2=20395 (sisipan pelataran-masjid-nabawi-sore.jpg, Pexels 35385134)
+QC R1 1 Des: foto utama diganti (dobel adegan dengan 19915); kalimat 'untuk mengurai kepadatan' dihapus; angka dicek ke buletin GASTAT.

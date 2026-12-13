@@ -1,0 +1,34 @@
+{
+ "slot": "2026-11-27T13:00:00",
+ "category": 29,
+ "title": "Jalan Lingkar Ketiga Makkah Diperpanjang, Jarak ke Masjidil Haram Terpangkas Jadi 6,5 Km",
+ "excerpt": "Perpanjangan Jalan Lingkar Ketiga Makkah memangkas jarak ke Masjidil Haram menjadi 6,5 km dan diharapkan mempercepat bus jemaah umrah dari hotel.",
+ "tags": [
+  34,
+  218,
+  687,
+  1212,
+  1192
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/1300/jalan-makkah-padat-kendaraan-utama.jpg",
+   "alt": "Jalan di Makkah padat bus dan mobil, sementara pejalan kaki bergamis putih melintas di tepi jalan",
+   "caption": "",
+   "seen": "Jalan kota di antara gedung bertingkat, sisi kiri bus besar parkir, sisi kanan antrean mobil putih dan bus, beberapa pria bergamis putih berjalan di badan jalan; foto ponsel agak lembut (2012).",
+   "evidence": "Wikimedia Commons 'File:Makkah road rush.jpg' (https://commons.wikimedia.org/wiki/File:Makkah_road_rush.jpg), deskripsi Malayalam 'jalan sibuk di Makkah', pemotret yousefmadari, lisensi Public domain -> tanpa kredit/caption. Asli 1600x1200, crop (0,300,1600,1200)->1600x900. Bukan foto Jalan Lingkar Ketiga itu sendiri (foto ruas itu di Commons 'File:3rd Ring Road makkah.jpg' berlisensi CC BY-SA 4.0 -> tidak dipakai karena aturan kredit). Relevan ke paragraf kemacetan bus jemaah di dalam kota.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 497,
+ "sources": [
+  "https://www.arabnews.com/saudi-arabia/makkah-road-extension-set-to-ease-pilgrim-transport-boost-business-3013719",
+  "https://saudigazette.com.sa/article/665778/saudi-arabia/makkahs-third-ring-road-opens-slashing-travel-times-to-grand-mosque-jamarat-by-90",
+  "https://khazanah.republika.co.id/berita/tp3738366/perluasan-jalan-lingkar-ketiga-di-makkah-permudah-mobilitas-jamaah"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "PERHATIAN REDAKTUR: Arab News terbit Senin 23/11 13:34 UTC (~81 jam sebelum 06:00 WIB 27/11), sedikit di luar target 72 jam; Republika (26/11) & detik (25/11) baru mengangkatnya, belum ditulis situs 14 hari. Pembukaan ruas diumumkan Royal Commission 27/10 (Saudi Gazette) dan disebut di badan artikel. Alasan: SPA API en 24-27 Nov (halaman 1-22) & Saudi Gazette 666380-666569 & Arab News tag tidak memuat berita resmi aturan/layanan umrah lain yang belum dipakai: N2736841 mobilitas Masjidil Haram = klaim S6 (1140); N2736600 capaian Kemenhaj Saudi = 19839; N2734579 durasi umrah 124 menit = 19470; N2734147 300.000 jemaah = 19525; N2733578 Nabawi = sudah dipakai; N2737165 Makkah Winter = hiburan (bukan aturan/layanan, dekat 19732); N2736786 Hira = 17764/19424; N2736268 Menhub 20 rangkaian Haramain = pesanan lama Feb 2026; detik pembatalan maskapai ke Saudi = terkait serangan (dilarang). Nama perusahaan transportasi di Arab News sengaja tidak disebut (hanya nama orang + 'sebuah perusahaan transportasi'). Foto Public domain bermutu ponsel 2012 (agak lembut): bila redaktur menilai kurang tajam, cadangan ilustrasi: 'ultra-realistic documentary news photograph, shot on full-frame DSLR with 35mm lens, natural daylight, white tour buses carrying pilgrims moving on a wide multi-lane ring road through rocky brown hills on the outskirts of Makkah, Saudi Arabia, light traffic, candid, slight film grain, true-to-life colors, not CGI, not 3D render, not illustration; no readable text, no logos, no brand names, no flags, no Kaaba, no Masjid al-Haram, no mosques, no clock tower; people only small and distant, Saudi Arab and Indonesian Southeast Asian with tan brown skin, no Caucasian, no Western-looking people'."
+}

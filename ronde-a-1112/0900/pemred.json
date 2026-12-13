@@ -1,0 +1,23 @@
+{
+ "post_id": 17663,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "kunjungan lapangan itu difokuskan pada perizinan dan pemenuhan standar operasional Klinik Kesehatan Asrama Haji Lombok untuk masa embarkasi dan debarkasi.",
+   "new": "tim memeriksa izin dan kelengkapan standar layanan Klinik Kesehatan Asrama Haji Lombok, yang akan menangani jemaah saat embarkasi dan debarkasi."
+  },
+  {
+   "old": "Jemaah yang dinyatakan tidak laik terbang berdasarkan pemeriksaan akhir di embarkasi atau rekomendasi rumah sakit rujukan akan ditunda keberangkatannya. Selama itu, jemaah dirawat hingga kondisinya stabil.",
+   "new": "Bila hasil pemeriksaan akhir di embarkasi atau rekomendasi rumah sakit rujukan menyatakan jemaah tidak laik terbang, keberangkatannya ditunda. Jemaah lalu dirawat sampai kondisinya stabil."
+  },
+  {
+   "old": "Peninjauan ini mencakup sarana fisik, izin klinik, dan sistem rujukan darurat di Asrama Haji Lombok dan RSUD Provinsi NTB menjelang operasional haji 1448 H/2027 M.",
+   "new": "Lewat peninjauan ini, Puskes Haji ingin memastikan bangunan, izin klinik, dan jalur rujukan gawat darurat di kedua fasilitas itu siap sebelum operasional haji 1448 H/2027 M dimulai."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama puskes-haji-kunjungan-mataram.jpg: perempuan berkerudung merah dan berkacamata berbicara memegang mikrofon di balik meja, peserta rapat terlihat dari belakang; sama dengan thumbnail resmi rilis haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI' tepat, alt tidak menyebut nama (rilis tidak mengidentifikasi orang di foto). LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Sumber dicek via API haji.go.id (rilis 10/11/2026): Selasa (10/11/2026) benar; nama/jabatan dr. Enny Nuryanti Ketua Tim Puskes Haji benar; KMHU 55 dan 82 Tahun 2026 benar; RSUD Provinsi NTB rujukan Embarkasi/Debarkasi Lombok benar; Asrama Haji Kelas I Lombok benar; dua kutipan langsung persis (kutipan pertama dikutip sebagian, sesuai). Perbaikan: tiga kalimat yang hampir menyalin rilis ditulis ulang (fokus kunjungan, penundaan keberangkatan, cakupan peninjauan). Catatan kecil: rilis menulis 'ujar dr. Enny di Mataram', artikel 'di Asrama Haji Kelas I Lombok' (lokasi kunjungan, tetap konsisten). '1448 H/2027 M' tambahan penulis (rilis: 'operasional haji mendatang'), wajar. Dua tautan internal aktif (HTTP 200). Judul 96 karakter, excerpt 146 karakter. Gaya: tidak ada frasa terlarang; 'sangat penting' berada di dalam kutipan."
+}

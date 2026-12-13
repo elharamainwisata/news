@@ -1,0 +1,27 @@
+{
+ "post_id": 18724,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Tim meninjau kesiapan pelayanan, koordinasi petugas, dan fasilitas puskesmas dalam melayani calon jemaah haji.",
+   "new": "Yang ditinjau meliputi kesiapan layanan, koordinasi antarpetugas, serta fasilitas yang dipakai puskesmas untuk melayani calon jemaah haji."
+  },
+  {
+   "old": "Mereka didampingi Diana Susanti,",
+   "new": "Ikut dalam monev itu Diana Susanti,"
+  },
+  {
+   "old": "Kunjungan ke puskesmas ini menyasar satu titik yang dekat dengan jemaah. Puskesmas menjadi tempat",
+   "new": "Puskesmas menjadi tempat"
+  },
+  {
+   "old": "Tujuannya memastikan setiap tahap pembinaan dan pelayanan kesehatan berjalan sesuai ketentuan.",
+   "new": "Lewat monev, kedua instansi ingin pembinaan dan pelayanan kesehatan jemaah di puskesmas berjalan menurut aturan."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (monev-haji-puskesmas-tanah-tinggi-binjai.jpg, 1496x841 16:9): ruang kantor berwallpaper krem, dua pria berkemeja putih berpeci hitam duduk di sofa kulit hitam, beberapa perempuan berjilbab berseragam cokelat ASN (satu memegang berkas), meja dengan air mineral, bendera merah putih kecil dan rangkaian bunga; foto tunggal rilis sumut.haji.go.id peristiwa itu, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai aturan, tanpa logo/teks travel, tanpa sisipan -> LOLOS.",
+ "catatan": "Fakta dicek ke API sumut.haji.go.id (rilis 16/11/2026): Senin (16/11/2026) benar; nama Muhd. Hasanul Arifin, Ns. David Hidayad, Diana Susanti (Kabid P2P Dinkes Binjai) cocok; Permenhaj 3/2025, Permenhaj 3/2026, PMK 15/2016, PMK 62/2016 dan judulnya cocok; rilis memang tanpa angka/temuan. Jadwal pelunasan tahap I 10 Nov-10 Des 2026 dan tahap II 16-31 Des 2026 cocok dengan rilis Kemenhaj Ende (ntt.haji.go.id), syarat istithaah & JKN aktif juga dari rilis Ende. Paragraf Gorontalo didukung post internal 17079 (6/11, Puskes Haji tinjau RSUD Aloei Saboe & Puskesmas Kota Tengah), isi rilis aslinya tidak dibuka ulang. 1 link keluar (rilis sumut, HTTP 200, tepat), link internal 18417 + CTA. Perbaikan: 2 kalimat yang terlalu dekat dengan kalimat rilis ditulis ulang (D), 1 kalimat pengisi dihapus (E), 'didampingi' diganti karena rilis menyebut Diana Susanti ikut melaksanakan monev. Tidak ada nama travel/KBIHU/PPIU, tanpa tanda pisah panjang; judul 85 kar., excerpt 154 kar."
+}

@@ -1,0 +1,9 @@
+RISET TOPIK VIRAL Ronde B 5 Des 2026 ([B2], ±02:55 WIB) - lanjutan ronde-a-1205/viral.txt.
+WebSearch detik/kompas/republika/antara/cnnindonesia/arabnews (48 jam, "viral jemaah umrah", "Masjidil Haram Desember 2026", BPJPH, BPKH).
+1. Bus umrah WNI terbakar dekat Madinah (jogja.antaranews.com 817018, metadata terbit 5/12 02:34) -> GUGUR: isi berita peristiwa Kamis 26/3 (Maret 2026), sudah ditulis 12758; menyebut nama biro; negatif tanpa info baru.
+2. Hoaks denda foto di Masjidil Haram (detik d-8482088) -> GUGUR: peristiwa Mei 2026, bukan 48 jam.
+3. Rekening penampungan dana umrah (Republika tpib85430) -> GUGUR: escrow PPIU sudah ditulis.
+4. 130,5 juta jemaah Haramain Q2 -> GUGUR: 20400.
+5. Furoda/haji instan, rokok jemaah haji 2027, Boyolali Bangkok -> sudah di ronde-a viral.txt (dobel/terpakai).
+Kesimpulan: tidak ada topik viral 48 jam yang lolos sortir untuk Berita 1620/2100.
+BPKH: siaran pers terbaru = ISEO 2027 (1/12, sudah 20863); aset Rp195,7 T (25/11) sudah dimuat di 20863; ASRRAT 20154. Tidak ada rilis BPKH baru -> tidak ada artikel BPKH di Ronde B.

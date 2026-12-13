@@ -1,0 +1,10 @@
+nusuk.txt (S4, ditulis 5 Des 2026 ~01:05 WIB)
+STATUS: KOSONG - tidak ada kabar Nusuk BARU setelah 4 Des 2026 01:00 WIB.
+Dicek:
+- SPA portalapi EN page 1-45 (rentang 24 Nov 07:08 s.d. 5 Des 00:40 WIB): tidak ada judul memuat "Nusuk" setelah 4 Des 01:00 WIB.
+  Kabar Nusuk terakhir di SPA: 2 Des 02:21 WIB N2740945 "Ministry of Hajj and Umrah Opens Registration for 1448 AH Direct Hajj Program via Nusuk Hajj Platform" (program haji langsung/Nusuk Hajj; LAMA, cek dobel sendiri bila dipakai; Nusuk Hajj sudah pernah ditulis).
+- Arab News RSS (50 item, s.d. 4 Des 17:59 GMT): tidak ada item Nusuk/umrah/haji.
+- SPA locale=ar API mengembalikan data kosong (tidak bisa dicek).
+- www.nusuk.sa tidak diakses (memblokir bot).
+Saran S7: ULASAN FITUR/LAYANAN Nusuk yang belum pernah ditulis (opsi 0 kedua) atau TIPS (opsi 1).
+CATATAN S4 01:12: cek posts future 5 Des -> S7 sudah menjadwalkan 20976 (08:20) 'Kemenhaj Saudi Rilis Nusuk Qiyas' (sumber S7 sendiri; tidak terdeteksi di SPA EN/Arab News RSS yang S4 cek).

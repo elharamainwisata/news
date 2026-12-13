@@ -1,0 +1,43 @@
+{
+ "slot": "2026-11-27T15:00:00",
+ "category": 29,
+ "title": "Rapimtas Haji 2027 Bahas Pelunasan Bipih Khusus hingga Mitigasi Transit Jemaah Haji Khusus",
+ "excerpt": "Rapimtas Kemenhaj 26–28 November membagi persiapan haji 2027 ke empat klaster, termasuk pelunasan Bipih khusus dan penerbangan transit jemaah haji khusus.",
+ "tags": [
+  34,
+  1992,
+  1711,
+  36,
+  484
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/1500/rombongan-haji-tenda-berpendingin-armuzna-utama.jpg",
+   "alt": "Rombongan jemaah haji perempuan berpakaian ihram putih duduk di tenda berpendingin udara saat fase Armuzna",
+   "caption": "",
+   "seen": "Puluhan jemaah perempuan berbusana ihram putih berkalung lanyard biru duduk di sofa-bed abu-abu di dalam tenda putih dengan dua unit pendingin udara berdiri; tanpa spanduk travel lain, tanpa kursi roda, tanpa anak.",
+   "evidence": "Drive Elharamain album HAJI 2026 > FOTO ALBUM HAJJ 1447 H (1vD09YXp1ae-7-rfp3OSL0gcomkDpCSiR) indeks 1178 id 18AsUx7uks9yrqbOHpO4vhcC3K2smpY_p (rentang tenda Masyair 1178-1182 menurut memori; 1180 dihindari karena spanduk rombongan lain). Asli 1280x960, crop (0,170,1280,890) -> 1600x900 q82. Tidak ada di article.json ronde 20-27 Nov; dibandingkan contact sheet featured WP sejak 20 Nov: beda adegan dari 19529/19663/19838. Foto Elharamain sebagai ilustrasi -> tanpa caption. Lokasi spesifik (Arafah/Mina) tidak disebut di teks/alt.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/1500/menhaj-buka-rapimtas-haji-2027.jpg",
+   "alt": "Menteri Haji dan Umrah Mochamad Irfan Yusuf berbicara saat membuka Rapimtas persiapan haji 2027 di Asrama Haji Tangerang",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berpeci hitam, berkacamata bingkai merah, jas abu-abu dan dasi kupu-kupu merah berbicara di depan mikrofon meja; papan nama di meja bertuliskan MOCHAMAD IRFAN YUSUF Menteri Haji dan Umrah; di belakangnya pejabat berjas hitam berpeci.",
+   "evidence": "Thumbnail resmi rilis haji.go.id 'Resmi Buka Rapimtas, Menhaj Garisbawahi Lima Pilar Kesiapan Haji 2027' (26/11/2026): https://haji.go.id/uploads/general/a2c7e1e5-98e5-4896-be41-7d79e92290d6-1795741551212.jpg ; papan nama di foto. Crop tengah 16:9 1600x900.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI PLUS (rapimtas nasional Kemenhaj; memuat juga haji reguler - redaktur boleh menghitungnya sebagai jatah 1 haji reguler nasional hari ini)",
+ "word_count": 516,
+ "sources": [
+  "https://haji.go.id/berita/gelar-rapimtas-sekjen-kemenhaj-bedah-empat-klaster-utama-operasional-haji-2027-1795741673759",
+  "https://haji.go.id/berita/resmi-buka-rapimtas-menhaj-garisbawahi-lima-pilar-kesiapan-haji-2027-1795741551218 (tanpa link)",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8606428/aturan-baru-penyelenggaraan-ibadah-haji-khusus-makin-ketat (PMHU 2/2026 Pasal 19 ayat 5, tanpa link)"
+ ],
+ "haji_go_id": "pusat: https://haji.go.id/berita/gelar-rapimtas-sekjen-kemenhaj-bedah-empat-klaster-utama-operasional-haji-2027-1795741673759 (+ rilis Menhaj lima pilar, rapimtas yang sama, digabung dalam SATU artikel)",
+ "bpkh": "tidak",
+ "notes": "Dua rilis pusat rapimtas yang sama digabung jadi satu artikel (link keluar hanya rilis Sekjen). Sudut haji khusus: pelunasan Bipih khusus, mitigasi penerbangan transit jemaah haji khusus, integrasi Nusuk. Versi Kanwil rapimtas (dki, kalteng, kaltim, sulteng, riau, kalsel, sulsel) TIDAK diambil. Digugurkan untuk slot ini: standar harga umrah 29/9 (sudah 17851), Lapor Pak Haji (ronde-a-1126), integritas pengadaan (S2), perikanan (S2 1540), haji reguler daerah (pelunasan Jambi/Lamandau/Bengkulu, senam Katingan, KBIH Tebing Tinggi, manasik Rohil, Komisi VIII ke embarkasi Batam). Riset viral: ronde-b-1127/viral.txt (tidak ada yang lolos)."
+}

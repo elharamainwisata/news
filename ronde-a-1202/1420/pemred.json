@@ -1,0 +1,20 @@
+{
+ "post_id": 20526,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Dalam laporan yang sama, Alalshikh menjelaskan proyek menyiapkan bus berpenggerak empat roda yang dirancang untuk medan berat. Dengan bus itu, pengunjung bisa mencapai Gua Tsur dalam tiga menit, jauh lebih singkat dibanding pendakian sekitar dua jam dengan berjalan kaki.",
+   "new": "Dalam laporan yang sama, Alalshikh menyebut proyek akan menyediakan bus berpenggerak empat roda yang dirancang untuk medan berat. Dengan bus itu, pengunjung ditargetkan bisa mencapai Gua Tsur dalam tiga menit, jauh lebih singkat dibanding pendakian sekitar dua jam dengan berjalan kaki."
+  },
+  {
+   "old": "Siapkan alas kaki yang nyaman dan air minum, lalu pastikan kunjungan tambahan tidak mengganggu waktu ibadah utama di Masjidil Haram dan Masjid Nabawi.",
+   "new": "Laman Kementerian Haji dan Umrah Saudi mengingatkan, kunjungan ke gua tidak termasuk ketentuan haji dan tidak dianjurkan karena sulit dijangkau, terutama bagi jemaah sakit dan lansia. Pastikan pula kunjungan tambahan tidak mengganggu waktu ibadah utama di Masjidil Haram dan Masjid Nabawi."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama (SPA N2513532 peresmian proyek Ala Khutah 16/2/2026, logo SPA terpotong, kredit kecil 'Foto: SPA' kanan bawah, caption WP kosong): pria berbisht krem (Gubernur Madinah menurut alt) dan tamu bersorban/berjas berdiri di belakang maket kontur pegunungan pada malam hari, latar kisi kayu dan layar tebing batu -> LOLOS (foto resmi SPA proyek yang sama; rilis N2739014 hanya berisi logo placeholder). Tamu berjas tidak disebut di teks.",
+ "catatan": "Sumber dibuka (raw portalapi SPA): N2739014 (Riyadh, 29/11/2026 = Minggu, benar): ±1,27 juta pengunjung dari 15 negara dalam enam bulan, interaktif 164.000, aksesibilitas 111.000, Gua Tsur 150.000 terbanyak, 5 pengalaman interaktif, 16 tempat salat, 5 situs kisah hijrah, aplikasi peta & riwayat - semua cocok. N2513532 (16/2/2026): Pangeran Salman bin Sultan bin Abdulaziz meresmikan 'Ala Khutah (In His Footsteps)', Turki Alalshikh Ketua GEA: fase pertama 1 juta, 5 juta pada 2030, potensi 10 juta - cocok. N2368374 (28/7/2025): aplikasi >1 juta, momentum di Indonesia, rencana Malaysia/Turki/India, bus 4WD Gua Tsur 3 menit vs 2 jam jalan kaki - cocok, tetapi di sumber masih RENCANA ('will provide') -> diperbaiki jadi 'akan menyediakan ... ditargetkan'. Kalimat '1,27 juta sudah melewati target fase pertama' adalah perbandingan dua angka bersumber (bukan klaim SPA), dibiarkan. Tidak dobel dengan 1300 (1300 = imbauan Kemenhaj Saudi Gua Hira/Tsur bukan manasik, tidak menyebut Ala Khutah/1,27 juta); agar nada tidak bertabrakan, penutup 1420 yang menganjurkan ziarah Gua Tsur ditambah peringatan resmi haj.gov.sa Sites-to-Visit-in-Makkah ('not one of the rulings of Hajj, nor is it recommended ... especially for the sick and the elderly', dicek di 1300/raw/sites.html, berlaku untuk Gua Hira & Gua Tsur), tanpa link tambahan; saran 'alas kaki & air minum' (bukan dari sumber) dibuang. 1 link keluar = SPA N2739014 (yang dikutip); 2 link internal hidup 200 dan relevan. 464 kata, judul 90, excerpt 154. Tidak dobel 14 hari (19474 Discover Makkah Jabal Tsur & 20342 Bustan AlMustadal berbeda peristiwa, ditaut internal)."
+}

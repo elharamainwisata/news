@@ -1,0 +1,24 @@
+{
+ "post_id": 20597,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Kementerian Agama (Kemenag) menargetkan pemanfaatan dana itu mulai berjalan pada 2027.",
+   "new": "Kementerian Agama (Kemenag) berharap pemanfaatan dana itu dapat mulai diwujudkan pada 2027."
+  },
+  {
+   "old": "Menurut dia, nasib dana abadi pesantren menjadi salah satu topik utama",
+   "new": "Menurut dia, pemanfaatan dana abadi pesantren menjadi salah satu topik utama"
+  },
+  {
+   "old": "dana abadi pesantren yang 350 miliar kira-kira",
+   "new": "dana abadi pesantren yang 350 Miliar kira-kira"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "Utama: Menag Nasaruddin Umar dan Sekjen Kamaruddin Amin berpeci hitam di meja rapat, papan nama 'MENTERI AGAMA RI' dan 'SEKRETARIS JENDERAL', bendera Kemenag, kredit kecil 'Foto: Kemenag' kanan bawah; foto resmi thumbnail rilis Awt7o (deskripsi JSON-LD rilis: 'Menag Nasaruddin Umar bersama Sekjen Kemenag Kamaruddin Amin'). Identitas tertulis, cocok subjek, bukan CC BY, tanpa caption WP. LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Sumber dibuka via API kemenag.go.id/api/articles/Awt7o dan /VGlK5 (halaman HTML dirender klien). Awt7o: Sekjen Kamaruddin Amin, SK mutasi ASN ke Ditjen Pesantren, rapat LPDP dihadiri Menteri sebagai reviewer, Senin (30/11/2026), kutipan 'Bisa _nggak_ ... 350 Miliar ...' dan 'Insyaallah itu akan diwujudkan', PTKIN & madrasah lewat dana abadi pendidikan, minta konsep tata kelola/mekanisme/sasaran/keberlanjutan, koordinasi Puspema, 'diharapkan dapat mulai diwujudkan pada 2027' -> cocok. VGlK5: Basnang Said Selasa (1/12/2026), kutipan 'Insyaallah, Kamis kita akan berkoordinasi dengan Puspenma' persis, kutipan 'Ke depan, pemanfaatan ... dosen Ma’had Aly' persis, besaran dana/tata kelola/mekanisme/program sesuai peraturan, tiga fungsi pesantren, 'Ini hadiah untuk pesantren. Perjuangan panjang alhamdulillah kini membuahkan hasil' persis, ~Rp350 miliar/tahun, terpisah dari Dana Abadi Pendidikan -> cocok. Perbaikan: 'menargetkan ... mulai berjalan' -> 'berharap ... dapat mulai diwujudkan' (sesuai sumber); 'nasib' -> 'pemanfaatan' (sumber: isu pemanfaatan); kutipan '350 miliar' -> '350 Miliar' agar persis. Nama Menag 'Nasaruddin Umar' dari deskripsi foto rilis yang sama. Catatan: rilis Awt7o menulis singkatan 'Puspema', VGlK5 'Puspenma'; artikel konsisten 'Puspenma' (nama lengkap sama) - dibiarkan. Link keluar 1 (Awt7o, halaman yang dikutip, hidup). Link internal 19596 (Basnang 24/11 soal dana abadi untuk S1 guru PDF via RPL -> 'sepekan sebelumnya' cocok) dan 20513 sertifikasi musyrif: keduanya 200 & relevan. Topik tidak dobel: 19596 gagasan awal, ini keputusan skema terpisah (lanjutan). Hari ini sudah ada 1 artikel pesantren lain (0740 musyrif) - beda topik. Bukan topik sensitif, tanpa travel lain. Kata 452, judul 98 kar, excerpt 140 kar satu kalimat (batas bawah, aman). Paragraf penutup saran pastikan data tercatat di sistem Kemenag = saran praktis umum, bukan klaim sumber; dibiarkan agar panjang tetap >=450."
+}

@@ -1,0 +1,20 @@
+{
+ "post_id": 20879,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Penandatanganan berlangsung di Makkah, Rabu (2/12/2026), atau 22 Jumadil Akhir 1448 H, <a href=\"https://www.spa.gov.sa/en/N2741928\">sebagaimana dilaporkan Saudi Press Agency (SPA)</a>.",
+   "new": "Kesepakatan itu dikabarkan <a href=\"https://www.spa.gov.sa/en/N2741928\">Saudi Press Agency (SPA)</a> dari Makkah, Rabu (2/12/2026), atau 22 Jumadil Akhir 1448 H."
+  },
+  {
+   "old": "Rilis tersebut belum merinci bentuk program yang akan lahir dari kesepakatan ini, termasuk jadwal, lokasi halaqah, maupun cara pendaftarannya. Hingga berita ini disusun, belum ada pengumuman lanjutan dari kepresidenan mengenai program baru bagi pengunjung.",
+   "new": "Hingga berita ini disusun, rilis SPA belum merinci bentuk program yang akan lahir dari kesepakatan ini, termasuk jadwal, lokasi halaqah, maupun cara pendaftarannya."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "utama utama-penandatanganan-program-quran-haramain.jpg: tiga pria bersorban/bergutrah menandatangani dokumen di tiga podium berlogo Haramain Kepresidenan Urusan Agama, beberapa tamu dan layar biru di belakang; logo SPA terpotong, kredit Foto: SPA -> lolos. Tidak ada sisipan.",
+ "catatan": "SPA EN N2741928 dan AR N2741850 (portalapi, dibuka): tiga pihak, nama dan jabatan As-Sudais/Ats-Tsubaiti/Abdulaziz Hanafi, hadir Pangeran Bandar bin Salman, tujuan kesepakatan cocok. Rilis tidak menyebut eksplisit hari tanda tangan (dateline AR Makkah 2/12 pukul 22.37; EN bertanggal 3/12 dini hari), kalimat tanggal diubah menjadi tanggal rilis. Klaim tak terverifikasi 'belum ada pengumuman lanjutan' dihapus. Dua link internal HTTP 200, angka murajaah (21-28/11, Pintu 22, 11.15) dan maqra'ah (32.798/90 negara/112 pengajar) cocok. Link keluar 1. Judul 84, excerpt 156 karakter; badan sekitar 420 kata tanpa CTA (sedikit di bawah 450 tanpa CTA, dibiarkan)."
+}

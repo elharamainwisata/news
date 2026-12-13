@@ -1,0 +1,2 @@
+S4 1700 MEDIA ARAB (11:04): SPA N2737632 'Integrated System Serves Worshippers at Grand Mosque on Friday' (Makkah 27 Nov) -> layanan hari Jumat Masjidil Haram. Slot lain mohon tidak memakai rilis ini.
+S4 1700 (FINAL 11:05): article.json siap. SPA N2737632/AR N2737618 layanan Jumat Masjidil Haram + paragraf peringatan hujan Madinah NCM (SPA N2737885). Foto SPA M11331919 (utama) & M11331918 (sisipan).

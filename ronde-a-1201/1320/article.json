@@ -1,0 +1,46 @@
+{
+ "slot": "2026-12-01T13:20:00",
+ "category": 29,
+ "title": "Hujan Guyur Madinah, Jemaah Umrah Diimbau Jauhi Aliran Wadi dan Pantau Peringatan NCM",
+ "excerpt": "Hujan mengguyur Madinah dan musim dingin Saudi diprakirakan lebih basah, jemaah umrah diimbau menjauhi aliran lembah serta memantau peringatan NCM.",
+ "tags": [
+  34,
+  1272,
+  316,
+  240,
+  412
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1201/1320/utama-pelataran-masjid-nabawi-basah-hujan.jpg",
+   "alt": "Jemaah berjalan di pelataran Masjid Nabawi yang basah usai hujan di Madinah",
+   "caption": "",
+   "seen": "Pelataran marmer Masjid Nabawi basah memantulkan bayangan, payung raksasa terbuka, kubah hijau dan menara di latar, jemaah laki-laki dan perempuan berjalan, langit mendung; kredit kecil Foto: SPA di kanan bawah. Judul tertebak karena gambar menunjukkan Masjid Nabawi Madinah dalam kondisi basah sehabis hujan dengan jemaah beraktivitas.",
+   "evidence": "SPA N2739479 'Rainfall Continues in Scattered Parts of Madinah' (30/11/2026), caption media M11348082 https://portalcdn.spa.gov.sa/backend/original/202611/M11348082.jpg; logo SPA kiri atas dipotong, crop 16:9",
+   "ai_prompt": "",
+   "media_id": 20404
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1201/1320/aliran-air-wadi-al-aqiq-madinah.jpg",
+   "alt": "Aliran air hujan mengalir deras di Wadi Al-Aqiq Madinah",
+   "caption": "",
+   "seen": "Air cokelat mengalir deras di alur berbatu lembah, pepohonan hijau di kiri-kanan, jembatan dan pegunungan di latar; kredit Foto: SPA. Judul tertebak karena gambar menunjukkan aliran air lembah (wadi) di Madinah setelah hujan.",
+   "evidence": "SPA N2739554 'Flowing Water in Wadi Al-Aqiq Attracts Visitors in Madinah' (30/11/2026), caption media M11349110; logo dipotong",
+   "ai_prompt": "",
+   "media_id": 20406
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 528,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2739846 (NCM prospek musim dingin, 30/11/2026) - SATU-SATUNYA link keluar",
+  "SPA N2739479 hujan Madinah 30/11",
+  "SPA N2740000 peringatan NCM Madinah 30/11",
+  "SPA N2738370 imbauan Pertahanan Sipil 28/11",
+  "SPA N2739554 Wadi Al-Aqiq 30/11"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "TIPS resmi (SPA: NCM & Pertahanan Sipil Saudi). Beda dari 19172 (hujan Makkah 21 Nov, prakiraan jangka pendek) dan 19176 (busana musim dingin): sudut hujan Madinah 30 Nov + prospek musiman Des-Feb terbaru. Digugurkan: haj.gov.sa Things to remember (lecet sudah 20047, tersesat 19372, kursi roda/kereta listrik 19921), FAQ izin satu aktif (19720), mengulang umrah (sensitif khilaf; halaman Muhammadiyah terbaca spam), tahalul/cukur (19593), Nabteker Kemenhaj Saudi (butuh login Nafath, tak relevan WNI)."
+}

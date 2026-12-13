@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-12T17:40:00",
+ "category": 23,
+ "title": "Isi Konsolidasi Manasik di Jakarta Selatan, Kakanwil Kemenhaj DKI Tekankan Jemaah Berhaji Mandiri",
+ "excerpt": "Kakanwil Kemenhaj DKI Jakarta Suviyanto menjadi narasumber konsolidasi bimbingan manasik di Jakarta Selatan dan menekankan bekal agar jemaah berhaji mandiri.",
+ "tags": [
+  34,
+  1284,
+  22,
+  399,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1740/konsolidasi-bimbingan-manasik-haji-jakarta-selatan.jpg",
+   "alt": "Narasumber berpeci hitam memaparkan materi penyelenggaraan haji di depan peserta Konsolidasi Bimbingan Manasik dan Perjalanan Haji Kemenhaj Jakarta Selatan",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Pria berpeci hitam dan kemeja safari krem berbicara memegang mikrofon sambil menunjuk layar presentasi berjudul 'Dinamika/Problematika Penyelenggaraan Ibadah Umrah dan Haji'; di belakangnya bendera Merah Putih, panji Kementerian, podium berlambang DKI Jakarta; peserta berkerudung tampak dari belakang di latar depan.",
+   "evidence": "Foto sisipan resmi rilis dki.haji.go.id konsolidasi manasik: https://dki.haji.go.id/uploads/general/37cc80f3-5d29-443a-a3d6-c71c55d847b9-1794398808243.jpeg (WhatsApp 2026-11-11 19.03.49). Rilis tidak menamai orang di foto, jadi tidak dinamai di caption/alt.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1740/peserta-konsolidasi-manasik-haji-jakarta-selatan.jpg",
+   "alt": "Peserta dan pejabat berfoto bersama seusai Konsolidasi Bimbingan Manasik dan Perjalanan Haji Kemenhaj Kota Jakarta Selatan",
+   "caption": "Peserta Konsolidasi Bimbingan Manasik dan Perjalanan Haji di Kantor Wali Kota Jakarta Selatan, Rabu (11/11/2026). Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Puluhan peserta pria berpeci dan perempuan berkerudung berfoto bersama di aula, barisan depan mengepalkan tangan di dada, dua meja bertaplak hijau dengan kotak kudapan di depan; di latar belakang tampak banner bank syariah.",
+   "evidence": "Thumbnail resmi rilis dki.haji.go.id konsolidasi manasik: https://dki.haji.go.id/uploads/general/35cc97cf-2b94-403f-9aea-6636b0edffca-1794399285717.jpeg",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 498,
+ "sources": [
+  "https://dki.haji.go.id/berita/kepala-kanwil-kemenhaj-dki-jakarta-jadi-narasumber-kegiatan-konsolidasi-bimbingan-manasik-dan-perjalanan-haji-1794398903755",
+  "https://haji.go.id/berita/manasik-haji-diperkuat-jemaah-tak-boleh-bergantung-pada-kbihu-1790353275454"
+ ],
+ "haji_go_id": "dki — https://dki.haji.go.id/berita/kepala-kanwil-kemenhaj-dki-jakarta-jadi-narasumber-kegiatan-konsolidasi-bimbingan-manasik-dan-perjalanan-haji-1794398903755 (konteks: pusat 25/9 kick off manasik)",
+ "notes": "Rilis DKI tipis (tanpa kutipan langsung/angka); diperkaya kutipan Menhaj dari rilis pusat Kick Off Manasik 25/9 (kemandirian jemaah, tanazul/murur), konteks pembinaan KBIHU DKI 20 Okt (post 16738) dan kantor Kemenhaj Jaksel di Pengadegan (post 16915). Beda dari post 11 Nov 07:00 (PMHU 5/2026, praktik 10-15 menit, dam VA di Sulsel): artikel ini tidak membahas regulasi PMHU/dam, fokus konsolidasi pembimbing di Jaksel + kemandirian jemaah. Tanggal kegiatan Rabu (11/11/2026) mengikuti teks rilis (publishDate API 2026-11-10T01:08Z tampak tidak konsisten; nama file foto 2026-11-11 mendukung tanggal 11 Nov). Judul slide di foto dibaca langsung dari gambar. Thumbnail (foto bersama) dipakai sebagai sisipan, bukan utama, karena foto narasumber di depan peserta lebih menggambarkan kegiatan; banner bank syariah di latar foto sisipan (bukan travel). Materi istitaah kesehatan rakor DKI 9 Nov tidak dipakai (sudah post 17532)."
+}

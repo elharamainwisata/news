@@ -1,0 +1,47 @@
+{
+ "slot": "1940",
+ "category": 27,
+ "title": "Sumur Ghars di Dekat Quba, Sumur Madinah yang Airnya Disukai Rasulullah SAW",
+ "excerpt": "Sumur Ghars di Al-Awali, Madinah, dahulu milik Sa’ad bin Khaitsamah, airnya diriwayatkan disukai Rasulullah SAW, dan kini ditata bagi pengunjung.",
+ "tags": [
+  34,
+  171,
+  240,
+  873,
+  1289
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "sumur-ghars-madinah-mulut-batu.jpg",
+   "alt": "Mulut Sumur Ghars berdinding batu di bawah atap kubah rangka di Madinah",
+   "caption": "",
+   "seen": "mulut sumur bundar dari batu di dalam bangunan beratap kubah rangka",
+   "evidence": "SPA N2130043 (Renovated al-Ghars Well)"
+  },
+  "2": {
+   "file": "gerbang-sumur-ghars-madinah.jpg",
+   "alt": "Gerbang kayu bertuliskan Ghars Well dalam bahasa Arab dan Inggris, dilalui para pengunjung",
+   "caption": "",
+   "seen": "gerbang kayu bertulisan Bi'r Ghars / Ghars Well dengan pintu masuk-keluar",
+   "evidence": "SPA N2370746; tulisan di gerbang"
+  },
+  "3": {
+   "file": "dalam-sumur-ghars-dari-atas.jpg",
+   "alt": "Bagian dalam Sumur Ghars dilihat dari atas, dengan dinding batu melingkar dan kisi segi delapan",
+   "caption": "",
+   "seen": "lubang sumur berdinding batu dilihat dari atas, kisi segi delapan di dasar",
+   "evidence": "SPA N2524896 (Ghars Well)"
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 369,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2370746",
+  "https://www.spa.gov.sa/N2524405",
+  "https://www.spa.gov.sa/N2129922",
+  "https://saudipedia.com/en/ghars-well"
+ ],
+ "notes": "Maqam Ibrahim gugur (12564), Qiblatain/Khandaq/Tan'im/Hudaibiyah/Hijr Ismail sudah dimuat. Derajat hadits wasiat mandi (Ibnu Majah 1468) tidak diverifikasi (sunnah.com/dorar 403), diatribusikan ke SPA. Jarak SPA 2024/2025 '1.500 m selatan Nabawi' berbeda dgn SPA 2026+Saudipedia '1.500 m timur laut Quba'; dipakai yg kedua."
+}

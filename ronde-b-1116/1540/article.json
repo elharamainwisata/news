@@ -1,0 +1,37 @@
+{
+ "slot": "2026-11-16T15:40:00",
+ "category": 23,
+ "title": "Biro Umum Kemenhaj Pantau Pembangunan Gedung PLHUT Manggarai, Pusat Layanan Haji Terpadu di Flores",
+ "excerpt": "Biro Umum Kemenhaj RI memantau progres gedung PLHUT Manggarai, NTT, Kamis (12/11/2026), untuk memastikan pembangunan sesuai rencana dan standar.",
+ "tags": [34, 1226, 22, 1795, 486],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/1540/plhut-manggarai-monitoring-biro-umum-kemenhaj.jpg",
+   "alt": "Tim Biro Umum Kemenhaj berompi keselamatan dan helm proyek berdiskusi di lokasi pembangunan gedung PLHUT Manggarai yang masih ditopang perancah bambu",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Lima orang berdiri di lokasi proyek: tiga orang berompi hijau neon dan helm putih (dua pria, satu perempuan berjilbab dengan selendang tenun) mendengarkan seorang perempuan berjaket krem yang menunjuk dengan pena sambil memegang buklet, di samping pria bertopi; latar tiang beton dan bekisting bertopang bambu, langit cerah, pepohonan. 1600x900.",
+   "evidence": "Thumbnail resmi rilis ntt.haji.go.id: https://ntt.haji.go.id/uploads/general/47600538-298b-4735-a226-68c705bb8449-1794530804501.jpeg (rilis 'Biro Umum Kemenhaj RI Monitoring Pembangunan PLHUT Manggarai...')",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1116/1540/plhut-manggarai-tim-tinjau-lokasi.jpg",
+   "alt": "Rombongan Kemenhaj berompi keselamatan meninjau area lantai proyek gedung PLHUT Manggarai dengan latar perbukitan",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Empat orang (dua berhelm putih dan berompi hijau, satu perempuan berjilbab hitam berompi hijau, satu perempuan berjaket krem memegang buku catatan) berdiri di lantai proyek berpasir di antara tiang beton dan bambu penopang, latar pepohonan, menara pemancar, dan perbukitan. 901x507 (16:9).",
+   "evidence": "Foto kedua di badan rilis ntt.haji.go.id: http://ntt.haji.go.id/uploads/general/bdf1fd18-97cd-4ab2-a704-a820efac8ccd-1794530715979.png (bingkai tipis dipotong)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 478,
+ "sources": [
+  "https://ntt.haji.go.id/berita/biro-umum-kemenhaj-ri-monitoring-pembangunan-plhut-manggarai-dorong-peningkatan-kualitas-pelayanan-jemaah-1794530804509",
+  "https://haji.go.id/berita/kemenhaj-perkuat-sarana-perkantoran-melalui-optimalisasi-aset-negara-1794306397465 (konteks, tanpa link)",
+  "https://sumsel.haji.go.id/berita/kakanwil-tinjau-progres-pembangunan-plhut-kemenhaj-oku-selatan-1793765336229 (konteks, tanpa link)",
+  "jabar.haji.go.id rilis PLHUT Cimahi 30/10/2026 (konteks via link internal 16626)",
+  "post internal 16911 (PLHUT Tidore) untuk konteks Kejati"
+ ],
+ "haji_go_id": "ntt - https://ntt.haji.go.id/berita/biro-umum-kemenhaj-ri-monitoring-pembangunan-plhut-manggarai-dorong-peningkatan-kualitas-pelayanan-jemaah-1794530804509 (referenceUrl di API kosong; URL disusun dari slug)",
+ "notes": "Rilis Manggarai sangat tipis (3 paragraf, tanpa nama pejabat, tanpa progres/nilai/target); naskah menyatakannya terang-terangan dan dilengkapi konteks dari rilis pusat (150/40/110 kantor), OKU Selatan, Cimahi, Tidore. Deskripsi foto di paragraf 3 berdasarkan foto rilis yang benar-benar terlihat. Link keluar 1 (ntt.haji.go.id); link internal 18468 dan 16626. Sudut beda dari 16911 (Tidore/Kejati) dan 18468 (aset Denpasar). Foto badan rilis pertama (71314a96...) DIGUGURKAN sebagai sisipan karena adegan sama persis dengan foto utama. Calon digugurkan: tidak ada calon lain (penugasan BRIEF); rilis Kemenhaj Manggarai Magang Hub (10/11) tidak dipakai karena seremonial/rekrutmen internal."
+}

@@ -1,0 +1,45 @@
+{
+ "post_id": 20788,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "<p>Menurut Indra, pengelolaan dana haji yang masih bertumpu pada mekanisme kolektif atau satu kolam besar berpotensi membuat hasil investasi terbagi tidak merata antargenerasi jemaah. Penyebabnya, setiap jemaah punya masa tunggu dan lama pengendapan dana yang berbeda.</p>",
+   "new": "<p>Indra menyoroti pola pengelolaan yang masih mengandalkan satu kolam dana bersama. Masa antre dan lamanya uang mengendap tidak sama antara satu jemaah dan jemaah lain, sehingga menurut dia pembagian hasil investasi antargenerasi bisa menjadi timpang.</p>"
+  },
+  {
+   "old": "Saat ini tercatat sekitar 5,8 juta calon jemaah haji masih menunggu keberangkatan. Rata-rata masa tunggu administratif mencapai 26 tahun sejak jemaah menyetor dana awal Rp25 juta.",
+   "new": "Kontan menulis, antrean saat ini berisi sekitar 5,8 juta calon jemaah. Secara administratif, mereka rata-rata harus menanti 26 tahun terhitung dari penyetoran awal Rp25 juta."
+  },
+  {
+   "old": "<p>Ia menjelaskan, dalam kacamata ekonomi syariah, setoran awal yang mengendap lebih lama semestinya mendapat akumulasi nilai manfaat lebih besar lewat investasi berbasis bagi hasil. Tanpa pencatatan individual yang transparan, hasil investasi dari dana jemaah yang sudah lama menunggu berpotensi bercampur dengan dana untuk membiayai subsidi keberangkatan jemaah pada tahun berjalan.</p>",
+   "new": "<p>Dari sudut ekonomi syariah, kata Indra, uang yang lebih lama tersimpan layak menghimpun nilai manfaat lebih banyak melalui investasi berpola bagi hasil. Ia mengingatkan, ketiadaan catatan per orang yang terbuka membuka peluang hasil kelolaan milik pengantre lama tercampur dengan dana penopang subsidi bagi jemaah yang berangkat pada tahun berjalan.</p>"
+  },
+  {
+   "old": "<p>Indra turut menyinggung soal likuiditas. Dalam Rencana Kerja dan Anggaran Tahunan (RKAT) BPKH 2026, proyeksi nilai manfaat tahun berjalan berada di kisaran Rp12 triliun, yang menjadi batas maksimal untuk membiayai komponen subsidi Biaya Penyelenggaraan Ibadah Haji (BPIH). Pemakaian di atas batas itu, kata dia, berisiko menggerus dana pokok setoran awal jemaah.</p>",
+   "new": "<p>Soal likuiditas, Indra menyebut Rencana Kerja dan Anggaran Tahunan (RKAT) BPKH 2026 memproyeksikan nilai manfaat tahun berjalan sekitar Rp12 triliun. Angka itu merupakan plafon untuk menutup komponen subsidi Biaya Penyelenggaraan Ibadah Haji (BPIH). Bila terlampaui, dana pokok yang terkumpul dari setoran awal jemaah berisiko tergerus.</p>"
+  },
+  {
+   "old": "<p>Hasil uji ketahanan likuiditas untuk periode Juli 2026 hingga Desember 2027 juga menunjukkan perlunya mitigasi struktural. Dengan penempatan dana per 30 September 2026 sekitar Rp36 triliun, kewajiban likuiditas setara empat kali biaya musim haji berjalan berpotensi mendorong penjualan Surat Berharga Syariah Negara (SBSN) hingga sekitar Rp44 triliun.</p>",
+   "new": "<p>Ia juga memaparkan uji ketahanan likuiditas periode Juli 2026 sampai Desember 2027, yang menurutnya menuntut langkah mitigasi struktural. Penempatan dana per 30 September 2026 berada di kisaran Rp36 triliun. Jika kewajiban likuiditas diterapkan ketat hingga empat kali biaya musim haji berjalan, penjualan Surat Berharga Syariah Negara (SBSN) berpotensi mencapai sekitar Rp44 triliun.</p>"
+  },
+  {
+   "old": "<!-- wp:paragraph --><p>Di sisi lain, BPKH kembali meraih opini Wajar Tanpa Pengecualian (WTP) dari Badan Pemeriksa Keuangan atas Laporan Keuangan Konsolidasian Tahun 2025. Opini itu menjadi WTP kedelapan berturut-turut sejak BPKH beroperasi.</p><!-- /wp:paragraph -->",
+   "new": ""
+  },
+  {
+   "old": "Hingga berita ini disusun, usulan rekening individual dan skema <em>fully funded</em> masih berupa gagasan dan belum ditetapkan sebagai kebijakan.",
+   "new": "Dalam keterangan terbaru ini, rekening individual dan skema <em>fully funded</em> masih disampaikan sebagai usulan Indra."
+  },
+  {
+   "old": "Simpan bukti setoran dan pastikan data porsi sesuai dokumen pendaftaran, karena pembahasan soal cara pembagian nilai manfaat masih akan berlanjut.",
+   "new": "Simpan pula bukti setoran dan pastikan data porsi sesuai dengan dokumen pendaftaran."
+  }
+ ],
+ "title_new": "Anggota BPKH Usulkan Rekening Individual Dana Haji agar Nilai Manfaat Ikut Lama Antre",
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "tumpukan-uang-rupiah-dana-haji.jpg: tiga bundel uang Rp100.000 berpita Rp10.000.000 di latar hitam, tanpa orang/nama travel (Pexels). GAGAL terhadap aturan 26 Nov (gambar utama artikel haji wajib identik haji); lihat ganti_foto.",
+ "ganti_foto": "Artikel dana haji: ganti gambar utama dengan foto rombongan haji khas Armuzna (bukan yang dipakai 7 hari terakhir, tanpa nama travel/KBIHU), tanpa caption bila foto Elharamain; foto uang boleh dibuang. Bila tidak ada pengganti, keputusan Pemred (preseden BPKH sebelum 26 Nov memakai foto uang). Dicek 06:37: thumbnail Armuzna haji.go.id yang paling cocok (tenda Arafah d3619be7, rombongan Mina 5bbdd402, antrean ihram 53f302f9) memuat nama KBIHU/travel lain di syal/ihram -> jangan dipakai; belum ada kandidat bersih siap pasang.",
+ "catatan": "Dicek live Kontan (Rabu 2/12/2026 18:09): jabatan Indra Gunawan, 5,8 juta antre, 26 tahun, Rp25 juta, kutipan 'Sistem kolektif...' persis, algoritma anak tangga, fully funded, RKAT 2026 Rp12 T, uji likuiditas Juli 2026-Des 2027, Rp36 T per 30/9, SBSN Rp44 T, Pasal 10 f UU 34/2014, Ijtima Ulama VIII 2024. Sumber tunggal media; bpkh.go.id tak terbaca; gagasan serupa Indra (Agustus) ada di artikel internal 400 ribu data. Salinan kalimat Kontan ditulis ulang; paragraf WTP (kabar lama) dan kalimat spekulatif dihapus. Link keluar 1 (Kontan, hidup); 2 internal 200. Topik: dana haji lintas reguler & khusus, dinilai LAIN - tetapi angka (Rp25 juta, subsidi BPIH) condong haji reguler; bila Pemred menghitungnya HAJI REGULER, jatah hari ini sudah dipakai 20803 sehingga harus ditahan."
+}

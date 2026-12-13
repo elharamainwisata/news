@@ -1,0 +1,23 @@
+{
+ "post_id": 19174,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "disampaikan Nasaruddin dalam keterangan tertulis di Jakarta,",
+   "new": "disampaikan Nasaruddin dalam keterangannya di Jakarta,"
+  },
+  {
+   "old": "Antara mencatat, di luar zakat masih ada 32 sumber dana sosial keagamaan lain, seperti wakaf, infak, sedekah, hibah, dan wasiat, yang bila dijumlahkan potensinya melampaui Rp1.200 triliun setahun.",
+   "new": "Ia meminta zakat ditempatkan dalam ekosistem dana umat yang lebih luas, yang menurut Antara mencakup 32 sumber pendanaan lain dengan total potensi lebih dari Rp1.200 triliun per tahun."
+  },
+  {
+   "old": "Hingga berita ini disusun, sembilan langkah tersebut masih berupa arahan Menag dan belum disertai jadwal pelaksanaan atau aturan turunan.",
+   "new": "Hingga berita ini disusun, keterangan Menag belum menyebut jadwal pelaksanaan maupun aturan turunan dari sembilan langkah tersebut."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama infak-rupiah-kotak-amal.jpg (1600x900, Pexels 38429806): close-up tangan sawo matang berlengan abu-abu memasukkan uang Rp100.000 ke celah kotak donasi bertutup hitam, latar gelap bergaris, tanpa wajah/logo -> LOLOS (tanpa caption, konsep dana umat/zakat, bukan foto tokoh). Tidak ada gambar sisipan.",
+ "catatan": "Topik LAIN (kebijakan Kemenag dana umat), bukan haji reguler; tanpa nama travel. Fakta dicek ke Antara 5866767 (diambil ulang) dan Kompas (raw/menag.html): sembilan langkah dan urutannya, Rp327 triliun, 2,12 persen, >Rp1.200 triliun, 32 sumber pendanaan lain, contoh minimarket, UPZ, SOP+digitalisasi, penindakan oknum, konsumtif vs produktif, pengukuran dampak/pendampingan, literasi, Satu Data/DTSEN, Jumat 20/11/2026 cocok; dua kutipan langsung persis (kutipan berisi 'secara keseluruhan' dibiarkan). Perbaikan: 'keterangan tertulis' -> 'keterangannya' (sumber tidak menyebut tertulis); paragraf 32 sumber dirapikan karena sumber tidak menyebut wakaf/infak/sedekah/hibah/wasiat sebagai rincian 32 sumber itu; paragraf kehati-hatian dibuat sebagai fakta ketiadaan keterangan, bukan klaim. Link keluar 1 (Antara, halaman yang dikutip); 2 link internal tidak dicek isinya. Kalimat pengganti sudah dilint (tanpa frasa terlarang)."
+}

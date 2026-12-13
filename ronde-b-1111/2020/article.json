@@ -1,0 +1,38 @@
+{
+ "slot": "2026-11-11T20:20:00",
+ "category": 28,
+ "title": "Tidur Separuh Malam, Bangun Sepertiganya: Renungan Salat Malam Nabi Dawud bagi Jemaah di Tanah Suci",
+ "excerpt": "Hadis Bukhari tentang salat malam Nabi Dawud mengajarkan tahajud yang seimbang: tidur separuh malam, bangun sepertiganya, bekal jemaah di Tanah Suci.",
+ "tags": [
+  34,
+  113,
+  692,
+  218
+ ],
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/2020/tahajud-jemaah-pelataran-masjidil-haram.jpg",
+   "alt": "Jemaah pria dan wanita berdiri dalam saf salat malam di pelataran Masjidil Haram dengan latar gedung Abraj Al-Bait",
+   "caption": "Foto: Dokumentasi Elharamain Wisata",
+   "seen": "Malam hari, sekitar belasan jemaah (pria berpeci putih di saf depan kiri, wanita bermukena hitam/putih bermasker di kanan) berdiri bersedekap salat di atas karpet hijau pelataran Masjidil Haram; latar gedung-gedung tinggi Abraj Al-Bait dan dinding marmer masjid. Tanpa close-up wajah, tanpa anak-anak.",
+   "evidence": "Drive perpustakaan Elharamain, subfolder 'Tahajjud Makkah' (1WhPxyeMxTSkJ6k44eKrXp5xE9aqkG0tU), file IMG_4142.JPG (id 1ndtpRIoiBhAqIQCs6fwTT47CS2cCoIvP); crop 16:9 1600x900",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/2020/jemaah-salat-malam-masjidil-haram.jpg",
+   "alt": "Barisan jemaah wanita bermukena salat malam di pelataran Masjidil Haram di bawah menara yang diterangi lampu",
+   "caption": "Foto: Dokumentasi Elharamain Wisata",
+   "seen": "Foto tegak 4:5: barisan jemaah wanita bermukena (bermasker, berkalung ID card) berdiri dalam saf salat di karpet hijau pelataran Masjidil Haram pada malam hari, dinding marmer dan menara masjid berlampu di kiri atas, tas jemaah di lantai.",
+   "evidence": "Drive subfolder 'Tahajjud Makkah', file IMG_3840.JPG (id 1HTTi5_tMVS1bSteQxzajB0Xykt-EWcU2); crop 4:5 1080x1350",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "sources": [
+  "https://islam.nu.or.id/syariah/jangan-malas-shalat-tahajud-ini-7-keutamaan-orang-yang-melaksanakannya-qye0M"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sumber tunggal NU Online (Ahmad Dirgahayu Hidayat, 14/8/2026) yang mengutip Shahih al-Bukhari, Fadhlu Qiyamil Lail wat Tahajjud (al-Ajurri), dan Fathul Bari. Topik salat malam/tahajud belum ada di Hikmah 14 hari. Link internal: post 15934 (judul lamanya memuat tanggal grup; teks link sengaja tanpa tanggal). Hadis teguran kepada Abdullah bin Amr ditulis mengikuti terjemahan NU Online ('bangun malam tetapi tidak bertahajud'); redaktur boleh cek redaksi aslinya di Bukhari. Foto Tahajjud Makkah: tidak bisa memverifikasi via API publik apakah IMG_4142/IMG_3840 dipakai 7 hari terakhir (media API 401) - mohon dicek. Calon digugurkan: renungan doa/zikir bersama (mirip doa keluar rumah 17229), khutbah NU Online umum (sudah sering dipakai, ikhlas/ibadah bukan transaksi).",
+ "content_file": "content.html",
+ "word_count": 510
+}

@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-16T13:00:00",
+ "category": 29,
+ "title": "Dua Hari Berturut-turut, Kemenhaj Kabupaten Gorontalo Dampingi Calon Haji 2027 Urus Paspor",
+ "excerpt": "Kemenhaj Kabupaten Gorontalo kembali mendampingi calon jemaah haji 2027 mengurus paspor di Kantor Imigrasi Gorontalo, fokus pada kecocokan data identitas.",
+ "tags": [
+  34,
+  182,
+  2074,
+  1711,
+  1698
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/1300/pendampingan-paspor-calon-jemaah-haji-gorontalo.jpg",
+   "alt": "Jajaran Kemenhaj Kabupaten Gorontalo dan calon jemaah haji berfoto di ruang layanan Kantor Imigrasi Gorontalo",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Enam orang (dua pria berjas hitam bersarung, dua pria berkemeja, dua perempuan berjilbab) berpose bersama di ruang layanan kantor imigrasi dengan papan 'Counter 1' dan poster layanan izin tinggal; crop 16:9 dari 1600x1200, kepala utuh, ujung kaki sedikit terpotong.",
+   "evidence": "thumbnail rilis https://gorontalo.haji.go.id/uploads/general/dc1580d3-f006-4cc3-87e2-7653e7651c41-1794461123268.jpeg (rilis 12/11 pendampingan paspor)",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/1300/pengurusan-paspor-kantor-imigrasi-gorontalo.jpg",
+   "alt": "Calon jemaah haji Kabupaten Gorontalo didampingi petugas saat mengurus paspor",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Petugas berjilbab bermasker duduk di meja layanan, perempuan berseragam krem dan pria berseragam berdiri, jemaah lansia bermasker berpeci di kanan; ada standee 'Survey IKM' dan poster persyaratan paspor; 1050x591 (16:9).",
+   "evidence": "thumbnail rilis gorontalo.haji.go.id tingkatkan-kesiapan-administrasi-jemaah-kemenhaj-kab-gorontalo-terus-lakukan-pendampingan-paspor-1794384998973 (pendampingan paspor 11/11, Kantor Imigrasi Kelas I TPI Gorontalo)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 473,
+ "sources": [
+  "https://gorontalo.haji.go.id/berita/kemenhaj-kab-gorontalo-lanjutkan-pendampingan-paspor-kasi-bina-dan-layanan-haji-turun-langsung-dampingi-jemaah-1794461123273",
+  "gorontalo.haji.go.id (tanpa link) rilis 11/11 pendampingan paspor Kab. Gorontalo & rilis Bone Bolango pendampingan paspor"
+ ],
+ "haji_go_id": "gorontalo https://gorontalo.haji.go.id/berita/kemenhaj-kab-gorontalo-lanjutkan-pendampingan-paspor-kasi-bina-dan-layanan-haji-turun-langsung-dampingi-jemaah-1794461123273",
+ "notes": "Rilis utama tipis (tanpa angka jemaah), dilengkapi dua rilis pendampingan paspor sejenis di Gorontalo 11/11 (Kab. Gorontalo & Bone Bolango) sebagai konteks, sebut nama tanpa link. Cadangan kalteng Pulang Pisau-BSI tidak dipakai: isi hanya 4 paragraf dan topiknya (pelunasan via BSI) mirip slot 07:40 Balangan-BSI. Foto sisipan dari rilis 11/11 (rilis lain Kemenhaj Kab. Gorontalo, sesi sebelumnya), ada stetoskop di meja; identitas lokasi dari rilis. Wajah jemaah lansia terlihat (bermasker), bukan close-up."
+}

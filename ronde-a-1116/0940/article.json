@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-16T09:40:00",
+ "category": 27,
+ "title": "Perpustakaan Makkah, Gedung di Lahan Rumah Kelahiran Rasulullah SAW yang Tertutup bagi Ziarah",
+ "excerpt": "Maktabah Makkah Al-Mukarramah diyakini berdiri di lahan rumah kelahiran Rasulullah SAW. Saudi memasang imbauan agar tak dikunjungi dengan niat ibadah.",
+ "tags": [
+  34,
+  176,
+  171,
+  1296
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/0940/perpustakaan-makkah-al-mukarramah-tempat-kelahiran-nabi.jpg",
+   "alt": "Gedung Maktabah Makkah Al-Mukarramah di sebelah timur Masjidil Haram, diyakini berdiri di lahan rumah kelahiran Rasulullah SAW",
+   "caption": "",
+   "seen": "Gedung dua lantai bercat kuning dengan jendela kayu cokelat, papan nama 'مكتبة مكة المكرمة / Makkah al Mukarramah Library Established in 1370 H' di atas pintu kayu berukir, dua papan biru (imbauan dan foto interior perpustakaan) mengapit pintu, tangga marmer dan pelataran di depan, langit biru; tanpa orang. Kredit kecil 'Foto: Richard M/CC BY' di pojok kanan bawah.",
+   "evidence": "Wikimedia Commons File:Site of the birthplace of the Prophet Muhammad, Mecca, Saudi Arabia.jpg (Richard Mortel, Des 2020, CC BY 2.0, Category:Makkah al-Mukarramah Library); papan nama di foto sendiri menulis Makkah al Mukarramah Library",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/0940/papan-imbauan-perpustakaan-makkah.jpg",
+   "alt": "Papan imbauan di Perpustakaan Makkah dalam tujuh bahasa yang menyatakan kunjungan dengan niat ibadah tidak disyariatkan",
+   "caption": "",
+   "seen": "Papan biru Presidensi (logo Vision 2030 dan logo Presidensi, www.pv.gov.sa) berisi imbauan dalam bahasa Arab, Inggris ('Dear Pilgrim! Visiting this library as an act of worship is not approved by Shariah because there is no evidence to prove that.'), Persia, Turki, Urdu, Bengali, Hindi, terpasang di dinding krem. Kredit kecil 'Foto: Richard M/CC BY' kanan bawah.",
+   "evidence": "Wikimedia Commons File:Admonitions at the site of the birthplace of the Prophet Muhammad, Mecca, Saudi Arabia.jpg (Richard Mortel, Des 2020, CC BY 2.0, Category:Makkah al-Mukarramah Library)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 413,
+ "sources": [
+  "https://jatim.nu.or.id/rehat/pesan-menohok-saat-berkunjung-ke-maktabah-makkah-al-mukarramah-k8fTN (link keluar satu-satunya)",
+  "https://ihram.republika.co.id/berita/qwsibg313/dar-maulid-alnabi-kini-jadi-perpustakaan-di-mekkah (disebut nama, tanpa link)",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-6765061/mampir-ke-bangunan-yang-disebut-sebut-tempat-kelahiran-nabi-muhammad-saw (disebut nama, tanpa link)",
+  "Teks papan imbauan dibaca langsung dari foto Wikimedia (Richard Mortel, Des 2020)"
+ ],
+ "haji_go_id": "tidak (evergreen Sejarah Islam)",
+ "notes": "Topik evergreen Sejarah Islam; belum pernah ditulis (cek judul_14hari, REST categories=27 per_page=100, search 'perpustakaan makkah', 'tempat lahir', 'kelahiran Rasulullah', 'Maktabah'). Tahun berdiri: papan nama & NU Online Jatim 1370 H, Republika (Ensiklopedi Haji dan Umrah, KH Ahmad Chodri Romli) 1371 H/1950 M - perbedaan disebut di naskah. Kutipan Ahmad Kartono (Konsultan Ibadah Haji Daker Makkah) dari NU Online Jatim 19/4/2023, waktu wawancara tidak disebut ('kala itu'). Nama 'Khaizuran' ditulis NU Online; Republika menulis 'Khakzaran'. Gambar: Wikimedia CC BY 2.0 (Richard Mortel) dengan kredit kecil 15 px di dalam gambar sesuai aturan landmark; caption WP dikosongkan; tidak ada foto gedung ini di Drive perpustakaan tematik (subfolder tak bernama perpustakaan/kelahiran Nabi). Dua gambar belum dipakai 7 hari terakhir (cek paket ronde 1112-1114 + featured 15 Nov). Link internal: Rumah Khadijah (14294), Mahbas Jin (10355). Tag: 34, 176 makkah, 171 Sejarah Islam, 1296 ziarah makkah. CALON DIGUGURKAN: (1) Sumur Raumah/Bir Utsman - foto Wikimedia satu-satunya hanya gerbang kebun Kementerian Pertanian, sumur tak terlihat (gagal gerbang gambar, sama seperti penilaian 12 Nov); harga dan riwayat juga berbeda-beda antarsumber; (2) Masjid Abu Dzar/Masjid Sajdah dan Masjid Al-Mustarah Madinah - foto Wikimedia buram/diambil dari balik kaca bus, identitas lemah; (3) Masjid Namirah - sudah dibahas cukup rinci di artikel Arafah 29 Okt (16463)."
+}

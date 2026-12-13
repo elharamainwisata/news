@@ -1,0 +1,43 @@
+{
+ "slot": "2026-11-13T21:40:00",
+ "category": 31,
+ "title": "Masjid Agung Demak, Wisata Religi Peninggalan Raden Patah dengan Saka Tatal Sunan Kalijaga",
+ "excerpt": "Masjid Agung Demak peninggalan Raden Patah dan Wali Songo menyimpan saka tatal Sunan Kalijaga, Pintu Bledheg, serta kompleks makam raja-raja Demak.",
+ "tags": [
+  34,
+  53,
+  196,
+  724,
+  1806
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/2140/masjid-agung-demak-tampak-depan.jpg",
+   "alt": "Bangunan Masjid Agung Demak beratap limas bersusun tiga dilihat dari pelataran, dengan pengunjung berjalan di halaman",
+   "caption": "",
+   "seen": "Masjid beratap tumpang tiga sirap gelap dengan serambi berhias umbul-umbul merah putih, utuh dari atap sampai lantai, pelataran luas berisi pengunjung berjalan (tidak ada close-up wajah), papan informasi dan tiang lampu hias; langit biru; kredit kecil 'Foto: Hastosuprayogo/CC BY-SA' kanan bawah.",
+   "evidence": "Wikimedia Commons 'File:Masjid Agung Demak.jpg' oleh Hastosuprayogo, lisensi CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Masjid_Agung_Demak.jpg); kredit di dalam gambar sesuai aturan MASJID",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1113/2140/serambi-masjid-agung-demak.jpg",
+   "alt": "Serambi Masjid Agung Demak dengan tiang-tiang kayu berukir gelap, plafon kayu, dan lampu gantung",
+   "caption": "",
+   "seen": "Interior serambi terbuka berlantai marmer mengilap, deretan tiang kayu hitam berukir di atas umpak marmer, plafon kayu cokelat, dua lampu gantung, bedug tampak di kejauhan; tanpa orang di fokus; kredit kecil 'Foto: Darmas/CC BY-SA' kanan bawah.",
+   "evidence": "Wikimedia Commons 'File:Sisi Depan Serambi Masjid Agung Demak Kab.Demak Prop.Jateng Indonesia.jpg' oleh DARMAS BS 9, CC BY-SA 4.0",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 464,
+ "sources": [
+  "https://regional.kompas.com/read/2022/01/12/182613778/sejarah-masjid-agung-demak-tahun-berdiri-ciri-khas-dan-foto?page=all",
+  "https://travel.kompas.com/read/2022/04/07/203100727/masjid-agung-demak-salah-satu-masjid-tertua-yang-dibangun-wali-songo-?page=all",
+  "https://www.detik.com/jateng/budaya/d-6710328/sejarah-masjid-agung-demak-masjid-yang-digunakan-wali-songo-berkumpul",
+  "https://travel.detik.com/domestic-destination/d-2966932/masjid-agung-demak-konon-dibangun-wali-songo-dalam-semalam",
+  "https://travel.detik.com/domestic-destination/d-2968870/4-soko-guru-peninggalan-wali-songo-yang-legendaris"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Demak belum pernah ditulis (cek judul 14 hari + search situs 'demak' hanya 17041 Kudus). Foto: Pexels/Unsplash tidak terbaca dari lingkungan ini (pexels kosong, unsplash 307), Wikimedia CC0/PD foto modern tidak ada -> pakai CC BY-SA dengan kredit kecil 13px di gambar (pengecualian aturan MASJID). Caption WP kosong. Jam buka museum (artikel detik 2015) sengaja tidak ditulis karena kedaluwarsa. Kisah 'dibangun semalam' ditandai sebagai tradisi lisan. Kandidat lain yang dipertimbangkan: Masjid Cheng Ho Surabaya, Masjid Sultan Suriansyah Banjarmasin, Selimiye Edirne (ditunda; Demak dipilih karena sumber allowlist lengkap dan foto masjid asli tersedia). Delapan tiang serambi 'Saka Majapahit' disebut sumber, tetapi foto sisipan hanya diberi alt 'serambi' (tidak diklaim sebagai Saka Majapahit)."
+}

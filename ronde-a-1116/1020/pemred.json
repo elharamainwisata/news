@@ -1,0 +1,31 @@
+{
+ "post_id": 18518,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "program ini dirancang agar generasi muda tidak menunda perencanaan haji hingga usia senja.",
+   "new": "program ini ingin siswa memikirkan rencana berhaji sejak remaja, bukan menunggu hari tua."
+  },
+  {
+   "old": "Djumadi memaparkan peran Kemenhaj, alur pendaftaran, hingga setoran awal Rp25 juta yang menjadi syarat mendaftar haji reguler. Ia mengaitkannya dengan panjangnya masa tunggu.",
+   "new": "Dalam paparannya, Djumadi mengenalkan tugas Kemenhaj dan langkah-langkah mendaftar haji reguler, termasuk setoran awal sebesar Rp25 juta. Ia mengaitkan materi itu dengan panjangnya masa tunggu."
+  },
+  {
+   "old": "Rilis tersebut mencatat kuota haji Maluku tahun 2027 hanya 587 kursi. Sementara itu, 16.476 warga Maluku masih menunggu giliran berangkat.",
+   "new": "Menurut rilis tersebut, Maluku hanya mendapat 587 kursi pada kuota haji 2027, padahal antrean di provinsi itu mencapai 16.476 orang."
+  },
+  {
+   "old": "Dalam sesi itu, Djumadi juga memperagakan cara mengecek perkiraan tahun keberangkatan melalui aplikasi Satu Haji.",
+   "new": "Djumadi juga menunjukkan langsung kepada siswa cara melihat estimasi tahun berangkat lewat aplikasi Satu Haji."
+  },
+  {
+   "old": "Kegiatan dipimpin Kepala Bagian Tata Usaha Kanwil Kemenhaj Maluku, H. Abd. Rahman Sely, selaku ketua panitia.",
+   "new": "Ketua panitia kegiatan ini adalah H. Abd. Rahman Sely, Kepala Bagian Tata Usaha Kanwil Kemenhaj Maluku."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (1600x900): Kakanwil berpeci dan berjas berbicara dengan mikrofon di aula, spanduk 'Kemenhaj Goes to School ... MAN Ambon' di kiri, layar slide 'Tri Sukses Haji' di kanan, siswi berjilbab putih membelakangi kamera - LOLOS (foto resmi rilis, sesuai subjek). Sisipan (472x590): potret setengah badan pria berpeci, jas dan dasi kupu-kupu memegang mikrofon, papan nama 'DJUMADI WALI' - LOLOS (identitas tertulis, caption 'Foto: Kementerian Haji dan Umrah RI' benar; resolusi kecil tapi tajam).",
+ "catatan": "Sumber diambil ulang via API maluku.haji.go.id (terbit 12/11/2026). Cocok: Kamis (12/11/2026), tema, nama/jabatan Djumadi Wali, Rouslim Razad Musaad (Plt Kepala MAN), Abd. Rahman Sely (Kabag TU, ketua panitia), Auralita Rifaya Mowine kelas XI IPA 1, setoran Rp25 juta, usia 12 tahun, antrean ~26 tahun, kuota 2027 587, antrean 16.476; semua kutipan langsung adalah potongan persis rilis. Perbaikan: 5 kalimat yang hampir menyalin rilis ditulis ulang (D). Link keluar 1 (rilis, slug valid via API); 2 link internal hidup (200). Judul 86, excerpt 154 karakter. Tanpa frasa terlarang/em dash. Catatan: nama siswi (anak) dari rilis tetap dimuat; redaktur boleh menghapus bila keberatan."
+}

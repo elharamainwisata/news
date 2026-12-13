@@ -1,0 +1,44 @@
+{
+ "post_id": 20772,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "<p>Menteri Agama RI Nasaruddin Umar hadir dalam forum itu sebagai anggota dewan pengawas. Menurut rilis Kementerian Agama, Kerajaan Arab Saudi mengangkat Nasaruddin sebagai salah satu anggota Dewan Pengawas Lembaga Hadis Raja Salman sejak 2019.</p>",
+   "new": "<p>Menteri Agama RI Nasaruddin Umar hadir dalam forum itu sebagai anggota dewan pengawas. Menurut Tenaga Ahli Menteri Agama Bunyamin Yafid dalam keterangan Kementerian Agama pada Senin (30/11/2026), Kerajaan Arab Saudi telah mengangkat Nasaruddin sebagai salah satu anggota Dewan Pengawas Lembaga Hadis Raja Salman sejak 2019.</p>"
+  },
+  {
+   "old": "<p>Lembaga bernama resmi <em>Mujamma’ Khadimul Haramain asy-Syarifain al-Malik Salman lil Hadits an-Nabawi asy-Syarif</em> itu berkedudukan di Madinah dan dipimpin Direktur Eksekutif Rabah bin Ramadhan Al-Anazi. Lembaga ini bertanggung jawab langsung kepada Raja Arab Saudi, tidak berada di bawah kementerian. Misinya menghimpun, mengklasifikasi, memverifikasi, meneliti, dan mengkaji hadis secara ilmiah.</p>",
+   "new": "<p>Nama resmi lembaga itu <em>Mujamma’ Khadimul Haramain asy-Syarifain al-Malik Salman ibn Abdul Aziz Alu Su’ud lil Hadits an-Nabawi asy-Syarif</em>. Berkedudukan di Madinah di bawah pimpinan Direktur Eksekutif Rabah bin Ramadhan Al-Anazi, institusi ini tidak bernaung pada kementerian mana pun dan bertanggung jawab kepada Raja Arab Saudi secara langsung. Tugas pokoknya berkisar pada penghimpunan, pengelompokan, pengujian, serta penelitian ilmiah atas hadis.</p>"
+  },
+  {
+   "old": "<p>Nasaruddin mengatakan ditjen baru itu antara lain akan mengoptimalkan peran AI untuk meningkatkan pemahaman umat terhadap sumber rujukan ajaran Islam yang otoritatif. Ia menilai umat Islam Indonesia berpeluang besar memetik manfaat dari program tersebut.</p>",
+   "new": "<p>Salah satu tugas unit baru tersebut, kata Nasaruddin, adalah memaksimalkan AI supaya umat lebih memahami rujukan ajaran Islam yang otoritatif. Dengan penduduk yang mayoritas muslim, Indonesia menurut dia punya peluang besar ikut merasakan manfaat program itu.</p>"
+  },
+  {
+   "old": "Meski begitu, ia mengingatkan bahwa hasil keluaran AI tidak bisa dijadikan sandaran mutlak.",
+   "new": "Walau demikian, Nasaruddin memberi batas: jawaban yang dihasilkan mesin belum boleh dipegang begitu saja tanpa rujukan yang otoritatif."
+  },
+  {
+   "old": "<p>Dalam konferensi itu, Nasaruddin memaparkan gagasan berjudul <em>Kecerdasan Buatan: Kebutuhan Zaman dan Amanah Umat</em>. Menurut dia, AI kini sudah menyentuh proses berpikir, dari menulis, menganalisis, menerjemahkan, hingga mengajukan usulan, sehingga dampaknya merembet ke pendidikan, ekonomi, media, fatwa, dan dakwah. Dari sisi keilmuan syariat, teknologi ini dinilai dapat membantu mengindeks khazanah <em>turats</em>, men-<em>tahqiq</em> manuskrip, menelusuri korpus teks besar, dan mempercepat penerjemahan.</p>",
+   "new": "<p>Di forum tersebut, Menag membawakan gagasan berjudul <em>Kecerdasan Buatan: Kebutuhan Zaman dan Amanah Umat</em>. Ia menyoroti AI yang sekarang ikut masuk ke ranah berpikir, mulai dari menyusun tulisan sampai memberi usulan. Pengaruhnya, kata dia, terasa pada pendidikan, kegiatan ekonomi, pemberitaan, urusan fatwa, serta dakwah. Untuk studi syariat, AI dipandang bisa dipakai mengindeks warisan keilmuan <em>turats</em>, membantu penyuntingan ilmiah (<em>tahqiq</em>) naskah, mencari data dalam kumpulan teks berukuran besar, dan memperlancar penerjemahan. Akses ilmu bagi kalangan yang terbatas secara kelembagaan juga bisa diperluas.</p>"
+  },
+  {
+   "old": "<p>Forum juga memetakan sejumlah risiko. Di antaranya rekayasa suara, gambar, dan video yang bisa memicu disinformasi, kekeliruan mesin saat menjawab persoalan keagamaan yang semestinya menjadi ranah fatwa dan ijtihad kolektif, serta melemahnya tradisi <em>talaqqi</em> dan sanad bila umat bergantung pada jawaban instan. Bias nilai, privasi, dan ketimpangan penguasaan teknologi turut disorot.</p>",
+   "new": "<p>Sisi rawannya ikut dibahas. Suara, gambar, dan video hasil rekayasa dikhawatirkan menyulut disinformasi. Mesin juga bisa keliru menjawab soal agama yang mestinya diputuskan lewat fatwa dan ijtihad bersama para ulama. Jika umat terbiasa dengan jawaban serba cepat, tradisi berguru langsung (<em>talaqqi</em>), mata rantai sanad, dan kesabaran belajar terancam melemah. Persoalan bias nilai, privasi, serta penguasaan teknologi yang timpang masuk dalam daftar yang sama.</p>"
+  },
+  {
+   "old": "<p>Karena itu, Nasaruddin menyebut ditjen khusus AI diperlukan agar pemanfaatan teknologi tetap berada dalam koridor <em>maqashid syariah</em> dan prinsip <em>tatsabbut</em>, yakni verifikasi kepada sumber asli dan ahlinya. Menag dijadwalkan kembali ke Tanah Air pada 4 Desember 2026.</p>",
+   "new": "<p>Atas pertimbangan itu, Menag memandang ditjen khusus AI penting agar teknologi dipakai selaras dengan tujuan syariat (<em>maqashid syariah</em>) dan prinsip <em>tatsabbut</em>, yaitu mengecek ulang ke sumber asli serta orang yang ahli. Ia juga menyebut perlunya literasi digital yang beradab dan kerja sama antara pakar keilmuan dan pegiat teknologi. Menag dijadwalkan kembali ke Tanah Air pada 4 Desember 2026.</p>"
+  },
+  {
+   "old": "<p>Pembahasan etika AI di lingkungan keilmuan Islam Saudi juga pernah mengemuka saat <a href=\"https://news.elharamainwisata.com/universitas-islam-madinah-usulkan-panduan-syariah-pemakaian-ai-fatwa-wajib-diawasi-ahli/\">Universitas Islam Madinah mengusulkan panduan syariah pemakaian AI</a>.</p>",
+   "new": "<p>Di kota yang sama, forum mahasiswa Fakultas Syariah <a href=\"https://news.elharamainwisata.com/universitas-islam-madinah-usulkan-panduan-syariah-pemakaian-ai-fatwa-wajib-diawasi-ahli/\">Universitas Islam Madinah merekomendasikan panduan syariah pemakaian AI</a>, dengan pengawasan ahli untuk urusan fatwa.</p>"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "utama-dewan-pengawas-lembaga-hadis-raja-salman-madinah.jpg: sebelas ulama berjajar, Nasaruddin Umar berpeci hitam, latar bertuliskan Arab nama lembaga hadis, 'pertemuan ketujuh dewan pengawas', Madinah 2 Desember 2026; kredit 'Foto: Kemenag'. LOLOS (identitas tertulis di latar).",
+ "catatan": "Dicek live kemenag.go.id/api/articles/FcTp0 (2/12: kesepakatan ditjen AI, tanggal 30/11-2/12, Gedung Pertemuan Malik Salman, dua kutipan persis, judul gagasan, risiko, jadwal pulang 4/12) dan FHbYa (30/11: nama lembaga, Rabah Al-Anazi, anggota sejak 2019 menurut Bunyamin Yafid). Banyak paragraf nyaris menyalin rilis -> ditulis ulang; nama resmi lembaga dilengkapi; atribusi 2019 diperbaiki; paragraf silang Universitas Islam Madinah dirapikan (isi dicek di artikel internal, HTTP 200). Link keluar 1 (rilis FcTp0, hidup)."
+}

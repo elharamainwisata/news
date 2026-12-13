@@ -1,0 +1,28 @@
+{
+ "post_id": 20039,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Sebagaimana disampaikan dalam <a href=\"https://haji.go.id/berita/kemenhaj-jajaki-peluang-pasok-produk-perikanan-indonesia-untuk-konsumsi-jemaah-haji-dan-umrah-1795745461921\">rilis resmi Kementerian Haji dan Umrah</a>, pertemuan itu mempertemukan Direktorat Jenderal Pengembangan Ekosistem Ekonomi Haji dan Umrah (PE2HU) dengan Direktorat",
+   "new": "Menurut <a href=\"https://haji.go.id/berita/kemenhaj-jajaki-peluang-pasok-produk-perikanan-indonesia-untuk-konsumsi-jemaah-haji-dan-umrah-1795745461921\">rilis resmi Kementerian Haji dan Umrah</a>, penjajakan itu dibahas Direktorat Jenderal Pengembangan Ekosistem Ekonomi Haji dan Umrah (PE2HU) bersama Direktorat"
+  },
+  {
+   "old": "serta ikan hasil tangkapan laut. Rilis itu mencatat satu kendala, yakni konsumen di Arab Saudi belum terbiasa dengan jenis ikan tertentu seperti patin, sehingga produknya perlu dikenalkan dan disesuaikan lebih dulu.",
+   "new": "serta berbagai hasil perikanan tangkap. Salah satu tantangan yang mengemuka ialah sejauh mana konsumen mengenal jenis ikan tertentu seperti patin. Karena itu, produknya perlu diperkenalkan dan disesuaikan dengan karakter pasar Arab Saudi."
+  },
+  {
+   "old": "sekaligus menjadi bekal praktis dan oleh-oleh bagi jemaah.",
+   "new": "sekaligus menjadi pilihan konsumsi praktis dan oleh-oleh bagi jemaah."
+  },
+  {
+   "old": "Bagi jemaah umrah dan calon jemaah haji khusus, kabar ini layak dipantau karena rilis menyebut produk olahan ikan juga diarahkan menjadi bekal praktis dan oleh-oleh selama di Tanah Suci, di samping bahan baku katering.",
+   "new": "Karena itu, jemaah umrah dan calon jemaah haji khusus belum dapat memastikan menu ikan asal Indonesia akan tersedia pada jadwal keberangkatan mereka."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "LAIN",
+ "gambar": "utama-kemenhaj-kkp-perikanan.jpg: tiga pria berdiskusi di meja rapat, kiri berkemeja putih dengan emblem Kementerian Kelautan dan Perikanan, dua berjas dan peci; sama dengan thumbnail rilis haji.go.id (diunduh dan dibandingkan), caption kredit Kemenhaj: LOLOS. sisipan-bandeng-pasar-jakarta.jpg: deretan bandeng di lapak beralas daun pisang, pedagang tanpa wajah berkaus Festival Bandeng Rawa Belong, tanpa caption: LOLOS.",
+ "catatan": "Sumber dibuka: API haji.go.id slug kemenhaj-jajaki-peluang-pasok-produk-perikanan-... (publish 26/11): tanggal pertemuan, nama/jabatan Jaenal Effendi & Machmud, 3 kutipan persis, 75.814 dan 1.333 unit usaha, SFDA budidaya vs tangkap cocok. Diperbaiki: 'tangkapan laut' (rilis: hasil perikanan tangkap), 'konsumen Saudi belum terbiasa patin' (rilis: tingkat familiaritas), 'bekal praktis' (rilis: pilihan konsumsi praktis), kalimat pembuka paragraf 2 kaku, penutup melebihkan. Link keluar 1; dua link internal 200 dan relevan. Nama tag (ID) tidak dicek karena tidak menyentuh WordPress."
+}

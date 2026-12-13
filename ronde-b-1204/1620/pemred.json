@@ -1,0 +1,24 @@
+{
+ "post_id": 20892,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Majelis taklim yang berada di lingkungan pesantren dibina melalui jalur pesantren,",
+   "new": "Majelis taklim yang berada di lingkungan pesantren dapat dibina melalui jalur pesantren,"
+  },
+  {
+   "old": "Kegiatan ditutup dengan penyerahan hasil sidang pleno kepada Ketua Umum Pengurus Pokja Majelis Taklim Tingkat Pusat.",
+   "new": "Hasil sidang pleno kemudian diterima Ketua Umum Pengurus Pokja Majelis Taklim Tingkat Pusat sebagai penutup acara."
+  },
+  {
+   "old": "<!-- wp:paragraph --><p>Pesan keagamaan yang dekat dengan keseharian jemaah juga pernah disampaikan Menteri Agama Nasaruddin Umar di hadapan Muslimat NU, seperti diberitakan dalam artikel <a href=\"https://news.elharamainwisata.com/menag-di-harlah-ke-80-muslimat-nu-buang-sampah-pada-tempatnya-juga-bagian-dari-beragama/\">Menag di Harlah Ke-80 Muslimat NU</a>.</p><!-- /wp:paragraph -->",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Kemenag menyiapkan tiga agenda majelis taklim 2027, termasuk silabus yang bisa memuat ketahanan keluarga, perundungan, serta tantangan media sosial.",
+ "topic_type": "LAIN",
+ "gambar": "utama-mukernas-pokja-majelis-taklim-kemenag.jpg (utama): pria berbatik hijau berbicara memakai mikrofon di meja panel, diapit dua perempuan berjilbab; thumbnail resmi rilis Kemenag (caption: Muchlis M. Hanafi), kredit 'Foto: Kemenag'; tanpa nama travel; judul tertebak karena foto forum Kemenag yang dipimpin pejabat narasumber (tema majelis taklim hanya dari konteks rilis). LOLOS.",
+ "catatan": "Sumber dibuka: kemenag.go.id/api/articles/2KqGu (3 agenda 2027, Rabu 2/12, PP 55/2007, Bimas Islam, silabus, 2 kutipan persis, Nur Rahmawati, 29/12/2023, 45 peserta) dan g36Fo (Kamis 3/12, lima prioritas 2026-2030, fungsi sosial/ekonomi, UMKM, penutup pleno); halaman rilis 200. Diubah: 'dibina' -> 'dapat dibina' (sumber: dapat), kalimat penutup pleno yang hampir menyalin, excerpt ('memuat' -> 'bisa memuat'). Replacement ketiga menghapus SATU blok paragraf utuh (tautan Menag/Muslimat NU soal sampah, tidak relevan); old = seluruh blok. Link keluar 1."
+}

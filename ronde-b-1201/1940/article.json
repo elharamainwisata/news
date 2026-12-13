@@ -1,0 +1,35 @@
+{
+ "slot": "2026-12-01T19:40:00",
+ "category": 29,
+ "title": "Saudi Wajibkan Skema Syarikah, Menhaj Ungkap Dua Tantangan Layanan Haji 2027",
+ "excerpt": "Arab Saudi mewajibkan semua negara memakai syarikah untuk hotel, katering, dan transportasi haji 2027, sementara pembayaran diminta sebelum akhir 2026.",
+ "tags": [
+  1711,
+  123,
+  253,
+  492,
+  34
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1201/1940/utama-rombongan-jemaah-haji-tenda-mina.jpg",
+   "alt": "Rombongan jemaah haji Indonesia berjalan di depan deretan tenda putih Mina saat fajar",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Rombongan jemaah haji Indonesia (syal hijau, pakaian putih, tas paspor) berjalan di jalan aspal berpagar pembatas dengan deretan tenda putih berpuncak runcing khas Mina di latar saat fajar; judul tertebak karena gambar menunjukkan layanan jemaah haji di Armuzna (tenda Mina) yang kini disediakan lewat syarikah.",
+   "evidence": "https://haji.go.id/uploads/general/4a6d67c1-d913-4037-bfce-79a48ce65739-1779975146823.jpeg (thumbnail rilis pusat 28/5/2026 'Pelayanan Haji 2026 Dinilai Melompat Jauh, Amirul Hajj Apresiasi Kinerja Kemenhaj')",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "HAJI REGULER",
+ "word_count": 478,
+ "sources": [
+  "https://haji.go.id/berita/skema-syarikah-berubah-kemenhaj-siapkan-strategi-layanan-haji-2027-1796047131494",
+  "https://www.detik.com/hikmah/haji-dan-umrah/d-8777535/kemenhaj-terapkan-skema-full-board-untuk-layanan-haji-2027-apa-artinya",
+  "https://haji.go.id/api/news/kemenhaj-berangkatkan-tim-penyediaan-layanan-haji-2027-pastikan-kualitas-paket-lengkap-bagi-jemaah-1796024496033"
+ ],
+ "haji_go_id": "pusat https://haji.go.id/berita/skema-syarikah-berubah-kemenhaj-siapkan-strategi-layanan-haji-2027-1796047131494",
+ "bpkh": "tidak",
+ "notes": "Jatah haji reguler 1/hari dipakai di sini (kebijakan nasional). Rilis Tim Penyediaan Layanan hanya konteks 1 paragraf, bukan artikel tersendiri. Foto tenda Arafah haji.go.id (d3619be7) ditolak: syal KBIHU terbaca + close-up wajah; foto rombongan Mina 'Safara' ditolak: syal bertulisan nama lembaga; foto nafar tsani sudah dipakai 7 hari."
+}

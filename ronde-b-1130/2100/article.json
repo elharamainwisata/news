@@ -1,0 +1,45 @@
+{
+ "slot": "2026-11-30T21:00:00",
+ "category": 23,
+ "title": "145 Pasangan Ikut Nikah Akbar Kemenag di Deli Serdang, Buku Nikah hingga KTP dan KK Beres di Tempat",
+ "excerpt": "Kemenag menikahkan 145 pasangan di Deli Serdang lewat Nikah Akbar, lengkap dengan buku nikah, perubahan KTP dan KK, serta fasilitasi isbat nikah.",
+ "tags": [
+  34,
+  21,
+  358,
+  209
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/2100/nikah-akbar-deli-serdang-buku-nikah.jpg",
+   "alt": "Wamenag Romo Muhammad Syafi'i menyerahkan buku nikah kepada pasangan pengantin Nikah Akbar di Deli Serdang",
+   "caption": "",
+   "seen": "Pasangan pengantin (pria berjas putih berpeci, wanita bergaun putih berhijab) memegang buku nikah hijau, Wamenag berjas abu-abu menyerahkan buku nikah, diapit pejabat daerah; latar spanduk Kemenag/Pemkab Deli Serdang; kredit kecil 'Foto: Kemenag' di kanan bawah",
+   "evidence": "Foto resmi kemenag.go.id (thumbnail rilis 'Wamenag Sebut Pencatatan Nikah Beri Kepastian Hukum...' 27/11/2026, deskripsi: Wamenag menyerahkan buku nikah dalam Nikah Akbar di Deli Serdang) https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8E39BS5MK0HZ0JNZXWB0QJ4.jpeg",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1130/2100/nikah-akbar-deli-serdang-meja-akad.jpg",
+   "alt": "Wamenag menyapa pasangan pengantin di meja akad Nikah Akbar di Mal Pelayanan Publik Deli Serdang",
+   "caption": "",
+   "seen": "Wamenag berpeci hitam menunjuk ke meja akad bertanda 'MEJA 3' berisi map dokumen, pengantin dan saksi duduk, kerumunan warga dan juru kamera di bawah tenda merah-putih; kredit 'Foto: Kemenag'",
+   "evidence": "Foto resmi kemenag.go.id (thumbnail rilis '145 Pasangan Ikuti Nikah Akbar Kemenag di Deli Serdang' 27/11/2026) https://cms2025.kemenag.go.id/storage/posts/thumbnails/01M8DT2A68S43SDNHP5Z7H5A5M.jpeg, crop 16:9",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 506,
+ "sources": [
+  "https://kemenag.go.id/nasional/145-pasangan-ikuti-nikah-akbar-kemenag-di-deli-serdang-G3qig",
+  "https://kemenag.go.id/nasional/wamenag-sebut-pencatatan-nikah-beri-kepastian-hukum-bagi-pasangan-dan-anak-FlgYk",
+  "https://cahaya.kompas.com/aktual/26K28070800690/beri-kepastian-hukum-kemenag-permudah-pencatatan-nikah-buku-nikah-hingga",
+  "https://www.antaranews.com/berita/5884347/wamenag-pernikahan-bentengi-generasi-bangsa-dari-lgbt",
+  "https://ambon.antaranews.com/berita/355855/wamenag-pemerintah-permudah-urus-pernikahan-lewat-nikah-akbar",
+  "https://cahaya.kompas.com/aktual/26I15090100790/kemenag--nikah-di-kua-gratis-di-luar-kua-rp600.000"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "PENGGANTI paket musyrif/kekerasan pesantren (digugurkan induk, dipindah ke 2100/_gugur/). Topik KUA/pencatatan nikah, positif, Kemenag pusat (Wamenag + Dirjen Bimas Islam), acara 27/11, Kompas 28/11, Antara 28/11 & 30/11. Teks badan kemenag.go.id dirender JS (tak terbaca curl); isi dari Kompas+Antara, link keluar tunggal ke rilis kemenag.go.id. Sudut LGBT pada tema acara SENGAJA tidak diangkat (rawan polemik). Gambar: 2 foto resmi Kemenag dari acara itu, kredit kecil 'Foto: Kemenag' di dalam gambar, caption WP kosong. Tarif nikah KUA Rp0/Rp600.000 dari Kompas 15/9/2026 (Direktur Bina KUA). Digugurkan: IAEI Irfan Syauqi Beik VP IAIE (tokoh, foto sulit), dai & karhutla (acara 10/11), WNI pemenang umrah Nusuk (sudah 19655/18772), PNM umrah, wakaf sumur, Waqf Run, koperasi pesantren (dobel 20210/1740), pelatihan petugas haji (reguler, jatah S1)."
+}

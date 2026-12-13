@@ -1,0 +1,11 @@
+post 20468 | future 2026-12-01T21:20:00 | kategori 29 | dibuat 11:14 WIB
+judul: Umrah Lebih dari Sekali dalam Satu Perjalanan, Bolehkah? Ini Penjelasan Fiqih dan Miqatnya
+media 20463 (utama, rombongan-jemaah-umrah-berihram.jpg) | media 20464 (sisipan, jemaah-pria-berkain-ihram.jpg)
+audit -768x: LOLOS keduanya. Catatan: _content_warnings meta jetpack_publicize_feature_enabled dibuang server.
+
+PERBAIKAN 11:19 WIB (perintah induk, teguran gambar 29 Nov: pose rombongan untuk topik fiqih = gugur):
+- featured 20463 (rombongan berspanduk) -> 20474 masjid-tanim-jemaah-berihram.jpg (Wikimedia File:Masjid_Tan'im_(Umroh_Ramadhan_2023)-6.jpg, Indonesiagood, CC BY 4.0; kredit kecil di gambar "Foto: Indonesiagood/CC BY"; pengecualian masjid yang diberitakan)
+- sisipan 20464 (tiga jemaah pose) dilepas -> 20475 interior-masjid-tanim-jemaah-berihram.jpg (File:Masjid_Tan'im_(Umroh_Ramadhan_2023)-2.jpg, Indonesiagood, CC BY 4.0, kredit kecil di gambar), dipindah ke bawah paragraf Tan'im
+- posts-update hanya post 20468 (featured_media + konten; teks tidak berubah). Status tetap future 21:20.
+- Audit ulang -768x: 20474 serambi marmer Masjid Tan'im + jemaah berihram = LOLOS; 20475 ruang utama Masjid Tan'im, jemaah berihram salat = LOLOS.
+- Media 20463/20464 tidak dipakai lagi (tetap di library).

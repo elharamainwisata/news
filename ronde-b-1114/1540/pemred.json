@@ -1,0 +1,10 @@
+{
+ "post_id": 18370,
+ "verdict": "LOLOS",
+ "alasan_tahan": "",
+ "replacements": [],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama: puluhan peserta berkemeja putih (berpeci/berjilbab hitam) di kursi biru aula mengerjakan tes dengan laptop -> cocok, LOLOS. Sisipan: tiga pejabat di meja pimpinan dengan papan GUBERNUR/DIRJEN/KA. KA..., spanduk 'Seleksi Petugas Haji Daerah Tahun 1448 H/2027 M' dan 'Asrama Haji Rajabasa', pria tengah berompi bertuliskan nama Puji Raharjo -> identitas cocok dengan alt, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai, LOLOS.",
+ "catatan": "Dicek ke API rilis lampung.haji.go.id (terbit 14/11/2026, Sabtu): 49 dari 53 pendaftar, Asrama Haji Lampung, nama/jabatan Puji Raharjo, M. Ansori, Hayatul Islam, Djoni Adhan, Akhor Wiwit Sudiono cocok; kedua kutipan persis. Rilis pusat 5/11: pendaftaran 5-10 Nov, dua bidang, usia 30-55 (S1) dan 27-55, rekomendasi kepala daerah, surat sehat, SKCK non-ASN, APBD pelatihan+Bipih PHD, rekap CAT diumumkan di lokasi/akun, CAT 14 Nov, pengumuman 16 Nov - semua cocok. Rilis pelunasan: kuota reguler 203.320, 864 PHD cocok. Satu link keluar (rilis Lampung, tepat), dua link internal + CTA. Judul 97, excerpt 153 karakter satu kalimat. Tidak ada frasa AI/travel lain. Catatan: kaitan 'CAT' pada seleksi Lampung disimpulkan dari jadwal nasional (rilis Lampung tidak menyebut CAT), ditulis sebagai 'bertepatan dengan jadwal', wajar."
+}

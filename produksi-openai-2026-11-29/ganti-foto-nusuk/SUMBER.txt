@@ -1,0 +1,50 @@
+GANTI FOTO UTAMA - SERI LAYANAN NUSUK (29 Nov 2026)
+Semua berkas 1200x675 JPEG q88, tanpa teks/overlay, tanpa upscale (sumber dipotong lalu diperkecil; 20194 & 20204 potongan piksel asli 1:1).
+Mentah ada di raw/. Belum ada yang diunggah ke WordPress.
+
+1) 20194-virtual-motawef.jpg  (post 20194 Virtual Motawef)
+   Sumber : Drive Elharamain, album "FOTO ALBUM HAJJ 1447 H", indeks 707
+            file id 1OIzac5fI2mcRanj4jyLN_DTATqCQvfG_ ("WhatsApp Image 2026-06-03 at 14.16.21.jpeg"), asli 1200x1600
+   Lisensi: dokumentasi milik Elharamain (tanpa kredit)
+   Isi    : sepasang jemaah Elharamain berihram di pelataran mataf Masjidil Haram malam hari, Ka'bah dan menara Abraj Al Bait di latar, jemaah berihram lain di sekitar.
+   Catatan: foto asli memuat label "Konten yg dibuat AI" (penanda edit AI ponsel Samsung) di pojok kiri bawah; label itu terpotong habis dan tidak tampak di hasil akhir. Pasangan ini bukan foto rombongan "rombongan-jemaah-ihram-depan-kabah" yang sudah tayang hari ini (berkas berbeda).
+   Alt    : Sepasang jemaah umrah berihram berdiri di pelataran mataf Masjidil Haram pada malam hari dengan Ka'bah di belakangnya
+
+2) 20196-mosque-status.jpg  (post 20196 Mosque Status)
+   Sumber : https://www.pexels.com/photo/busy-courtyard-at-prophet-s-mosque-in-madinah-38318346/
+            unduhan https://images.pexels.com/photos/38318346/pexels-photo-38318346.jpeg (3024x4032)
+   Lisensi: Pexels License (gratis, tanpa wajib kredit)
+   Isi    : pelataran Masjid Nabawi siang hari dipadati jemaah; Kubah Hijau, kubah perak, menara, dan payung raksasa terlihat jelas.
+   Alt    : Jemaah memadati pelataran Masjid Nabawi di Madinah dengan Kubah Hijau dan menara masjid di latar belakang
+
+3) 20198-zamzam.jpg  (post 20198 Zamzam)
+   Sumber : https://www.pexels.com/photo/zamzam-water-distribution-at-al-haram-mosque-40646590/
+            unduhan https://images.pexels.com/photos/40646590/pexels-photo-40646590.jpeg (4284x5712; bingkai hitam dipotong habis)
+   Lisensi: Pexels License (gratis, tanpa wajib kredit)
+   Isi    : petugas berseragam krem (logo pengelola zamzam resmi SGCI, bukan biro travel) menata wadah air zamzam, jemaah mengambil gelas di pelataran Masjidil Haram.
+   Catatan: foto yang sama pernah dipakai artikel Souq Nusuk 11 Nov (bukan hari ini).
+   Alt    : Petugas menyiapkan wadah air zamzam untuk jemaah di pelataran Masjidil Haram
+
+4) 20200-maps.jpg  (post 20200 Maps)
+   Sumber : https://www.pexels.com/photo/people-walking-in-front-of-the-prophets-mosque-in-medina-saudi-arabia-19310992/
+            unduhan https://images.pexels.com/photos/19310992/pexels-photo-19310992.jpeg (4506x6759)
+   Lisensi: Pexels License (gratis, tanpa wajib kredit)
+   Isi    : jemaah (berpeci, Asia Selatan/Arab) berjalan di pelataran Masjid Nabawi, Kubah Hijau di latar; jemaah di kiri mengangkat ponsel. Jemaah di depan sedikit buram (fokus pada kubah).
+   Alt    : Jemaah berjalan di pelataran Masjid Nabawi Madinah dengan Kubah Hijau di latar belakang
+
+5) 20202-souq.jpg  (post 20202 Souq)
+   Sumber : https://www.pexels.com/photo/bustling-market-scene-in-saudi-arabia-30779585/
+            unduhan https://images.pexels.com/photos/30779585/pexels-photo-30779585.jpeg (1707x2560)
+   Lisensi: Pexels License (gratis, tanpa wajib kredit)
+   Isi    : jemaah berihram dan jemaah perempuan bercadar berbelanja di pasar terbuka (lapak oleh-oleh, tasbih, kantong belanja) di Arab Saudi.
+   Catatan: lokasi pasar tidak bisa dipastikan (Pexels hanya menyebut "Saudi Arabia"; ada perbukitan di foto asli) -> alt sengaja tidak menyebut Makkah/Madinah. Tas punggung di kiri memuat potongan huruf "ET" (merek tas, kecil, bukan biro travel).
+   Alt    : Jemaah umrah berihram berbelanja oleh-oleh di pasar terbuka di Arab Saudi
+
+6) 20204-sim-esim.jpg  (post 20204 SIM/eSIM)
+   Sumber : Drive Elharamain, album "FOTO ALBUM HAJJ 1447 H", indeks 1525
+            file id 1EcA-EC-YNdzoybWjYyid_T1mRLJbg5mU ("WhatsApp Image 2026-06-11 at 20.11.40.jpeg"), asli 1600x900
+   Lisensi: dokumentasi milik Elharamain (tanpa kredit)
+   Isi    : jemaah Elharamain (jaket hitam seragam Elharamain) duduk di dalam Masjid Nabawi; seorang jemaah memainkan ponsel, remaja di depan sedang menelepon. Layar ponsel tidak terbaca.
+   Alt    : Jemaah Indonesia menggunakan ponsel saat duduk di dalam Masjid Nabawi Madinah
+
+Kandidat cadangan di raw/ (belum dipakai): pexels-30779251 (toko kurma, alternatif Souq; ada pembeli botak berwajah agak Eropa), pexels-40877147 & 27131997 (Nabawi ramai), pexels-17228238 (jemaah berjalan di pelataran Masjidil Haram), pexels-30779495 (jemaah ihram memotret dengan ponsel; lokasi tidak terverifikasi sebagai Masjidil Haram, jadi tidak dipakai).

@@ -1,0 +1,5 @@
+Post 20471 sebelum koreksi (diambil 4 Des 2026 ~16:30 WIB, modified 2026-12-01T12:38:07)
+Judul: Pesan Tiket Pesawat ke Makkah dan Madinah lewat Nusuk, Siapkan Jenis Visa dan Nomor Paspor
+Ringkasan: Layanan Flight Booking di aplikasi Nusuk melayani pemesanan tiket ke Makkah dan Madinah, termasuk pulang-pergi dan bagasi tambahan, dengan data visa dan paspor.
+Paragraf 5 (blok index 4): <p>Ada data yang perlu disiapkan sebelum memesan. Untuk pemegang visa pengunjung, panduan meminta jenis visa dan nomor paspor. Warga negara Teluk diminta nomor identitas, sedangkan warga dan penduduk Saudi memakai nomor identitas atau izin tinggal. Selain itu, pemesan harus melengkapi data penumpang dan informasi penerbangan.</p>
+Sumber cek: ronde-a-1203/1020/raw/guide-now.pdf hlm 34 (layanan 11 Flight Booking), kolom Arab: تأشيرة: زائر – رقم الجواز: خليجي – رقم الهوية/الإقامة: مواطن/مقيم

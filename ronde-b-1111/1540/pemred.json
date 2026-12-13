@@ -1,0 +1,24 @@
+{
+ "post_id": 17581,
+ "verdict": "PERBAIKI",
+ "alasan": "Sortir lolos (data jemaah/pengawasan internal, netral). Tanpa nama travel lain. Fakta cocok dengan rilis haji.go.id (API) 'Perkuat Pengawasan dan Integritas ASN...': Inspektur Wilayah III Mulyadi Nurdin, Samarinda, Selasa (10/11/2026) benar hari Selasa, 400 ribu+ nasional dan sekitar 20 ribu Kaltim benar; keempat kutipan persis (kutipan SOP dikutip mulai kalimat kedua, tetap persis). Tanpa kalimat salinan berarti. Gaya: pembuka benar, tanpa tanda pisah panjang, tanpa subjudul/bullet, 464 kata, penutup praktis + CTA baku. Judul 98 karakter, excerpt 154 karakter. Dua perbaikan kecil: 'disampaikan... sebagaimana disampaikan' berulang, dan kalimat generalisasi 'Kerja sama dengan dinas kependudukan juga berjalan di daerah lain' tidak ada di sumber (pola 'di daerah lain'), cukup dihapus karena contoh Jabar sudah bertaut ke artikel 17545. Tautan internal HTTP 200.",
+ "gambar": [
+  {
+   "file": "itjen-kemenhaj-pembinaan-asn-kaltim.jpg",
+   "terlihat": "Pria berkacamata berbatik putih-hitam berbicara memegang mikrofon di depan sofa, latar banner 'Kanwil Kementerian Haji dan Umrah Provinsi Kalimantan Timur' dan foto Plt. Kakanwil Taty Suryani.",
+   "hasil": "lolos: foto resmi rilis haji.go.id acara ini, lokasi terbukti dari banner, nada netral, caption 'Foto: Kementerian Haji dan Umrah RI' benar; agak lembut karena diperbesar dari 902 px tetapi masih layak; nama pembicara tidak disebut di alt (benar, rilis tidak menyebut nama di foto)."
+  }
+ ],
+ "replacements": [
+  {
+   "old": "Selasa (10/11/2026), sebagaimana disampaikan dalam <a href=\"https://haji.go.id/berita/perkuat-pengawasan",
+   "new": "Selasa (10/11/2026), sebagaimana tercantum dalam <a href=\"https://haji.go.id/berita/perkuat-pengawasan"
+  },
+  {
+   "old": "<p>Kerja sama dengan dinas kependudukan juga berjalan di daerah lain. Sebelumnya, Kemenhaj Jawa Barat",
+   "new": "<p>Sebelumnya, Kemenhaj Jawa Barat"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null
+}

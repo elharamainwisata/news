@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-19T17:00:00",
+ "category": 29,
+ "title": "Libur Semester Saudi, Pusat Layanan Tamu Masjid Nabawi Bantu Urusan Nusuk dan Pinjamkan Kursi Roda",
+ "excerpt": "Pusat layanan tamu di halaman Masjid Nabawi siaga 24 jam selama libur semester Saudi, sementara Masjidil Haram menetapkan jalur khusus kereta bayi.",
+ "tags": [
+  34,
+  231,
+  240,
+  218,
+  135
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/1700/masjid-nabawi-halaman-pengunjung-libur-semester.jpg",
+   "alt": "Halaman Masjid Nabawi dengan menara, Kubah Hijau, dan ribuan pengunjung saat sore hari",
+   "caption": "",
+   "seen": "Masjid Nabawi tampak samping dari ketinggian saat matahari sore: menara-menara, Kubah Hijau di kanan, payung halaman tertutup, dan halaman dipenuhi pengunjung berpakaian putih; logo SPA kiri atas sudah terpotong, kredit 'Foto: SPA' kecil di kanan bawah.",
+   "evidence": "SPA N2729661 (17/11/2026) media_images M11255462.jpeg, caption rilis 'Prophet's Mosque Services Enhance Readiness for Mid-Semester Break Crowds'; crop 210,140,1570,905 + tools/spa_credit.py",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1119/1700/masjid-nabawi-payung-jemaah-padat.jpg",
+   "alt": "Pengunjung berjalan di bawah payung raksasa dan kipas penyejuk di halaman Masjid Nabawi",
+   "caption": "",
+   "seen": "Barisan payung raksasa terbuka dengan lampu emas dan kipas penyejuk di tiang, di bawahnya kerumunan jemaah pria dan wanita berjalan di halaman Masjid Nabawi; tanpa logo, kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "SPA N2729661 media_images M11255465.jpeg (caption rilis sama); crop 200,200,1600,987 + spa_credit.py; ditaruh dekat paragraf perawatan payung & kipas",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 498,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2729661 (EN; detail lengkap dari versi Arab N2729501 via portalapi.spa.gov.sa/api/v1/news/N2729501?locale=ar)",
+  "SPA N2730885 kereta bayi Masjidil Haram (18/11/2026; disebut tanpa link, versi Arab N2730772)",
+  "SPA N2731155 hujan ringan Madinah (19/11/2026; tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "MEDIA ARAB, kategori 29 (layanan jemaah). Link keluar 1 (SPA N2729661). Link internal: 17488 (jalur Nabawi), 18533 (gelang keselamatan Haram). Rilis EN N2729661 hanya 3 paragraf (alasan ronde-a-1118 menggugurkannya), tetapi versi Arab N2729501 jauh lebih rinci (bantuan Nusuk, pinjam kursi roda, gelang, ambulans, perawatan fasilitas, relawan) sehingga cukup bahan; digabung dengan kabar kereta bayi Masjidil Haram (N2730885) dari otoritas yang sama. Calon utama BRIEF N2730885 (kereta bayi) TIDAK dijadikan topik utama karena foto SPA-nya hanya gambar placeholder logo SPA (M11266096, tanpa foto peristiwa) sehingga gagal gerbang gambar (objek kereta bayi wajib terlihat); dijadikan bagian kedua artikel. 'Lantai satu' = al-dawr al-awwal (lantai di atas lantai dasar menurut kebiasaan Saudi). Calon digugurkan: N2730541 layanan digital Nabawi (terlalu dekat dengan 18917 asisten AI As-Sudais, isi 2 paragraf); N2729943 rapat layanan umrah Taif (rencana umum, foto rapat virtual); N2730107 layanan respons otomatis Bus Madinah (tanpa foto, 2 kalimat, bus Madinah sudah 18381); N2731056 asisten AI (sudah 18917). Topik beda dari 18917/18921 dan Media Arab 14 hari (cek judul_14hari). Gelang keselamatan disebut singkat sebagai link ke 18533, bukan topik ulang."
+}

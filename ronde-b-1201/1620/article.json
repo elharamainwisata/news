@@ -1,0 +1,44 @@
+{
+ "slot": "2026-12-01T16:20:00",
+ "category": 27,
+ "title": "Masjid Al-Ghamamah di Madinah, Bekas Tanah Lapang Tempat Rasulullah SAW Salat Id dan Minta Hujan",
+ "excerpt": "Masjid Al-Ghamamah di dekat Masjid Nabawi berdiri di bekas tanah lapang tempat Rasulullah SAW salat Id dan istisqa, lalu dibangun Umar bin Abdul Aziz.",
+ "tags": [
+  34,
+  171,
+  240,
+  231,
+  1289
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1201/1620/masjid-al-ghamamah-madinah-malam.jpg",
+   "alt": "Masjid Al-Ghamamah di Madinah dengan dinding batu hitam, kubah putih, dan menara yang diterangi lampu pada malam hari",
+   "caption": "",
+   "seen": "Bangunan Masjid Al-Ghamamah utuh (dinding basal hitam berlengkung, deretan kubah putih, menara putih) pada malam hari, peziarah di pelataran, hotel di latar; kredit kecil 'Foto: SPA'. Judul tertebak karena gambar menunjukkan bangunan Masjid Al-Ghamamah yang diberitakan.",
+   "evidence": "SPA N2065581 'A Trace of Prophecy: Al-Ghamamah Mosque in Madinah' (15/3/2024) media_images #1 https://portalcdn.spa.gov.sa/backend/original/202403/5u4vCCeJbGr0wYWat3NcVPuVTqACaUh4lyHC8RRw.jpg caption = judul rilis; crop 0,166,1600,1066 (logo SPA terpotong) + kredit 'Foto: SPA'",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1201/1620/masjid-al-ghamamah-pintu-depan.jpg",
+   "alt": "Peziarah memasuki pintu Masjid Al-Ghamamah yang berlengkung batu hitam dengan papan kaligrafi nama masjid",
+   "caption": "",
+   "seen": "Serambi berlengkung batu hitam dengan papan kaligrafi 'مسجد الغمامة' di atas pintu, peziarah beragam berjalan masuk, petugas kebersihan; kredit 'Foto: SPA'. Judul tertebak karena gambar menunjukkan papan nama dan pintu Masjid Al-Ghamamah.",
+   "evidence": "SPA N2423349 'Al-Ghamama Mosque: A Historical Gem in Madinah' (18/10/2025) media_images #2 https://portalcdn.spa.gov.sa/backend/original/202510/mD2gcqQxeooMtCbSt3lyQwQ6YcQR1eYW4kT0DYxy.jpg; crop 30,130,1570,996 + kredit; nama masjid tertulis di papan",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 371,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2065581",
+  "https://www.spa.gov.sa/en/N2423349",
+  "https://www.detik.com/properti/berita/d-8408193/dulunya-tanah-lapang-masjid-ini-jadi-tempat-rasulullah-saw-gelar-salat-id",
+  "https://www.spa.gov.sa/en/N2740162 (hujan Madinah, tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "CADANGAN (2) SEJARAH ISLAM: (0) ulasan Nusuk - sisa fitur (Electric Cart, Nusuk Competition, Haram Live, Sibha, hotel) tanpa layar/rincian resmi atau sudah ditulis, dan S8 berhak duluan; (1) HIMPUH id>5394: 5415 tata cara tawaf (dobel 20386 tips tawaf qudum hari ini), 5413 mitos haji khusus (dobel seri 2115), sisanya berita (5403 safari wukuf/haji reguler, 5409 arbain dobel 19522, 5417/5419/5420 haji reguler); SPA/haji.go.id 72 jam tanpa imbauan baru (hujan Madinah sudah 20408). Digugurkan Sejarah: Darb Zubaydah N2738960 (dobel 19841 Kafilah Darb Zubaydah 26/11), pelepah kurma Museum Makkah N2739578 (mirip 19599 & mushaf Andalusia 20413). Topik Al-Ghamamah belum pernah jadi artikel tersendiri (cek WP search). Jarak 200 m vs 500 m diatribusikan ke dua ulasan SPA. Foto SPA = foto resmi lembaga untuk masjid, kredit kecil di gambar, caption WP kosong."
+}

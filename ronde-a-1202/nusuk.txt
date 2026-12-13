@@ -1,0 +1,8 @@
+NUSUK BARU setelah 1 Des 2026 03:51 UTC: ADA 1 (dicek S4, 2 Des ±05:10 WIB) - tapi relevansi terbatas
+- SPA N2740945 (1 Des 2026 19:21 UTC / 2 Des 02:21 WIB): "Ministry of Hajj and Umrah Opens Registration for 1448 AH Hajj Season via Nusuk Hajj Platform"
+  URL: https://www.spa.gov.sa/en/N2740945  (API: https://portalapi.spa.gov.sa/api/v1/news/N2740945?locale=en ; foto: https://portalcdn.spa.gov.sa/backend/original/202612/M11361258.jpeg)
+  Isi: pendaftaran haji 1448 H (2027) dibuka di hajj.nusuk.sa KHUSUS calon jemaah dari negara peserta "Direct Hajj Program" (bukan sistem kuota Kemenhaj RI). Tahap kini: buat akun & registrasi (pilih negara domisili, data pribadi, unggah dokumen, lacak status, tambah s.d. 7 anggota keluarga). Lihat/bandingkan paket & aktivasi dompet digital mulai 15 Rajab 1448 H; pemesanan paket mulai 1 Syaban 1448 H. Layanan "Tour Guide" untuk pelamar pembimbing haji. Nusuk Hajj = satu-satunya kanal resmi program itu; imbauan hindari situs pihak ketiga/perantara, iklan & link tak resmi, jangan transfer di luar platform. Bantuan: live chat, Support@hajj.nusuk.sa, +966 920031201.
+  CATATAN: hajj.nusuk.sa TIDAK berlaku untuk jemaah Indonesia (Indonesia lewat kuota Kemenhaj RI: reguler/khusus PIHK). Bila dipakai S7, wajib tegas "bukan jalur WNI" + sudut imbauan waspada tawaran haji lewat link/perantara. Ragu -> pakai ULASAN fitur Nusuk.
+- Lainnya: tidak ada judul SPA lain memuat Nusuk (SPA page 1-60 s.d. 1 Des 21:41 UTC). Nabteker (N2740025, 30 Nov) bukan fitur Nusuk, sudah digugurkan.
+- Arab News RSS (https://www.arabnews.com/rss.xml, 1 Des 15:53-21:37 UTC): tidak ada item Nusuk/haji/umrah.
+S4 (MEDIA ARAB 1140) TIDAK memakai N2740945.

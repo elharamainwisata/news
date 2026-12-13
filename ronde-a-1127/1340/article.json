@@ -1,0 +1,34 @@
+{
+ "slot": "2026-11-27T13:40:00",
+ "category": 23,
+ "title": "Jalan Lingkar Ketiga Makkah Diperluas, Jarak ke Masjidil Haram Terpangkas Jadi 6,5 Km",
+ "excerpt": "Ruas baru Jalan Lingkar Ketiga Makkah memangkas jarak dari Simpang Pangeran Mutib ke Masjidil Haram menjadi 6,5 km dan ke Jamarat di Mina menjadi 4 km.",
+ "tags": [
+  34,
+  1416,
+  1212,
+  687,
+  218
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1127/1340/jalan-lingkar-ketiga-makkah-spa.jpg",
+   "alt": "Ruas baru Jalan Lingkar Ketiga Makkah berupa jalan layang yang diterangi lampu pada malam hari",
+   "caption": "",
+   "seen": "Foto udara malam: jalan layang lebar bermarka kuning dengan lampu jalan menyala melintang di atas jalan lain, diapit gedung-gedung bertingkat; logo SPA pojok kiri atas sudah dipotong, kredit kecil 'Foto: SPA' di pojok kanan bawah",
+   "evidence": "og:image artikel Arab News 23/11/2026 (https://www.arabnews.com/saudi-arabia/makkah-road-extension-set-to-ease-pilgrim-transport-boost-business-3013719), keterangan foto: 'The newly opened section of Makkah's Third Ring Road is expected to ease traffic congestion and improve access to the Grand Mosque and Jamarat facility. (SPA)'; foto asli berlogo SPA; file assets.maestronewsroom.com/.../1795431780588-c0b92a6aa8902b16.jpeg; crop 249,140-1600,900 + tools/spa_credit.py",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 489,
+ "sources": [
+  "https://www.arabnews.com/saudi-arabia/makkah-road-extension-set-to-ease-pilgrim-transport-boost-business-3013719 (terbit 23/11/2026 13:34 UTC; dibaca curl 27/11 05:08 WIB) - SATU-SATUNYA link keluar",
+  "https://khazanah.republika.co.id/berita/tp3738366/perluasan-jalan-lingkar-ketiga-di-makkah-permudah-mobilitas-jamaah (Republika 26/11/2026 09:04 WIB, terjemahan Arab News; disebut nama tanpa link)",
+  "internal 17850 (penerangan jalan Makkah), 19473 (city terminal)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Slot Berita #3 (S5). TOPIK VIRAL: tidak ada yang lolos (lihat ronde-a-1127/viral.txt) -> berita layanan/transportasi jemaah umrah 72 jam (Republika 26/11, sumber asli Arab News 23/11). Nama perusahaan transportasi (Mawakeb Al-Khair, Al-Fateh Transport) sengaja tidak disebut; narasumber disebut sebagai pengelola/manajer perusahaan transportasi. Angka 90 persen = perkiraan Komisi Kerajaan (ditandai di paragraf kehati-hatian). Saudi Gazette juga memberitakan (hanya terlihat di hasil pencarian, tidak dibaca). Beda dari S6 1140 (mobilitas DI DALAM Masjidil Haram, SPA N2736841): artikel ini soal jalan lingkar kota. Topik baru 14 hari (tak ada judul jalan lingkar/lalu lintas Makkah). Foto: SPA via Arab News, satu-satunya foto SPA peristiwa ini; tidak ada sisipan (tak ada foto kedua yang memenuhi gerbang gambar)."
+}

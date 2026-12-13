@@ -1,0 +1,39 @@
+{
+ "slot": "2026-11-18T10:20:00",
+ "category": 23,
+ "title": "Menuju Embarkasi Haji Antara, Asrama Haji Palu Siapkan Gedung Khusus dan Garuda Diusulkan",
+ "excerpt": "Rapat di ruang Wagub Sulteng membahas Embarkasi Haji Antara Palu: gedung khusus lima kamar utama disiapkan, Garuda Indonesia jadi opsi utama maskapai.",
+ "tags": [
+  34,
+  157,
+  632,
+  1711,
+  22
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/1020/rapat-wagub-sulteng-kemenhaj-embarkasi-haji-antara.jpg",
+   "alt": "Wakil Gubernur Sulawesi Tengah memimpin rapat terbatas bersama Kakanwil Kemenhaj Sulteng dan perwakilan Imigrasi membahas Embarkasi Haji Antara",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Rapat di ruangan putih berlambang Garuda dan bendera Merah Putih: pria berpeci dan berbaju hijau bertanda nama 'Muchlis' duduk di tengah, petugas berseragam Imigrasi bertanda nama 'Oris', pria berpeci batik di kiri, dan perempuan berjilbab biru berbaju batik biru berbicara di kanan meja rapat.",
+   "evidence": "foto sisipan rilis sulteng.haji.go.id https://sulteng.haji.go.id/uploads/general/b50f5afd-8e8a-4b9b-8c63-a729f149f3cd-1794902209463.jpeg (20261117_142328, EXIF 17/11/2026 14:23); caption rilis: rapat terbatas di ruang kerja Wagub, dihadiri Kakanwil H. Muchlis & Imigrasi",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/1020/rapat-terbatas-embarkasi-haji-antara-kantor-gubernur-sulteng.jpg",
+   "alt": "Suasana rapat terbatas Pemprov Sulteng dan Kanwil Kemenhaj Sulteng di ruang kerja Wakil Gubernur, Palu",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Foto lebar meja rapat panjang: perempuan berjilbab biru duduk di kursi pimpinan di ujung meja, di kiri deretan tamu berpeci (Kakanwil berbaju hijau, petugas Imigrasi berseragam putih), di kanan pegawai berbatik biru Korpri mencatat.",
+   "evidence": "foto sisipan rilis sulteng.haji.go.id https://sulteng.haji.go.id/uploads/general/3d7e31a1-5b9a-4906-947e-01fd8c34d463-1794902235557.jpeg (20261117_141221, EXIF 17/11/2026 14:12)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 462,
+ "sources": [
+  "https://sulteng.haji.go.id/berita/pemprov-sulteng-dan-kemenhaj-matangkan-kesiapan-sulawesi-tengah-menuju-embarkasi-haji-antara-1794902263073"
+ ],
+ "haji_go_id": "sulteng | https://sulteng.haji.go.id/berita/pemprov-sulteng-dan-kemenhaj-matangkan-kesiapan-sulawesi-tengah-menuju-embarkasi-haji-antara-1794902263073 (API referenceUrl null; URL dibentuk dari slug)",
+ "notes": "Sudut baru vs 16885 (3 Nov, dipimpin Asisten II): kini dipimpin Wagub, gedung khusus 5 kamar utama siap dioperasikan, Garuda Indonesia diusulkan sebagai opsi utama maskapai (belum ditetapkan). Konteks 422 tempat tidur dari artikel kita 18314. DIY YIA (cadangan) TIDAK dipakai -> dicatat di 1020/PILIHAN.txt, bebas untuk 13:40. Wagub (tokoh) tampil di foto dari acara yang diberitakan (foto resmi rilis). Thumbnail rilis (1280x720, Muchlis berbicara) tak dipakai karena resolusi lebih rendah; foto utama dari versi 4080px pada sudut serupa. Nama Wagub ditulis 'Reny A Lamadjido' tanpa gelar. Satu link keluar (rilis Sulteng)."
+}

@@ -1,0 +1,19 @@
+{
+ "post_id": 19238,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": " Rombongan jemaah Elharamain Wisata juga beberapa kali singgah di kota ini, antara lain berfoto di gerbang Abdullah bin Abbas, naik kereta gantung, dan mengunjungi kebun mawar.",
+   "new": ""
+  },
+  {
+   "old": "pembahasan layanan jemaah umrah di kantor Pemerintah Provinsi Thaif",
+   "new": "pembahasan layanan jemaah umrah di kantor Kegubernuran Thaif"
+  }
+ ],
+ "title_new": "Gubernur Thaif dan Kemenhaj Saudi Bahas Daftar Destinasi dan Rute Wisata bagi Jemaah Umrah",
+ "excerpt_new": null,
+ "gambar": "Foto utama (utama-gerbang-abdullah-bin-abbas-thaif.jpg, 1600x900): rombongan jemaah berseragam biru gelap membentangkan spanduk Elharamain Wisata di depan gerbang batu berlengkung bertuliskan Arab 'Bab Abdullah bin Abbas' di Thaif, langit cerah, wajah kecil/tidak close-up; foto asli Drive (ZIARAH THAIF), berita positif, tanpa caption -> LOLOS. Sisipan (sisipan-rapat-gubernur-taif-layanan-umrah.jpg, 1600x900): foto resmi SPA rapat di kantor Muhafazah Thaif, Gubernur bergamis hitam-emas di ujung meja, lambang Kemendagri Saudi, bendera Saudi, perwira berseragam, kredit kecil 'Foto: SPA' kanan bawah, tanpa figcaption -> LOLOS (catatan: rasio 16:9, bukan 4:5 tegak; tidak diubah). Alt sisipan dikoreksi: Thaif adalah kegubernuran (muhafazah), bukan provinsi.",
+ "catatan": "Fakta dicek ke SPA API N2729943 (en): Taif 17 Nov 2026 (Selasa), rapat virtual dipimpin Pangeran Fawaz bin Sultan bin Abdulaziz bersama Undersecretary Kemenhaj urusan umrah Abdulmohsen Al-Salem dan pejabat senior; daftar objek wisata & landmark sejarah, usulan itinerary setelah ibadah, layanan bimbingan & penyuluhan, ditutup rekomendasi; semua cocok, SPA memang tidak merinci rekomendasi. Konteks Nusuk (100+ tur, 13 perusahaan, rencana Thaif & Jeddah, Journey/Tourism, Arab & Inggris) cocok dengan post internal 17762. Dihapus: kalimat promosi tak terdokumentasi 'Rombongan Elharamain beberapa kali singgah ... kereta gantung, kebun mawar' (tidak ada di sumber). Judul 'Siapkan' -> 'Bahas' (SPA: rapat meninjau/membahas rencana, belum menyiapkan daftar). Link keluar 1 (SPA), 2 link internal. Catatan: sumber SPA 17/11 sudah ±5 hari saat terbit; 'Wakil Menteri' untuk Undersecretary dibiarkan. Gaya: tanpa frasa terlarang/tanda pisah panjang."
+}

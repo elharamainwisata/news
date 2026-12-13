@@ -1,0 +1,27 @@
+{
+ "post_id": 17742,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Sekitar 80 calon jemaah mengikuti bimbingan itu dari rumah masing-masing tanpa perlu datang ke kantor.",
+   "new": "Sekitar 80 jemaah mengikuti bimbingan itu tanpa harus datang ke kantor."
+  },
+  {
+   "old": "Sasaran utamanya calon jemaah haji Lahat yang bersiap menghadapi musim 1448 H/2027 M.",
+   "new": "Materi itu ditujukan bagi calon jemaah haji Kabupaten Lahat."
+  },
+  {
+   "old": "Waktu malam dipilih agar jemaah yang bekerja atau punya kesibukan di siang hari tetap bisa ikut. Kemenhaj Lahat menyebut pola daring ini sebagai cara memperluas akses belajar, sehingga pembinaan berjalan lebih lentur tanpa jemaah harus meninggalkan pekerjaan.",
+   "new": "Menurut rilis, manasik daring pada malam hari dimaksudkan untuk memudahkan jemaah dan memperluas akses belajar. Dengan pola ini, pembinaan bisa berjalan lebih lentur sehingga jemaah tetap dapat ikut di tengah kesibukan masing-masing."
+  },
+  {
+   "old": "Dengan begitu, jemaah Lahat mendapat dua jalur bimbingan, yakni tatap muka dan daring.",
+   "new": "Jemaah Lahat kini mendapat bimbingan tatap muka dan daring."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Kemenhaj Lahat menggelar Manasik Haji Sepanjang Tahun secara daring pada Kamis malam (29/10/2026), diikuti sekitar 80 jemaah melalui Zoom Meeting.",
+ "gambar": "Foto utama (manasik-haji-sepanjang-tahun-online-kemenhaj-lahat.jpg): pria berpeci hitam, berkacamata dan berbaju putih duduk menghadap monitor yang menampilkan rapat Zoom berlatar 'Manasik Haji Sepanjang Tahun Online', dengan webcam, printer Canon, dan keyboard di meja kantor; thumbnail resmi rilis sumsel.haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI' benar - LOLOS.",
+ "catatan": "Dicek via API: rilis sumsel (Kamis malam 29/10/2026, mulai 18.30 WIB, Zoom, sekitar 80 jemaah, tema persis), rilis pusat SAHABAT Banda Aceh (sekitar 500 calon jemaah keberangkatan 2027, 11 pertemuan tiap Sabtu hingga 9/1/2027), rilis Kick Off Madiun (Jumat 25/9/2026, Stadion Wilis, kutipan Menhaj Irfan Yusuf persis, diikuti daring) - cocok. Diperbaiki: tambahan yang tidak ada di rilis ('dari rumah masing-masing', 'jemaah yang bekerja', 'tanpa meninggalkan pekerjaan', sasaran 'musim 2027' dan 'calon jemaah haji 2027' di excerpt), serta kalimat simpulan 'Dengan begitu'. Link internal Lahat & Jatim aktif (HTTP 200). Tidak bisa diverifikasi ulang: tanggal Rabu 28/10 manasik luring Lahat (artikel internal 1 Nov tidak menyebut tanggal; mengikuti catatan penulis dari rilis Sumsel). Rilis sumber sudah berumur 2 pekan (29 Okt)."
+}

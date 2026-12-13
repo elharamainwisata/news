@@ -1,0 +1,48 @@
+{
+ "post_id": 20960,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Biro itu diduga memberangkatkan jemaah tanpa izin PPIU dan memalsukan sejumlah dokumen perjalanan.",
+   "new": "Biro itu diduga memberangkatkan jemaah tanpa izin PPIU, sedangkan direkturnya diduga terlibat pemalsuan dokumen perjalanan."
+  },
+  {
+   "old": "Kunjungan ke kantor cabangnya di area Bandara Internasional Sultan Hasanuddin juga tidak diterima dengan baik.",
+   "new": "Saat mendatangi kantor cabangnya di Bandara Internasional Sultan Hasanuddin, tim juga tidak mendapat sambutan yang kooperatif."
+  },
+  {
+   "old": "“Karena kasus ini sudah masuk ke indikasi tindak pidana, kami telah melaporkan (biro) dan direkturnya ke Polda Sulsel untuk ditindaklanjuti secara hukum dan berkasnya pun sudah lengkap,” kata Ikbal.",
+   "new": "Ikbal mengatakan, karena kasus itu sudah masuk indikasi tindak pidana, pihaknya telah melaporkan biro tersebut dan direkturnya ke Polda Sulsel untuk diproses hukum. Menurut dia, berkas laporannya sudah lengkap."
+  },
+  {
+   "old": "Kasus ini menambah daftar penindakan terhadap penyelenggaraan umrah bermasalah menjelang musim ramai. Sebelumnya, Kemenhaj menyiapkan ",
+   "new": "Di tingkat pusat, penindakan terhadap pihak tak berizin yang menjual paket umrah diperkuat lewat Satuan Tugas Haji dan Umrah Ilegal. Kemenhaj juga menyiapkan "
+  },
+  {
+   "old": " yang tercatat bermasalah. Kanwil Kemenhaj Sulsel juga telah mengingatkan bahwa ",
+   "new": " yang terindikasi tidak aktif atau bermasalah. Kanwil Kemenhaj Sulsel pun telah mengingatkan bahwa "
+  },
+  {
+   "old": "Bagi calon jemaah umrah, pastikan nama penyelenggara tercatat sebagai PPIU berizin di kanal resmi Kemenhaj sebelum menyetor uang, bukan hanya melihat alamat atau tampilan kantornya. Ikuti vaksinasi wajib di layanan kesehatan resmi dan simpan bukti aslinya sendiri, jangan menitipkan pengurusan sertifikat vaksin tanpa pemeriksaan.",
+   "new": "Bagi calon jemaah umrah, periksa dulu apakah nama penyelenggara tercatat sebagai PPIU berizin di kanal resmi Kemenhaj sebelum menyetor uang. Jalani sendiri vaksinasi yang diwajibkan di layanan kesehatan resmi, lalu simpan bukti aslinya. Bukti pembayaran dan salinan dokumen perjalanan juga sebaiknya disimpan sendiri."
+  },
+  {
+   "old": "Ia secara khusus menyoroti anggapan bahwa kantor di lokasi strategis menandakan travel itu resmi.",
+   "new": "Peringatan tersebut disampaikan bagi warga Sulawesi Selatan, termasuk calon jemaah umrah. Ia secara khusus menyoroti anggapan bahwa kantor di lokasi strategis menandakan travel itu resmi."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Kanwil Kemenhaj Sulsel memasukkan biro umrah dan direkturnya ke daftar hitam serta melapor ke Polda atas dugaan umrah tanpa izin dan dokumen palsu.",
+ "topic_type": "UMROH",
+ "gambar": "Utama: ilustrasi petugas berkemeja biru memeriksa buku kuning dengan kaca pembesar, tumpukan paspor dan tiket di meja, dua warga duduk; wajah Indonesia, caption 'Ilustrasi', tanpa Elharamain/Ka'bah/nama travel. LOLOS dengan catatan kecil: ada lambang mirip Garuda pada buku/paspor; disediakan versi retus (opsional).",
+ "ganti_foto": {
+  "posisi": "utama",
+  "file": "/home/khaeruddien/elharamain-news/ronde-a-1205/0940/ganti-utama-pemeriksaan-dokumen-tanpa-lambang.jpg",
+  "alt": "Petugas berseragam memeriksa paspor, buku vaksinasi, dan tiket calon jemaah umrah di meja pemeriksaan",
+  "caption": "Ilustrasi",
+  "asal": "Ilustrasi yang sama (media 20959), lambang pada buku dan paspor dikaburkan; OPSIONAL",
+  "terlihat": "Adegan sama tanpa lambang negara yang terbaca"
+ },
+ "catatan": "Dicek kata per kata ke API sulsel.haji.go.id (terbit 4/12/2026; slug memuat nama biro, sengaja tidak ditautkan, link keluar 0): jabatan H. Ikbal Ismail, tanpa izin PPIU, Siskopatuh & tiket, jemaah tertunda/pulang biaya sendiri, 33 dari 50 (laporan BBKK), tiga panggilan, kantor pusat (Makassar) terkunci, cabang bandara, blacklist, laporan Polda & berkas lengkap, imbauan aplikasi haji pintar. Kutipan vaksin dan imbauan persis. Pemalsuan Siskopatuh/tiket di rilis dikaitkan ke direktur (bukan biro) -> lead dibetulkan. Angka 1.499 dicek ke artikel internal: 'terindikasi tidak aktif atau bermasalah'. Dua link internal 200. Nama biro/inisial direktur tidak ada di judul, isi, excerpt, alt, tag (travel ilegal, PPIU, Penipuan Umrah, vaksinasi umrah). Foto utama versi retus hanya opsional; versi terunggah boleh tetap bila tak sempat. Astra kutipan: benar & ditindak (dijadikan kalimat tidak langsung, nama tetap disamarkan)."
+}

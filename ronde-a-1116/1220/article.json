@@ -1,0 +1,31 @@
+{
+ "slot": "2026-11-16T12:20:00",
+ "category": 30,
+ "title": "Cara Cek Status Istithaah dan Jumlah Pelunasan Haji 2027 lewat Aplikasi Satu Haji, Cukup Nomor Porsi",
+ "excerpt": "Status istithaah, embarkasi, dan jumlah pelunasan haji 2027 bisa dicek sendiri di aplikasi Satu Haji Android dengan nomor porsi. Ini langkahnya.",
+ "tags": [
+  34,
+  1483,
+  43,
+  324,
+  1711
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1116/1220/jemaah-cek-pelunasan-haji-lewat-ponsel.jpg",
+   "alt": "Perempuan berhijab hijau memegang ponsel dengan kedua tangan untuk mengecek informasi",
+   "caption": "",
+   "seen": "Close-up perempuan berhijab dan berbaju abaya hijau keabuan bersulam, wajah terpotong di bawah hidung (hanya bibir/dagu), kedua tangan memegang ponsel ungu-biru dan mengetik di layar; latar dedaunan hijau buram. Tidak ada teks/logo/watermark.",
+   "evidence": "Pexels 13005384 'woman-holding-a-smartphone' (alt Pexels: Close-up of a woman in hijab using a smartphone outdoors. Focus on hands and phone.), https://www.pexels.com/photo/woman-holding-a-smartphone-13005384/ ; lisensi Pexels tanpa kredit",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 499,
+ "sources": [
+  "https://jambi.haji.go.id/berita/cek-istithaah-dan-biaya-pelunasan-haji-jemaah-bisa-akses-lewat-aplikasi-satu-haji-1794755111146"
+ ],
+ "haji_go_id": "jambi - referenceUrl kosong di API; link dipasang https://jambi.haji.go.id/berita/cek-istithaah-dan-biaya-pelunasan-haji-jemaah-bisa-akses-lewat-aplikasi-satu-haji-1794755111146",
+ "notes": "Sudut tanya jawab praktis (cara cek mandiri lewat aplikasi), beda dari 07:00 yang membahas syarat & tahap. Thumbnail rilis hanya logo Satu Haji 240x240 (terlalu kecil, ditolak), jadi foto utama stok Pexels tangan memegang ponsel tanpa caption. Tanpa gambar sisipan (tidak ada tangkapan layar aplikasi resmi yang bisa dipakai). Satu kalimat syarat pelunasan (Siskohat, JKN, 18 tahun) merujuk rilis Jambi 5 syarat yang dipakai slot 07:00 sebagai konteks saja. Nama lama aplikasi (Haji Pintar) sengaja tidak ditulis karena tidak terkonfirmasi di sumber resmi yang terbaca. Link internal: 18313 (masa tunggu)."
+}

@@ -1,0 +1,40 @@
+{
+ "post_id": 19918,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Menurut Deva, peluang pengembangan koperasi syariah di Indonesia masih terbuka lebar karena masyarakat punya basis komunitas dan kegiatan keagamaan yang kuat. Menurut dia, kegiatan dakwah perlu berjalan seiring dengan pemberdayaan ekonomi.",
+   "new": "Deva menilai ruang tumbuh koperasi syariah di Tanah Air masih lebar, mengingat kuatnya ikatan komunitas serta kegiatan keagamaan di tengah masyarakat. Dalam pandangannya, dakwah semestinya dibarengi upaya memberdayakan ekonomi warga."
+  },
+  {
+   "old": "Ia mencontohkan jaringan masjid dan pesantren di berbagai daerah yang bisa menjadi basis usaha bersama. Lewat koperasi, kebutuhan warga dapat dipetakan, potensi usaha lokal dikembangkan, dan kegiatan ekonomi dihubungkan dalam satu jaringan. Sektor pertanian, perikanan, dan industri kreatif disebut berpeluang digarap agar memberi nilai tambah dan mengurangi ketergantungan pada produk luar negeri.",
+   "new": "Sebagai contoh, ia menunjuk jejaring masjid dan pesantren di sejumlah daerah yang dapat dijadikan pijakan usaha kolektif. Koperasi bisa menjadi wadah untuk mendata apa yang dibutuhkan warga, menumbuhkan usaha setempat, serta merangkai berbagai aktivitas ekonomi dalam satu jaringan. Bidang yang dinilai berpeluang digarap meliputi pertanian, perikanan, dan industri kreatif, dengan harapan muncul nilai tambah bagi masyarakat dan berkurangnya ketergantungan pada barang dari luar negeri."
+  },
+  {
+   "old": "Dana bergulir LPDB, kata Deva, bisa dimanfaatkan koperasi syariah yang memiliki model bisnis potensial dan rencana pengembangan usaha yang jelas. Karena itu, komunitas masjid dan pesantren diminta membentuk kelembagaan koperasi lebih dulu, lalu menyiapkan proposal pembiayaan dan rencana bisnis.",
+   "new": "Kata Deva, fasilitas itu terbuka untuk dimanfaatkan koperasi syariah dengan model usaha yang menjanjikan serta arah pengembangan yang terang. Komunitas masjid dan pesantren pun didorong mendirikan kelembagaan koperasi, menyusun perencanaan bisnis, dan menyiapkan proposal pembiayaan."
+  },
+  {
+   "old": "sebagai contoh koperasi yang sudah mengembangkan usaha produktif, dari kegiatan usaha warga hingga pemasaran produk lokal.",
+   "new": "sebagai contoh koperasi yang sudah mengembangkan usaha produktif. Keduanya dinilai memperlihatkan potensi koperasi dalam memajukan usaha masyarakat sampai ke pemasaran produk lokal."
+  },
+  {
+   "old": "Ia juga menyampaikan tiga langkah untuk memperkuat ekonomi umat. Ketiganya adalah memetakan kebutuhan dan potensi ekonomi masyarakat, membangun konsolidasi antarkomunitas dan tokoh agama, serta menjalankan dakwah ekonomi melalui koperasi syariah.",
+   "new": "Ada pula tiga langkah yang ia tawarkan guna menguatkan ekonomi umat. Pertama, mendata kebutuhan serta peluang ekonomi warga. Kedua, menyatukan gerak berbagai komunitas bersama para tokoh agama. Ketiga, menghidupkan dakwah ekonomi lewat koperasi syariah."
+  },
+  {
+   "old": "seperti ketika <a href=\"https://news.elharamainwisata.com/1-000-santri-husnul-khotimah-buka-tabungan-haji-muda-ojk-cirebon-rintis-ekosistem-keuangan-syariah/\">seribu santri di Kuningan membuka tabungan haji muda</a>. Angka Rp2,1 triliun itu merupakan target penyaluran LPDB untuk seluruh koperasi pada 2026, bukan alokasi khusus koperasi masjid dan pesantren.",
+   "new": "misalnya saat <a href=\"https://news.elharamainwisata.com/1-000-santri-husnul-khotimah-buka-tabungan-haji-muda-ojk-cirebon-rintis-ekosistem-keuangan-syariah/\">1.000 rekening tabungan haji muda dibuka bagi santri di Kuningan</a>. Adapun target Rp2,1 triliun pada 2026 disebut ditujukan bagi koperasi di berbagai wilayah. Laporan Republika tidak mencantumkan porsi khusus untuk koperasi masjid dan pesantren."
+  },
+  {
+   "old": "langkah awalnya adalah membentuk badan hukum koperasi dan menyusun rencana bisnis sebelum mengajukan pembiayaan.",
+   "new": "siapkan lebih dulu kelembagaan koperasi, rencana bisnis, dan proposal pembiayaannya."
+  }
+ ],
+ "title_new": "Koperasi Syariah Masjid dan Pesantren Bisa Akses Dana LPDB, Target Penyaluran 2026 Rp2,1 Triliun",
+ "excerpt_new": "LPDB Koperasi mengajak komunitas masjid dan pesantren membentuk koperasi syariah serta menyiapkan rencana bisnis agar dapat mengakses dana bergulir.",
+ "topic_type": "LAIN",
+ "gambar": "media 19889 (utama, diunduh dari WP): pria berpeci dan berbatik menyerahkan sekantong beras kepada perempuan berjilbab merah muda di toko koperasi, santri menata rak, pintu ke halaman; wajah Indonesia, tampak fotorealistik, tanpa tulisan/logo terbaca jelas. Ilustrasi, subjek bukan tokoh/landmark, caption 'Ilustrasi'. LOLOS (induk pastikan caption media 'Ilustrasi').",
+ "catatan": "Sumber tunggal dibuka 27/11: Republika toygln416 (HTTP 200, terbit 23/11/2026 20:30; tanggal seminar tidak disebut). Cocok: Deva Rachman Direktur Umum dan Hukum, judul seminar, Ballroom Asrama Haji Pondok Gede, target Rp2,1 T 2026, syarat model bisnis, 3 kutipan persis (kutipan terakhir dipenggal sebelum 'Mari'), Sunan Drajat & Al Ittifaq, tiga langkah. Perbaikan: banyak kalimat dekat salinan ditulis ulang; 'dari kegiatan usaha warga hingga pemasaran' disesuaikan sumber; 'badan hukum koperasi' tidak ada di sumber -> 'kelembagaan koperasi'; 'bukan alokasi khusus' diganti rumusan yang bisa dibuktikan; link internal disesuaikan (1.000 rekening dibuka bagi santri, HTTP 200); judul & excerpt dirapikan agar Rp2,1 T tidak terbaca sebagai jatah masjid/pesantren dan 'tahun ini' tidak diklaim. Slug post mengikuti judul lama; boleh dibiarkan. Link keluar 1."
+}

@@ -1,0 +1,8 @@
+UH2 DIGUGURKAN (14:10 WIB, 21 Nov 2026) - TIPS HIMPUH Tasheel Card Masjid Nabawi saat salat Jumat (himpuh 5294)
+Alasan: aturan tidak bisa diverifikasi masih berlaku dari sumber resmi.
+- HIMPUH 5294 (dibaca ulang via curl, HTTP 200, "Ditulis pada 18 November 2026") tidak menyebut sumber resminya dan memakai kata "biasanya" untuk lokasi pengambilan kartu (Pintu Abu Bakar Siddiq/Gerbang 02).
+- Dicek di haj.gov.sa: Panduan Layanan Masjid Nabawi (PDF Arab 20 hlm, AR-Masjid-Nabawi-Services-Guide-.pdf, raw/guide_ar.pdf) dan halaman Mosque Services: tidak ada "بطاقة تسهيل"/Tasheel/Facilitation Card; Gerbang 2 hanya disebut sebagai kantor keamanan.
+- WebSearch spa.gov.sa/arabnews/saudigazette/haj.gov.sa (Inggris & Arab): tidak ada rilis resmi. Satu-satunya jejak: Okaz (bukan allowlist, ~2020) melaporkan Syekh As-Sudais meluncurkan kartu keluar-masuk untuk lansia saat salat Jumat; tanggal lama, status sekarang tidak jelas.
+- Syarat TIPS HIMPUH (prompt_ronde_b): fakta wajib dicocokkan dengan sumber resmi terbaru; bila tidak jelas -> gugurkan. Maka "per November 2026" TIDAK bisa ditulis.
+- Alternatif yang dekat (Crowd Tracker/peta kepadatan area salat Nabawi) sudah ditulis 17570 (11 Nov), jadi tidak dipakai sebagai pengganti.
+Foto: tidak dicari lebih lanjut karena topik gugur. Kandidat ronde A (tawaf Ka'bah) memang tidak cocok untuk topik Nabawi.

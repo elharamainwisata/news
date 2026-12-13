@@ -1,0 +1,23 @@
+{
+ "post_id": 18522,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "</a>, 168 peserta mengikuti seleksi formasi bidang layanan umum. Sebanyak 143 peserta lainnya berasal dari bidang layanan kesehatan.",
+   "new": "</a>, peserta terbagi atas 168 orang pada formasi layanan umum dan 143 orang pada formasi layanan kesehatan."
+  },
+  {
+   "old": "Rekapitulasi hasil CAT diumumkan terbuka di lokasi tes dan/atau melalui akun masing-masing peserta.",
+   "new": "Menurut pedoman Kemenhaj, rekap nilai CAT dibuka di lokasi tes dan/atau lewat akun tiap peserta."
+  },
+  {
+   "old": "Hingga berita ini disusun, daftar nama PHD Jawa Tengah yang lolos belum dipublikasikan di situs Kanwil.",
+   "new": "Hingga Senin pagi, daftar nama PHD Jawa Tengah yang lolos belum tampil di situs Kanwil."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (seleksi-cat-phd-jateng-utama.jpg, 1600x900): aula besar penuh peserta berkemeja putih (sebagian berpeci, satu berkerudung merah muda) duduk di kursi bersarung krem menghadap layar 'Seleksi Petugas Haji Daerah Tahun 1448 H/2027 M' diapit dua layar 'WiFi Information', bendera Merah Putih di kiri; foto IMG_6332 dari rilis Kanwil Jateng, identitas acara tertulis di layar - LOLOS. Sisipan (peserta-cat-phd-jateng-gradhika.jpg, 1200x675): ratusan peserta berkemeja putih, sebagian berpeci/berkerudung hitam, duduk berderet di aula berlantai marmer dengan foto pejabat di dinding, kotak snack di lantai; IMG_3620 rilis yang sama, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai - LOLOS.",
+ "catatan": "Fakta dicek via API jateng.haji.go.id (rilis CAT PHD 14/11, pengumuman peserta 13/11) dan haji.go.id (rilis seleksi PHD 5/11): 311 peserta (168 layanan umum, 143 layanan kesehatan), Gedung Gradhika Bhakti Praja Semarang, Sabtu 14/11/2026, Kabid Bina dan Pengendalian Haji dan Umrah Abdul Jalil, Kakanwil Fitriyanto, semua kutipan langsung (persis; kutipan 'Tes ini...' dipotong di akhir kalimat, sah), pendaftaran 5-10/11, syarat usia 30-55 (S1) dan 27-55, APBD, pengumuman 16/11, rekap CAT di lokasi/akun - cocok. Link keluar 1 (rilis 14/11, HTTP 200, halaman yang dikutip); internal 2. Perbaikan: dua kalimat yang nyaris menyalin sumber (rincian formasi; rekap CAT) ditulis ulang; kalimat 'Hingga berita ini disusun... belum dipublikasikan' diganti 'Hingga Senin pagi' karena terbit 13:40 pada hari pengumuman. Per API Jateng 06:33 WIB, pengumuman hasil PHD belum terbit; induk/redaktur sebaiknya cek ulang sebelum 13:40 (bila sudah terbit, kalimat itu perlu diubah). Judul 100, excerpt 149 karakter satu kalimat - OK."
+}

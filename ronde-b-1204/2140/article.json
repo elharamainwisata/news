@@ -1,0 +1,18 @@
+{
+ "slot": "2026-12-04T21:40:00",
+ "category": 31,
+ "title": "Masjid Kristal Terengganu, Wisata Religi Berkubah Kaca dan Baja di Tepi Sungai Pulau Wan Man",
+ "excerpt": "Masjid Kristal di Kuala Terengganu, masjid cerdas pertama Malaysia berkubah kaca dan baja, berdiri satu kompleks dengan 22 replika di Taman Tamadun Islam.",
+ "tags": [34, 196, 724, 367, 53],
+ "content_file": "content.html",
+ "images": {
+  "1": {"file": "/home/khaeruddien/elharamain-news/ronde-b-1204/2140/utama-masjid-kristal-terengganu-pulau-wan-man.jpg", "alt": "Masjid Kristal dengan empat menara dan kubah kaca di tepi sungai Pulau Wan Man, Kuala Terengganu, dilihat dari udara", "caption": "", "seen": "Foto udara masjid berkubah gelap mengilap dengan empat menara tinggi di atas pelataran yang menjorok ke sungai, jembatan dan kota di latar belakang; judul tertebak karena gambar menunjukkan Masjid Kristal utuh di tepi sungai dengan kubah kaca-baja dan empat menara", "evidence": "Pexels 7500930 'aerial view of the Crystal Mosque in Kuala Terengganu, Malaysia' (lisensi Pexels, tanpa kredit)", "ai_prompt": ""},
+  "2": {"file": "/home/khaeruddien/elharamain-news/ronde-b-1204/2140/sisipan-gerbang-masjid-kristal.jpg", "alt": "Gerbang bertuliskan Selamat Datang Masjid Kristal Crystal Mosque dengan kubah keemasan dan menara di belakangnya", "caption": "", "seen": "Gerbang putih bertuliskan 'Selamat Datang / Welcome to MASJID KRISTAL CRYSTAL MOSQUE', di belakangnya kubah besar keemasan dikelilingi kubah kecil dan empat menara, taman di depan; judul tertebak karena papan nama Masjid Kristal terbaca jelas", "evidence": "Pexels 30868602 'Crystal Mosque in Kuala Terengganu' + papan nama di foto", "ai_prompt": ""}
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 0,
+ "sources": ["https://khazanah.republika.co.id/berita/tck29y458/indahnya-masjid-kristal-di-malaysia", "https://travel.detik.com/international-destination/d-2623049/ini-dia-wujud-masjid-kristal-di-malaysia", "https://khazanah.republika.co.id/berita/q0wi6u313/melihat-22-replika-masjid-dunia-di-taman-tamadun-islam", "https://ihram.republika.co.id/berita/qzvkph366/taman-tamadun-islam-di-terengganu-dibuka-kembali"],
+ "haji_go_id": "tidak",
+ "notes": "Biaya USD 80 juta (detik 2014) tidak dipakai karena berbeda dengan 77,2 juta dolar AS untuk proyek TTI (Republika). Harga tiket 2021 tidak dipakai (usang). Calon digugurkan: Selimiye Edirne (tidak ada sumber allowlist terbaca cepat), Masjid Ubudiah Kuala Kangsar/Zahir Kedah (belum dicek sumber), Suleymaniye (sudah 17273)."
+}

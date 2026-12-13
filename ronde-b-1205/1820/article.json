@@ -1,0 +1,57 @@
+{
+ "slot": "2026-12-05T18:20:00",
+ "category": 24,
+ "title": "Group Oktober 2026 Platinum 1 Singgah di Kebun Kurma, Belanja Kurma, dan Nikmati Senja Makkah",
+ "excerpt": "Jemaah Group Oktober 2026 Platinum 1 Elharamain Wisata berfoto di kebun kurma, memilih oleh-oleh di toko kurma, lalu menikmati senja berlatar Menara Jam Makkah.",
+ "tags": [
+  34,
+  1207,
+  308,
+  145,
+  1299
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1205/1820/img/group-oktober-2026-platinum-1-spanduk-kebun-kurma.jpg",
+   "alt": "Rombongan Group Oktober 2026 Platinum 1 Elharamain Wisata membentangkan spanduk di bawah pohon kurma",
+   "caption": "Foto: Dokumentasi Elharamain Wisata",
+   "seen": "Puluhan jemaah berseragam biru tua, perempuan berkerudung putih motif bunga biru, berjajar di jalan setapak berbatu di bawah rimbun pohon kurma, spanduk Elharamain Wisata label Platinum 1 dan 'Program Perjalanan 9 Hari' (tanggal di spanduk tidak disalin), banyak yang melambai/acung jempol; judul tertebak karena gambar menunjukkan rombongan berspanduk di kebun kurma",
+   "evidence": "Drive album 18 OKTOBER 2026 PLATINUM 1 folder 1pCExXm_7vdetbH5N00kWvKi9fevLze0m, foto #234 id 1Tf35EV52HghkT3rBQZ4RVUfL7bWbKUWr (dokumentasi 2026-10-20); lokasi kebun tidak dinamai",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1205/1820/img/jemaah-elharamain-belanja-toko-kurma.jpg",
+   "alt": "Jemaah Elharamain Wisata menenteng keranjang belanja di toko kurma",
+   "caption": "Foto: Dokumentasi Elharamain Wisata",
+   "seen": "Jemaah laki-laki bertopi dan berseragam biru tua menenteng keranjang plastik biru muda berisi kemasan, di sampingnya jemaah perempuan berkerudung putih motif, keduanya bertali identitas Elharamain Wisata, latar rak putih berbingkai emas penuh kotak kurma/camilan, crop 4:5; judul tertebak karena gambar menunjukkan jemaah belanja di toko kurma",
+   "evidence": "Drive album sama, foto #226 id 1q6T9LQAi_uSPnd-IwPSkQTBiMV3wozbk (2026-10-20); tulisan hadits tujuh kurma Ajwa (Arab/Inggris/Indonesia) terbaca di dinding toko pada foto #231",
+   "ai_prompt": ""
+  },
+  "3": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1205/1820/img/jemaah-elharamain-senja-berlatar-menara-jam.jpg",
+   "alt": "Jemaah Elharamain Wisata merentangkan tangan di bukit berbatu saat senja berlatar Menara Jam Makkah",
+   "caption": "Foto: Dokumentasi Elharamain Wisata",
+   "seen": "Dua jemaah (perempuan bergamis hitam bertali identitas biru, laki-laki berkaus putih) merentangkan tangan di puncak bukit berbatu, matahari jingga dan siluet Menara Jam Makkah di latar, kota Makkah berkabut, crop 4:5; judul tertebak karena gambar menunjukkan senja berlatar Menara Jam",
+   "evidence": "Drive album sama, foto #437 id 1poghIZ3wRRt4kNhbFUYA26vhkhlZzI9i (2026-10-22); nama bukit tidak tertulis, tidak disebut; tikar/camilan di #432/#433",
+   "ai_prompt": ""
+  },
+  "4": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1205/1820/img/rombongan-elharamain-depan-kabah-malam.jpg",
+   "alt": "Rombongan Elharamain Wisata berfoto bersama di pelataran Ka’bah pada malam hari",
+   "caption": "Foto: Dokumentasi Elharamain Wisata",
+   "seen": "Rombongan besar: perempuan berbusana hitam motif bunga duduk bersimpuh di depan, laki-laki berkain ihram berdiri di belakang, semua bertali identitas biru, Ka'bah dan pelataran Masjidil Haram terang di latar malam; judul tertebak karena gambar menunjukkan rombongan di depan Ka'bah",
+   "evidence": "Drive album sama, foto #370 id 1PUhb9Ysi8OMRst0WQ7RfkWmJPX5ogtxK (2026-10-22)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "UMROH",
+ "word_count": 537,
+ "sources": [
+  "Drive 1pCExXm_7vdetbH5N00kWvKi9fevLze0m",
+  "https://jatim.nu.or.id/keislaman/sarapan-kurma-ajwah-apa-khasiatnya-MXuLJ"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Grup 18 OKT PLATINUM 1 sebelumnya hanya 16258 (kereta cepat/ihram/Jabal Rahmah/payung Nabawi/lesehan). Tema baru: spanduk kebun kurma, toko kurma, senja bukit berlatar Menara Jam, Ka'bah malam. Tanpa tanggal keberangkatan/hotel/maskapai; tanggal 20 & 22 Okt = tanggal dokumentasi. Link internal ke 16258 memakai teks tanpa tanggal (slug URL lama memuat '18-oktober'). Digugurkan: #222 anak jadi fokus, #227 close-up wajah, lesehan #516-556 (tema 20970 & 16258), unta/ATV #266-295 (tema 20876), Uhud papan #246-263 (sudah di 16258)."
+}

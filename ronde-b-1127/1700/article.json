@@ -1,0 +1,52 @@
+{
+ "slot": "2026-11-27T17:00:00",
+ "category": 25,
+ "title": "Wadi Qanat di Selatan Uhud Ditata dengan Jalur Marmer dan Titik Pandang, Jadi Rumah Burung Migran",
+ "excerpt": "Wadi Qanat di selatan Gunung Uhud, Madinah, kini dilengkapi jalur pejalan kaki, titik pandang, dan ruang hijau, sekaligus menjadi habitat burung migran.",
+ "tags": [
+  34,
+  240,
+  397,
+  1162,
+  1289
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/1700/wadi-qanat-madinah-jalur-pejalan-kaki.jpg",
+   "alt": "Jalur pejalan kaki berlapis batu dengan deretan pohon di kawasan Wadi Qanat, Madinah",
+   "caption": "",
+   "seen": "Jalur pejalan kaki lebar berlapis batu/marmer diapit deretan pohon, tiang lampu, papan penunjuk hijau, beberapa pengunjung berjalan dan seorang pria duduk di bangku batu, pegunungan samar di latar; logo SPA terpotong, kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "SPA N2737405 media_images M11328854 (caption: Madinah’s Wadi Qanat Draws Visitors with Natural Beauty and History); crop 0,180,1600,1080 via tools/spa_credit.py",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/1700/wadi-qanat-madinah-lembah.jpg",
+   "alt": "Pemandangan lembah Wadi Qanat Madinah dengan aliran air, jalur setapak, dan kebun kurma berlatar pegunungan",
+   "caption": "",
+   "seen": "Lembah luas dengan aliran air, jalur setapak melengkung berbatas batu, pohon-pohon muda, pengunjung kecil di kejauhan, kebun kurma dan pegunungan di latar, dibingkai dahan pohon; kredit 'Foto: SPA'. 4:5 1066x1332.",
+   "evidence": "SPA N2737405 media_images M11328853 (caption sama); crop 0,200,1066,1532 + spa_credit_lib.credit",
+   "ai_prompt": ""
+  },
+  "3": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1127/1700/wadi-qanat-madinah-kebun-kurma.jpg",
+   "alt": "Deretan pohon kurma di tepi Wadi Qanat dengan aliran air di depan dan gunung batu kemerahan di belakang",
+   "caption": "",
+   "seen": "Deretan pohon kurma di atas tebing tanah, gunung batu kemerahan di belakang, aliran air dan beberapa burung di tepi air di depan; kredit 'Foto: SPA'. 4:5 1041x1301.",
+   "evidence": "SPA N2737405 media_images M11328852 (caption sama); crop 0,200,1041,1501 + spa_credit_lib.credit",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN",
+ "word_count": 484,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2737405",
+  "portalapi.spa.gov.sa/api/v1/news/N2737405?locale=en",
+  "internal 17385 (SPA 9 Nov Wadi Al-Aqiq & Qanat musim hujan)",
+  "internal 19605 (SPA gunung Madinah, Jabal Ar-Rumah pemanah)"
+ ],
+ "haji_go_id": "tidak",
+ "bpkh": "tidak",
+ "notes": "MEDIA ARAB, kategori Dunia islam (25). Sumber SPA N2737405 (Madinah, 27/11/2026, 03:24 waktu Saudi). Foto SPA 3 buah (logo dipotong, kredit di gambar, caption WP kosong); sisipan 4:5 ukuran asli (tidak di-upscale). Beda dari 17385 (10 Nov, di luar 14 hari: musim hujan, jalur 1,5 km Wadi Al-Aqiq): kini fokus letak di selatan Uhud/Majma' Al-Asyal, kaitan Perang Uhud & Tubba', 26 jenis burung, rinci penataan (marmer, kurma, titik pandang). Gloss 'Jabal Ar-Rumat = pos pemanah' dari artikel kita 19605 (laporan SPA). Digugurkan: Hira Cultural District N2736786 (sudah digugurkan Ronde A 1140, tipis, tema Hira/Museum Al-Qur'an sering), Makkah Winter edisi 2 N2737165 (mirip 19732 Atareek), manuskrip Perpustakaan Raja Fahd N2737202 (mirip 19599 mushaf Kufi), GACA indeks keluhan Oktober N2737373 (nada keluhan, tanpa foto), Kemenpar 5 layanan Tawakkalna N2735514 (izin pemandu wisata, tak relevan jemaah), Maqra'ah elektronik UQU N2735930 (bahan tipis), serangan Houthi Jazan/Kuwait (militer). Nusuk baru: tidak ada (lihat ../nusuk.txt)."
+}

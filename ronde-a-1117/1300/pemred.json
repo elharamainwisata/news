@@ -1,0 +1,15 @@
+{
+ "post_id": 18672,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": " Hingga berita ini disusun, ketentuan teknis di tiap daerah dapat berbeda, sehingga jemaah tetap perlu memastikannya ke kantor setempat.",
+   "new": ""
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": "Petugas Kemenhaj Katingan mendatangi rumah jemaah sakit permanen untuk mengurus pembatalan haji, sementara aturan membuka opsi pelimpahan porsi bagi keluarga.",
+ "gambar": "Foto utama petugas-kemenhaj-layani-jemaah-lansia-di-rumah.jpg (ilustrasi): di rumah papan beralas tikar, petugas perempuan berjilbab abu memegang papan berkas dan petugas pria berpeci berkemeja putih membawa laptop/map duduk bersama lansia berbatik (tampak belakang) dan putrinya berjilbab hitam -> LOLOS (berita sensitif, ilustrasi fotorealistik, wajah Indonesia, tanpa teks terbaca/logo/unsur Elharamain/masjid, caption 'Ilustrasi'). Tidak ada gambar sisipan.",
+ "catatan": "Sortir A lolos (layanan publik, sensitif ditulis tenang, tanpa nama/penyakit jemaah); B tanpa travel lain. Fakta dicek: rilis kalteng.haji.go.id (publishDate 15/11 20:40 UTC = Senin 16/11/2026 WIB; Si Jempol P3; petugas M. Aspuri, Siti Hazjahra, tenaga kontrak Maulidia Hidayati) cocok; PMHU 3/2025 Pasal 15 ayat 2-4 (datang langsung atau layanan keliling, s.d. sebelum masuk asrama embarkasi, kuasa ahli waris bermeterai diketahui kades/lurah), Pasal 17-18 ayat 2 (dokumen pengembalian saldo), Pasal 27 ayat 1,3a,5,6 (penerima pelimpahan, surat istitaah dinkes, satu kali) cocok; rilis Jambi (11/11, tim jemput bola pelimpahan, keadilan antrean) dan rilis pusat (pelunasan tahap I 10 Nov-10 Des 2026) cocok via API. Link keluar 1 (rilis Kalteng, 200); 2 link internal 200. Dihapus kalimat pengisi tak bersumber 'Hingga berita ini disusun, ketentuan teknis di tiap daerah dapat berbeda...' (pola kesalahan kalimat pengisi; penutup sudah mengarahkan ke kantor Kemenhaj). Excerpt semula 2 kalimat ber-ekor 'Ini aturan...' -> 1 kalimat (158 karakter). Judul 90 karakter OK. Tanpa em-dash/frasa terlarang."
+}

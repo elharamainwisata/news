@@ -1,0 +1,24 @@
+{
+ "post_id": 20407,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Pemeriksaan kesehatan jemaah dilakukan di puskesmas dan rumah sakit daerah sesuai domisili. Kemenhaj juga membentuk Satuan Tugas Istithaah Kesehatan di setiap kabupaten/kota untuk mengawasi proses penetapan agar bebas dari intervensi.",
+   "new": "Menurut Kemenhaj, pemeriksaan istithaah berlangsung di puskesmas dan rumah sakit daerah tempat jemaah berdomisili. Untuk mencegah campur tangan pihak mana pun dalam penetapan hasilnya, kementerian membentuk Satuan Tugas Istithaah Kesehatan di tiap kabupaten/kota."
+  },
+  {
+   "old": "Hingga berita ini disusun, batas pelunasan tahap pertama tetap 5 Desember 2026, dan angka pelunasan masih terus bergerak.",
+   "new": "Hingga berita ini disusun, angka tersebut merupakan data per 29 November 2026, sedangkan pelunasan haji khusus tahap pertama berlangsung sampai 5 Desember 2026."
+  },
+  {
+   "old": "Bagi jemaah cadangan, kesempatan melunasi hanya ada pada tahap pertama, jadi siapkan dana di Bank Penerima Setoran sebelum 5 Desember 2026.",
+   "new": "Jemaah cadangan sebaiknya menyiapkan dana di Bank Penerima Setoran sebelum 5 Desember 2026 agar tidak kehilangan giliran pada tahap pertama."
+  }
+ ],
+ "title_new": "Pelunasan Haji Khusus 2027 Capai 48,37 Persen, Lebih dari Separuh dari Jemaah Cadangan",
+ "excerpt_new": null,
+ "topic_type": "HAJI PLUS",
+ "gambar": "Utama utama-rombongan-jemaah-haji-depan-tenda-mina-fajar.jpg (1600x900): rombongan besar jemaah haji Indonesia (selendang hijau, peci, mukena) berjalan di depan deretan tenda putih Mina saat fajar, kredit kecil 'Foto: Kementerian Haji dan Umrah RI' pojok kanan bawah; foto khas haji, tanpa nama travel/KBIHU terbaca, tanpa caption -> lolos. Tidak ada sisipan. Sumber thumbnail haji.go.id 4a6d67c1, tidak ditemukan dipakai di post lain.",
+ "catatan": "Sumber dibuka: Antara 5887731 (30/11/2026, judul cocok): 8.552 pelunas khusus = 48,37% dari kuota 17.680 per 29/11; 53,8% cadangan, 46,2% noncadangan (kutipan Gus Irfan); jadwal khusus tahap I 6 Nov-5 Des, tahap II 10-16 Des, lanjutan 7 hari; reguler 94.421 = 46,44% dari 203.320, tahap I reguler s.d. 10 Des -> cocok. Antara 5887791: 12.022 diperiksa, 11.981 istithaah, 41 belum, puskesmas/RS domisili, Satgas istithaah kab/kota -> cocok. haji.go.id API rilis 30/11 (menhaj-pelunasan-bipih...): faktor jemaah menunggu istithaah pasangan, kutipan Perpres persis cocok. Post internal 19070 (16 persen, hari ke-13, 2.990, Tuti Rianingrum; cadangan di urutan akhir, 'berikutnya sudah tidak kami munculkan lagi') dan post 'peluang jemaah cadangan' hidup & relevan. Perubahan: (1) paragraf puskesmas/Satgas nyaris menyalin Antara -> ditulis ulang; (2) kalimat pengisi 'angka pelunasan masih terus bergerak' -> diganti keterangan tanggal data; (3) penutup 'kesempatan melunasi hanya ada pada tahap pertama' terlalu mutlak (post peluang cadangan menyebut pengisian tahap akhir dari cadangan s.d. 7 Jan 2027) -> dilunakkan; (4) judul ekor 'Mendominasi Pelunas' janggal -> dirapikan (85 kar). Link keluar 1 (Antara, halaman benar). Excerpt 160 kar satu kalimat. 496 kata. HAJI PLUS; data reguler hanya pembanding (bukan topik haji reguler). Tanpa travel lain/PIHK bernama."
+}

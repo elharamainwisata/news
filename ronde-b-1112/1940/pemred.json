@@ -1,0 +1,23 @@
+{
+ "post_id": 17729,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Materi pekan ini berfokus pada pembekalan fisik dan simulasi praktis. Agenda utamanya permainan edukatif bertajuk “Where Are You Going?”. Permainan itu dirancang untuk melatih konsentrasi, ketangkasan, pemahaman rute ibadah, serta kerja sama tim antarjemaah.",
+   "new": "Sesi pekan ini mengutamakan latihan fisik dan simulasi. Acara utamanya permainan bertajuk “Where Are You Going?” yang menguji konsentrasi dan ketangkasan peserta, mengenalkan rute ibadah, sekaligus melatih jemaah bekerja dalam tim."
+  },
+  {
+   "old": "Kemenhaj Soppeng berharap perpaduan simulasi lapangan, edukasi kesehatan, dan latihan ketangkasan membekali kesiapan fisik serta mental calon jemaah.",
+   "new": "Lewat gabungan simulasi, edukasi kesehatan, dan latihan ketangkasan itu, Kemenhaj Soppeng ingin calon jemaah siap secara fisik dan mental."
+  },
+  {
+   "old": "Kegiatan pembinaan fisik di Sulawesi Selatan tidak hanya berlangsung di Soppeng. Sebelumnya, calon jemaah Kabupaten Pangkep mengikuti",
+   "new": "Di Sulawesi Selatan, calon jemaah Kabupaten Pangkep sebelumnya juga mengikuti"
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "gambar": "Foto utama (outbound-manasik-kesehatan-soppeng.jpg, 16:9 1600x900): foto bersama ramai calon jemaah di dalam ruang masjid berkarpet hijau, sebagian berkaus krem, di depan spanduk 'OUTBOUND Manasik Haji dan Manasik Kesehatan Jamaah Haji Kab. Soppeng Tahun 1448 H/2027 M - HAJJ HEALTH ADVENTURE - Petualangan Sehat Menuju Haji Mabrur'; cocok dengan thumbnail resmi rilis sulsel.haji.go.id, identitas tertulis di spanduk, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai aturan. Berita positif. LOLOS.",
+ "catatan": "Fakta dicek ke API sulsel.haji.go.id: Kemenhaj Soppeng, Lapangan Macanre Kec. Lilirilau, Rabu 11/11/2026 (hari benar), Zona 2 pertemuan ke-3, pekan ke-6, empat kecamatan, Kepala Kantor Musriadi, kutipan persis (kata 'jamaah' dibiarkan karena kutipan), permainan 'Where Are You Going?' - semua cocok. Angka Kemenkes BKPK (15/4/2026): 33,65 km, tawaf 3,5 km, sai 3,15 km, Mina-Jamarat 27 km, 'estimasi moderat', maktab - cocok. Link internal manasik 10-15 menit/67 persen lansia, Asrama Haji Makassar Selasa 10/11 (sehari sebelumnya) cocok. Pangkep tidak dicek ulang (post internal). Perbaikan: dua kalimat yang hampir menyalin rilis (paragraf permainan & harapan Kemenhaj) ditulis ulang; pola 'tidak hanya ... di Soppeng' dibuang. Tanpa nama travel lain."
+}

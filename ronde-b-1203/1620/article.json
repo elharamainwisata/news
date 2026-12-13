@@ -1,0 +1,31 @@
+{
+ "slot": "2026-12-03T16:20:00",
+ "category": 23,
+ "title": "BPKH Usulkan Rekening Individual Dana Haji, Nilai Manfaat Dihitung dari Lama Antre Jemaah",
+ "excerpt": "Anggota BPKH Indra Gunawan mengusulkan nilai manfaat dana haji dicatat per jemaah, dengan porsi lebih besar bagi jemaah yang menunggu lebih lama.",
+ "tags": [
+  34,
+  151,
+  600,
+  697
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1203/1620/tumpukan-uang-rupiah-dana-haji.jpg",
+   "alt": "Tumpukan uang kertas Rp100.000 berlatar hitam sebagai gambaran dana haji",
+   "caption": "",
+   "seen": "Dua-tiga bundel uang kertas Rp100.000 berpita Rp10.000.000 di atas latar hitam; judul tertebak karena gambar menunjukkan tumpukan dana rupiah (dana kelolaan/setoran).",
+   "evidence": "https://www.pexels.com/photo/stacks-of-indonesian-rupiah-banknotes-on-black-background-40996017/ (stok gratis, tanpa kredit); crop 16:9 1600x900",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "topic_type": "LAIN (dana haji BPKH, menyangkut jemaah reguler & khusus)",
+ "word_count": 545,
+ "sources": [
+  "https://nasional.kontan.co.id/news/bpkh-usulkan-sistem-baru-dalam-pengelolaan-dana-haji (2/12/2026)"
+ ],
+ "haji_go_id": "tidak (BPKH via Kontan; bpkh.go.id 403, tidak ada siaran pers resmi untuk keterangan ini yang terbaca)",
+ "notes": "Sumber tunggal Kontan (keterangan Indra Gunawan 2/12/2026); bpkh.go.id 403, tak ada siaran pers resmi terbaca. Usulan pribadi anggota Badan Pelaksana, ditulis sebagai gagasan (bukan kebijakan). Digugurkan: BPKH ISEO (dobel 18668), WTP ke-8 (rilis Juli 2026, basi), Baznas raker Komisi VIII/pinjol (muatan tragedi & kritik DPR), ICONZ ke-10 (bahan tipis, acara selesai 3/12), Masjid ramah pemudik Nataru (fakta tipis), BPJPH ajak UMKM pakai label halal (tipis, mirip 19233/20380)."
+}

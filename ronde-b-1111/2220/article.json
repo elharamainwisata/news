@@ -1,0 +1,33 @@
+{
+ "slot": "2026-11-11T22:20:00",
+ "category": 32,
+ "title": "Calon Haji Nias Jalani MCU Istithaah, Diminta Jujur soal Riwayat Penyakit dan Jaga Fisik sejak Kini",
+ "excerpt": "Calon haji 2027 di Kepulauan Nias menjalani MCU istithaah. Petugas minta keterangan kesehatan jujur dan lengkap, serta fisik dijaga sejak sekarang.",
+ "tags": [
+  34,
+  43,
+  583,
+  1844,
+  1834
+ ],
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/2220/mcu-istithaah-jemaah-haji-gunungsitoli.jpg",
+   "alt": "Petugas kesehatan mengambil sampel darah calon jemaah haji saat MCU istithaah di klinik Gunungsitoli, didampingi petugas Kemenhaj",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Ruang klinik: petugas pria berseragam putih menyiapkan pengambilan darah di lengan seorang ibu berkerudung cokelat yang duduk (lengan dibalut tourniquet hijau, bantal di meja), seorang perempuan berkerudung abu-abu berdiri mengamati di kanan; kotak safety box kuning di bawah meja.",
+   "evidence": "Thumbnail resmi rilis sumut.haji.go.id (https://sumut.haji.go.id/uploads/general/af50cab0-af19-4233-a43e-1a20f1762873-1794296813138.jpg), rilis tentang tinjauan MCU di Klinik Sehat Gunungsitoli 9/11/2026; crop 16:9 1600x900",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "sources": [
+  "https://sumut.haji.go.id/berita/koordinator-unit-layanan-filial-haji-dan-umrah-kepulauan-nias-dan-operator-siskohat-tinjau-pelaksanaan-mcu-jemaah-haji-keberangkatan-1448-h2027-m-1794296813152",
+  "https://khazanah.republika.co.id/berita/t6894d483/saudi-disebut-ancam-pulangkan-jamaah-berpenyakit-kronis-calhaj-diminta-jujur-sejak-di-tanah-air",
+  "https://www.antaranews.com/berita/5244757/299-calon-haji-kabupaten-madiun-jalani-pemeriksaan-kesehatan"
+ ],
+ "haji_go_id": "sumut - https://sumut.haji.go.id/berita/koordinator-unit-layanan-filial-haji-dan-umrah-kepulauan-nias-dan-operator-siskohat-tinjau-pelaksanaan-mcu-jemaah-haji-keberangkatan-1448-h2027-m-1794296813152 (referenceUrl API null; URL dibentuk dari slug)",
+ "notes": "SUMBER DIGANTI: rilis DKI 'Dr. Ervien dan Dr. Edi Supriyatna...' (dki.haji.go.id) TIDAK dipakai karena (1) isinya tipis/seremonial (satu paragraf garis besar materi, tanpa angka/kutipan) dan (2) rilis yang sama SUDAH dipakai post 17532 (Tanya Jawab, terjadwal hari ini) - aturan satu rilis satu artikel. Diganti rilis Kemenhaj Sumut (Unit Layanan Filial Kepulauan Nias/Kemenhaj Kota Sibolga, MCU di Klinik Sehat Gunungsitoli 9/11/2026). Sudut: persiapan menghadapi MCU (jujur riwayat penyakit, ikuti arahan, jaga fisik), beda dari 17532 (tahap embarkasi), 17527 (sistem Kepri), 17323 (jenis pemeriksaan), 17496 (gizi). Nada positif/netral -> foto resmi haji.go.id. Pendukung: Republika 24/11/2025 (Kadinkes Mataram) dan Antara 15/11/2025 (Kemenag Madiun) - keduanya konteks musim 2026, ditandai 'musim lalu'. Tips 'tanyakan apakah perlu puasa sebelum cek lab' sengaja berupa saran bertanya, karena tidak ada sumber yang memuat aturan puasa. Tanpa gambar sisipan: Drive 'Footage pemeriksaan kesehatan' hampir semua video (IMG_1217.JPG = pemeriksaan tensi di hotel Saudi, tidak sesuai konteks MCU di Tanah Air), 'Jalan pagi' JPG hanya foto grup depan hotel/selfie, bukan aktivitas jalan. Calon digugurkan: Satgas Istitaah Banjar (kalsel, rapat koordinasi tanpa info praktis bagi jemaah), Kemenhaj Tapteng-PPIH Kesehatan (silaturahmi seremonial).",
+ "content_file": "content.html",
+ "word_count": 471
+}

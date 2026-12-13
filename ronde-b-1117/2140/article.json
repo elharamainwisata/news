@@ -1,0 +1,43 @@
+{
+ "slot": "2026-11-17T21:40:00",
+ "category": 31,
+ "title": "Masjid Agung Banten, Wisata Religi Kesultanan Banten dengan Atap Lima Tingkat dan Menara Mercusuar",
+ "excerpt": "Masjid Agung Banten di Kota Serang memadukan arsitek Jawa, Cina, dan Belanda. Ada atap lima tingkat, menara 24 meter, tiyamah, dan makam para sultan.",
+ "tags": [
+  34,
+  196,
+  724,
+  53,
+  2092
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/2140/serambi-masjid-agung-banten.jpg",
+   "alt": "Serambi Masjid Agung Banten beratap genteng bersusun dengan tangga putih dan pengunjung di teras",
+   "caption": "",
+   "seen": "Tampak depan bangunan masjid: dua susun atap genteng merah dengan mustaka kecil di puncak, serambi bertiang hitam dengan lampu gantung, pagar teralis putih, tangga lebar di depan; puluhan pengunjung (banyak perempuan berkerudung) berdiri dan duduk di serambi, wajah kecil tanpa close-up; langit sore berawan. Kredit kecil 'Foto: Arif/CC BY-SA' di pojok kanan bawah.",
+   "evidence": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Masjid_Agung_Banten_Tampak_Depan.jpg (deskripsi 'Bagian depan Masjid Agung Banten terlihat dari area halaman...', Arif Permana Putra, 19 Apr 2026, CC BY-SA 4.0) -> thumb 1920x1440 dicrop 16:9 (y150-1230), 1600x900, kredit in-image 15px sesuai aturan masjid; caption WP kosong.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1117/2140/masjid-agung-banten-menara-dan-pelataran.jpg",
+   "alt": "Foto udara kompleks Masjid Agung Banten dengan menara putih di tengah pelataran dan atap bersusun masjid di belakangnya",
+   "caption": "",
+   "seen": "Foto udara siang hari: menara putih segi delapan berpuncak kubah kecil berdiri di tengah pelataran putih berlantai bintang, di belakangnya bangunan masjid beratap genteng merah bersusun dengan serambi bertangga; selasar beratap merah mengelilingi pelataran, palem, gerbang putih bergaya kolonial di kiri bawah, permukiman beratap genteng dan sawah hingga pegunungan di latar. Satu orang kecil di pelataran, tanpa wajah terlihat.",
+   "evidence": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Banten_Masjid_Agung_Banten.jpg (deskripsi 'Masjid Agung Banten', author Finance Ministry of the Republic of Indonesia, 2024, lisensi Public domain) -> tanpa kredit; asli 1600x900, disimpan ulang q82 tanpa crop. Tidak ada di paket ronde 13-17 Nov.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 473,
+ "sources": [
+  "https://www.kompas.com/stori/read/2021/06/23/160000479/masjid-agung-banten-sejarah-arsitektur-dan-akulturasi-budaya?page=all (link keluar satu-satunya)",
+  "https://travel.kompas.com/read/2023/04/08/125000027/masjid-agung-banten-ada-menara-unik-mirip-mercusuar?page=all (8 payung sejak renovasi 2018, makam serambi kiri/kanan; tanpa link)",
+  "https://khazanah.republika.co.id/berita/pw61lh313/pesona-masjid-agung-banten (3 arsitek, atap lambang rukun Islam, menara rambu pelabuhan, tiyamah, Maulid; tanpa link)",
+  "https://www.detik.com/jabar/wisata/d-6927678/keistimewaan-masjid-agung-banten-dari-arsitektur-hingga-peninggalan-sejarahnya (24 tiang segi delapan, menara 24 m; tanpa link)",
+  "https://simas.kemenag.go.id/profil/masjid/01.5.12.07.02.000001 (berdiri 1566, alamat, kegiatan; disebut tanpa link)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Wisata Halal evergreen, destinasi belum pernah ditulis (search WP 'banten lama' & 'masjid agung banten' tanpa artikel c[31]); dekat Jabodetabek. Beda dari Wisata Halal 14 hari (Cheng Hoo Pandaan, Sidoarjo, Suriansyah, Demak, Al-Mashun, Al Jabbar, Muhammad Ali Kairo, Baiturrahman, MAJT, Masjid Raya Sumbar, Menara Kudus, Pohon Sahabi, Istiqlal, Penyengat). Perbedaan sumber: tinggi menara 24 m (Kompas Stori, detik, Republika) vs ~30 m (Kompas Travel) -> dipakai 24 m 'sekitar'; perancang menara Cek Ban Cut (Kompas Stori) vs Cardeel (detik, Kompas Travel) -> keduanya disebut; tahun menara (1632/1620/abad 18) tidak ditulis. Kompas Stori menulis 'Kabupaten Serang' (lama) -> dipakai 'Kota Serang' sesuai SIMAS & detik. Kompas Travel menyebut jalur Pansela -> tidak ditulis (meragukan). Tidak ada data jam buka/tiket di sumber -> tidak ditulis; tips praktis bersifat umum. Gambar 2 berlisensi CC BY-SA dengan kredit kecil di gambar (pengecualian aturan masjid). Calon lain yang tidak dipilih: Masjid Kubah Emas Depok dan Masjid Agung Sang Cipta Rasa Cirebon (belum diriset, bisa untuk ronde berikut). | Induk: foto utama ditukar ke tampak depan (badan masjid jelas) agar sesuai aturan masjid; foto udara jadi sisipan."
+}

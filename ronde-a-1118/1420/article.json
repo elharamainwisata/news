@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-18T14:20:00",
+ "category": 25,
+ "title": "Destinasi Baru Hadir di Samping Masjid Qiblatain Madinah, Kenalkan Teh Madinah dan Kreasi Kurma Ajwa",
+ "excerpt": "Destinasi baru di samping Masjid Qiblatain Madinah memadukan kafe, sudut sejarah perpindahan kiblat, serta pengalaman teh Madinah dan kurma Ajwa.",
+ "tags": [
+  34,
+  1074,
+  240,
+  1289,
+  1162
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/1420/destinasi-qiblatain-madinah-utama.jpg",
+   "alt": "Area kafe destinasi baru di samping Masjid Qiblatain Madinah dengan bangunan batu, pohon kurma, dan dua menara putih masjid di latar belakang",
+   "caption": "",
+   "seen": "Foto tegak di tengah latar buram: halaman kafe berkerikil dengan kursi kayu, bangunan berdinding batu dan bangunan putih berpintu lengkung, pohon kurma, dua perempuan bercadar berdiri dan beberapa pria duduk di sofa kafe, di belakangnya dinding putih masjid dengan payung tenda dan dua menara putih; logo SPA terpotong, kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "SPA N2728461 (17/11/2026) media_images M11252512 caption 'New Madinah Destination Blends Traditional Architecture with Contemporary Design'; isi rilis: destinasi 'located next to Masjid Al-Qiblatayn'. https://portalcdn.spa.gov.sa/backend/original/202611/M11252512.jpeg; crop 140,0,1067,1600 + latar blur 1600x900",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1118/1420/destinasi-qiblatain-madinah-kafe.jpg",
+   "alt": "Dua menara putih masjid menjulang di balik bangunan kafe berpintu lengkung dan pohon kurma di destinasi baru samping Masjid Qiblatain",
+   "caption": "",
+   "seen": "Potongan 4:5: dua menara putih masjid dan teras masjid berpayung tenda di belakang, bangunan putih kafe berpintu lengkung dengan lampu dinding, pohon kurma berbuah, pemanas teras, seorang pria berbaju putih berjalan; daun kurma di depan lensa; logo SPA terpotong, kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "SPA N2728461 media_images M11252511 (caption sama) https://portalcdn.spa.gov.sa/backend/original/202611/M11252511.jpeg; crop 130,85,991,1161 (861x1076)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 460,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2728461",
+  "NU Online via artikel internal 16750 (disebut tanpa link keluar)"
+ ],
+ "haji_go_id": "tidak (SPA)",
+ "notes": "Dunia islam. Link keluar hanya SPA N2728461. Fakta sejarah Qiblatain (Bani Salamah, 7 km, perluasan 1987 Raja Fahd, Al-Baqarah 144) diambil dari artikel internal 16750 yang merangkum NU Online; tidak ada link keluar ke NU Online. Topik beda dari artikel Sejarah Qiblatain (16289, 16750) karena ini berita destinasi baru. Foto utama komposit latar blur (foto sumber tegak). Menara di foto disebut 'menara masjid' sesuai rilis yang menyatakan destinasi di samping Masjid Qiblatain. Calon digugurkan: lihat 1140/article.json; selain itu Taman Al-Misfalah dipakai 11:40 sehingga 14:20 memakai topik Madinah."
+}

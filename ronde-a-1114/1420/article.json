@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-14T14:20:00",
+ "category": 25,
+ "title": "Khutbah Jumat Haramain: Imam Masjidil Haram Tekankan Tauhid, Imam Nabawi Ingatkan Hisab",
+ "excerpt": "Syekh Bandar Balila di Masjidil Haram menyebut tauhid nikmat terbesar, sedangkan Syekh Abdulmohsen Al-Qasim di Nabawi mengajak jemaah menghisab diri.",
+ "tags": [
+  34,
+  71,
+  640,
+  218,
+  231
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1420/imam-masjidil-haram-bandar-balila-khutbah-jumat-spa.jpg",
+   "alt": "Syekh Bandar Balila berjubah putih bersorban menyampaikan khutbah Jumat di mimbar Masjidil Haram dengan mikrofon emas",
+   "caption": "",
+   "seen": "Syekh Bandar Balila (berkacamata, bersorban putih, jubah putih bis emas) berdiri di mimbar putih dengan empat mikrofon berlapis emas sambil memegang kertas khutbah; latar serambi Masjidil Haram buram. Logo SPA kiri atas sudah terpotong; kredit kecil 'Foto: SPA' kanan bawah.",
+   "evidence": "Foto resmi SPA rilis N2725941 (https://www.spa.gov.sa/en/N2725941), file https://portalcdn.spa.gov.sa/backend/original/202611/M11228747.jpeg, caption media = judul rilis 'Grand Mosque Imam Underscores Blessing of Monotheism ... Friday Sermon' (13/11/2026). Crop 0,150,1600,1050 + kredit tools/spa_credit.py.",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1420/jemaah-salat-jumat-masjid-nabawi-spa.jpg",
+   "alt": "Ribuan jemaah salat Jumat di pelataran Masjid Nabawi di bawah payung raksasa, Madinah",
+   "caption": "",
+   "seen": "Ribuan jemaah laki-laki berbaris salat di pelataran Masjid Nabawi di bawah payung-payung raksasa yang terbuka dengan kipas kabut air, gedung toilet bertuliskan 'Men's Toilets' dan gedung hotel di latar. Logo SPA terpotong; kredit 'Foto: SPA' kanan bawah.",
+   "evidence": "Foto resmi SPA rilis N2725942 (Prophet's Mosque Imam ... Friday Sermon, 13/11/2026), file https://portalcdn.spa.gov.sa/backend/original/202611/M11228760.jpeg, caption media = judul rilis. Crop 158,150,1600,961 -> 1600x900 + kredit.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 470,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2725941 (link keluar satu-satunya; khutbah Masjidil Haram, versi Arab N2725918)",
+  "https://www.spa.gov.sa/en/N2725942 (tanpa link; khutbah Masjid Nabawi, versi Arab lengkap N2725919 dipakai untuk ayat/hadis)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Sumber: SPA via portalapi.spa.gov.sa (EN + AR). Topik beda dari MEDIA ARAB 11:40 (kajian Masjid Quba, SPA N2726163) dan dari khutbah 7 Nov (17224, Al-Muaiqly). Catatan koordinasi: subagen 1140 juga mengunduh rilis khutbah ini (d_N2725941/2) tetapi memilih Quba; Hikmah Ronde B sebaiknya tidak memakai khutbah Haramain 13 Nov. Kutipan ayat/hadis diterjemahkan dari rilis Arab SPA (Fushshilat 30; hadis 'kullukum ra'in'; hadis empat pertanyaan) - mohon redaktur cek terjemahan. Calon digugurkan: (1) serangan Houthi/puing rudal di wilayah Makkah, hoaks video rudal dekat Ka'bah, kecaman negara-negara (konflik/militer, sensitif, sudah sering); (2) penutupan Konferensi Haji ke-6, 200.000 pengunjung & 2.553 kesepakatan (Saudi Gazette 12 Nov) - ranah layanan jemaah/MEDIA ARAB, persiapan konferensi sudah 5 Nov; (3) Kamus Terminologi Arab Terpadu 421.196 entri (Arab News 12 Nov) - akademi yang sama dengan artikel 7 Nov, relevansi jemaah rendah; (4) MWL soroti Ibnu Rusyd di Cordoba (Arab News 12 Nov) - relevansi jemaah rendah; (5) lomba hafalan Qur'an-Sunnah Afrika Barat di Mauritania 15-19 Nov (Saudi Gazette) - relevansi rendah; (6) wisuda pelajar Indonesia program bahasa Arab Universitas Pangeran Muqrin Madinah (SPA N2725780, 13 Nov) - menarik tapi rilis hanya 2 paragraf tanpa foto, mitra 'MBSQ Indonesia' tak terverifikasi; (7) libur sekolah Saudi 20-29 Nov - kaitan dengan kepadatan Haramain tidak tertulis di sumber."
+}

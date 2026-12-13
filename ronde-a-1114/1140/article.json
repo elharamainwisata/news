@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-14T11:40:00",
+ "category": 25,
+ "title": "266 Kajian dan Tausiah Digelar di Masjid Quba Selama Oktober, Diikuti 80.210 Jemaah dan Peziarah",
+ "excerpt": "Kementerian Urusan Islam Saudi menggelar 266 ceramah, kajian, dan tausiah di Masjid Quba sepanjang Oktober 2026, diikuti 80.210 jemaah dan peziarah.",
+ "tags": [
+  34,
+  873,
+  240,
+  1289,
+  71
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1140/kajian-masjid-quba-madinah-spa.jpg",
+   "alt": "Jemaah duduk bersila menyimak kajian tiga syekh di dekat mihrab marmer Masjid Quba, Madinah",
+   "caption": "",
+   "seen": "Interior Masjid Quba: tiga syekh bersorban merah-putih/putih duduk di balik meja kayu dekat mihrab marmer putih berkaligrafi emas, ponsel di tripod merekam, puluhan jemaah laki-laki duduk bersila membelakangi kamera; logo SPA terpotong, kredit kecil 'Foto: SPA' di kanan bawah.",
+   "evidence": "Foto resmi SPA pada rilis N2726163 (https://portalcdn.spa.gov.sa/backend/original/202611/M11230663.jpeg, caption rilis = judul berita Quba), crop 0,230,1600,1130 -> 1600x900",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-a-1114/1140/pengajian-dekat-mihrab-masjid-quba-spa.jpg",
+   "alt": "Dua syekh mengisi pengajian di depan ceruk mihrab Masjid Quba disimak jemaah yang duduk di karpet",
+   "caption": "",
+   "seen": "Dua syekh duduk di meja kayu di depan ceruk putih berkisi dekat mihrab marmer Masjid Quba, lemari kitab kayu di kiri, jemaah duduk di karpet menyimak; logo SPA terpotong, kredit kecil 'Foto: SPA' di kanan bawah.",
+   "evidence": "Foto resmi SPA pada rilis N2726163 (https://portalcdn.spa.gov.sa/backend/original/202611/M11230662.jpeg, is_main=1), crop 0,200,1600,1100 -> 1600x900",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 491,
+ "sources": [
+  "https://www.spa.gov.sa/en/N2726163",
+  "https://www.spa.gov.sa/ar/N2726135 (versi Arab, untuk istilah)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "MEDIA ARAB. Sumber utama SPA 'Islamic Affairs Ministry Conducts 266 Religious Outreach Activities at Quba Mosque, Benefiting over 80,000 People in October' (datelined Madinah 13/11/2026, terbit 22:37 waktu Saudi = 14/11 02:37 WIB), dicek dengan versi Arab N2726135. Satu-satunya link keluar = SPA. Rata-rata harian (8-9 kegiatan, >2.500 peserta/hari) hitungan redaksi dari 266 dan 80.210 dibagi 31 hari. Hadis Ibnu Majah (pahala seperti umrah) dan Bukhari-Muslim (Nabi ke Quba tiap Sabtu) disebut tanpa link; mohon dicek redaktur. Kategori 25 (kabar Saudi, bukan aturan/layanan jemaah). Link internal 16629 & 17528 (teks link tanpa tanggal keberangkatan). Calon digugurkan: Kemenhaj Saudi rampungkan perjanjian haji 1448 H (N2726145, berimpitan dengan 17763/17580); khutbah Jumat Nabawi Syekh Al-Qasim & Masjidil Haram Syekh Balila 13/11 (isi rilis pendek, tema renungan sudah sering, Hikmah 17908 kemarin bertema khutbah); relawan Masjid Nabawi (N2724857, tanpa foto, utk warga lokal); SRCA pulihkan denyut jantung lansia di Nabawi (bernada kesehatan/insiden); hujan Madinah (cuaca, sudah 17228); Madinah Authority raih perak ICXA (sudah digugurkan kemarin, relevansi rendah); Houthi/rudal (politik/militer)."
+}

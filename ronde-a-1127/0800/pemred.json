@@ -1,0 +1,36 @@
+{
+ "post_id": 19915,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "<p>Ketentuan tersebut tercantum di halaman bantuan resmi <a href=\"https://umrah.nusuk.sa/FAQ\" target=\"_blank\" rel=\"noopener\">Nusuk Umrah</a> yang dibaca redaksi pada Jumat (27/11/2026).",
+   "new": "<p>Ketentuan tersebut tercantum di halaman bantuan resmi <a href=\"https://umrah.nusuk.sa/FAQ\" target=\"_blank\" rel=\"noopener\">Nusuk Umrah</a> yang diakses pada Jumat (27/11/2026)."
+  },
+  {
+   "old": "atau setoran tunai yang baru tersedia di sebagian negara.",
+   "new": "atau setoran tunai yang hanya tersedia di sebagian negara."
+  },
+  {
+   "old": "Dompet ini berbeda dari Nusuk Wallet di aplikasi Nusuk yang dipakai untuk belanja selama di Tanah Suci, seperti diulas dalam artikel <a href=\"https://news.elharamainwisata.com/nusuk-wallet-dompet-digital-resmi-saudi-untuk-kelola-uang-jemaah-haji-dan-umrah-tanpa-bawa-tunai/\">Nusuk Wallet</a>. Dompet di Nusuk Umrah khusus menampung dana untuk membayar paket.",
+   "new": "Redaksi sebelumnya juga mengulas <a href=\"https://news.elharamainwisata.com/nusuk-wallet-dompet-digital-resmi-saudi-untuk-kelola-uang-jemaah-haji-dan-umrah-tanpa-bawa-tunai/\">Nusuk Wallet</a>, dompet digital di aplikasi Nusuk. Adapun ketentuan dalam berita ini merujuk pada dompet di akun platform Nusuk Umrah yang dipakai saat membayar paket."
+  },
+  {
+   "old": "Anggota yang ditambahkan tidak perlu mengisi dompet sendiri.",
+   "new": "Anggota yang ditambahkan tidak perlu mengisi saldo untuk adminnya."
+  },
+  {
+   "old": "Penarikan saldo juga punya aturan ketat.",
+   "new": "Penarikan saldo juga ada aturannya."
+  },
+  {
+   "old": "Untuk pertanyaan, Nusuk Umrah menyediakan layanan obrolan langsung, surel, dan pusat panggilan di nomor 00966920031201 yang disebut melayani 24 jam. Hingga berita ini disusun, ketentuan di atas berlaku per November 2026 dan bisa berubah sewaktu-waktu mengikuti kebijakan platform.",
+   "new": "Untuk pertanyaan, halaman bantuan itu mencantumkan layanan obrolan langsung, surel, dan pusat panggilan. Tim dukungannya disebut siap menjawab selama 24 jam setiap hari, antara lain lewat nomor 00966920031201. Seluruh ketentuan di atas merujuk pada isi halaman bantuan per November 2026."
+  }
+ ],
+ "title_new": null,
+ "excerpt_new": null,
+ "topic_type": "UMROH",
+ "gambar": "tawaf-malam-masjidil-haram.jpg (utama): Ka'bah di mataf pada malam hari, jemaah tawaf tampak pusaran putih; suasana umrah/Haram netral, tanpa atribut haji, tanpa teks. LOLOS. ponsel-pembayaran-dan-kartu.jpg (sisipan): ponsel hitam berlayar putih bertulis PAY di samping kartu abu-abu di latar toska, tanpa logo merek; cocok dengan paragraf pembayaran, tanpa caption. LOLOS.",
+ "catatan": "Dibuka 27/11 ±06:40: umrah.nusuk.sa/FAQ (HTTP 200, footer 2026/1448; entri yang dikomentari di kode tidak dipakai). Cocok: platform di bawah pengawasan Kemenhaj Saudi, beli hanya di platform, wajib isi dompet, Visa/Mastercard/transfer/tunai sebagian negara, IBAN per akun, tak ada dompet bersama/admin keluarga, refund potong 3% & seluruh saldo ke metode asal, tak bisa transfer antar dompet, gabung keluarga/hapus akun, ubah tanggal/rute/maskapai tidak bisa, batal hanya bersama paket + 30 SAR/penumpang + no-show <24 jam, maks 9 penumpang, tak bisa hold kursi; call center 966 9200 31201, live chat, surel, dukungan 24/7. Perbaikan: klaim 'berbeda/khusus' soal Nusuk Wallet tidak ada di FAQ -> dinetralkan; 24 jam diatribusikan tepat; pengisi 'sewaktu-waktu' dibuang. FAQ tanpa tanggal per butir; halaman tidak menyebut apakah Indonesia termasuk negara paket perorangan (artikel tidak mengklaim). Link keluar 1 (nusuk.sa). Internal Nusuk Wallet HTTP 200. Tidak dobel dgn judul 14 hari; halaman FAQ yang sama dipakai slot 1040 untuk sudut berbeda (status visa)."
+}

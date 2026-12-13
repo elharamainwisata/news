@@ -1,0 +1,40 @@
+{
+ "slot": "2026-11-11T17:40:00",
+ "category": 23,
+ "title": "Pelunasan Bipih 2027 Dibuka, Kanwil Kemenhaj DKI Rakor Percepatan bersama Kantor Kota/Kabupaten",
+ "excerpt": "Kakanwil Kemenhaj DKI Jakarta Suviyanto memimpin rakor strategi percepatan pelunasan Bipih 1448 H saat pelunasan tahap pertama dibuka hingga 10 Desember.",
+ "tags": [
+  34,
+  324,
+  1711,
+  22,
+  57
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/1740/rakor-pelunasan-kanwil-kemenhaj-dki-jakarta.jpg",
+   "alt": "Rapat koordinasi pelunasan jemaah haji di ruang rapat Kanwil Kemenhaj DKI Jakarta",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Belasan peserta berbatik dan berjilbab duduk mengelilingi meja rapat berbentuk U di ruang kantor bertirai vertikal, ada laptop, dokumen, dan kudapan di meja.",
+   "evidence": "thumbnail rilis https://dki.haji.go.id/uploads/general/3abbd4e7-7878-420b-b543-935b2c4e8d72-1794312236077.jpeg",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1111/1740/paparan-rakor-pelunasan-kemenhaj-dki.jpg",
+   "alt": "Peserta menyampaikan paparan dalam rakor pelunasan jemaah haji Kanwil Kemenhaj DKI Jakarta",
+   "caption": "Foto: Kementerian Haji dan Umrah RI",
+   "seen": "Seorang pejabat pria berbatik merah-hitam berbicara sambil memegang kertas di meja rapat yang sama (meja abu-abu, cangkir kopi, kudapan), kepala dua peserta tampak dari belakang di latar depan.",
+   "evidence": "foto di badan rilis yang sama https://dki.haji.go.id/uploads/general/d2e3f343-5509-4cc2-994e-2f96d582ab0f-1794312142365.jpeg (rilis tidak menyebut nama orang di foto; alt/caption sengaja tidak menyebut nama)",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 501,
+ "sources": [
+  "https://dki.haji.go.id/berita/kepala-kanwil-kemenhaj-dki-jakarta-pimpin-rakor-pelunasan-jemaah-haji-bahas-strategi-kelancaran-proses-pelunasan-1794312236083",
+  "https://haji.go.id/berita/kemenhaj-resmi-buka-pelunasan-bipih-haji-reguler-1448-h2027-m-mulai-10-november-2026-1794226696483"
+ ],
+ "haji_go_id": "dki - https://dki.haji.go.id/berita/kepala-kanwil-kemenhaj-dki-jakarta-pimpin-rakor-pelunasan-jemaah-haji-bahas-strategi-kelancaran-proses-pelunasan-1794312236083 (referenceUrl null di API; URL dibentuk dari slug)",
+ "notes": "Rilis DKI sangat tipis (tanpa angka/kutipan). Info baru dibanding 17222/17378: rakor lanjutan khusus percepatan pelunasan saat loket dibuka, moderator Mulizar, plus angka Embarkasi Jakarta Rp53.543.779 dan syarat pelunasan dari rilis pusat. Tanggal rakor tidak tertulis di rilis; ditulis 'dilaporkan Kanwil pada Selasa (10/11/2026)'. Satu kalimat konteks memakai rilis DKI 9/11 (rakor persiapan pemberangkatan, kutipan Suviyanto diparafrasakan); bila subagen lain menulis rilis DKI 9/11, paragraf 'Sehari sebelumnya...' boleh dihapus (kata tetap ~465)."
+}

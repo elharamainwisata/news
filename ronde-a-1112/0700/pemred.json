@@ -1,0 +1,19 @@
+{
+ "post_id": 17661,
+ "verdict": "DIPERBAIKI",
+ "alasan_tahan": "",
+ "replacements": [
+  {
+   "old": "Bila pelanggaran serupa terulang, biaya penanganan jemaah yang bersangkutan dapat dibebankan dengan memotong dana <em>e-Wallet</em> di aplikasi Nusuk Masar.",
+   "new": "Jika kasus serupa kembali terjadi, biaya jemaah yang bersangkutan dapat diambil dari saldo <em>e-Wallet</em> di aplikasi Nusuk Masar."
+  },
+  {
+   "old": " Rincian itu masih bisa berubah mengikuti kesepakatan kedua negara.",
+   "new": ""
+  }
+ ],
+ "title_new": "Dana Asuransi 14 Juta Riyal Kembali ke E-Wallet, Kemenhaj Perkuat Istithaah Kesehatan Haji 2027",
+ "excerpt_new": null,
+ "gambar": "Foto utama: Wamenhaj Dahnil Anzar Simanjuntak (peci hitam, kacamata bulat, batik hijau) berbicara di podium bermikrofon, latar bendera Merah Putih; thumbnail resmi rilis haji.go.id, caption 'Foto: Kementerian Haji dan Umrah RI' sesuai, mutu cukup (sedikit lembut). LOLOS. Tidak ada gambar sisipan.",
+ "catatan": "Fakta dicek ke API haji.go.id (rilis 11/11/2026): SAR 14 juta kembali ke e-Wallet, koordinasi via KBRI Riyadh, Selasa (10/11/2026) di Jakarta, pertanggungan maks SAR 200.000, denda 2026 dimaafkan, MoU, Nusuk Masar, istithaah sihhiyah 1448 H/2027 M, asuransi tambahan risti; tiga kutipan langsung persis. detikcom (19/8/2026): blokir 14 juta riyal dari DP haji 2027, terkait sembilan penyakit, nota keberatan via KBRI Riyadh - cocok. Perbaikan: judul 'Perketat' -> 'Perkuat' sesuai rilis; satu kalimat hampir menyalin rilis ditulis ulang; kalimat pengisi kehati-hatian dihapus. Tidak ada travel lain, gaya bersih, CTA baku ada. Tautan internal artikel 'duduk perkara DP haji 2027' tidak dicek keberadaannya."
+}

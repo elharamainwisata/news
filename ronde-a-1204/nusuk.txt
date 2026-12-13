@@ -1,0 +1,7 @@
+nusuk.txt (S4, ditulis 4 Des 2026 ~01:2x WIB)
+STATUS: KOSONG - tidak ada kabar Nusuk BARU setelah 3 Des 2026 01:00 WIB (2 Des 18:00 UTC).
+Dicek:
+- SPA portalapi /api/v1/news?locale=en halaman 1-10 (s.d. 3 Des 18:01 UTC): tidak ada judul/isi memuat "Nusuk" setelah batas. Terakhir: N2740945 (1 Des 19:21 UTC) "Ministry of Hajj and Umrah Opens Registration for 1448 AH Direct Hajj Program via Nusuk Hajj Platform" -> SUDAH ditulis 20511 (2 Des).
+- Arab News RSS (s.d. 3 Des 18:00 UTC): satu-satunya terkait = "Saudi Arabia opens registration for 2027 Hajj season under Direct Hajj Program" (3 Des 13:18 UTC) = berita sama dengan 20511 -> bukan kabar baru.
+Saran S7: pakai ULASAN FITUR/LAYANAN Nusuk (calon BRIEF: Nusuk Wallet, kereta Haramain lewat Nusuk, Kartu Nusuk digital) atau TIPS NUSUK/HIMPUH.
+Catatan: S4 (1140 MEDIA ARAB) tidak memakai topik Nusuk.

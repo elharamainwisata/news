@@ -1,0 +1,41 @@
+{
+ "slot": "2026-11-12T18:40:00",
+ "category": 29,
+ "title": "Beli Kartu SIM atau eSIM untuk di Saudi Kini Bisa lewat Aplikasi Nusuk, Cukup Isi Data Kedatangan",
+ "excerpt": "Aplikasi Nusuk menyediakan pembelian kartu SIM atau eSIM dan paket internet bagi jemaah. Pesanan cukup diisi bandara, tanggal, dan jam kedatangan.",
+ "tags": [
+  34,
+  1133,
+  135,
+  1272,
+  418
+ ],
+ "content_file": "content.html",
+ "images": {
+  "1": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1840/kartu-sim-dan-pin-ejector-paket-nusuk.jpg",
+   "alt": "Kartu SIM ponsel berbagai ukuran beserta pin pembuka slot SIM di atas permukaan putih",
+   "caption": "",
+   "seen": "Kartu SIM biru dengan cip emas, dua bingkai adaptor SIM, satu nano SIM, dan pin ejector perak di atas kertas putih; tanpa merek, logo, atau teks.",
+   "evidence": "Pexels 33277478 (hasil pencarian 'sim card': 'SIM cards and an ejector tool on a white background'), lisensi Pexels tanpa kredit; crop 16:9 1600x900 q82",
+   "ai_prompt": ""
+  },
+  "2": {
+   "file": "/home/khaeruddien/elharamain-news/ronde-b-1112/1840/jemaah-elharamain-tiba-bandara-king-abdulaziz-jeddah.jpg",
+   "alt": "Jemaah haji Elharamain Wisata berihram dan berseragam biru menarik koper di terminal kedatangan Bandara Internasional King Abdulaziz Jeddah",
+   "caption": "Foto ilustrasi: Dokumentasi Elharamain Wisata",
+   "seen": "Rombongan jemaah pria berihram dan jemaah perempuan berseragam biru motif menarik koper putih bertuliskan HAJJ 1447H di lorong terminal; dinding bertuliskan 'King Abdulaziz International' dan 'World-Class Service' dalam Arab dan Inggris. Tidak ada close-up wajah, tanpa anak-anak, tanpa logo travel lain (satu pria berjas di tepi kiri terpotong, wajahnya di luar bingkai).",
+   "evidence": "Drive Elharamain perpustakaan 1cg353egFOuGmZVuvhLQ3KhUdHNiv-3x9 > subfolder 'Landing Jeddah' (104R-AKoF4cXPpDsrMqr8jGy5slV7E8-2), video IMG_0538.MOV (file 1i7Xo1O5ErW-X1vgo-u0iqLXMwiOIMtl9), frame detik 2,5 diambil dengan ffmpeg, crop 4:5 1000x1250 q82. Bukan foto peristiwa yang diberitakan, jadi caption 'Foto ilustrasi'.",
+   "ai_prompt": ""
+  }
+ },
+ "sensitive": false,
+ "word_count": 472,
+ "sources": [
+  "https://www.nusuk.sa/service-details/166 (via FAKTA_NUSUK.md, dibaca agen News lewat Chromium)",
+  "https://www.spa.gov.sa/en/N2374491 (SPA, 6 Agu 2025, Nusuk tanpa kuota data bagi SIM lokal; dibaca curl)",
+  "https://www.arabnews.com/saudi-arabia/saudi-hajj-ministry-activates-nusuk-app-for-offline-use-by-pilgrims-2610948 (konfirmasi, tidak ditautkan)"
+ ],
+ "haji_go_id": "tidak",
+ "notes": "Harga paket dan operator penyedia SIM TIDAK tercantum di panduan, tidak ditulis. Kolom biaya 'Free' ditulis sebagai biaya proses pemesanan, paket tetap dibayar. Konteks SPA (zero-rating Nusuk untuk SIM lokal stc/Mobily/Zain) ditulis terpisah dan tidak diklaim berkaitan dengan SIM di toko Nusuk. Link internal: 17591 (izin Raudhah), 17655 (kereta Nusuk). Foto ditolak: album HAJJ 1447 indeks 316 (spanduk travel lain di latar), 318/319 (tidak ada ponsel, wajah close-up); Pexels eSIM 20805597/20805602 (logo merek eSIM + paspor AS); Pexels 30636321 (lanyard travel Turki berisi nama & nomor telepon). Indeks 314 tidak disentuh (jatah slot 16:00). Tag 1272 = tips umrah, 418 = bandara jeddah."
+}
