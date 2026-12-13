@@ -43,6 +43,7 @@ SARAN = [
     (r"\bumrah\b|\bumroh\b", ["kabah-tawaf", "masjidil-haram-malam", "pasangan-ihram"]),
 ]
 ARMUZNA = ["jabal-rahmah", "tenda-mina"]
+TOPIK_MANASIK = re.compile(r"manasik")  # Elharamain punya manasik sendiri: foto manasik Elharamain boleh (Juragan 13 Des 2026)
 ELHARAMAIN = re.compile(r"elharamain")  # haji menyangkut Elharamain -> gambar haji Elharamain (Juragan 13 Des 17:5x)
 TOPIK_ARMUZNA = re.compile(r"arafah|wukuf|armuzna|\bmina\b|muzdalifah|jumrah|mabit|tenda haji|puncak haji")
 UMUM = ["masjidil-haram-malam", "kabah-tawaf", "nabawi-kubah-hijau", "makkah-menara-jam", "nabawi-dalam",
@@ -167,7 +168,7 @@ def sarankan(d):
     teks = f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()
     kat = katalog()
     # foto asli Elharamain (rombongan/kegiatan sendiri) hanya untuk artikel yang menyangkut Elharamain (Juragan: non-Elharamain pakai foto Makkah/Madinah umum)
-    semua = [k for k, v in kat.items() if (k.startswith("stok:") or v.get("stok")) and not ai_lama(k, kat) and (ELHARAMAIN.search(teks) or (not v.get("asli") and "rombongan" not in (v.get("subjek") or "")))]
+    semua = [k for k, v in kat.items() if (k.startswith("stok:") or v.get("stok")) and not ai_lama(k, kat) and (ELHARAMAIN.search(teks) or (TOPIK_MANASIK.search(teks) and "manasik" in (v.get("subjek") or "")) or (not v.get("asli") and "rombongan" not in (v.get("subjek") or "")))]
 
     def cocok(k, c):
         return os.path.basename(k).startswith(c) or (kat[k].get("subjek") or "").startswith(c)

@@ -1,6 +1,8 @@
 # ATURAN GAMBAR ARTIKEL (Juragan, 12 Des 2026) - wajib untuk penulis, Pemred, dan agen gambar
 
-> **JANGAN PAKAI KOMPETITOR SEBAGAI SUMBER GAMBAR (Juragan 13 Des 2026 19:0x, MENGGANTIKAN 'sumber bebas: web travel mana saja'):** dilarang mengambil foto acuan dari situs/akun/artikel/kegiatan travel umrah-haji lain (Almira, Abid, Rawda, dst.), termasuk berita yang memuat kegiatan mereka. Sumber sah: stok bebas (Pexels, Unsplash, Pixabay, Wikimedia), Kemenhaj/SPA/lembaga resmi, media berita tentang topik (bukan promosi travel), foto milik Elharamain/Juragan.
+> **PENGECUALIAN MANASIK (Juragan 13 Des 2026 19:3x):** artikel MANASIK boleh memakai foto manasik Elharamain Wisata sendiri (peserta menyimak materi, replika Ka'bah; sumber: artikel terbit 18485, 16196, 21205 dan foto Drive), karena Elharamain punya kegiatan manasik. Ini mengecualikan aturan 'foto rombongan/asli Elharamain hanya untuk Kegiatan/artikel menyangkut Elharamain'.
+
+> **ACUAN DARI KOMPETITOR BOLEH, ASAL HASIL UNIK (Juragan 13 Des 2026 19:2x, MELONGGARKAN larangan 19:08):** foto acuan boleh dari situs/akun travel lain via Google Images, TAPI hasil remake wajib BENAR-BENAR BERBEDA: barang = geser/susun ulang letak, urutan, dan sudut objek serta ganti latar; suasana = ubah framing/potongan, posisi orang, pakaian, latar; tanpa logo/nama/watermark travel itu. Bandingkan berdampingan: bila masih terlihat satu komposisi dengan aslinya, ulang. Cari lewat Google Images (Chrome desktop).
 
 > **LARANG AI LAMA (Juragan 13 Des 2026 18:1x): jangan pernah memakai gambar buatan AI lama (gambar dibuat dari prompt teks, tanpa foto acuan asli). Kalau memakai AI, HARUS remake dari foto asli (potong 20% satu sisi untuk bukan-barang, ganti latar untuk barang) dan keterangan gambar memuat kata 'remake'. Berlaku untuk gambar utama, sisipan, dan stok. Infografis resmi bertulisan benar dikecualikan.**
 

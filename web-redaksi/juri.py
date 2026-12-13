@@ -23,7 +23,7 @@ dokumen -> paspor/berkas); (2) tempat benar (Masjidil Haram bukan Nabawi; haji b
 cukup foto Makkah/Madinah yang wajar; (3) cacat berat: watermark, logo/nama travel atau merek, tulisan aneh/salah eja, wajah orang jelas
 dikenali pada topik sensitif (haid, kematian, penipuan), tangan/wajah rusak khas gambar AI, foto rombongan berpose untuk berita non-kegiatan,
 foto jadul/kualitas buruk; (4) foto stok generik yang tidak berkaitan dengan judul = skor rendah, KECUALI aturan Juragan ini: artikel HAJI yang tidak menyebut Elharamain (regulasi, Kemenhaj, PIHK, kuota, konsultasi, pelunasan) cukup foto Makkah/Madinah yang bersih dan wajar = skor 8; foto Armuzna (Arafah/Mina) hanya untuk artikel haji Elharamain atau topik Armuzna; foto rombongan/asli Elharamain hanya untuk artikel Kegiatan atau yang menyangkut Elharamain.
-Kredit kecil 'Foto: SPA' di pojok kanan bawah SAH (aturan kredit), BUKAN watermark; abaikan dalam penilaian cacat. Skor 0-10: 9-10 sangat cocok, 7-8 cocok, 4-6 meragukan, 0-3 salah. Jawab HANYA JSON valid."""
+Untuk artikel MANASIK, foto kegiatan manasik Elharamain Wisata sendiri (peserta menyimak materi, replika Ka'bah) SAH dan diinginkan (aturan Juragan). Kredit kecil 'Foto: SPA' di pojok kanan bawah SAH (aturan kredit), BUKAN watermark; abaikan dalam penilaian cacat. Skor 0-10: 9-10 sangat cocok, 7-8 cocok, 4-6 meragukan, 0-3 salah. Jawab HANYA JSON valid."""
 
 
 def siap():
