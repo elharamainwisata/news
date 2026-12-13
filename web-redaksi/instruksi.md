@@ -66,3 +66,5 @@ Jumlah gambar (Juragan 11 Des 2026): MINIMAL 3 gambar per artikel Kegiatan (foto
 - (Juragan 13 Des 2026) Jangan menyebut pakaian/warna baju orang yang sudah terlihat di foto (kemeja, gamis, seragam biru, dll.): pembaca sudah melihatnya. Deskripsi foto cukup lokasi dan kegiatan.
 
 - (Juragan 13 Des 2026, berlaku untuk SEMUA artikel ke depan) Jangan menyebut program/jenis perjalanan rombongan seperti 'Umroh Plus Mesir', 'Plus Turki', dst. Tulis umum saja: 'rombongan Elharamain Wisata'. Tanggal/bulan kunjungan boleh bila ada di bahan.
+
+- (Juragan 14 Des 2026, berlaku untuk SEMUA artikel ke depan) Tahun produk/panduan evergreen di judul, H2, excerpt, dan isi (biaya, syarat, perbedaan, tips, panduan) memakai 2027, bukan 2026 ("Biaya Umrah 2027"). Tahun 2026 hanya untuk fakta peristiwa yang memang terjadi di 2026 (haji 2026, GMTI 2026, kuartal II 2026, "per Desember 2026").
