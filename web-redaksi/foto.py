@@ -66,6 +66,8 @@ def katalog():
         hasil[f"stok:{nama}"] = {"judul": "Paspor RI halaman dalam terbuka (milik Elharamain)",
                                  "saran": "Pelengkap artikel paspor/visa/dokumen; bukan gambar utama artikel haji"}
     for u in konfig.muat("foto.json", []):
+        if u.get("tolak"):  # dicabut (mis. sumber acuan dari kompetitor): tidak muncul di katalog, berkas dibiarkan
+            continue
         hasil[f"unggah:{u['berkas']}"] = {"judul": u["keterangan"],
                                         "saran": u.get("saran") or ("Album Drive" if u.get("album") else "Unggahan Anda"),
                                         "asli": u.get("asli"), "ai": u.get("ai"), "album": u.get("album"), "drive": u.get("drive"),
