@@ -81,3 +81,11 @@ Jangan diperumit. ChatGPT/AI hanya bila benar-benar tidak ada foto nyata untuk t
 - Foto masjid/Ka'bah/tempat ibadah yang BURAM atau beresolusi rendah boleh diperbaiki dengan AI (image_generate, acuan foto itu) DENGAN SYARAT isi tidak diganti: bangunan, kiswah, arsitektur, tulisan, dan objek tetap persis utuh.
 - Menghapus manusia dari foto tempat ibadah BOLEH asal objek tempatnya tetap utuh.
 - Tetap DILARANG: menggambar ulang tempat ibadah dari teks, mengubah/menambah isi/objek bangunan. Cek berdampingan dengan aslinya wajib.
+
+## REMAKE LEWAT CHATGPT BROWSER (Juragan 14 Des 2026 08:5x: "remake dengan gambar asli jangan asal-asalan")
+Pembuatan/remake gambar dikerjakan di ChatGPT lewat Chrome desktop (profil `chrome`, chatgpt.com sudah login), bukan image_generate/API. Standar di atas TETAP berlaku penuh; ChatGPT hanya alat. Urutan, tiap gambar, tidak boleh dilompati:
+1. Foto acuan ASLI dipilih lebih dulu (baru, bagus, cocok literal dengan judul; lihat no.8) dan disiapkan sesuai jenisnya: bukan-barang dipotong 20% satu sisi; barang utuh dengan latar diganti.
+2. Foto acuan DILAMPIRKAN ke ChatGPT bersama prompt yang menyebut: pertahankan objek, jumlah, urutan, dan sudutnya; ubah latar/framing/posisi orang; hapus logo, merek, teks, watermark; wajah tidak jelas. Prompt teks tanpa foto acuan dilarang.
+3. Hasil dilihat sendiri (resolusi, tangan/wajah/teks yang cacat, objek utama utuh, tidak ada logo/tulisan aneh), lalu dibandingkan BERDAMPINGAN dengan acuannya. Masih satu komposisi dengan aslinya, cacat, atau tidak cocok judul = ulang, bukan dipasang.
+4. Hasil yang lolos disimpan ke media/ dan didaftarkan ke stok dengan keterangan memuat kata 'remake'; satu gambar per perintah, tanpa batch; tutup tab ChatGPT yang dibuka sendiri.
+5. Dilaporkan ke Juragan dengan gambar banding (acuan kiri, hasil kanan). Tempat ibadah, tokoh, dan foto Elharamain tetap DILARANG di-remake (lihat atas).
