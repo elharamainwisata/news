@@ -332,6 +332,32 @@ def sama_topik(a, b):
     return mirip(a, b) or (s >= 5 and s / min(len(a), len(b)) >= 0.65)
 
 
+class IndeksDraf:
+    """Cek cepat: apakah judul/teks sudah satu topik dengan salah satu draf (topik yang sudah dipilih tidak
+    ditawarkan lagi di tab mana pun; Juragan 14 Des 2026). Indeks token agar ribuan baris tetap cepat."""
+
+    def __init__(self):
+        self.t, self.idx = [], {}
+        for d in konfig.semua_draf().values():
+            for k in ("judul_sumber", "judul"):
+                if d.get(k):
+                    i = len(self.t)
+                    self.t.append(token(d[k]))
+                    for w in self.t[i]:
+                        self.idx.setdefault(w, []).append(i)
+
+    def cocok(self, tk):
+        if not tk:
+            return False
+        if len(tk) <= 2:
+            return any(sama_topik(tk, x) for x in self.t)
+        hit = {}
+        for w in tk:
+            for i in self.idx.get(w, ()):
+                hit[i] = hit.get(i, 0) + 1
+        return any(sama_topik(tk, self.t[i]) for i, n in hit.items() if n >= 2)
+
+
 def terbit_semua():
     """Judul, tautan, dan tautan keluar SEMUA artikel terbit (API publik); disimpan di terbit.json."""
     simpanan = {p["link"]: p for p in konfig.muat("terbit.json", [])}

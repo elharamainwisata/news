@@ -5,6 +5,7 @@ import html
 import urllib.parse
 
 import konfig
+import riset
 
 E_ = html.escape
 PER_HAL = 40
@@ -64,6 +65,11 @@ def halaman(q):
              and (not topik or r["topik"] == topik) and (not kat or r["kategori"] == kat)
              and (not sumber or r["sumber"] == sumber) and (not nama or r["nama"] == nama)
              and (not kata or all(k in (r["judul"] + " " + r["nama"]).lower() for k in kata.split()))]
+    tersembunyi = 0
+    if st_f != "buang":  # topik yang sudah jadi draf tidak ditawarkan lagi (Juragan 14 Des 2026)
+        ix = riset.IndeksDraf()
+        sisa = [r for r in cocok if not ix.cocok(riset.token(r["judul"]))]
+        tersembunyi, cocok = len(cocok) - len(sisa), sisa
     kats = sorted({r["kategori"] for r in baris})
     namas = sorted({r["nama"] for r in baris}, key=str.lower)
     o = ['<div class="k"><b>Bank Konten</b> <span class="m">%d judul dari travel pesaing · hanya IDE TOPIK, '
@@ -80,7 +86,7 @@ def halaman(q):
                " selected" if st_f == "buang" else "", sum(v == "buang" for v in st.values())))]
     total = len(cocok)
     awal = hal * PER_HAL
-    o.append(f'<div class="m">{total} judul cocok · halaman {hal + 1} dari {max(1, -(-total // PER_HAL))}</div><div class="k">')
+    o.append(f'<div class="m">{total} judul cocok · halaman {hal + 1} dari {max(1, -(-total // PER_HAL))}{f" · {tersembunyi} disembunyikan (topiknya sudah jadi draf)" if tersembunyi else ""}</div><div class="k">')
     for r in cocok[awal:awal + PER_HAL]:
         ig = '<span class="t y">IG</span>' if r["sumber"] == "instagram" else ""
         i = kid(r["url"])

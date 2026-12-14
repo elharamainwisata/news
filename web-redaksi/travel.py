@@ -278,9 +278,10 @@ def _skor(posting):
     return {k: round(p["suka"] / med[p["akun"]], 1) if med.get(p["akun"]) else 1.0 for k, p in posting.items()}
 
 
-def _sudah_terbit(p, terbit):
+def _sudah_terbit(p, token_terbit):
+    """token_terbit: token judul artikel terbit, dihitung SEKALI per halaman (dulu diurai ulang per postingan: 4,7 dtk)."""
     t = riset.token(p["teks"][:300])
-    return any(riset.mirip(t, riset.token(x["judul"])) for x in terbit) if len(t) >= 4 else False
+    return any(riset.mirip(t, x) for x in token_terbit) if len(t) >= 4 else False
 
 
 def _topik_cocok(t, pilih):
@@ -311,8 +312,8 @@ def halaman(q):
     urut = urut or ("baru" if kelompok == "berita" else "viral")
     isi = q.get("isi") or "tb"
     topik = q.get("topik") or "umrah"  # awal: umrah (+umum); haji murni disembunyikan  # tb = tips + berita (awal), atau tips/berita/promo/lain/semua
-    terbit = konfig.muat("terbit.json", [])
-    baris = []
+    terbit = [riset.token(x["judul"]) for x in konfig.muat("terbit.json", [])]
+    baris, tersembunyi, ix = [], 0, riset.IndeksDraf()
     for k, p in d["posting"].items():
         kel = p.get("kelompok", "travel")
         if kelompok and kel != kelompok:
@@ -322,6 +323,9 @@ def halaman(q):
         if (st and p["status"] != st) or (not st and p["status"] == "lewat") or (akun and p["akun"] != akun) \
                 or (jenis and p["jenis"] != jenis) or not _isi_cocok(jenis_isi(p["teks"]), isi) \
                 or not _topik_cocok(topik_isi(p["teks"]), topik):
+            continue
+        if ix.cocok(riset.token(p["teks"][:300])):  # topiknya sudah jadi draf: jangan ditawarkan lagi (Juragan 14 Des 2026)
+            tersembunyi += 1
             continue
         baris.append((k, p))
     baris.sort(key=lambda b: (-skor[b[0]], -b[1]["suka"]) if urut == "viral" else
@@ -334,7 +338,8 @@ def halaman(q):
          + (f'<p class="m">{E_(status_ambil["pesan"])}</p>' if status_ambil["pesan"] else "")
          + ("".join(f'<p class="m">@{E_(a)}: {E_(e)}</p>' for a, e in d["gagal"].items()))
          + '<div class="m">Sumber: halaman publik Instagram, tanpa login; hanya ±6 postingan terbaru per akun. '
-           'Jadikan IDE topik saja, jangan salin caption atau gambar travel lain.</div></div>']
+           'Jadikan IDE topik saja, jangan salin caption atau gambar travel lain.'
+         + (f' {tersembunyi} postingan disembunyikan karena topiknya sudah jadi draf.' if tersembunyi else '') + '</div></div>']
     def _chip(a):
         return (f'<form method="post" action="/travel/akun" style="display:inline"><input type="hidden" name="akun" value="{E_(a)}">'
                 f'<input type="hidden" name="hapus" value="1"><a href="https://www.instagram.com/{E_(a)}/" target="_blank" '
