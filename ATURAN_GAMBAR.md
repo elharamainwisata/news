@@ -47,7 +47,7 @@ Cari foto ASLI di internet (Wikimedia Commons, Kemenhaj, SPA, sumber berlisensi)
 Jangan diperumit. ChatGPT/AI hanya bila benar-benar tidak ada foto nyata untuk topiknya.
 
 ## LARANGAN REMAKE/AI (perintah Juragan 13 Des 2026)
-- **Masjid dan tempat ibadah (Masjidil Haram, Masjid Nabawi, Raudhah, Ka'bah, masjid mana pun, miqat, Jabal Rahmah, Arafah, tempat ziarah): DILARANG remake/AI. Wajib foto ASLI.** Foto asli berlisensi tetap dipakai apa adanya (sunting ringan, kredit kecil di gambar). Bila tak ada foto asli, artikel dibiarkan/dilaporkan ke Juragan, bukan diisi AI.
+- **Masjid dan tempat ibadah (Masjidil Haram, Masjid Nabawi, Raudhah, Ka'bah, masjid mana pun, miqat, Jabal Rahmah, Arafah, tempat ziarah): [DIUBAH 14 Des 09:2x: remake BOLEH bila ada manusia, manusia dihilangkan; lihat bagian TEMPAT IBADAH ADA MANUSIA di bawah] DILARANG remake/AI. Wajib foto ASLI.** Foto asli berlisensi tetap dipakai apa adanya (sunting ringan, kredit kecil di gambar). Bila tak ada foto asli, artikel dibiarkan/dilaporkan ke Juragan, bukan diisi AI.
 - Foto asli milik Juragan atau Elharamain (rombongan, paspor, tangkapan layar Nusuk, kartu hotel) tidak pernah diganti AI.
 - Remake AI hanya untuk objek non-ibadah, dan hanya dengan foto asli dilampirkan sebagai acuan, dicek berdampingan dengan aslinya. Remake yang hampir salinan foto CC BY-SA tetap diberi kredit.
 - Tidak ada pembuatan gambar dalam batch tanpa perintah Juragan.
@@ -88,4 +88,11 @@ Pembuatan/remake gambar dikerjakan di ChatGPT lewat Chrome desktop (profil `chro
 2. Foto acuan DILAMPIRKAN ke ChatGPT bersama prompt yang menyebut: pertahankan objek, jumlah, urutan, dan sudutnya; ubah latar/framing/posisi orang; hapus logo, merek, teks, watermark; wajah tidak jelas. Prompt teks tanpa foto acuan dilarang.
 3. Hasil dilihat sendiri (resolusi, tangan/wajah/teks yang cacat, objek utama utuh, tidak ada logo/tulisan aneh), lalu dibandingkan BERDAMPINGAN dengan acuannya. Masih satu komposisi dengan aslinya, cacat, atau tidak cocok judul = ulang, bukan dipasang.
 4. Hasil yang lolos disimpan ke media/ dan didaftarkan ke stok dengan keterangan memuat kata 'remake'; satu gambar per perintah, tanpa batch; tutup tab ChatGPT yang dibuka sendiri.
-5. Dilaporkan ke Juragan dengan gambar banding (acuan kiri, hasil kanan). Tempat ibadah, tokoh, dan foto Elharamain tetap DILARANG di-remake (lihat atas).
+5. Dilaporkan ke Juragan dengan gambar banding (acuan kiri, hasil kanan). Tokoh dan foto Elharamain tetap DILARANG di-remake; tempat ibadah boleh bila ada manusia (manusia dihilangkan, lihat bagian TEMPAT IBADAH ADA MANUSIA).
+
+## TEMPAT IBADAH ADA MANUSIA: REMAKE BOLEH, MANUSIA DIHILANGKAN (Juragan 14 Des 2026 09:2x; MENGUBAH larangan remake tempat ibadah)
+- Foto ASLI tempat ibadah (Masjidil Haram, Nabawi, Raudhah, Ka'bah, masjid, miqat, Jabal Rahmah, Arafah, tempat ziarah) yang ADA manusianya BOLEH di-remake lewat ChatGPT browser dengan syarat: SEMUA manusia dihilangkan (latar/lantai/area diisi alami), sedangkan bangunan, kiswah, arsitektur, tulisan, jumlah dan letak objek tetap PERSIS utuh; tidak menambah/mengubah objek.
+- Standar remake tetap: foto asli dilampirkan sebagai acuan (potong 20% satu sisi, pilih sisi kosong), tanpa kredit/logo/watermark, dicek berdampingan dengan aslinya, ulang bila bangunan berubah atau masih ada sosok manusia (termasuk bayangan/siluet/kerumunan samar).
+- Foto tempat ibadah TANPA manusia: tidak perlu remake, pakai foto asli apa adanya (sunting ringan, kredit sesuai sumber).
+- Tetap DILARANG: menggambar tempat ibadah dari teks tanpa foto acuan, remake tokoh, dan mengubah foto asli Elharamain/Juragan (lihat bagian atas).
+- Bagian lain di berkas ini yang menyebut tempat ibadah "DILARANG remake/AI" diganti oleh bagian ini.
