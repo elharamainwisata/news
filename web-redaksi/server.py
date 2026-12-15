@@ -395,6 +395,12 @@ def tayangkan_ranking(nomor):
         return "Tidak ada yang dipilih"
     if not pagi_jalan():
         open(konfig.jalur("pagi-hasil.log"), "w").close()
+    with konfig.kunci_data:  # langsung dicatat agar hilang dari Riset/Ranking sebelum giliran ditulis (Juragan 15 Des 2026)
+        pg = konfig.muat("pagi.json", {})
+        daftar_id = pg.get("daftar", [])
+        ids = [daftar_id[int(n) - 1] for n in nomor if 1 <= int(n) <= len(daftar_id)]
+        if ids:
+            konfig.simpan("pagi.json", {**pg, "dipilih": list(dict.fromkeys(pg.get("dipilih", []) + ids))})
     for n in nomor:
         antre_ranking.put(int(n))
     sibuk_ranking["v"] = True
@@ -422,7 +428,7 @@ def hal_ranking():
     ditulis = [riset.token(x[f]) for x in draf.values() for f in ("judul_sumber", "judul") if x.get(f)]
     for no, kid in enumerate(p.get("daftar", []), 1):  # nomor asli dipertahankan agar "pilih N" tetap benar
         k = kandidat.get(kid) or draf.get(kid)
-        if not k or kid in draf:
+        if not k or kid in draf or kid in p.get("dipilih", []):
             continue
         tk = riset.token(k.get("judul") or k.get("judul_sumber") or "")
         if any(riset.sama_topik(tk, t) for t in ditulis):
@@ -565,7 +571,8 @@ def hal_riset(sumber=None):
     o.append("</div>")
     album.segarkan_latar()
     ditulis = [riset.token(d[x]) for d in draf.values() for x in ("judul_sumber", "judul") if d.get(x)]
-    pilih = [k for k in r["kandidat"] if k["id"] not in draf
+    antre_pilih = set(konfig.muat("pagi.json", {}).get("dipilih", []))  # disetujui di Ranking, belum jadi draf
+    pilih = [k for k in r["kandidat"] if k["id"] not in draf and k["id"] not in antre_pilih
              and (k.get("manual") or riset.relevan(k["judul"]))
              and not any(riset.sama_topik(riset.token(k["judul"]), t) for t in ditulis)]
     if sumber in JUDUL_SUMBER:
