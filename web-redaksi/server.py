@@ -23,6 +23,8 @@ import foto
 import gemini
 import konfig
 import kutipan
+import revisi
+import terbit_hari
 import riset
 import terbit
 import travel
@@ -345,7 +347,7 @@ LABEL = {"antre_tulis": "menunggu ditulis", "menulis": "sedang ditulis", "antre_
 def halaman(judul, isi, aktif, lokal, pesan="", segar=0):
     menu = [("/ranking", "Ranking"), ("/riset", "Riset"), ("/riset?s=kemenhaj", "Kemenhaj"), ("/riset?s=asosiasi", "Asosiasi"),
             ("/riset?s=media", "Media"), ("/riset?s=travel", "Web Travel"), ("/travel", "IG Travel"), ("/riset?s=kegiatan", "Kegiatan"), ("/video", "Video Editor"),
-            ("/bank", "Bank"), ("/draf", "Draf"), ("/redaksi", "Redaksi")] + ([("/pengaturan", "Pengaturan")] if lokal else [])
+            ("/bank", "Bank"), ("/draf", "Draf"), ("/redaksi", "Redaksi"), ("/revisi", "Revisi"), ("/terbit", "Terbit")] + ([("/pengaturan", "Pengaturan")] if lokal else [])
     nav = "".join(f'<a href="{u}"{" class=on" if u == aktif else ""}>{n}</a>' for u, n in menu)
     antre = tulis.dipesan()
     biaya = f"AI bulan ini ${tulis.biaya_bulan_ini():.3f}" + (f" + antre ≤${antre:.2f}" if antre else "") + f" / ${konfig.batas_biaya():.0f}"
@@ -686,7 +688,8 @@ def hal_redaksi():
             aksi = ("<div>" + tombol_setuju(d["id"], "Setujui tetap" if tahan else "Setujui",
                                      ("Draf ini DITAHAN (tidak lolos pemeriksaan). Tetap setujui? " if tahan else "Setujui artikel ini? ")
                                      + "Sebelum 17.00 tayang hari ini, sesudahnya besok." + awas)
-                    + tombol_buang(d["id"], "no", "Buang draf ini? Topiknya tidak muncul lagi di Riset.") + "</div>")
+                    + tombol_buang(d["id"], "no", "Buang draf ini? Topiknya tidak muncul lagi di Riset.")
+                    + f' <a class="b l" href="/revisi?d={d["id"]}">Revisi</a></div>')
         ket = ('<div class="m"><b>Ditahan, tidak ikut Setuju semua:</b> ' + E_("; ".join(alasan_tahan(d))) + "</div>") if tahan else ""
         return (f'<div class="k"><div class="baris">{img}<div><h3><a href="/d/{d["id"]}">{E_(d["judul"])}</a></h3>'
                 f'{status}{lencana(d)}{ket}<div class="m">{E_(d.get("catatan", ""))}</div></div></div>{aksi}</div>')
@@ -948,6 +951,13 @@ class Penangan(BaseHTTPRequestHandler):
                 (isi, segar), judul = hal_draf(), "Draf"
             elif jalur == "/redaksi":
                 (isi, segar), judul = hal_redaksi(), "Redaksi"
+            elif jalur == "/revisi-acuan":
+                a = revisi.acuan(q.get("i", ""))
+                return self.balas(200, a[0], a[1]) if a else self.balas(404, "tidak ada", "text/plain")
+            elif jalur == "/terbit":
+                (isi, segar), judul = terbit_hari.halaman(q), "Terbit"
+            elif jalur == "/revisi":
+                (isi, segar), judul = revisi.halaman(q), "Revisi"
             elif jalur == "/kegiatan":
                 isi, judul, aktif = hal_kegiatan(), "Kegiatan", "/riset"
             elif re.fullmatch(r"/d/[0-9a-z]+", jalur):
@@ -1004,6 +1014,12 @@ class Penangan(BaseHTTPRequestHandler):
             f, berkas = self.formulir()
             daftar = f.get("_daftar", {})
             m = re.fullmatch(r"/d/([0-9a-z]+)/(simpan|setuju|tolak|ulang|foto|unggah|album|lepas|gambar)", jalur)
+            if jalur == "/revisi/tambah":
+                kembali = "/revisi"
+                return self.alihkan("/revisi", revisi.tambah(f, berkas))
+            if jalur == "/revisi/aksi":
+                kembali = "/revisi"
+                return self.alihkan("/revisi", revisi.aksi(f.get("id", ""), f.get("a", "")))
             if jalur == "/video/tambah":
                 kembali = "/video"
                 n = video.tambah(daftar.get("pilih", []) + [f.get("link", "")])
