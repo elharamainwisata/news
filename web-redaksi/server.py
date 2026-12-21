@@ -27,6 +27,7 @@ import revisi
 import terbit_hari
 import riset
 import terbit
+import safar
 import travel
 import tulis
 import video
@@ -346,7 +347,7 @@ LABEL = {"antre_tulis": "menunggu ditulis", "menulis": "sedang ditulis", "antre_
 
 def halaman(judul, isi, aktif, lokal, pesan="", segar=0):
     menu = [("/ranking", "Ranking"), ("/riset", "Riset"), ("/riset?s=kemenhaj", "Kemenhaj"), ("/riset?s=asosiasi", "Asosiasi"),
-            ("/riset?s=media", "Media"), ("/riset?s=travel", "Web Travel"), ("/travel", "IG Travel"), ("/riset?s=kegiatan", "Kegiatan"), ("/video", "Video Editor"),
+            ("/riset?s=media", "Media"), ("/riset?s=travel", "Web Travel"), ("/travel", "IG Travel"), ("/riset?s=kegiatan", "Kegiatan"), ("/safar", "Safar Makkah"), ("/video", "Video Editor"),
             ("/bank", "Bank"), ("/draf", "Draf"), ("/redaksi", "Redaksi"), ("/revisi", "Revisi"), ("/terbit", "Terbit")] + ([("/pengaturan", "Pengaturan")] if lokal else [])
     nav = "".join(f'<a href="{u}"{" class=on" if u == aktif else ""}>{n}</a>' for u, n in menu)
     antre = tulis.dipesan()
@@ -573,7 +574,7 @@ def hal_riset(sumber=None):
     ditulis = [riset.token(d[x]) for d in draf.values() for x in ("judul_sumber", "judul") if d.get(x)]
     antre_pilih = set(konfig.muat("pagi.json", {}).get("dipilih", []))  # disetujui di Ranking, belum jadi draf
     pilih = [k for k in r["kandidat"] if k["id"] not in draf and k["id"] not in antre_pilih
-             and (k.get("manual") or riset.relevan(k["judul"]))
+             and (k.get("manual") or riset.relevan(k["judul"]) or k.get("kategori") in riset.KATEGORI_BEBAS)
              and not any(riset.sama_topik(riset.token(k["judul"]), t) for t in ditulis)]
     if sumber in JUDUL_SUMBER:
         if sumber != "kegiatan":
@@ -590,8 +591,6 @@ def hal_riset(sumber=None):
         if sumber == "kegiatan":
             continue
         baris = [k for k in pilih if k["kategori"] == kat]
-        if not baris and kat in KATEGORI_LUAR:
-            continue  # kategori di luar umrah/haji disembunyikan bila kosong
         centang = sum(k["centang"] for k in baris)
         kurang = f'<span class="t y">kurang {jatah - centang}</span>' if centang < jatah and r["waktu"] else ""
         o.append(f'<h2>{E_(kat)} <span class="m">jatah {jatah}</span> {kurang}</h2><div class="k">')
@@ -604,7 +603,7 @@ def hal_riset(sumber=None):
                      f'<div class="m"><button class="ya" name="satu" value="{k["id"]}" data-satu="1" formaction="/riset/satu/tulis" formnovalidate>Setujui</button> '
                      f'<button class="no" name="satu" value="{k["id"]}" data-satu="1" formaction="/riset/satu/buang" formnovalidate '
                      f'data-tanya="Buang topik ini? Tidak muncul lagi di Riset.">Buang</button></div></div>')
-        o.append("</div>" if baris else f'<span class="m">Tidak ada kandidat {riset.HARI_TIPS if kat == "Tips Umroh" else 4} hari terakhir.</span></div>')
+        o.append("</div>" if baris else f'<span class="m">Tidak ada kandidat {riset.HARI_TIPS if kat in ("Tips Umroh", "Review Hotel", "Review Tempat") else 4} hari terakhir.</span></div>')
     o.append('<div class="k"><b><span id="n">0</span> dicentang</b><br>'
              '<button type="button" class="l" data-centang="awal">Centang saran</button>'
              '<button type="button" class="l" data-centang="kosong">Kosongkan</button>'
@@ -692,10 +691,8 @@ def hal_redaksi():
         if d["status"] == "draf":
             awas = (" PERHATIAN: ucapan di artikel ini belum dicek." if d.get("belum_dicek") else "") + (
                 " PERHATIAN: tidak lolos pemeriksaan (lint)." if gagal_lint(d) else "")
-            aksi = ("<div>" + tombol_setuju(d["id"], "Setujui tetap" if tahan else "Setujui",
-                                     ("Draf ini DITAHAN (tidak lolos pemeriksaan). Tetap setujui? " if tahan else "Setujui artikel ini? ")
-                                     + "Sebelum 17.00 tayang hari ini, sesudahnya besok." + awas)
-                    + tombol_buang(d["id"], "no", "Buang draf ini? Topiknya tidak muncul lagi di Riset.")
+            aksi = ("<div>" + tombol_setuju(d["id"], "Setujui tetap" if tahan else "Setujui")  # tanpa pop-up (Juragan 19 Des 2026)
+                    + tombol_buang(d["id"], "no")
                     + f' <a class="b l" href="/revisi?d={d["id"]}">Revisi</a></div>')
         ket = ('<div class="m"><b>Ditahan, tidak ikut Setuju semua:</b> ' + E_("; ".join(alasan_tahan(d))) + "</div>") if tahan else ""
         return (f'<div class="k"><div class="baris">{img}<div><h3><a href="/d/{d["id"]}">{E_(d["judul"])}</a></h3>'
@@ -810,8 +807,9 @@ def hal_detail(did, hal=0):
              f'<label>Kategori<select name="kategori">{opsi}</select></label>'
              f'<label>Isi (pisahkan paragraf dengan baris kosong; ajakan WhatsApp ditambahkan otomatis)<textarea class="isi" name="isi">{E_(isi)}</textarea></label>'
              f'<button class="l">Simpan</button>'
-             f'<button class="ya" formaction="/d/{did}/setuju" data-tanya="Setujui artikel ini? Sebelum 17.00 tayang hari ini, sesudahnya besok.">Setuju</button>'
-             f'<button class="no" formaction="/d/{did}/tolak" data-tanya="Tolak draf ini?">Tolak</button></form>')
+             f'<button class="ya" formaction="/d/{did}/setuju">Setuju</button>'
+             f'<button class="no" formaction="/d/{did}/tolak">Tolak</button>'
+             f' <a class="b l" href="/revisi?d={did}">Revisi</a></form>')
     if d.get("album"):
         o.append(panel_album(did, d, hal))
     semua, terpakai = foto.katalog(), foto.baru_dipakai(did)
@@ -950,6 +948,8 @@ class Penangan(BaseHTTPRequestHandler):
                 aktif = f"/riset?s={sm}" if sm else "/riset"
             elif jalur == "/travel":
                 (isi, segar), judul = travel.halaman(q), "IG Travel"
+            elif jalur == "/safar":
+                (isi, segar), judul = safar.halaman(q), "Safar Makkah"
             elif jalur == "/video":
                 (isi, segar), judul = video.halaman(), "Video Editor"
             elif jalur == "/bank":
@@ -1036,6 +1036,17 @@ class Penangan(BaseHTTPRequestHandler):
                 kembali = "/video"
                 video.aksi(v[1], v[2], f)
                 return self.alihkan("/video", {"simpan": "Tersimpan", "naskah": "Naskah mulai dibuat", "hapus": "Dihapus"}[v[2]])
+            if jalur == "/safar/isi":
+                kembali = "/safar"
+                ok = safar.mulai_isi(f.get("jumlah", "15") if f.get("jumlah", "15").isdigit() else 15)
+                return self.alihkan("/safar", "Claude mulai menyusun ide; halaman menyegar sendiri" if ok else "Masih berjalan")
+            if jalur == "/safar/tambah":
+                kembali = "/safar"
+                return self.alihkan("/safar", f"{safar.tambah_referensi(f.get('url', ''))} tautan ditambahkan")
+            if jalur == "/safar/ide":
+                kembali = "/safar"
+                safar.aksi_ide(f.get("id", ""), f.get("aksi", ""))
+                return self.alihkan("/safar", "Tersimpan")
             if jalur == "/travel/perbarui":
                 kembali = "/travel"
                 travel.mulai_perbarui()
