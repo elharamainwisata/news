@@ -1040,6 +1040,12 @@ class Penangan(BaseHTTPRequestHandler):
                 kembali = "/safar"
                 ok = safar.mulai_isi(f.get("jumlah", "15") if f.get("jumlah", "15").isdigit() else 15)
                 return self.alihkan("/safar", "Claude mulai menyusun ide; halaman menyegar sendiri" if ok else "Masih berjalan")
+            if jalur == "/safar/umrah":
+                kembali = "/safar"
+                return self.alihkan("/safar", "Claude mengisi 6 putaran ide umrah (±120 ide); halaman menyegar sendiri" if safar.mulai_umrah() else "Masih berjalan")
+            if jalur == "/safar/pustaka":
+                kembali = "/safar"
+                return self.alihkan("/safar", "Claude mencari pustaka dan memeriksa tiap tautan; halaman menyegar sendiri" if safar.mulai_pustaka() else "Masih berjalan")
             if jalur == "/safar/tambah":
                 kembali = "/safar"
                 return self.alihkan("/safar", f"{safar.tambah_referensi(f.get('url', ''))} tautan ditambahkan")
