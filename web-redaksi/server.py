@@ -1046,6 +1046,9 @@ class Penangan(BaseHTTPRequestHandler):
             if jalur == "/safar/pustaka":
                 kembali = "/safar"
                 return self.alihkan("/safar", "Claude mencari pustaka dan memeriksa tiap tautan; halaman menyegar sendiri" if safar.mulai_pustaka() else "Masih berjalan")
+            if jalur == "/safar/viral":
+                kembali = "/safar"
+                return self.alihkan("/safar", "Claude menilai potensi viral; halaman menyegar sendiri" if safar.mulai_viral() else "Masih berjalan")
             if jalur == "/safar/tambah":
                 kembali = "/safar"
                 return self.alihkan("/safar", f"{safar.tambah_referensi(f.get('url', ''))} tautan ditambahkan")

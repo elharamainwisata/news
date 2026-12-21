@@ -30,7 +30,7 @@ Aturan isi:
 - DILARANG membahas haji REGULER (pelunasan, kuota, daftar tunggu, embarkasi, kebijakan Kemenhaj untuk jemaah reguler). Haji hanya sebagai ibadah/manasik, haji khusus/plus, atau terkait langsung umrah.
 - Jangan menyebut nama travel atau biro lain selain Elharamain Wisata. Jangan mengarang harga, hotel, maskapai, atau klaim layanan.
 - Fakta sejarah dan fikih hanya yang masyhur dan mapan (mazhab Syafi'i untuk fikih). Jangan mengarang nomor hadis, halaman kitab, tahun, atau angka. Bila ragu, isi 'verifikasi' dengan hal persis yang harus dicek sebelum produksi; bila yakin, kosongkan.
-- Setiap ide berbeda tema dan lokasi; sebar rata di keempat kategori. Judul 40-70 karakter, bahasa Indonesia, tanpa clickbait menyesatkan, tanpa titik dua berlebihan.
+- UTAMAKAN POTENSI VIRAL: hook 3 detik yang kuat (kejutan, pertanyaan, larangan, kesalahan umum jemaah), relevan untuk banyak calon jemaah, mendorong orang menyimpan atau membagikan; tanpa clickbait menyesatkan.\n- Setiap ide berbeda tema dan lokasi; sebar rata di keempat kategori. Judul 40-70 karakter, bahasa Indonesia, tanpa clickbait menyesatkan, tanpa titik dua berlebihan.
 - 'hook' = satu kalimat pembuka 3 detik pertama. 'poin' = 4-6 poin alur video. 'format' = salah satu: Reels 15-30 dtk, Reels 30-60 dtk, Reels 60-90 dtk, YouTube 5-8 mnt, YouTube 10-15 mnt, Carousel.
 - 'lokasi' = tempat bila ada (mis. Gua Hira), kosong bila umum. 'rujukan_tema' = judul referensi yang paling mirip temanya (salin persis dari daftar) atau kosong."""
 
@@ -298,6 +298,101 @@ def mulai_pustaka(ids=None):
     return True
 
 
+# ---------------------------------------------------------------- potensi viral (Juragan 21 Des 2026: "dan harus bisa viral")
+PEMICU = ["Rasa ingin tahu", "Kesalahan umum", "Larangan atau peringatan", "Emosi dan haru", "Praktis (orang akan menyimpan)", "Sejarah mengejutkan", "Perbandingan atau angka"]
+ATURAN_VIRAL = """Anda ahli konten pendek Islami (Reels, Shorts, YouTube) untuk kanal "Safar Makkah" milik Elharamain Wisata. Nilai POTENSI VIRAL tiap ide dan
+buat versi yang lebih kuat. Jujur: skor tinggi hanya bila ada alasan nyata; tidak ada jaminan viral.
+
+Dasar penilaian (cantumkan faktor yang paling berpengaruh di 'alasan'):
+- Hook 3 detik pertama: ada kejutan, pertanyaan, larangan, atau kesalahan yang dialami banyak jemaah?
+- Relevansi luas: dialami/dicari banyak calon dan jemaah umrah (bukan topik sempit).
+- Dorongan bagikan/simpan: orang mengirim ke keluarga yang mau umrah, atau menyimpan sebagai panduan.
+- Emosi atau rasa ingin tahu yang jelas; satu pesan per video; mudah dipahami tanpa konteks.
+- Waktu: musim umrah sedang ramai, menjelang Ramadan 1448 H (sekitar Februari 2027) orang mencari persiapan umrah.
+Data nyata untuk kalibrasi (tayangan video referensi Juragan, dan pola akun Elharamain 90 hari: yang paling banyak dilihat adalah syarat/aturan umrah, kabar Saudi dan Nusuk,
+angka tawaf, larangan di Masjidil Haram; jam terbaik tayang 22-24, 12-14, 16-18 WIB). Gunakan sebagai pola, bukan kepastian.
+
+Aturan isi:
+- Jangan menambah klaim fakta baru. 'judul_viral', 'hook_baru', dan 'teks_layar' hanya boleh memakai fakta yang sudah ada di ide, 'koreksi', dan 'pustaka' (jangan mengarang angka atau kutipan). Bila 'koreksi' menyatakan bagian yang belum terbukti, jangan jadikan itu pusat hook.
+- Hindari clickbait menyesatkan, sensasi tentang jemaah/ulama, dan nada menakut-nakuti. Boleh ada rasa penasaran yang dijawab di video.
+- 'skor': bilangan bulat 1-10 (8+ hanya bila hook kuat DAN relevansi luas DAN dorongan bagikan/simpan). Sebar skor secara realistis; jangan semua tinggi.
+- 'judul_viral': 40-70 karakter, bahasa Indonesia. 'hook_baru': satu kalimat lisan 3 detik pertama. 'teks_layar': maks 8 kata. 'hashtag': 5 tagar. 'jam_tayang': satu rentang WIB.
+Balas HANYA blok JSON: {"nilai":[{"id","skor","pemicu","alasan","judul_viral","hook_baru","teks_layar","hashtag":[],"jam_tayang"}]}"""
+
+SKEMA_VIRAL = {"type": "object", "additionalProperties": False, "required": ["nilai"], "properties": {"nilai": {"type": "array", "items": {
+    "type": "object", "additionalProperties": False,
+    "required": ["id", "skor", "pemicu", "alasan", "judul_viral", "hook_baru", "teks_layar", "hashtag", "jam_tayang"],
+    "properties": {"id": _T, "skor": {"type": "integer"}, "pemicu": {"type": "string", "enum": PEMICU}, "alasan": _T, "judul_viral": _T,
+                   "hook_baru": _T, "teks_layar": _T, "hashtag": {"type": "array", "items": _T}, "jam_tayang": _T}}}}}
+
+
+def _viral_satu(batch, ref):
+    pesan = ("REFERENSI TERLARIS (tayangan YouTube):\n" + "\n".join(ref) + "\n\nIDE YANG DINILAI:\n" + "\n".join(
+        f'- id={i["id"]} | {i["kategori"]} | {i["judul"]} | hook: {i["hook"]} | poin: ' + "; ".join(i["poin"])
+        + f' | dukungan_sumber: {i.get("dukungan", "belum")} | koreksi: {i.get("koreksi", "")[:240]}' for i in batch))
+    params = {"model": MODEL, "max_tokens": 16000, "system": [{"type": "text", "text": ATURAN_VIRAL}],
+              "messages": [{"role": "user", "content": pesan}],
+              "output_config": {"effort": "medium", "format": {"type": "json_schema", "schema": SKEMA_VIRAL}}}
+    tulis.cek_batas(tulis.perkiraan(params, False) * 4)
+    p = _klien().beta.messages.create(betas=["server-side-fallback-2026-07-01"], fallbacks=[{"model": CADANGAN}], **params)
+    tulis.catat("safar-viral", p, False, p.id)
+    if p.stop_reason in ("refusal", "max_tokens"):
+        raise RuntimeError("Penilaian viral: " + p.stop_reason)
+    return {h["id"]: h for h in json.loads(next(b.text for b in p.content if b.type == "text"))["nilai"]}
+
+
+def _viral(per_panggilan=20):
+    status.update(jalan=True, pesan="Viral: menyiapkan")
+    try:
+        d = data()
+        ref = [f'- {r["views"]:,} tayangan | {r["judul"][:90]}' for r in sorted(d["referensi"], key=lambda r: -r.get("views", 0))[:12] if r.get("views")]
+        target = [i for i in d["ide"] if i.get("status") != "buang" and not i.get("viral_waktu")]
+        batches = [target[k:k + per_panggilan] for k in range(0, len(target), per_panggilan)]
+        selesai = 0
+        from concurrent.futures import ThreadPoolExecutor
+        def kerja(b):
+            nonlocal selesai
+            try:
+                hasil = _viral_satu(b, ref)
+            except Exception as e:
+                status["pesan"] = "Viral: satu putaran gagal (" + konfig.samarkan(e)[:90] + "), lanjut"
+                return
+            with konfig.kunci_data:
+                dd = data()
+                for x in dd["ide"]:
+                    h = hasil.get(x["id"])
+                    if h:
+                        x.update(viral=h, viral_waktu=konfig.kini().isoformat(timespec="seconds"))
+                simpan(dd)
+            selesai += len(b)
+            status["pesan"] = f"Viral: {selesai}/{len(target)} ide dinilai"
+        with ThreadPoolExecutor(3) as kolam:
+            list(kolam.map(kerja, batches))
+        status["pesan"] = f"Viral selesai: {selesai}/{len(target)} ide dinilai"
+    except Exception as e:
+        status["pesan"] = "Viral gagal: " + konfig.samarkan(e)[:200]
+    finally:
+        status["jalan"] = False
+
+
+def mulai_viral():
+    if status["jalan"]:
+        return False
+    threading.Thread(target=_viral, daemon=True).start()
+    return True
+
+
+def _viral_html(i):
+    v = i.get("viral")
+    if not v:
+        return '<div class="m"><span class="t y">belum dinilai viral</span></div>'
+    kelas = "" if v["skor"] >= 8 else (" y" if v["skor"] <= 5 else "")
+    return (f'<div class="m"><span class="t{kelas}">potensi viral {v["skor"]}/10</span> · pemicu: {E_(v["pemicu"])} · tayang {E_(v["jam_tayang"])}'
+            f'<br>{E_(v["alasan"])}</div>'
+            f'<div><b>Judul viral:</b> {E_(v["judul_viral"])}<br><b>Hook:</b> {E_(v["hook_baru"])}<br><b>Teks layar:</b> {E_(v["teks_layar"])}'
+            f'<br><span class="m">{E_(" ".join(v["hashtag"]))}</span></div>')
+
+
 def mulai_isi(jumlah=15):
     if status["jalan"]:
         return False
@@ -324,6 +419,7 @@ def halaman(q):
     else:
         o.append('<form method="post" action="/safar/isi" style="display:inline">'
                  '<label>Jumlah ide <input name="jumlah" value="15" size="3"></label> <button class="ya">Isi dengan Claude (Opus)</button></form> '
+                 '<form method="post" action="/safar/viral" style="display:inline"><button class="ya" data-tanya="Nilai potensi viral semua ide yang belum (±$1)?">Nilai potensi viral</button></form> '
                  '<form method="post" action="/safar/pustaka" style="display:inline"><button class="ya" data-tanya="Cari pustaka untuk semua ide yang belum (±$0.08 per ide)?">Cari pustaka (verifikasi sumber)</button></form> '
                  '<form method="post" action="/safar/umrah" style="display:inline"><button class="ya" data-tanya="Isi ±120 ide umrah (6 putaran, ±$1-1.5)?">Isi sebanyak mungkin: tips, info, dan tahukah kamu umrah</button></form>')
         if status["pesan"]:
@@ -332,8 +428,17 @@ def halaman(q):
             o.append(f'<div class="m">Terakhir diisi: {E_(d["waktu"][:16].replace("T", " "))} · {E_(d["catatan"])}</div>')
     o.append('</div>')
     ide = [i for i in d["ide"] if i.get("status") != "buang"]
+    top = sorted([i for i in ide if (i.get("viral") or {}).get("skor", 0) >= 8 and any(x["cek"] == "ok" for x in i.get("pustaka") or [])],
+                 key=lambda i: -i["viral"]["skor"])[:20]
+    if top:
+        o.append(f'<h2>Paling berpotensi viral <span class="m">{len(top)} ide: skor 8+ dan punya sumber terbukti</span></h2><div class="k">')
+        for i in top:
+            o.append(f'<div class="s"><b>{E_(i["viral"]["judul_viral"])}</b> <span class="t">{i["viral"]["skor"]}/10</span>'
+                     f'<div class="m">{E_(i["kategori"])} · {E_(i["format"])} · tayang {E_(i["viral"]["jam_tayang"])}</div>'
+                     f'<div>Hook: {E_(i["viral"]["hook_baru"])}</div></div>')
+        o.append('</div>')
     for kat in KATEGORI:
-        baris = [i for i in ide if i["kategori"] == kat]
+        baris = sorted([i for i in ide if i["kategori"] == kat], key=lambda i: -((i.get("viral") or {}).get("skor", 0)))
         if not baris:
             continue
         o.append(f'<h2>{E_(kat)} <span class="m">{len(baris)} ide</span></h2><div class="k">')
@@ -343,7 +448,7 @@ def halaman(q):
             lok = f' · {E_(i["lokasi"])}' if i["lokasi"] else ""
             tersimpan = ' <span class="t">disimpan</span>' if i["status"] == "simpan" else ""
             o.append(f'<div class="s"><b>{E_(i["judul"])}</b>{tersimpan}<div class="m">{E_(i["format"])}{lok}</div>'
-                     f'<div>Hook: {E_(i["hook"])}</div><ol>{poin}</ol>{ver}{_pustaka_html(i)}'
+                     f'<div>Hook: {E_(i["hook"])}</div><ol>{poin}</ol>{ver}{_viral_html(i)}{_pustaka_html(i)}'
                      + (f'<div class="m">Mirip tema: {E_(i["rujukan_tema"])}</div>' if i["rujukan_tema"] else "")
                      + f'<div>{_tb(i["id"], "simpan", "Simpan", "ya")} {_tb(i["id"], "buang", "Buang", "no")}</div></div>')
         o.append('</div>')
