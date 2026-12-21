@@ -21,6 +21,8 @@ MAKS_BAHAN = 20000
 HARGA = {
     "claude-sonnet-5-5": {"in": 2.0, "out": 10.0, "w5": 2.5, "w1": 4.0, "r": 0.10},
     "claude-sonnet-5": {"in": 2.0, "out": 10.0, "w5": 2.5, "w1": 4.0, "r": 0.20},
+    "claude-opus-5-5": {"in": 4.0, "out": 20.0, "w5": 5.0, "w1": 8.0, "r": 0.20},  # Pemred Opus via API (21 Des 2026)
+    "claude-opus-4-8": {"in": 5.0, "out": 25.0, "w5": 6.25, "w1": 10.0, "r": 0.50},  # cadangan bila ditolak pengaman
 }
 CTA = ('<em>Ingin berangkat umrah atau haji plus dengan bimbingan sesuai sunnah? Konsultasikan rencana ibadah Anda '
        'bersama Elharamain Wisata melalui <a href="https://api.whatsapp.com/send?phone=6281287292422">WhatsApp</a> '

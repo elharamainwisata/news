@@ -134,6 +134,8 @@ def kirim(did, kini=None):
         if (re.search(r"(?i)(buatan\s+AI|dibuat\s+(dengan|oleh|menggunakan)\s+(AI|kecerdasan)|ilustrasi\s+AI|AI[- ]generated|dihasilkan\s+(oleh\s+)?AI|gambar\s+AI|foto\s+AI|chatgpt|gpt-image)", teks_web)
                 and not re.search(r"\bAI\b|kecerdasan buatan", d.get("judul", ""))):
             raise RuntimeError("Tidak bisa dikirim: ada tulisan/keterangan 'buatan AI' di artikel; hapus dulu (web harus bersih)")
+        import pemred  # cek final Claude API Opus sebelum jadi post (Juragan 21 Des 2026)
+        d = pemred.cek_final(did)
         dicoba = d.get("kirim_dicoba")  # judul pada percobaan sebelumnya
         ada = (dicoba and post_berjudul(dicoba)) or post_berjudul(d["judul"])
         if ada:

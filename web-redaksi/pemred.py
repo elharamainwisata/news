@@ -2,15 +2,54 @@
 
 python pemred.py terjadwal    audit artikel hari ini yang BELUM tayang dan perbaiki di WordPress
 """
+import hashlib
 import json
+import os
 import re
 import sys
+from types import SimpleNamespace
 
 import konfig
 import penulis_news
 import tulis
 
 MODEL = "claude-opus-5-5"
+
+
+# ---- Claude API (berbayar) untuk cek final sebelum tayang (Juragan 21 Des 2026: "gunakan claude api ... setting ke opus")
+CADANGAN = "claude-opus-4-8"  # hanya bila ditolak pengaman
+
+
+def pakai_api():
+    """True: Pemred memakai Claude API (kunci di Pengaturan). RR_PEMRED=langganan kembali ke Claude langganan (CLI)."""
+    return os.environ.get("RR_PEMRED", "api") != "langganan" and bool(konfig.baca_env().get("ANTHROPIC_API_KEY"))
+
+
+def _api(did, system, isi, skema):
+    import anthropic
+    for v in ("ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_BASE_URL", "ANTHROPIC_PROFILE", "ANTHROPIC_CUSTOM_HEADERS"):
+        os.environ.pop(v, None)
+    c = anthropic.Anthropic(api_key=konfig.baca_env()["ANTHROPIC_API_KEY"], base_url="https://api.anthropic.com")
+    params = {"model": MODEL, "max_tokens": 16000, "system": [{"type": "text", "text": system}],
+              "messages": [{"role": "user", "content": isi}],
+              "output_config": {"effort": "high", "format": {"type": "json_schema", "schema": skema}}}
+    tulis.cek_batas(tulis.perkiraan({**params, "max_tokens": 16000}, False) * 4)  # perkiraan kasar Opus ~2x harga Sonnet
+    pesan = c.beta.messages.create(betas=["server-side-fallback-2026-07-01"], fallbacks=[{"model": CADANGAN}], **params)
+    tulis.catat(did, pesan, False, pesan.id)
+    if pesan.stop_reason == "refusal":
+        raise RuntimeError("Opus menolak memeriksa (pengaman): " + str(getattr(pesan, "stop_details", ""))[:150])
+    if pesan.stop_reason == "max_tokens":
+        raise RuntimeError("Keluaran Opus terpotong (max_tokens)")
+    teks = next(b.text for b in pesan.content if b.type == "text")
+    return SimpleNamespace(content=[SimpleNamespace(type="text", text=teks)])
+
+
+def _tanya_opus(did, system, isi, skema):
+    if pakai_api():
+        return _api(did, system, isi, skema)
+    return penulis_news._buat(model=MODEL, effort_cli="high", system=[{"text": system}],
+                              messages=[{"content": isi}], output_config={"format": {"schema": skema}})
+
 
 ATURAN = """Anda Pemimpin Redaksi Elharamain News, media milik travel umrah dan haji plus. Anda TIDAK menulis ulang artikel; Anda mengaudit satu draf terhadap bahan sumbernya dan memperbaiki hanya yang salah.
 
@@ -44,8 +83,7 @@ def tanya(d, isi):
     pesan = (f"Kategori: {d['kategori']}\nJudul sumber: {d.get('judul_sumber', '')}\n"
              f"<sumber>\n{tulis.bahan(d)[:tulis.MAKS_BAHAN]}\n</sumber>\n\nDRAF\nJudul: {isi['judul']}\n"
              f"Excerpt: {isi.get('excerpt', '')}\n\n" + "\n\n".join(badan))
-    balasan = penulis_news._buat(model=MODEL, effort_cli="high", system=[{"text": ATURAN + "\n\n" + tulis.baca_aturan("standar_jurnalistik.md")}],
-                                 messages=[{"content": pesan}], output_config={"format": {"schema": SKEMA}})
+    balasan = _tanya_opus(d.get("id", ""), ATURAN + "\n\n" + tulis.baca_aturan("standar_jurnalistik.md"), pesan, SKEMA)
     return json.loads(balasan.content[0].text)
 
 
@@ -94,6 +132,46 @@ def periksa(d, isi):
     h["kena"] = kena
     baru["temuan_pemred"] = [{"jenis": t["jenis"], "alasan": t["alasan"]} for t in h["temuan"]]
     return baru, " · ".join(catatan), h
+
+
+
+def _tanda(d):
+    return hashlib.sha1(json.dumps([d.get("judul"), d.get("excerpt"), d.get("paragraf")], ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def cek_final(did):
+    """Cek teks final dengan Claude API (Opus) tepat sebelum jadi post WordPress (Juragan 21 Des 2026).
+    Artikel bersumber: perbaikan otomatis seperti Pemred. Artikel sendiri/Kegiatan: 'pasti_salah' menahan pengiriman.
+    Raise RuntimeError bila harus ditahan; kegagalan teknis (API/batas biaya) tidak menahan, hanya dicatat."""
+    d = konfig.draf(did)
+    if d.get("cek_final") == _tanda(d):
+        return d
+    try:
+        if d["kategori"] != "Kegiatan" and tulis.bahan(d).strip():
+            baru, catatan, h = periksa(d, {k: d.get(k) for k in ("judul", "excerpt", "paragraf", "lint")})
+            baru.pop("revisi", None)
+            konfig.ubah_draf(did, **baru)
+            sisa = [t["pesan"] for t in baru.get("lint", []) if t["level"] == "FAIL"]
+            if sisa or h["peringatan"].strip():
+                raise RuntimeError("Cek final Opus menahan: " + (h["peringatan"].strip() or "; ".join(sisa))[:300])
+        else:
+            h = audit_sendiri(d)
+            konfig.ubah_draf(did, audit_opus=h)
+            pasti = [t for t in h["temuan"] if t["tingkat"] == "pasti_salah" and t["jenis"] in ("fakta", "fikih", "medis", "merek", "regulasi")]  # gaya/seo (mis. H2) bukan penahan
+            if pasti:
+                raise RuntimeError(f"Cek final Opus menahan: {len(pasti)} temuan pasti salah, mis. {pasti[0]['kalimat'][:120]} ({pasti[0]['alasan'][:120]})")
+            catatan = f"Cek final Opus: bersih ({len(h['temuan'])} saran/ragu)"
+        d = konfig.draf(did)
+        konfig.ubah_draf(did, cek_final=_tanda(d), pemred=catatan)
+        return konfig.draf(did)
+    except RuntimeError as e:
+        if str(e).startswith("Cek final Opus menahan"):
+            raise
+        konfig.ubah_draf(did, pemred="Cek final Opus GAGAL (tidak menahan): " + konfig.samarkan(e)[:150])
+        return konfig.draf(did)
+    except Exception as e:
+        konfig.ubah_draf(did, pemred="Cek final Opus GAGAL (tidak menahan): " + konfig.samarkan(e)[:150])
+        return konfig.draf(did)
 
 
 def terjadwal():
@@ -167,8 +245,7 @@ def audit_sendiri(d):
     badan = [p for p in d["paragraf"] if p != tulis.CTA]
     pesan = (f"Kategori: {d['kategori']}\n<fakta_merek>\n{tulis.baca_aturan('fakta-merek.md')}\n</fakta_merek>\n\nDRAF\nJudul: {d['judul']}\n"
              f"Excerpt: {d.get('excerpt', '')}\n\n" + "\n\n".join(badan))
-    b = penulis_news._buat(model=MODEL, effort_cli="high", system=[{"text": ATURAN_SENDIRI + "\n\n" + tulis.baca_aturan("standar_jurnalistik.md")}],
-                           messages=[{"content": pesan}], output_config={"format": {"schema": SKEMA_SENDIRI}})
+    b = _tanya_opus(d.get("id", ""), ATURAN_SENDIRI + "\n\n" + tulis.baca_aturan("standar_jurnalistik.md"), pesan, SKEMA_SENDIRI)
     return json.loads(b.content[0].text)
 
 
