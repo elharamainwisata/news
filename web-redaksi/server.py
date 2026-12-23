@@ -262,12 +262,12 @@ def setujui_semua(ids):
         d = konfig.draf(did)
         if not d or d.get("status") != "draf":
             continue
-        if gagal_lint(d) or foto.alasan_tak_boleh(d) or d.get("belum_dicek"):
+        if foto.alasan_tak_boleh(d) or d.get("belum_dicek"):  # lint gagal tidak menahan: Claude API memperbaiki saat kirim (Juragan 23 Des 2026)
             lewati += 1
             continue
         setujui(did)
         kirim += 1
-    return f"{kirim} artikel masuk antrean kirim" + (f"; {lewati} dilewati (tanpa foto / lint gagal / ucapan belum dicek)" if lewati else "")
+    return f"{kirim} artikel masuk antrean kirim" + (f"; {lewati} dilewati (tanpa foto / ucapan belum dicek)" if lewati else "")
 
 
 def buat_kegiatan(f, berkas):
@@ -662,7 +662,7 @@ def hal_redaksi():
     if not terbit.siap():
         o.append('<p class="pesan">Akun WordPress belum diisi: tombol Setuju belum bisa dipakai.</p>')
     def alasan_tahan(d):
-        a = [t["pesan"] for t in d.get("lint", []) if t["level"] == "FAIL"]
+        a = []  # lint FAIL tidak menahan lagi: Claude API Opus memperbaiki saat kirim (Juragan 23 Des 2026)
         alasan_foto = foto.alasan_tak_boleh(d)
         if alasan_foto:
             a.append(alasan_foto)
@@ -690,8 +690,7 @@ def hal_redaksi():
         status = f'<span class="t y">{LABEL[d["status"]]}</span>' if d["status"] != "draf" else ""
         aksi = ""
         if d["status"] == "draf":
-            awas = (" PERHATIAN: ucapan di artikel ini belum dicek." if d.get("belum_dicek") else "") + (
-                " PERHATIAN: tidak lolos pemeriksaan (lint)." if gagal_lint(d) else "")
+            awas = (" PERHATIAN: ucapan di artikel ini belum dicek." if d.get("belum_dicek") else "")
             aksi = ("<div>" + tombol_setuju(d["id"], "Setujui tetap" if tahan else "Setujui")  # tanpa pop-up (Juragan 19 Des 2026)
                     + tombol_buang(d["id"], "no")
                     + f' <a class="b l" href="/revisi?d={d["id"]}">Revisi</a></div>')
