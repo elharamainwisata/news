@@ -654,7 +654,7 @@ def gambar(kunci, besar=False):
 
 
 def hal_redaksi():
-    semua = sorted(konfig.semua_draf().values(), key=lambda x: x["dibuat"], reverse=True)
+    semua = sorted(konfig.semua_draf_baca().values(), key=lambda x: x["dibuat"], reverse=True)
     siap = [d for d in semua if d["status"] == "draf"]
     jalan = [d for d in semua if d["status"] in ("antre_kirim", "mengirim")]
     kirim = sorted((d for d in semua if d["status"] == "terkirim"), key=lambda x: x.get("jadwal", ""), reverse=True)[:40]
@@ -663,8 +663,9 @@ def hal_redaksi():
         o.append('<p class="pesan">Akun WordPress belum diisi: tombol Setuju belum bisa dipakai.</p>')
     def alasan_tahan(d):
         a = [t["pesan"] for t in d.get("lint", []) if t["level"] == "FAIL"]
-        if foto.alasan_tak_boleh(d):
-            a.append(foto.alasan_tak_boleh(d))
+        alasan_foto = foto.alasan_tak_boleh(d)
+        if alasan_foto:
+            a.append(alasan_foto)
         if d.get("belum_dicek"):
             a.append("ucapan belum dicek")
         # gerbang final (Juragan 13 Des 2026): yang abu-abu tidak boleh ikut dianggap siap

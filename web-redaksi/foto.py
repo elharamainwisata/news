@@ -106,12 +106,16 @@ def berkas(kunci):
 
 
 _HASH = {}
+_JALUR_HASH = {}
 
 
 def _dhash(kunci):
     """Sidik visual 64-bit (dHash) agar foto yang TAMPAK sama (adegan sama, berkas beda) dikenali; None bila tak terbaca."""
-    jenis, _, nama = kunci.partition(":")
-    j = os.path.join(STOK, nama) if jenis == "stok" else konfig.jalur("foto", nama) if jenis == "unggah" else None
+    j = _JALUR_HASH.get(kunci)
+    if j is None:
+        jenis, _, nama = kunci.partition(":")
+        j = os.path.join(STOK, nama) if jenis == "stok" else konfig.jalur("foto", nama) if jenis == "unggah" else ""
+        _JALUR_HASH[kunci] = j  # konfig.jalur membuat folder tiap panggilan: jangan ulang ribuan kali
     if not j:
         return None
     try:
@@ -156,7 +160,7 @@ def mirip(a, b, jarak=14, kat=None):
 
 def baru_dipakai(kecuali=None):
     batas = konfig.kini() - dt.timedelta(days=7)
-    return {d["foto"] for i, d in konfig.semua_draf().items()
+    return {d["foto"] for i, d in konfig.semua_draf_baca().items()
             if i != kecuali and d.get("foto") and d.get("status") not in ("ditolak", "ditolak_ai", "gagal")
             and dt.datetime.fromisoformat(d["dibuat"]) > batas}
 
@@ -247,7 +251,7 @@ def _kembar(d):
     """Judul singkat artikel lain (bukan ditolak/gagal/ditarik) dalam 7 hari yang memakai foto utama sama; None bila tak ada."""
     batas = konfig.kini() - dt.timedelta(days=7)
     kat = katalog()
-    for i, x in konfig.semua_draf().items():
+    for i, x in konfig.semua_draf_baca().items():
         if (i != d.get("id") and x.get("foto")
                 and x.get("status") not in ("ditolak", "ditolak_ai", "gagal", "ditarik")
                 and dt.datetime.fromisoformat(x["dibuat"]) > batas
@@ -266,7 +270,7 @@ def alasan_tak_boleh(d):
     kat_ = katalog()
     if ai_lama(kunci, kat_) or any(ai_lama(k, kat_) for k in d.get("sisipan") or []):
         return "gambar AI lama (bukan remake dari foto asli); ganti foto nyata atau remake"
-    if topik_haji(d) and buatan_ai(kunci):
+    if topik_haji(d) and buatan_ai(kunci) and ai_lama(kunci, kat_):  # remake dari foto asli boleh (Juragan 13-15 Des 2026); AI lama tetap dilarang
         return "gambar utama haji wajib foto asli (infografis hanya di badan artikel)"
     if d.get("foto_saran") and os.path.basename(kunci).startswith(tuple(ARMUZNA)) and not (TOPIK_ARMUZNA.search(f"{d.get('judul', '')} {d.get('excerpt', '')}".lower()) or ELHARAMAIN.search(f"{d.get('judul', '')} {d.get('excerpt', '')}".lower())):
         return "foto Armuzna (Arafah/Mina) hanya untuk artikel haji Elharamain/topik Armuzna; artikel haji lain cukup foto Makkah/Madinah"

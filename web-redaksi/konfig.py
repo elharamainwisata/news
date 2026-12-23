@@ -17,7 +17,7 @@ BATAS_DEFAULT = 30.0
 
 # nama kategori -> (id WordPress, jatah harian). Urutan = urutan tampil.
 KATEGORI = {
-    "Berita Umroh": (29, 5), "Tips Umroh": (29, 3), "Umroh & Haji": (29, 12), "Nusuk": (29, 5), "Berita": (23, 5), "Media Arab": (29, 2),
+    "Berita Umroh": (29, 5), "Tips Umroh": (29, 3), "Review Hotel": (29, 2), "Review Tempat": (31, 2), "Umroh & Haji": (29, 12), "Nusuk": (29, 5), "Berita": (23, 5), "Media Arab": (29, 2),
     "Kegiatan": (24, 2), "Fiqih": (26, 3), "Dunia Islam": (25, 1), "Sejarah Islam": (27, 1),
     "Wisata Halal": (31, 1),
 }
@@ -143,6 +143,29 @@ def simpan(nama, isi):
         with os.fdopen(fd, "w", encoding="utf-8") as fh:
             json.dump(isi, fh, ensure_ascii=False, indent=1)
         os.replace(tmp, p)
+
+
+_BACA = {}
+
+
+def muat_baca(nama, kosong):
+    """Salinan BACA-SAJA (jangan diubah) dengan cache menurut waktu ubah berkas: halaman Redaksi membaca draf.json (3 MB) puluhan kali."""
+    p = jalur(nama)
+    try:
+        st = os.stat(p)
+    except FileNotFoundError:
+        return kosong
+    sidik = (st.st_mtime_ns, st.st_size)
+    c = _BACA.get(p)
+    if c and c[0] == sidik:
+        return c[1]
+    isi = muat(nama, kosong)
+    _BACA[p] = (sidik, isi)
+    return isi
+
+
+def semua_draf_baca():
+    return muat_baca("draf.json", {})
 
 
 def semua_draf():
