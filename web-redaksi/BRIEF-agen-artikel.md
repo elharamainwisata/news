@@ -36,3 +36,5 @@ Jalankan Python dari folder web-redaksi dengan `venv/bin/python` (modul konfig, 
 
 ## Laporan akhir (ringkas, tanpa pertanyaan)
 Daftar id draf + judul + jumlah kata + jumlah foto + hasil audit (berapa temuan, apa yang dikoreksi), topik yang dilewati beserta alasannya (bentrok/tidak yakin).
+
+- (Juragan 21 Des 2026, "untuk artikel kegiatan utamakan gambar utama yang ada spanduk ramai-ramai") Artikel KEGIATAN: UTAMAKAN foto utama berupa rombongan ramai (banyak jemaah berkumpul/berbaris, wajah dan suasana jelas) yang membentang SPANDUK Elharamain Wisata; spanduk Elharamain sendiri BOLEH dan diutamakan (bukan watermark/logo travel yang harus dihapus; mengecualikan larangan "tanpa logo/nama travel" khusus spanduk Elharamain pada foto asli Kegiatan; spanduk travel LAIN tetap dihindari). Urutan pilih foto utama: (1) rombongan ramai + spanduk Elharamain, (2) rombongan ramai tanpa spanduk, (3) lainnya. Bila album tak punya foto berspanduk yang layak, pakai rombongan ramai terbaik. Foto asli apa adanya, tanpa AI. Tetap berlaku: foto utama di destinasi program untuk umroh plus.

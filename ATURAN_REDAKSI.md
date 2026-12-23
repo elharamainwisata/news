@@ -34,7 +34,7 @@ Semua fakta, angka, dan kutipan harus dari sumber yang benar-benar dibaca. Tidak
 > "Kurangi artikel haji reguler karena kita haji plus, dan banyakin berita haji plus dan umroh."
 
 1. **Prioritas topik**: (1) Haji Plus/Haji Khusus – PIHK, kuota khusus, pelunasan/BPIH khusus, regulasi Kemenhaj yang menyangkut haji khusus; (2) Umroh – regulasi Saudi/Kemenhaj, visa, Nusuk, Masjidil Haram/Nabawi, tips, kegiatan jemaah Elharamain.
-2. **Haji reguler maksimal 1 artikel per hari** (Ronde A + B + Cadangan), hanya kebijakan nasional besar yang juga berdampak ke calon jemaah haji plus/umroh.
+2. **[DIGANTI 19 Des 2026 (Juragan: "haji reguler masukkan lagi maksimal 5"): di Ranking/Riset web, haji reguler boleh masuk lagi, maksimal 5 per daftar; larangan di riset dicabut.]** **Haji reguler maksimal 1 artikel per hari** (Ronde A + B + Cadangan), hanya kebijakan nasional besar yang juga berdampak ke calon jemaah haji plus/umroh.
 3. **Berita haji reguler tingkat daerah tidak diambil lagi** (Kemenhaj kabupaten/kota/Kanwil: manasik reguler, paspor/biometrik daerah, pelunasan reguler daerah, majelis taklim daerah, PLHUT daerah, sosialisasi/UMKM haji daerah, seremoni).
 4. Sisa slot diisi berita Haji Plus dan Umroh; bila sumber sepi, boleh artikel edukasi/explainer haji plus & umroh yang faktanya terverifikasi (topik berbeda dari seri "Edukasi Haji Khusus 2027", tag 2115).
 5. **Pemred** menahan (draft) artikel haji reguler daerah dan kelebihan artikel haji reguler di atas 1/hari. Seri "Edukasi Haji Khusus 2027" tetap berjalan sesuai jadwal.
@@ -129,3 +129,9 @@ Bila ragu, anggap tidak cocok. Lebih baik tanpa gambar sisipan daripada gambar y
 - **ATURAN GAMBAR (Juragan 12 Des 2026): lihat `ATURAN_GAMBAR.md` (kecocokan judul-gambar, tanpa gambar berulang 7 hari, urutan sumber foto nyata -> remake ChatGPT, kredit kecil di gambar, audit).**
 
 - (Juragan 13 Des 2026) Artikel Kegiatan/umum: sebut rombongan secara umum ('rombongan Elharamain Wisata'); jangan menyebut program seperti 'Umroh Plus Mesir/Turki'.
+
+- (Juragan 21 Des 2026) Judul artikel Kegiatan umroh plus wajib memuat "Umroh Plus <negara>" (contoh "Umroh Plus Turki"); mengecualikan baris 13 Des di atas khusus judul. Detail di web-redaksi/instruksi.md.
+
+- (Juragan 21 Des 2026, "untuk artikel kegiatan utamakan gambar utama yang ada spanduk ramai-ramai") Artikel KEGIATAN: UTAMAKAN foto utama berupa rombongan ramai (banyak jemaah berkumpul/berbaris, wajah dan suasana jelas) yang membentang SPANDUK Elharamain Wisata; spanduk Elharamain sendiri BOLEH dan diutamakan (bukan watermark/logo travel yang harus dihapus; mengecualikan larangan "tanpa logo/nama travel" khusus spanduk Elharamain pada foto asli Kegiatan; spanduk travel LAIN tetap dihindari). Urutan pilih foto utama: (1) rombongan ramai + spanduk Elharamain, (2) rombongan ramai tanpa spanduk, (3) lainnya. Bila album tak punya foto berspanduk yang layak, pakai rombongan ramai terbaik. Foto asli apa adanya, tanpa AI. Tetap berlaku: foto utama di destinasi program untuk umroh plus.
+
+- (Juragan 21 Des 2026, "Ya potong") Logo/watermark pihak lain yang tertempel di foto sumber (mis. logo Adahi, SPA) DIPOTONG sebelum foto dipasang, walau lembaganya topik artikel. Detail di `ATURAN_GAMBAR.md` bagian "LOGO/WATERMARK PIHAK LAIN".

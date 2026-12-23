@@ -22,3 +22,11 @@ instruksi.md bagian "Kategori Kegiatan" (aturan fakta, GAYA KREATIF, judul, juml
 
 ## Larangan
 Jangan restart service redaksi-web, jangan ubah WordPress, jangan sentuh draf agen lain, tanpa harga/nama travel lain/klaim hotel-maskapai/politik, tanpa Super App di luar Kegiatan (di sini boleh, sesuai teks di atas).
+
+## Judul Kegiatan umroh plus (Juragan 21 Des 2026)
+Judul dan ketiga judul_pilihan artikel dari album umroh plus (Turki/Mesir/Aqsa/Dubai/Cappadocia/Bursa/Oman) WAJIB memuat "Umroh Plus <negara program>" (Turki/Mesir/Aqsa/Dubai/Oman; Cappadocia dan Bursa = Turki), contoh "Travel Umroh Plus Turki dengan Pelayanan Terbaik" (35-60 karakter, tanpa kota/tempat). Album Silver/Platinum/Bronze/Premium/12 Hari tidak. Tambahkan tag "umroh plus".
+
+- (Juragan 21 Des 2026, "harusnya gambar utamanya di Aqsa") Artikel Kegiatan umroh plus: foto utama dan sisipan WAJIB diambil di destinasi program (Aqsa -> Al-Aqsa/Yerusalem; Mesir -> Mesir; Turki/Cappadocia/Bursa -> Turki; Dubai -> Dubai), BUKAN Makkah/Madinah; tema artikel mengikuti destinasi itu, sesuai judul "Umroh Plus <negara>". Bila album tak punya foto destinasi yang layak, laporkan, jangan pakai foto Haramain.
+
+## Foto utama Kegiatan: spanduk ramai-ramai (Juragan 21 Des 2026)
+(Juragan 21 Des 2026, "untuk artikel kegiatan utamakan gambar utama yang ada spanduk ramai-ramai") Artikel KEGIATAN: UTAMAKAN foto utama berupa rombongan ramai (banyak jemaah berkumpul/berbaris, wajah dan suasana jelas) yang membentang SPANDUK Elharamain Wisata; spanduk Elharamain sendiri BOLEH dan diutamakan (bukan watermark/logo travel yang harus dihapus; mengecualikan larangan "tanpa logo/nama travel" khusus spanduk Elharamain pada foto asli Kegiatan; spanduk travel LAIN tetap dihindari). Urutan pilih foto utama: (1) rombongan ramai + spanduk Elharamain, (2) rombongan ramai tanpa spanduk, (3) lainnya. Bila album tak punya foto berspanduk yang layak, pakai rombongan ramai terbaik. Foto asli apa adanya, tanpa AI. Tetap berlaku: foto utama di destinasi program untuk umroh plus.

@@ -87,7 +87,7 @@ Pembuatan/remake gambar dikerjakan di ChatGPT lewat Chrome desktop (profil `chro
 1. Foto acuan ASLI dipilih lebih dulu (baru, bagus, cocok literal dengan judul; lihat no.8) dan disiapkan sesuai jenisnya: bukan-barang dipotong 20% satu sisi; barang utuh dengan latar diganti.
 2. Foto acuan DILAMPIRKAN ke ChatGPT bersama prompt yang menyebut: pertahankan objek, jumlah, urutan, dan sudutnya; ubah latar/framing/posisi orang; hapus logo, merek, teks, watermark; wajah tidak jelas. Prompt teks tanpa foto acuan dilarang.
 3. Hasil dilihat sendiri (resolusi, tangan/wajah/teks yang cacat, objek utama utuh, tidak ada logo/tulisan aneh), lalu dibandingkan BERDAMPINGAN dengan acuannya. Masih satu komposisi dengan aslinya, cacat, atau tidak cocok judul = ulang, bukan dipasang.
-4. Hasil yang lolos disimpan ke media/ dan didaftarkan ke stok dengan keterangan memuat kata 'remake'; satu gambar per perintah, tanpa batch; tutup tab ChatGPT yang dibuka sendiri.
+4. Hasil yang lolos disimpan ke media/ dan didaftarkan ke stok dengan keterangan memuat kata 'remake'; satu gambar per perintah, tanpa batch; JANGAN menutup tab apa pun (Juragan 16 Des: tidak login ke Mac mini); pakai ulang tab yang ada.
 5. Dilaporkan ke Juragan dengan gambar banding (acuan kiri, hasil kanan). Tokoh dan foto Elharamain tetap DILARANG di-remake; tempat ibadah boleh bila ada manusia (manusia dihilangkan, lihat bagian TEMPAT IBADAH ADA MANUSIA).
 
 ## TEMPAT IBADAH ADA MANUSIA: REMAKE BOLEH, MANUSIA DIHILANGKAN (Juragan 14 Des 2026 09:2x; MENGUBAH larangan remake tempat ibadah)
@@ -96,3 +96,53 @@ Pembuatan/remake gambar dikerjakan di ChatGPT lewat Chrome desktop (profil `chro
 - Foto tempat ibadah TANPA manusia: tidak perlu remake, pakai foto asli apa adanya (sunting ringan, kredit sesuai sumber).
 - Tetap DILARANG: menggambar tempat ibadah dari teks tanpa foto acuan, remake tokoh, dan mengubah foto asli Elharamain/Juragan (lihat bagian atas).
 - Bagian lain di berkas ini yang menyebut tempat ibadah "DILARANG remake/AI" diganti oleh bagian ini.
+
+## VISA / PASPOR WAJIB BERLOGO (Juragan 18 Des 2026 18:3x: "gambar visa atau paspor harus ada gambar logonya")
+- Gambar yang menampilkan VISA atau PASPOR (utama, sisipan, stok, remake) WAJIB memperlihatkan logo/lambang resminya dengan jelas dan utuh (mis. lambang negara di sampul paspor, logo resmi pada visa). Tanpa logo = ditolak, ulang.
+- MENGECUALIKAN aturan umum "hapus/buramkan logo, merek, teks": logo/lambang resmi dokumen BUKAN logo travel/merek dan BUKAN watermark. Logo travel/merek lain tetap dihapus.
+- Pengamanan: nama, nomor, dan foto pemilik pada dokumen tidak boleh terbaca (buramkan/kosongkan data pribadi, logo tetap jelas).
+- Remake tetap lewat foto acuan asli (aturan remake barang: latar diganti); pastikan logo pada hasil sama dengan aslinya, tidak diubah/diacak AI. Bila hasil mengacak/menghilangkan logo, ulang.
+- Penegakan otomatis: juri/audit gambar (web-redaksi/juri.py) menilai 'paspor/visa tanpa logo' sebagai cacat berat dan tidak menghitung logo resmi dokumen sebagai cacat.
+
+## MASJIDIL HARAM WAJIB ADA JAMAAH, JANGAN KOSONG (Juragan 18 Des 2026 18:3x: "untuk posisi di Masjidil Haram harus ada jamaahnya jangan kosong")
+- Gambar yang menampilkan MASJIDIL HARAM (Ka'bah, mataf, pelataran, area tawaf/sa'i di dalam masjid; utama, sisipan, stok, remake) WAJIB memperlihatkan jamaah (orang ramai beribadah). Gambar Masjidil Haram kosong tanpa jamaah = ditolak, ulang.
+- MENGGANTIKAN untuk Masjidil Haram aturan 14 Des 'tempat ibadah ada manusia: manusia dihilangkan'. Remake Masjidil Haram kini MEMPERTAHANKAN jamaah dari foto acuan (atau foto acuan sudah berjamaah). Aturan lain tetap: wajah tidak jelas/jauh, tanpa tokoh dikenali, jemaah di mataf tanpa alas kaki, tanpa logo/watermark, bangunan utuh persis, tidak berulang 7 hari.
+- Berlaku untuk Masjidil Haram saja. Nabawi, masjid lain, miqat, Arafah, dan tempat ziarah tetap mengikuti aturan 14 Des (manusia boleh dihilangkan pada remake).
+- Penegakan otomatis: juri/audit gambar (web-redaksi/juri.py) menilai 'Masjidil Haram kosong' sebagai cacat berat.
+
+## USAHAKAN ADA LOGO/NAMA RESMI, KECUALI NAMA BRAND (Juragan 18 Des 2026 18:3x: "usahakan ada logo nama kecuali nama brand")
+- Tafsiran (Bos; Juragan boleh mengoreksi): bila topik artikel adalah lembaga/layanan/program resmi (Nusuk, Kemenhaj, BPJPH/logo halal, Bank Indonesia/QRIS, lambang negara di paspor/visa), USAHAKAN gambar memperlihatkan logo atau nama resminya, benar dan terbaca rapi. Ini ANJURAN: tidak ada logo tidak menggagalkan gambar.
+- KECUALI brand komersial: logo/nama hotel, travel/biro (termasuk pesaing), produk, dan merek lain tetap DILARANG (dihapus/diburamkan seperti aturan lama). Logo Elharamain Wisata mengikuti aturan yang sudah ada (tidak ditambah).
+- Cara paling aman: foto acuan asli yang memang memuat logo/nama resmi itu (layar Nusuk asli, dsb.). Bila AI mengacak/salah eja logo atau nama, lebih baik TANPA logo daripada logo rusak.
+- Visa/paspor tetap WAJIB berlogo (bagian di atas); Masjidil Haram tetap WAJIB ada jamaah.
+
+
+## LOGO/LAYAR SESUAI TOPIK ARTIKEL (Juragan 19 Des 2026, MENGGANTIKAN 'brand komersial dihapus' untuk brand yang JADI TOPIK artikel)
+- Artikel Nusuk: bila gambar memuat ponsel/layar, layar WAJIB menampilkan tangkapan layar Nusuk asli (stok/juragan/nusuk/), bukan layar kosong.
+- Artikel yang membahas bank/lembaga/merek tertentu (contoh BSI): PASANG logo resminya dengan jelas, di layar ponsel dan/atau plakat putih kecil di pojok gambar; berlaku juga untuk logo lain (Kemenhaj, BPKH, BI/QRIS, Bank lain, dst.). Ambil logo resmi dari web (Wikimedia Commons dsb.), jangan digambar ulang AI (logo tidak boleh teracak).
+- Brand yang BUKAN topik artikel (travel/hotel pesaing, watermark) tetap dihapus.
+- Alat: `workspace/media/nusuk-hp-0919/hp.py` (tempel layar ke ponsel berperspektif: `python3 hp.py dasar.jpg layar.jpg keluar.jpg SEED_X SEED_Y 150 1`). Contoh: draf a8709288 (Nusuk), 81914bb3 (BSI).
+- **WAJIB (Juragan 19 Des 2026 09:2x, "jika yang kamu bahas brandnya gambar brandnya wajib ada"):** artikel yang membahas brand/bank/lembaga/aplikasi bernama = logo brand itu WAJIB tampak jelas di gambar; tanpa logo = gagal audit (juri.py: 'brand tanpa logo'; artikel Nusuk berponsel kosong = 'layar kosong'). Ini menggantikan kata 'anjuran' di bagian logo 18 Des.
+
+## BERITA KEMENHAJ = GAMBAR DARI KEMENHAJ (Juragan 21 Des 2026: "jika berita dari kemenhaj wajib gambar dari kemenhaj")
+- Artikel yang beritanya BERSUMBER dari Kemenhaj RI (rilis/pernyataan/kegiatan Kementerian Haji dan Umrah: haji.go.id, akun resmi Kemenhaj, siaran pers) WAJIB memakai gambar dari Kemenhaj: foto kegiatan/pejabat/petugas, infografis, atau materi visual resmi yang dirilis Kemenhaj untuk berita itu. Foto stok Makkah/Madinah generik TIDAK cukup untuk berita jenis ini.
+- Sumber gambar: haji.go.id, akun resmi Kemenhaj (Instagram/X/YouTube), atau lampiran siaran pers berita itu. Cari yang paling cocok dengan judul. Tidak ada kredit di gambar/keterangan (aturan 13 Des tetap).
+- Tafsiran Bos (Juragan boleh mengoreksi): materi Kemenhaj dipakai APA ADANYA (sunting ringan: potong/warna/hapus watermark pihak lain), tidak di-remake AI, karena yang dituntut justru gambar Kemenhaj itu sendiri; wajah pejabat/petugas dari materi resmi tidak perlu dikaburkan. Remake dari foto lain TIDAK memenuhi aturan ini.
+- Bila Kemenhaj memang tidak merilis gambar apa pun untuk berita itu: catat di draf ('tidak ada gambar Kemenhaj') dan laporkan ke Juragan; jangan diganti stok diam-diam.
+- Berlaku untuk Kemenhaj RI. Berita Kementerian Haji SAUDI (Nusuk/Saudi) belum termasuk; tanyakan Juragan bila ingin diperluas.
+- Penegakan otomatis: juri.py menilai gambar utama artikel berita Kemenhaj yang jelas bukan materi Kemenhaj (stok generik) sebagai cacat berat ('bukan gambar Kemenhaj').
+
+## REMAKE MENDEKATI ASLI, BUKAN BUATAN AI (Juragan 21 Des 2026: "cari gambar asli terus remake mendekati asli bukan buatan ai")
+- Alur wajib: cari foto ASLI di internet, lalu remake yang MENDEKATI ASLI: pertahankan objek, cahaya, tekstur, dan suasana foto asli; ubah secukupnya (potong/geser framing, koreksi warna, ganti latar untuk barang, hapus logo/watermark, wajah tidak jelas).
+- Hasil harus tampak seperti foto kamera nyata. Hasil yang tampak render/ilustrasi AI (kulit plastik, permukaan terlalu mulus, bangunan/orang terlalu sempurna, tulisan acak) DITOLAK. Bila Gemini menghasilkan tampilan AI, ulangi dengan perintah edit minimal atau sunting foto asli langsung (potong/warna).
+- Berlaku untuk semua gambar utama dan sisipan (menegaskan larangan AI lama 13 Des).
+
+## KEGIATAN: UTAMAKAN SPANDUK RAMAI-RAMAI (Juragan 21 Des 2026)
+(Juragan 21 Des 2026, "untuk artikel kegiatan utamakan gambar utama yang ada spanduk ramai-ramai") Artikel KEGIATAN: UTAMAKAN foto utama berupa rombongan ramai (banyak jemaah berkumpul/berbaris, wajah dan suasana jelas) yang membentang SPANDUK Elharamain Wisata; spanduk Elharamain sendiri BOLEH dan diutamakan (bukan watermark/logo travel yang harus dihapus; mengecualikan larangan "tanpa logo/nama travel" khusus spanduk Elharamain pada foto asli Kegiatan; spanduk travel LAIN tetap dihindari). Urutan pilih foto utama: (1) rombongan ramai + spanduk Elharamain, (2) rombongan ramai tanpa spanduk, (3) lainnya. Bila album tak punya foto berspanduk yang layak, pakai rombongan ramai terbaik. Foto asli apa adanya, tanpa AI. Tetap berlaku: foto utama di destinasi program untuk umroh plus.
+
+## LOGO/WATERMARK PIHAK LAIN DI FOTO SUMBER DIPOTONG (Juragan 21 Des 2026 11:21, "Ya potong")
+- Kasus: draf fa05529a563f (Wamenhaj Dahnil minta Adahi buka informasi dam). Foto dari Adahi/Royal Commission membawa logo "adahi" tertempel di pojok kiri bawah. Audit gambar (skor 9.0) meloloskannya karena Adahi adalah topik artikel. Juragan memutuskan logonya DIPOTONG.
+- Aturan: logo/watermark yang TERTEMPEL (overlay) di foto sumber milik pihak lain (Adahi, SPA, Arab News, lembaga/media/travel lain) dipotong atau dibuang sebelum foto dipasang, termasuk bila lembaga itu topik artikel. Cara tercepat: potong sisi/pojok tempat logo (ratakan komposisi, jangan memotong wajah/objek utama). Foto contoh: 1600x901 dipotong ke 1600x712.
+- Yang BUKAN overlay tetap boleh: bendera, plakat, spanduk, atau tulisan yang memang ada di lokasi foto (mis. bendera Royal Commission di ruangan). Logo yang kita tempel sendiri untuk brand topik artikel (aturan 19 Des "LOGO/LAYAR SESUAI TOPIK") tetap sesuai bagian itu; yang dipotong adalah logo bawaan foto orang lain.
+- Foto lembaga asing (Adahi dst.) bukan dokumentasi Elharamain/Kemenhaj: jangan diberi label seolah milik kita; kredit mengikuti aturan kredit yang berlaku (belum ada aturan khusus; tanyakan Juragan bila ragu).
+- BELUM DITERAPKAN OTOMATIS: juri.py belum punya pemeriksaan 'logo/watermark pihak lain'. Usulan (menunggu persetujuan Juragan): anggap logo overlay pihak lain sebagai cacat dan wajib dipotong.

@@ -68,3 +68,21 @@ Jumlah gambar (Juragan 11 Des 2026): MINIMAL 3 gambar per artikel Kegiatan (foto
 - (Juragan 13 Des 2026, berlaku untuk SEMUA artikel ke depan) Jangan menyebut program/jenis perjalanan rombongan seperti 'Umroh Plus Mesir', 'Plus Turki', dst. Tulis umum saja: 'rombongan Elharamain Wisata'. Tanggal/bulan kunjungan boleh bila ada di bahan.
 
 - (Juragan 14 Des 2026, berlaku untuk SEMUA artikel ke depan) Tahun produk/panduan evergreen di judul, H2, excerpt, dan isi (biaya, syarat, perbedaan, tips, panduan) memakai 2027, bukan 2026 ("Biaya Umrah 2027"). Tahun 2026 hanya untuk fakta peristiwa yang memang terjadi di 2026 (haji 2026, GMTI 2026, kuartal II 2026, "per Desember 2026").
+
+# Kategori Review Hotel (Juragan 17 Des 2026)
+- Berlaku bila kategori draf "Review Hotel": ulasan hotel Makkah/Madinah untuk jemaah (jarak ke Masjidil Haram/Masjid Nabawi, fasilitas, kamar, makan, layanan, pengalaman menginap), ditulis ulang dari bahan.
+- Nama hotel, bintang, jarak, harga, dan fasilitas HANYA yang tercatat di bahan; dilarang mengarang, menebak, atau menyebut rating/skor yang tidak ada di bahan. Harga dan promo tidak dimuat.
+- Bukan iklan: tanpa ajakan memesan hotel tertentu, tanpa nama travel/biro lain, tanpa klaim bahwa Elharamain Wisata memakai hotel itu kecuali tertulis di bahan merek. Tampilkan sisi baik dan keterbatasan secara seimbang.
+- Susunan: lead berisi nama hotel, kota, dan temuan utama; lalu lokasi dan akses ke masjid, kamar dan fasilitas, makan dan layanan, terakhir catatan untuk jemaah (lansia, jalan kaki, lift).
+
+# Kategori Review Tempat (Juragan 17 Des 2026)
+- Berlaku bila kategori draf "Review Tempat": ulasan tempat ibadah atau tempat bersejarah Islam (masjid, makam, situs ziarah, museum, jabal, medan peristiwa sejarah), ditulis ulang dari bahan.
+- Nama tempat, lokasi, tahun, tokoh, peristiwa, ukuran, dan jam buka HANYA yang tercatat di bahan; dilarang mengarang tahun, angka, atau kisah. Peristiwa sejarah dan dalil ditulis dengan atribusi yang ada di bahan, tanpa menambah riwayat lain.
+- Bukan iklan paket: tanpa nama travel/biro lain dan tanpa ajakan memesan; ajakan konsultasi di penutup tetap satu kalimat. Tempat ibadah ditulis hormat; tanpa gambaran yang merendahkan atau polemik mazhab/politik.
+- Susunan: lead berisi nama tempat, lokasi, dan keistimewaan utama; lalu sejarah singkat, arsitektur atau kondisi sekarang, lalu catatan berkunjung bagi jemaah (adab, waktu, akses).
+
+- (Juragan 21 Des 2026, MENGECUALIKAN aturan 13 Des khusus JUDUL) Artikel Kegiatan dari rombongan umroh plus (album Turki, Mesir, Aqsa/Aqso, Dubai, Cappadocia, Bursa, Oman) WAJIB memuat "Umroh Plus <negara program>" di judul dan ketiga judul_pilihan, sesuai program album (Turki/Cappadocia/Bursa -> "Umroh Plus Turki"; Mesir -> "Umroh Plus Mesir"; Aqsa/Aqso -> "Umroh Plus Aqsa"; Dubai -> "Umroh Plus Dubai"; Oman -> "Umroh Plus Oman"), contoh: "Travel Umroh Plus Turki dengan Pelayanan Terbaik"; tetap 35-60 karakter; tanpa kota/tempat ziarah di judul. Isi artikel tetap memakai "rombongan Elharamain Wisata" (tanpa nama program di isi). Tag "umroh plus" dan "umroh plus <negara>".
+
+- (Juragan 21 Des 2026, "harusnya gambar utamanya di Aqsa") Artikel Kegiatan umroh plus: foto utama dan sisipan WAJIB diambil di destinasi program (Aqsa -> Al-Aqsa/Yerusalem; Mesir -> Mesir; Turki/Cappadocia/Bursa -> Turki; Dubai -> Dubai), BUKAN Makkah/Madinah; tema artikel mengikuti destinasi itu, sesuai judul "Umroh Plus <negara>". Bila album tak punya foto destinasi yang layak, laporkan, jangan pakai foto Haramain.
+
+- (Juragan 21 Des 2026, "untuk artikel kegiatan utamakan gambar utama yang ada spanduk ramai-ramai") Artikel KEGIATAN: UTAMAKAN foto utama berupa rombongan ramai (banyak jemaah berkumpul/berbaris, wajah dan suasana jelas) yang membentang SPANDUK Elharamain Wisata; spanduk Elharamain sendiri BOLEH dan diutamakan (bukan watermark/logo travel yang harus dihapus; mengecualikan larangan "tanpa logo/nama travel" khusus spanduk Elharamain pada foto asli Kegiatan; spanduk travel LAIN tetap dihindari). Urutan pilih foto utama: (1) rombongan ramai + spanduk Elharamain, (2) rombongan ramai tanpa spanduk, (3) lainnya. Bila album tak punya foto berspanduk yang layak, pakai rombongan ramai terbaik. Foto asli apa adanya, tanpa AI. Tetap berlaku: foto utama di destinasi program untuk umroh plus.
